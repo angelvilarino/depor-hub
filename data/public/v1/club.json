@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-15T12:08:14Z",
+  "updatedAt": "2026-11-19T20:28:28Z",
   "identity": {
     "officialName": "Real Club Deportivo de La Coruña, S.A.D.",
     "shortName": "RC Deportivo",
@@ -39,6 +39,7 @@
       "year": 2026,
       "description": "Himno oficial estrenado el 12 de agosto de 2026 en el estadio Abanca-Riazor, durante el Trofeo Teresa Herrera, coincidiendo con el 120 aniversario del club.",
       "lyrics": "Voa\nVoa\nContra o vento\nDépor, voa\nE nós ao teu carón\n\nLa, la, la, la, la, la, la\nLa, la, la, la, la, la, la\nLa, la, la, la, la, la, la\nDé!\n\nSe sentes\nBater as ondas\nTremer os muros\nAo teu redor\nColle a miña man e voa\n\nSe sentes\nMarchar o soño\nMedrarei unha ilusión\nEu soñarei por ti\n\nNos ollos dos nosos fillos\nDende o ceo, os nosos avós\nFaro que alumea o mundo\nXuntos nun só corazón\n\nVoa\nVoa\nContra o vento\nDépor, voa\n\nVoa\nVoa\nContra o vento\nSempre voa\nE nós ao teu carón\n\nDé\n\nCarmiña, Carmela\nTen un sentimento\nQue é branco e azul\nÉ de sal e vento\n\nÉ de sal e vento\nÉ branco e azul\nCarmiña, Carmela\nTen un sentimento\n\n(Sempre ao teu carón)\nTi es orde e es talento\nTi es todo, e ti somos nós\n\n(Sempre ao teu carón)\nTodos nun único canto\nO latexo de Riazor\n\nVoa\nVoa\nContra o vento\nDépor, voa\n\nVoa\nVoa\nContra o vento\nSempre voa\n\nE nós ao teu carón\n\n(La, la, la, la, la, la, la) FOR!\n(La, la, la, la, la, la, la) ZA!\n(La, la, la, la, la, la, la) DÉ!\n(La, la, la, la, la, la, la) POR!",
+      "lyricsTimed": null,
       "audioUrl": null,
       "credits": [
         {
@@ -87,17 +88,17 @@
         }
       ],
       "media": {
-        "url": "https://www.rcdeportivo.es/es/noticias/el-rc-deportivo-presenta-voa-su-himno-oficial-compuesto-por-xoel-lopez-un-simbolo-de-identidad",
+        "url": "https://www.youtube.com/watch?v=mM8hILp6G8c",
         "kind": "video",
         "width": null,
         "height": null,
         "license": null,
         "licenseUrl": null,
         "author": null,
-        "credit": "Videoclip oficial de «Voa» · RC Deportivo",
-        "sourceUrl": "https://www.rcdeportivo.es/es/noticias/el-rc-deportivo-presenta-voa-su-himno-oficial-compuesto-por-xoel-lopez-un-simbolo-de-identidad",
+        "credit": "Xoel López",
+        "sourceUrl": "https://www.youtube.com/watch?v=mM8hILp6G8c",
         "origin": "club_official",
-        "verifiedAt": "2026-11-08",
+        "verifiedAt": "2026-11-19",
         "status": "verified"
       },
       "lyricsRights": {
@@ -120,6 +121,7 @@
       "year": 2020,
       "description": "Canción de Jesús Suárez interpretada por Mar de Fondo, adoptada popularmente como himno no oficial del deportivismo.",
       "lyrics": "Penso en ti mentras camiño\npola beiriña do mar\nxa vou escoitando o ruxido\ndos que che levan a gañar.\n\nE ali arredor desa praia\nQue o nome lle deu ó teu lar\nAs ondas berran na néboa\nQue sempre con nos ficarás.\n\nLevas o azul do ceo\nO branco da espuma do mar\nVives no meu pensamento\nE nos daqueles que por ti loitarán\n\nE ainda que pasen os anos\ne o tempo non nos deixe voltar\neu sempre levarei no peito\nbranquiazul nada máis.\n\nNaciches nesta cidade\nonde Hercules se forxou\nseu faro debuxa o camiño\no camino para ser campión.\n\nESTRIBILLO\n\nTela forza dun heroe\ne eu teño no corazon\nas gorxas dos irmans que berran\nForza Depor Campion.",
+      "lyricsTimed": null,
       "audioUrl": null,
       "credits": [
         {
@@ -130,7 +132,20 @@
           "text": null
         }
       ],
-      "media": null,
+      "media": {
+        "url": "https://www.youtube.com/watch?v=75fs6Wh-mk0",
+        "kind": "video",
+        "width": null,
+        "height": null,
+        "license": null,
+        "licenseUrl": null,
+        "author": null,
+        "credit": "Mar de Fondo (Jesús Suárez)",
+        "sourceUrl": "https://www.youtube.com/watch?v=75fs6Wh-mk0",
+        "origin": "other",
+        "verifiedAt": "2026-11-19",
+        "status": "pending_verification"
+      },
       "lyricsRights": {
         "status": "unknown",
         "holder": "Jesús Suárez / Mar de Fondo",
@@ -151,9 +166,23 @@
       "year": 1987,
       "description": "Himno rockero de 1987, histórico en Riazor y todavía presente en la grada.",
       "lyrics": "Vamos !!!\n\nY digo Deportivo,\nvamos a ganar este partido\nY digo de Primera\nel Deportivo es directivo\nVivo- Vivo- Vivo\n\nVamos a ganar,\nla afición os va a apoyar\nY a ayudar y a chillar y a acompañar\nPero no hagáis el canelo\nQue no nos tomen mas el pelo,\nPelo, pelo...\n\nY digo Deportivo\nvamos a ganar este partido\nY digo Deportivo\nvamos a ganar este partido\nY digo Deportivo\nvamos a ganar este partido\n\nDe Europa,\nel Deportivo es directivo\nVivo - Vivo- Vivo\n\nY digo Deportivo,\nvamos a ganar este partido\nDeportivo,\nvamos a ganar este partido\nY digo Deportivo,\nvamos a ganar este partido\nY digo Deportivo\nY digo Deportivo\nY digo Deportivo\n\nDe el mundo\nel Deportivo es directivo\nVivo - Vivo - Vivo\n\n(Aupa deportivo,\nDepor, depor...\nDeportivo, deportivo...\n¡Forza Depor! oe!)",
+      "lyricsTimed": null,
       "audioUrl": null,
       "credits": [],
-      "media": null,
+      "media": {
+        "url": "https://www.youtube.com/watch?v=TDuYKsOZ-x4",
+        "kind": "video",
+        "width": null,
+        "height": null,
+        "license": null,
+        "licenseUrl": null,
+        "author": null,
+        "credit": "videomusical",
+        "sourceUrl": "https://www.youtube.com/watch?v=TDuYKsOZ-x4",
+        "origin": "other",
+        "verifiedAt": "2026-11-19",
+        "status": "pending_verification"
+      },
       "lyricsRights": {
         "status": "unknown",
         "holder": "Gandy Cacahué",

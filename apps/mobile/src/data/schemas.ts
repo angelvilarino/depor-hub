@@ -455,6 +455,11 @@ export const AnthemCredit = z.object({
   text: optionalNull(),
 });
 
+export const TimedLyric = z.object({
+  timeMs: z.number().int().nonnegative(),
+  text: z.string().min(1),
+});
+
 export const Anthem = z.object({
   id: z.string(),
   title: z.string(),
@@ -464,6 +469,8 @@ export const Anthem = z.object({
   description: optionalNull(),
   // Letra completa con saltos de línea. null si el usuario no ha rellenado el .txt.
   lyrics: optionalNull(),
+  // Letra sincronizada opcional (.lrc). null = modo editorial sin sincronizar.
+  lyricsTimed: z.array(TimedLyric).nullable().default(null),
   audioUrl: optionalNull(),
   credits: z.array(AnthemCredit).default([]),
   media: MediaRef.nullable().default(null),
@@ -970,6 +977,7 @@ export type ClubIdentityT = z.infer<typeof ClubIdentity>;
 export type AnthemT = z.infer<typeof Anthem>;
 export type AnthemCreditT = z.infer<typeof AnthemCredit>;
 export type AnthemLyricsRightsT = z.infer<typeof AnthemLyricsRights>;
+export type TimedLyricT = z.infer<typeof TimedLyric>;
 export type MediaRefT = z.infer<typeof MediaRef>;
 export type MediaKindT = z.infer<typeof MediaKind>;
 export type MediaOriginT = z.infer<typeof MediaOrigin>;

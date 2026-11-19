@@ -1,6 +1,14 @@
 // Lógica pura del Club (H7): temporadas, décadas, aforo, mapas e himnos.
 // Sin React ni módulos nativos para poder probarla en Jest sin mocks.
-import type { AnthemT, CapacityT, CrestVersionT, SeasonKitsT, TitleT } from '@/data/schemas';
+import type {
+  AnthemT,
+  CapacityT,
+  CrestVersionT,
+  SeasonKitsT,
+  TimedLyricT,
+  TitleT,
+} from '@/data/schemas';
+import { anthemGradients, avatarPalette } from '@/theme/tokens';
 
 export type ClubSectionId =
   | 'himnos'
@@ -163,6 +171,182 @@ export function webMapUrl(latitude: number, longitude: number): string {
 
 export function anthemKindKey(kind: AnthemT['kind']): string {
   return `club.anthemKinds.${kind ?? 'unknown'}`;
+}
+
+const VIDEO_ID = /^[A-Za-z0-9_-]{11}$/;
+const YOUTUBE_HOSTS = new Set([
+  'youtube.com',
+  'www.youtube.com',
+  'm.youtube.com',
+  'youtu.be',
+  'www.youtu.be',
+]);
+
+/**
+ * Extrae el id de un vídeo de YouTube de las formas que publica el responsable.
+ * Acepta `watch?v=`, `youtu.be/`, `shorts/` y `embed/`; rechaza cualquier otro
+ * host (incluidos parecidos como `youtube.com.evil.test`) y los ids que no
+ * tengan exactamente 11 caracteres válidos.
+ */
+export function parseVideoId(raw: string): string | null {
+  let url: URL;
+  try {
+    url = new URL(raw.trim());
+  } catch {
+    return null;
+  }
+  if (url.protocol !== 'https:' && url.protocol !== 'http:') return null;
+  const host = url.hostname.toLowerCase();
+  if (!YOUTUBE_HOSTS.has(host)) return null;
+  if (host === 'youtu.be' || host === 'www.youtu.be') {
+    const id = url.pathname.split('/').filter(Boolean)[0];
+    return id && VIDEO_ID.test(id) ? id : null;
+  }
+  const path = url.pathname.replace(/\/+$/, '');
+  if (path === '/watch') {
+    const id = url.searchParams.get('v');
+    return id && VIDEO_ID.test(id) ? id : null;
+  }
+  const match = /^\/(?:shorts|embed)\/([A-Za-z0-9_-]{11})$/.exec(path);
+  return match ? match[1]! : null;
+}
+
+export function youtubeThumbnailUrl(videoId: string | null | undefined): string | null {
+  return videoId ? `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg` : null;
+}
+
+export function youtubeWatchUrl(videoId: string): string {
+  return `https://www.youtube.com/watch?v=${videoId}`;
+}
+
+/** URL del reproductor embebido; siempre el dominio sin cookies de YouTube. */
+export function buildYouTubeEmbedUrl(videoId: string): string {
+  const params = new URLSearchParams({
+    enablejsapi: '1',
+    playsinline: '1',
+    rel: '0',
+    modestbranding: '1',
+    controls: '1',
+    fs: '1',
+    autoplay: '0',
+    iv_load_policy: '3',
+  });
+  return `https://www.youtube-nocookie.com/embed/${videoId}?${params.toString()}`;
+}
+
+export type ParsedCreditLine = {
+  original: string;
+  person: string | null;
+  instruments: string[];
+};
+
+/**
+ * Separa una línea de créditos del tipo «Persona: instrumento, instrumento».
+ * Solo parte por dos puntos y comas: no inventa instrumentos ni interpreta
+ * «y». Si la línea no sigue el patrón (producción, grabación, una colaboración
+ * sin dos puntos), se devuelve intacta para mostrarla tal cual.
+ */
+export function parseCreditLine(line: string): ParsedCreditLine {
+  const original = line.trim();
+  const match = /^([^:]{1,80}):\s*(.+)$/.exec(original);
+  if (!match) return { original, person: null, instruments: [] };
+  const person = match[1]!.trim();
+  const rest = match[2]!.trim().replace(/\.\s*$/, '');
+  if (!person || person.toLowerCase().includes('http') || !rest) {
+    return { original, person: null, instruments: [] };
+  }
+  const instruments = rest
+    .split(',')
+    .map((item) => item.trim())
+    .filter(Boolean);
+  return instruments.length > 0
+    ? { original, person, instruments }
+    : { original, person: null, instruments: [] };
+}
+
+/** Iniciales estables para el avatar: primera y última palabra. */
+export function initials(name: string): string {
+  const words = name.replace(/[.,]/g, ' ').trim().split(/\s+/).filter(Boolean);
+  if (words.length === 0) return '?';
+  if (words.length === 1) return words[0]!.slice(0, 2).toUpperCase();
+  return `${words[0]![0] ?? ''}${words[words.length - 1]![0] ?? ''}`.toUpperCase();
+}
+
+export function stableHash(value: string): number {
+  let hash = 0;
+  for (let index = 0; index < value.length; index += 1) {
+    hash = (hash * 31 + value.charCodeAt(index)) >>> 0;
+  }
+  return hash;
+}
+
+export function avatarColor(name: string): string {
+  return avatarPalette[stableHash(name) % avatarPalette.length]!;
+}
+
+const CREDIT_ROLE_ICONS: Record<string, string> = {
+  musicians: 'mic-outline',
+  production: 'options-outline',
+  recording: 'business-outline',
+  technicians: 'build-outline',
+  performance: 'musical-notes-outline',
+};
+
+export function isKnownCreditRole(role: string): boolean {
+  return role in CREDIT_ROLE_ICONS;
+}
+
+export function creditRoleIcon(role: string): string {
+  return CREDIT_ROLE_ICONS[role] ?? 'musical-note-outline';
+}
+
+/** Rol traducido si la clave es conocida; si no, el texto original del contrato. */
+export function creditRoleLabel(role: string, t: (key: string) => string): string {
+  return isKnownCreditRole(role) ? t(`club.himnos.creditRoles.${role}`) : role;
+}
+
+/** Degradado estable de la portada; el id del himno decide el par. */
+export function anthemGradient(id: string) {
+  return anthemGradients[stableHash(id) % anthemGradients.length]!;
+}
+
+/** Índice de la línea activa para un tiempo dado; -1 antes de la primera marca. */
+export function activeLyricIndex(lines: TimedLyricT[], timeMs: number): number {
+  if (lines.length === 0) return -1;
+  if (timeMs < lines[0]!.timeMs) return -1;
+  let low = 0;
+  let high = lines.length - 1;
+  let result = 0;
+  while (low <= high) {
+    const middle = (low + high) >> 1;
+    if (lines[middle]!.timeMs <= timeMs) {
+      result = middle;
+      low = middle + 1;
+    } else {
+      high = middle - 1;
+    }
+  }
+  return result;
+}
+
+export function seekTargetMs(lines: TimedLyricT[], index: number): number | null {
+  return lines[index]?.timeMs ?? null;
+}
+
+export function formatTimestamp(timeMs: number): string {
+  const totalSeconds = Math.max(0, Math.floor(timeMs / 1_000));
+  const minutes = Math.floor(totalSeconds / 60);
+  const seconds = totalSeconds % 60;
+  return `${minutes}:${String(seconds).padStart(2, '0')}`;
+}
+
+/** Letra plana para el modo editorial y «Compartir», aunque solo exista .lrc. */
+export function plainLyrics(anthem: AnthemT): string | null {
+  if (anthem.lyrics) return anthem.lyrics;
+  if (anthem.lyricsTimed && anthem.lyricsTimed.length > 0) {
+    return anthem.lyricsTimed.map((line) => line.text).join('\n');
+  }
+  return null;
 }
 
 export function kitTypeKey(type: string): string {

@@ -29,6 +29,9 @@ from . import models as m
 
 USER_AGENT = "DeporHub/1.0 (+https://github.com/depor-hub; proyecto no oficial)"
 LETA_MARKER = re.compile(r"^\s*letra\s*$", re.IGNORECASE | re.MULTILINE)
+# LRC: [mm:ss], [mm:ss.xx] o [mm:ss:xx]. Los segundos se validan 00-59.
+LRC_TIME = re.compile(r"\[(\d{1,3}):([0-5]\d)(?:[.:](\d{1,3}))?\]")
+LRC_META = re.compile(r"^\[[A-Za-z]+:[^\]]*\]$")
 
 
 def _now() -> str:
@@ -56,11 +59,67 @@ def read_lyrics(path: Path) -> str | None:
     return cleaned or None
 
 
+def read_timed_lyrics(path: Path) -> list[m.TimedLyric] | None:
+    """Lee una letra sincronizada en formato LRC.
+
+    Acepta `[mm:ss]`, `[mm:ss.xx]` y `[mm:ss:xx]`, varias marcas por línea y las
+    etiquetas de metadatos habituales (`[ar:]`, `[ti:]`, `[offset:]`), que se
+    ignoran. Los comentarios empiezan por `#`. Exige tiempos estrictamente
+    crecientes: un fichero desordenado o con una línea de texto sin marca se
+    rechaza en vez de publicar una sincronía incorrecta. Las líneas con marca
+    pero sin texto (pausas instrumentales) se omiten. Sin contenido válido se
+    devuelve `None`.
+    """
+    if not path.exists():
+        return None
+    text = path.read_text(encoding="utf-8-sig").replace("\r\n", "\n").replace("\r", "\n")
+    entries: list[m.TimedLyric] = []
+    previous = -1
+    for number, raw in enumerate(text.split("\n"), start=1):
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        if LRC_META.match(line):
+            continue  # [ar:...], [ti:...], [offset:...]
+        times: list[int] = []
+        position = 0
+        while True:
+            match = LRC_TIME.match(line, position)
+            if not match:
+                break
+            minutes, seconds, fraction = match.group(1), match.group(2), match.group(3)
+            time_ms = int(minutes) * 60_000 + int(seconds) * 1_000
+            if fraction:
+                time_ms += int(fraction.ljust(3, "0")[:3])
+            times.append(time_ms)
+            position = match.end()
+        if not times:
+            raise ValueError(f"{path}:{number}: línea sin marca de tiempo LRC")
+        lyric = line[position:].strip()
+        if not lyric:
+            continue
+        for time_ms in times:
+            if time_ms <= previous:
+                raise ValueError(f"{path}:{number}: tiempos no crecientes ({time_ms} ms)")
+            entries.append(m.TimedLyric(time_ms=time_ms, text=lyric))
+            previous = time_ms
+    return entries or None
+
+
 def _lyrics_path(anthems_dir: Path, anthem_id: str, manual_dir: Path | None = None) -> Path:
     primary = anthems_dir / f"{anthem_id}.txt"
     if primary.exists() or manual_dir is None:
         return primary
     return manual_dir / f"{anthem_id}.txt"
+
+
+def _timed_lyrics_path(
+    anthems_dir: Path, anthem_id: str, manual_dir: Path | None = None
+) -> Path:
+    primary = anthems_dir / f"{anthem_id}.lrc"
+    if primary.exists() or manual_dir is None:
+        return primary
+    return manual_dir / f"{anthem_id}.lrc"
 
 
 def load_club(
@@ -83,6 +142,13 @@ def load_club(
         anthem["lyrics"] = read_lyrics(
             _lyrics_path(anthems_dir, str(anthem["id"]), manual_dir)
         )
+        anthem["lyrics_timed"] = read_timed_lyrics(
+            _timed_lyrics_path(anthems_dir, str(anthem["id"]), manual_dir)
+        )
+        # Si solo existe el .lrc, el texto plano se deriva de sus líneas para
+        # que «Compartir» y el modo sin sincronizar sigan funcionando.
+        if anthem["lyrics"] is None and anthem["lyrics_timed"]:
+            anthem["lyrics"] = "\n".join(line.text for line in anthem["lyrics_timed"])
 
     raw["updated_at"] = updated_at or _now()
     return m.Club.model_validate(raw)

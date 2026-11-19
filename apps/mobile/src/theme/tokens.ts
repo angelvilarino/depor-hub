@@ -169,7 +169,19 @@ export const imageTokens = {
   veil: 'rgba(255,255,255,0.16)',
   heroFrom: 'rgba(4,19,36,0.14)',
   heroTo: 'rgba(4,19,36,0.92)',
+  videoBackground: '#000000',
 } as const;
+// Portadas de himno: degradados oscuros y estables por id. Todos los extremos
+// se comprueban con texto blanco en `tokens.test.ts` (AA ≥ 4,5).
+export const anthemGradients = [
+  ['#003D75', '#00478F', '#075FA3'],
+  ['#0B3D2E', '#0B6B4F', '#16804A'],
+  ['#3A1030', '#6B1F4E', '#8E2C63'],
+  ['#3B1B08', '#7A3A12', '#A8561B'],
+  ['#1B1F3B', '#2E3566', '#454F91'],
+  ['#2A0F1A', '#5E1B2E', '#8A2B4A'],
+] as const;
+export type AnthemGradient = (typeof anthemGradients)[number];
 export const radius = { sm: 8, md: 12, lg: 20, poster: 24, pill: 999 } as const;
 export const minTouch = 44;
 export const elevation = { paper: 1, poster: 4 } as const;

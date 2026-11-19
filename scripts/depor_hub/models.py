@@ -705,6 +705,17 @@ class AnthemCredit(Public):
     text: Optional[str] = None
 
 
+class TimedLyric(Public):
+    """Línea de letra con su marca de tiempo en milisegundos.
+
+    Solo se publica cuando existe un `.lrc` validado. El texto plano sigue
+    viviendo en `Anthem.lyrics` para el modo sin sincronizar y para compartir.
+    """
+
+    time_ms: int = Field(ge=0)
+    text: str = Field(min_length=1)
+
+
 class Anthem(Public):
     id: str
     title: str
@@ -713,6 +724,7 @@ class Anthem(Public):
     year: Optional[int] = Field(default=None, ge=1800, le=2100)
     description: Optional[str] = None
     lyrics: Optional[str] = None
+    lyrics_timed: Optional[list[TimedLyric]] = None
     audio_url: Optional[str] = None
     credits: list[AnthemCredit] = Field(default_factory=list)
     media: Optional[MediaRef] = None

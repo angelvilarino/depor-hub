@@ -3,9 +3,14 @@ import path from 'path';
 import { Club } from '@/data/schemas';
 import { DATA_BASE_URL, clubImageUrl } from '@/config';
 import {
+  activeLyricIndex,
+  anthemGradient,
   anthemShareText,
+  avatarColor,
+  buildYouTubeEmbedUrl,
   capacityShare,
   capacitySum,
+  creditRoleLabel,
   crestYearRange,
   currentCrest,
   decadeLabel,
@@ -13,15 +18,23 @@ import {
   formatDate,
   formatPrice,
   formatSeats,
+  formatTimestamp,
   groupSeasonsByDecade,
+  initials,
   linkHandle,
   mapUrl,
   museumPieces,
+  parseCreditLine,
+  parseVideoId,
+  plainLyrics,
   seasonStart,
+  seekTargetMs,
   sortSeasons,
   titleTotal,
   trainingFacts,
   webMapUrl,
+  youtubeThumbnailUrl,
+  youtubeWatchUrl,
 } from '@/features/club/logic';
 
 const dataDir = path.resolve(__dirname, '../../../../data/public/v1');
@@ -141,5 +154,120 @@ describe('lógica del Club', () => {
     expect(shared).toContain('Xoel López');
     expect(shared).toContain('Contra o vento');
     expect(shared).not.toContain('Créditos');
+  });
+});
+
+describe('vídeo de YouTube', () => {
+  it.each([
+    ['https://www.youtube.com/watch?v=mM8hILp6G8c', 'mM8hILp6G8c'],
+    ['https://youtu.be/TDuYKsOZ-x4?si=abc', 'TDuYKsOZ-x4'],
+    ['https://www.youtube.com/shorts/75fs6Wh-mk0', '75fs6Wh-mk0'],
+    ['https://youtube.com/embed/YqVvntTwVzs', 'YqVvntTwVzs'],
+    ['https://m.youtube.com/watch?v=mM8hILp6G8c&t=10', 'mM8hILp6G8c'],
+  ])('extrae el id de %s', (url, id) => {
+    expect(parseVideoId(url)).toBe(id);
+  });
+
+  it.each([
+    ['https://youtube.com.evil.test/watch?v=mM8hILp6G8c'],
+    ['https://evil.test/youtube.com/watch?v=mM8hILp6G8c'],
+    ['https://www.youtube.com/watch?v=corto'],
+    ['https://www.youtube.com/playlist?list=abc'],
+    ['https://vimeo.com/123456'],
+    ['no es una url'],
+    [''],
+  ])('rechaza %s', (url) => {
+    expect(parseVideoId(url)).toBeNull();
+  });
+
+  it('construye la portada, el enlace y el embed sin cookies', () => {
+    expect(youtubeThumbnailUrl('mM8hILp6G8c')).toBe(
+      'https://i.ytimg.com/vi/mM8hILp6G8c/hqdefault.jpg',
+    );
+    expect(youtubeThumbnailUrl(null)).toBeNull();
+    expect(youtubeWatchUrl('mM8hILp6G8c')).toBe('https://www.youtube.com/watch?v=mM8hILp6G8c');
+    const embed = buildYouTubeEmbedUrl('mM8hILp6G8c');
+    expect(embed.startsWith('https://www.youtube-nocookie.com/embed/mM8hILp6G8c?')).toBe(true);
+    expect(embed).toContain('autoplay=0');
+    expect(embed).toContain('enablejsapi=1');
+    expect(embed).not.toContain('youtube.com/embed');
+  });
+});
+
+describe('créditos y presentación', () => {
+  it('separa persona e instrumentos solo por comas y conserva el resto', () => {
+    expect(
+      parseCreditLine('Xoel López: voz principal, coros, guitarras eléctricas y sintes'),
+    ).toEqual({
+      original: 'Xoel López: voz principal, coros, guitarras eléctricas y sintes',
+      person: 'Xoel López',
+      instruments: ['voz principal', 'coros', 'guitarras eléctricas y sintes'],
+    });
+    expect(parseCreditLine('Julián Seijas: bajo.')).toEqual({
+      original: 'Julián Seijas: bajo.',
+      person: 'Julián Seijas',
+      instruments: ['bajo'],
+    });
+    expect(parseCreditLine('Producido por Xoel López y Adrián Seijas')).toEqual({
+      original: 'Producido por Xoel López y Adrián Seijas',
+      person: null,
+      instruments: [],
+    });
+    expect(parseCreditLine('Mar de Fondo').person).toBeNull();
+  });
+
+  it('genera iniciales, color estable y etiqueta de rol con fallback', () => {
+    expect(initials('Xoel López')).toBe('XL');
+    expect(initials('Orquesta Sinfónica de Galicia')).toBe('OG');
+    expect(initials('Xacarandaina')).toBe('XA');
+    expect(avatarColor('Xoel López')).toBe(avatarColor('Xoel López'));
+    expect(creditRoleLabel('musicians', (key) => key)).toBe('club.himnos.creditRoles.musicians');
+    expect(creditRoleLabel('role-inventado', (key) => key)).toBe('role-inventado');
+    expect(formatTimestamp(65_400)).toBe('1:05');
+    expect(formatTimestamp(-1)).toBe('0:00');
+  });
+
+  it('elige un degradado estable por id', () => {
+    expect(anthemGradient('voa')).toEqual(anthemGradient('voa'));
+    expect(anthemGradient('voa')).toHaveLength(3);
+    expect(anthemGradient('fillos-de-breogan')).toHaveLength(3);
+  });
+});
+
+describe('letra sincronizada', () => {
+  const lines = [
+    { timeMs: 0, text: 'Cero' },
+    { timeMs: 5_000, text: 'Cinco' },
+    { timeMs: 10_000, text: 'Diez' },
+  ];
+
+  it('encuentra la línea activa y no resalta antes de la primera marca', () => {
+    expect(activeLyricIndex(lines, -1)).toBe(-1);
+    expect(activeLyricIndex(lines, 0)).toBe(0);
+    expect(activeLyricIndex(lines, 4_999)).toBe(0);
+    expect(activeLyricIndex(lines, 5_000)).toBe(1);
+    expect(activeLyricIndex(lines, 99_999)).toBe(2);
+    expect(activeLyricIndex([], 1_000)).toBe(-1);
+  });
+
+  it('devuelve el tiempo de seek de una línea', () => {
+    expect(seekTargetMs(lines, 1)).toBe(5_000);
+    expect(seekTargetMs(lines, 9)).toBeNull();
+  });
+
+  it('deriva la letra plana del .lrc si el .txt no existe', () => {
+    const voa = club.anthems.find((anthem) => anthem.id === 'voa')!;
+    expect(plainLyrics(voa)).toBe(voa.lyrics);
+    expect(
+      plainLyrics({
+        ...voa,
+        lyrics: null,
+        lyricsTimed: [
+          { timeMs: 0, text: 'Voa' },
+          { timeMs: 1_000, text: 'Voa' },
+        ],
+      }),
+    ).toBe('Voa\nVoa');
+    expect(plainLyrics({ ...voa, lyrics: null, lyricsTimed: null })).toBeNull();
   });
 });

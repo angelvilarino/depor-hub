@@ -85,6 +85,21 @@
           ],
           "default": null
         },
+        "lyricsTimed": {
+          "anyOf": [
+            {
+              "items": {
+                "$ref": "#/$defs/TimedLyric"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lyricstimed"
+        },
         "media": {
           "anyOf": [
             {
@@ -1851,6 +1866,28 @@
         }
       },
       "title": "Tickets",
+      "type": "object"
+    },
+    "TimedLyric": {
+      "additionalProperties": false,
+      "description": "L\u00ednea de letra con su marca de tiempo en milisegundos.\n\nSolo se publica cuando existe un `.lrc` validado. El texto plano sigue\nviviendo en `Anthem.lyrics` para el modo sin sincronizar y para compartir.",
+      "properties": {
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "timeMs": {
+          "minimum": 0,
+          "title": "Timems",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "timeMs",
+        "text"
+      ],
+      "title": "TimedLyric",
       "type": "object"
     },
     "Title": {

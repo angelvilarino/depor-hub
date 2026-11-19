@@ -51,13 +51,13 @@ anthems:
     lyrics: null
     audio_url: null
     media:
-      url: https://www.rcdeportivo.es/es/noticias/el-rc-deportivo-presenta-voa-su-himno-oficial-compuesto-por-xoel-lopez-un-simbolo-de-identidad
+      url: https://www.youtube.com/watch?v=mM8hILp6G8c
       kind: video
       origin: club_official
       status: verified
-      credit: Videoclip oficial de «Voa» · RC Deportivo
-      source_url: https://www.rcdeportivo.es/es/noticias/el-rc-deportivo-presenta-voa-su-himno-oficial-compuesto-por-xoel-lopez-un-simbolo-de-identidad
-      verified_at: "2026-11-08"
+      credit: Xoel López
+      source_url: https://www.youtube.com/watch?v=mM8hILp6G8c
+      verified_at: "2026-11-19"
     lyrics_rights:
       status: unknown
       holder: Xoel López / RC Deportivo de La Coruña
@@ -112,6 +112,14 @@ anthems:
       como himno no oficial del deportivismo.
     lyrics: null
     audio_url: null
+    media:
+      url: https://www.youtube.com/watch?v=75fs6Wh-mk0
+      kind: video
+      origin: other
+      status: pending_verification
+      credit: Mar de Fondo (Jesús Suárez)
+      source_url: https://www.youtube.com/watch?v=75fs6Wh-mk0
+      verified_at: "2026-11-19"
     lyrics_rights:
       status: unknown
       holder: Jesús Suárez / Mar de Fondo
@@ -137,6 +145,14 @@ anthems:
       Himno rockero de 1987, histórico en Riazor y todavía presente en la grada.
     lyrics: null
     audio_url: null
+    media:
+      url: https://www.youtube.com/watch?v=TDuYKsOZ-x4
+      kind: video
+      origin: other
+      status: pending_verification
+      credit: videomusical
+      source_url: https://www.youtube.com/watch?v=TDuYKsOZ-x4
+      verified_at: "2026-11-19"
     lyrics_rights:
       status: unknown
       holder: Gandy Cacahué

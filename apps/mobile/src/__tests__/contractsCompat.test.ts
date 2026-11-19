@@ -1,3 +1,5 @@
+import fs from 'fs';
+import path from 'path';
 import { Club, Fixtures, Player, Rivalries, Squad, Standings, Titles } from '@/data/schemas';
 
 // JSON publicado ANTES de ADR 0006 (sin crestUrl/venue/referee): debe seguir validando.
@@ -90,6 +92,36 @@ describe('compatibilidad con JSON anterior a ADR 0008', () => {
     expect(r.data.players[0]!.id).toBe(1);
     expect(r.data.coach?.birthDate).toBeNull();
     expect(r.data.coach?.provenance).toEqual({});
+  });
+});
+
+describe('compatibilidad con JSON anterior a ADR 0037', () => {
+  const published = JSON.parse(
+    fs.readFileSync(path.resolve(__dirname, '../../../../data/public/v1/club.json'), 'utf8'),
+  ) as Record<string, unknown>;
+
+  it('un himno sin lyricsTimed se lee como null', () => {
+    const legacy = structuredClone(published) as {
+      anthems: Record<string, unknown>[];
+    };
+    delete legacy.anthems[0]!.lyricsTimed;
+    const parsed = Club.parse(legacy);
+    expect(parsed.anthems[0]!.lyricsTimed).toBeNull();
+  });
+
+  it('un himno con lyricsTimed conserva tiempos y texto', () => {
+    const current = structuredClone(published) as {
+      anthems: Record<string, unknown>[];
+    };
+    current.anthems[0]!.lyricsTimed = [
+      { timeMs: 0, text: 'Voa' },
+      { timeMs: 2_500, text: 'Contra o vento' },
+    ];
+    const parsed = Club.parse(current);
+    expect(parsed.anthems[0]!.lyricsTimed).toEqual([
+      { timeMs: 0, text: 'Voa' },
+      { timeMs: 2_500, text: 'Contra o vento' },
+    ]);
   });
 });
 

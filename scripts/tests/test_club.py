@@ -18,6 +18,7 @@ from depor_hub.club import (
     normalize_image,
     publish_club,
     read_lyrics,
+    read_timed_lyrics,
     season_start,
     sorted_seasons,
     thumbnail_image,
@@ -107,6 +108,65 @@ def test_read_lyrics_ignores_comments_and_empty_files(tmp_path: Path):
     with_marker = tmp_path / "himno.txt"
     with_marker.write_text("Créditos\nAutor: alguien\n\nLetra\n\nEstrofa uno\n\nEstrofa dos\n", encoding="utf-8")
     assert read_lyrics(with_marker) == "Estrofa uno\n\nEstrofa dos"
+
+
+def test_read_timed_lyrics_parses_lrc_metadata_comments_and_multiple_marks(tmp_path: Path):
+    path = tmp_path / "himno.lrc"
+    path.write_text(
+        "\ufeff# comentario\n"
+        "[ar:Artista]\n"
+        "[ti:Himno]\n"
+        "[offset:500]\n"
+        "[00:01] Primera\n"
+        "[00:02.50] Segunda\n"
+        "[00:03.250] Tercera\n"
+        "[00:04.00][00:05.00] Repetida\n"
+        "[00:06.00]\n",
+        encoding="utf-8",
+    )
+    lines = read_timed_lyrics(path)
+    assert lines is not None
+    assert [(line.time_ms, line.text) for line in lines] == [
+        (1_000, "Primera"),
+        (2_500, "Segunda"),
+        (3_250, "Tercera"),
+        (4_000, "Repetida"),
+        (5_000, "Repetida"),
+    ]
+
+
+def test_read_timed_lyrics_rejects_unsorted_or_unmarked_lines(tmp_path: Path):
+    unsorted = tmp_path / "desordenado.lrc"
+    unsorted.write_text("[00:02.00] Dos\n[00:01.00] Uno\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="tiempos no crecientes"):
+        read_timed_lyrics(unsorted)
+
+    unmarked = tmp_path / "sin-marca.lrc"
+    unmarked.write_text("[00:01.00] Uno\nSigo sin marca\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="sin marca de tiempo"):
+        read_timed_lyrics(unmarked)
+
+
+def test_read_timed_lyrics_returns_none_without_content(tmp_path: Path):
+    assert read_timed_lyrics(tmp_path / "no-existe.lrc") is None
+    empty = tmp_path / "vacio.lrc"
+    empty.write_text("[ar:Artista]\n# nada\n[00:01.00]\n", encoding="utf-8")
+    assert read_timed_lyrics(empty) is None
+
+
+def test_load_club_publishes_timed_lyrics_when_lrc_exists(tmp_path: Path):
+    (tmp_path / "voa.txt").write_text("Letra\n\nVoa\nVoa\n", encoding="utf-8")
+    (tmp_path / "voa.lrc").write_text("[00:00.00] Voa\n[00:02.00] Voa\n", encoding="utf-8")
+    club = load_club(MANUAL / "club.yml", tmp_path, MANUAL, NOW)
+    voa = next(anthem for anthem in club.anthems if anthem.id == "voa")
+    assert voa.lyrics == "Voa\nVoa"
+    assert [(line.time_ms, line.text) for line in (voa.lyrics_timed or [])] == [
+        (0, "Voa"),
+        (2_000, "Voa"),
+    ]
+    # Los himnos sin .lrc mantienen el campo opcional en null.
+    fillos = next(anthem for anthem in club.anthems if anthem.id == "fillos-de-breogan")
+    assert fillos.lyrics_timed is None
 
 
 def test_contract_publishes_provenance_only_for_capacity():

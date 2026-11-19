@@ -1,4 +1,10 @@
-import { darkColors, lightColors } from '@/theme/tokens';
+import {
+  anthemGradients,
+  avatarPalette,
+  darkColors,
+  imageTokens,
+  lightColors,
+} from '@/theme/tokens';
 import { contrastRatio } from '@/utils/contrast';
 
 const AA = 4.5;
@@ -37,6 +43,21 @@ describe.each([
   )('%s has readable monogram text', (_label, fg, bg) => {
     expect(contrastRatio(fg, bg)).toBeGreaterThanOrEqual(AA);
   });
+
+  it.each(
+    anthemGradients.flatMap((gradient, index) =>
+      gradient.map((stop, stopIndex) => [`anthem ${index}-${stopIndex}`, imageTokens.text, stop]),
+    ),
+  )('%s has readable cover text', (_label, fg, bg) => {
+    expect(contrastRatio(fg, bg)).toBeGreaterThanOrEqual(AA);
+  });
+
+  it.each(avatarPalette.map((color, index) => [`avatar ${index + 1}`, imageTokens.text, color]))(
+    '%s has readable initials',
+    (_label, fg, bg) => {
+      expect(contrastRatio(fg, bg)).toBeGreaterThanOrEqual(AA);
+    },
+  );
 
   it.each([
     ['win', c.poster.outcome.winText, c.poster.outcome.winBackground],
