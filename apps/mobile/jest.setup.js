@@ -58,3 +58,19 @@ jest.mock('@expo/vector-icons', () => {
   const Icon = ({ name }) => React.createElement(Text, null, name);
   return { Ionicons: Icon };
 });
+
+// WebView nativo: el reproductor se prueba simulando sus mensajes.
+jest.mock('react-native-webview', () => {
+  const React = require('react');
+  const { View } = require('react-native');
+  const WebView = React.forwardRef((props, ref) => {
+    React.useImperativeHandle(ref, () => ({
+      injectJavaScript: (script) => {
+        globalThis.__injectedScripts = [...(globalThis.__injectedScripts ?? []), script];
+      },
+    }));
+    return React.createElement(View, props);
+  });
+  WebView.displayName = 'WebView';
+  return { __esModule: true, WebView, default: WebView };
+});
