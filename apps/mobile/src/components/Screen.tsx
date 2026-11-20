@@ -1,15 +1,28 @@
-import type { ReactNode } from 'react';
-import { RefreshControl, ScrollView, StyleSheet, Text } from 'react-native';
+import type { ReactNode, RefObject } from 'react';
+import {
+  RefreshControl,
+  ScrollView,
+  StyleSheet,
+  Text,
+  type ScrollViewInstance,
+} from 'react-native';
 import Animated, { FadeIn } from 'react-native-reanimated';
 import { motion, radius, spacing, text } from '@/theme/tokens';
 import { useTheme } from '@/theme/useTheme';
 
-type ScreenProps = { children: ReactNode; refreshing?: boolean; onRefresh?: () => void };
+type ScreenProps = {
+  children: ReactNode;
+  refreshing?: boolean;
+  onRefresh?: () => void;
+  /** Permite desplazar la pantalla a una sección concreta (`?focus=`). */
+  scrollRef?: RefObject<ScrollViewInstance | null>;
+};
 
-export function Screen({ children, refreshing = false, onRefresh }: ScreenProps) {
+export function Screen({ children, refreshing = false, onRefresh, scrollRef }: ScreenProps) {
   const { colors } = useTheme();
   return (
     <ScrollView
+      ref={scrollRef}
       style={{ backgroundColor: colors.background }}
       contentContainerStyle={styles.content}
       refreshControl={

@@ -1,6 +1,6 @@
 import fs from 'fs';
 import path from 'path';
-import { fireEvent, render, screen, waitFor } from '@testing-library/react-native';
+import { act, fireEvent, render, screen, waitFor } from '@testing-library/react-native';
 import { Linking, Share } from 'react-native';
 import ClubScreen from '../../app/(tabs)/club';
 import ClubSectionScreen from '../../app/club/[section]';
@@ -184,11 +184,25 @@ describe('secciones del Club', () => {
     expect(screen.getByText('Voa')).toBeTruthy();
     expect(screen.getByText('Fillos de Breogán')).toBeTruthy();
     expect(screen.getByText('El Rock del Deportivo')).toBeTruthy();
-    expect(screen.getAllByText('Letra pendiente')).toHaveLength(2);
-    expect(screen.getAllByText('Letra disponible en la fuente')).toHaveLength(1);
+    expect(screen.getAllByText('Vídeo oficial')).toHaveLength(1);
+    expect(screen.getAllByText('Vídeo no oficial')).toHaveLength(2);
+    expect(screen.getAllByText('Letra')).toHaveLength(3);
 
     fireEvent.press(screen.getByRole('button', { name: 'Leer la ficha: Voa' }));
-    expect(mockPush).toHaveBeenCalledWith('/club/himno/voa');
+    await waitFor(() =>
+      expect(mockPush).toHaveBeenCalledWith({
+        pathname: '/club/himno/[id]',
+        params: { id: 'voa' },
+      }),
+    );
+
+    fireEvent.press(screen.getByRole('button', { name: 'Reproducir vídeo: Voa' }));
+    await waitFor(() =>
+      expect(mockPush).toHaveBeenCalledWith({
+        pathname: '/club/himno/[id]',
+        params: { id: 'voa', play: '1' },
+      }),
+    );
   });
 
   it('muestra la línea temporal del escudo y lo amplía en un modal', async () => {
@@ -455,17 +469,18 @@ describe('secciones del Club', () => {
 });
 
 describe('detalle de himno', () => {
-  it('muestra la letra completa, los créditos y permite compartir', async () => {
+  beforeEach(() => {
+    (globalThis as { __injectedScripts?: string[] }).__injectedScripts = [];
+  });
+
+  it('muestra la letra completa aunque los derechos sean desconocidos', async () => {
     mockParams = { id: 'voa' };
     mockUseClub.mockReturnValue(
       query({
         ...clubData,
         anthems: clubData.anthems.map((anthem) =>
           anthem.id === 'voa'
-            ? {
-                ...anthem,
-                lyricsRights: { ...anthem.lyricsRights!, status: 'permission_granted' as const },
-              }
+            ? { ...anthem, lyricsRights: { ...anthem.lyricsRights!, status: 'unknown' as const } }
             : anthem,
         ),
       }),
@@ -475,8 +490,11 @@ describe('detalle de himno', () => {
 
     expect(screen.getByText(clubData.anthems[0]!.lyrics!)).toBeTruthy();
     expect(screen.getByText('Músicos')).toBeTruthy();
+    expect(screen.getByText('Xoel López')).toBeTruthy();
+    expect(screen.getByText('voz principal')).toBeTruthy();
+    expect(screen.getByText('Titulares: Xoel López / RC Deportivo de La Coruña')).toBeTruthy();
     expect(
-      screen.getByText('Xoel López: voz principal, coros, guitarras eléctricas y sintes'),
+      screen.getByText(/Letra incluida por decisión editorial del responsable del proyecto/),
     ).toBeTruthy();
 
     fireEvent.press(screen.getByText('Compartir letra'));
@@ -485,7 +503,60 @@ describe('detalle de himno', () => {
     share.mockRestore();
   });
 
-  it('muestra el aviso de letra pendiente cuando no hay texto', async () => {
+  it('no carga YouTube antes de pulsar play y lo abre dentro de la app', async () => {
+    mockParams = { id: 'voa' };
+    await render(<AnthemScreen />);
+
+    expect(screen.queryByTestId('anthem-player-webview')).toBeNull();
+    fireEvent.press(screen.getByRole('button', { name: 'Reproducir vídeo' }));
+    await waitFor(() => expect(screen.getByTestId('anthem-player-webview')).toBeTruthy());
+  });
+
+  it('arranca con ?play=1 y convierte la letra en karaoke al reproducir', async () => {
+    mockParams = { id: 'voa', play: '1' };
+    mockUseClub.mockReturnValue(
+      query({
+        ...clubData,
+        anthems: clubData.anthems.map((anthem) =>
+          anthem.id === 'voa'
+            ? {
+                ...anthem,
+                lyricsTimed: [
+                  { timeMs: 0, text: 'Primeira liña' },
+                  { timeMs: 5_000, text: 'Segunda liña' },
+                ],
+              }
+            : anthem,
+        ),
+      }),
+    );
+    await render(<AnthemScreen />);
+
+    const webview = screen.getByTestId('anthem-player-webview');
+    const send = async (payload: unknown) => {
+      await act(async () => {
+        webview.props.onMessage({ nativeEvent: { data: JSON.stringify(payload) } });
+      });
+    };
+    await send({ type: 'state', state: 1 });
+    await send({ type: 'time', ms: 5_100 });
+
+    await waitFor(() => expect(screen.getByText('Primeira liña')).toBeTruthy());
+    expect(screen.getByText('Segunda liña')).toBeTruthy();
+    expect(screen.getByText('Letra sincronizada')).toBeTruthy();
+    expect(screen.queryByText(clubData.anthems[0]!.lyrics!)).toBeNull();
+
+    fireEvent.press(screen.getByLabelText('Ir a 0:00'));
+    await waitFor(() =>
+      expect(
+        (globalThis as { __injectedScripts?: string[] }).__injectedScripts?.some((script) =>
+          script.includes('__deporHubSeek(0)'),
+        ),
+      ).toBe(true),
+    );
+  });
+
+  it('muestra el aviso cuando no hay texto y enlaza a la fuente', async () => {
     mockParams = { id: 'voa' };
     mockUseClub.mockReturnValue(
       query({
@@ -497,7 +568,7 @@ describe('detalle de himno', () => {
     );
     await render(<AnthemScreen />);
 
-    expect(screen.getByText('Letra disponible en la fuente')).toBeTruthy();
+    expect(screen.getByText('La letra de este himno todavía no está disponible.')).toBeTruthy();
     expect(screen.getByText('Ver letra en la fuente')).toBeTruthy();
     expect(screen.queryByText('Compartir letra')).toBeNull();
   });

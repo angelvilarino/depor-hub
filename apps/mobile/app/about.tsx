@@ -70,6 +70,15 @@ export default function AboutScreen() {
             </Pressable>
           </Card>
 
+          <Card>
+            <Text style={{ color: colors.text, ...text.subtitle, fontWeight: '700' }}>
+              {t('about.youtube')}
+            </Text>
+            <Text style={{ color: colors.textMuted, ...text.body, lineHeight: 20 }}>
+              {t('about.youtubePrivacy')}
+            </Text>
+          </Card>
+
           <View style={{ gap: spacing.xs }}>
             <Text style={{ color: colors.text, ...text.title, fontWeight: '800' }}>
               {t('about.licenses')}

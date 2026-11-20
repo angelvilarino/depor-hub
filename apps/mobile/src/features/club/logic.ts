@@ -284,20 +284,26 @@ export function avatarColor(name: string): string {
   return avatarPalette[stableHash(name) % avatarPalette.length]!;
 }
 
-const CREDIT_ROLE_ICONS: Record<string, string> = {
+const CREDIT_ROLE_ICONS = {
   musicians: 'mic-outline',
   production: 'options-outline',
   recording: 'business-outline',
   technicians: 'build-outline',
   performance: 'musical-notes-outline',
-};
+} as const;
+
+export type CreditRoleIcon =
+  (typeof CREDIT_ROLE_ICONS)[keyof typeof CREDIT_ROLE_ICONS] | 'musical-note-outline';
 
 export function isKnownCreditRole(role: string): boolean {
   return role in CREDIT_ROLE_ICONS;
 }
 
-export function creditRoleIcon(role: string): string {
-  return CREDIT_ROLE_ICONS[role] ?? 'musical-note-outline';
+export function creditRoleIcon(role: string): CreditRoleIcon {
+  return (
+    (CREDIT_ROLE_ICONS as Record<string, CreditRoleIcon | undefined>)[role] ??
+    'musical-note-outline'
+  );
 }
 
 /** Rol traducido si la clave es conocida; si no, el texto original del contrato. */
