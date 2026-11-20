@@ -2,7 +2,9 @@
 
 ## Estado
 
-Aceptada — 2026-11-08.
+Aceptada — 2026-11-08. **Superada parcialmente por la [ADR 0037](0037-himnos-reproductor-letra-sincronizada.md)**: el reproductor embebido, la letra
+sincronizada y la publicación de letras con derechos desconocidos sustituyen
+las decisiones de esta ADR sobre reproducción externa y visibilidad de la letra.
 
 ## Contexto
 

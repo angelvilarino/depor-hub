@@ -1,6 +1,6 @@
 {
   "source": "package-lock.json",
-  "count": 729,
+  "count": 731,
   "licenses": [
     {
       "license": "(BSD-3-Clause OR GPL-2.0)",
@@ -402,7 +402,7 @@
     },
     {
       "license": "MIT",
-      "count": 631,
+      "count": 633,
       "packages": [
         {
           "name": "@babel/code-frame",
@@ -1705,6 +1705,10 @@
           "version": "2.0.0"
         },
         {
+          "name": "escape-string-regexp",
+          "version": "4.0.0"
+        },
+        {
           "name": "etag",
           "version": "1.8.1"
         },
@@ -2547,6 +2551,10 @@
         {
           "name": "react-native-svg",
           "version": "15.16.0"
+        },
+        {
+          "name": "react-native-webview",
+          "version": "14.0.1"
         },
         {
           "name": "react-native-worklets",

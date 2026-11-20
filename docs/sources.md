@@ -283,6 +283,31 @@ La salida de `enrich` cuenta solo lo generado: los overrides se suman al aplicar
   `lyricsRights.status = unknown`, titular, nota de uso editorial y fecha de
   comprobación. No se afirma permiso de reutilización.
 
+### Himnos: vídeo, letra y sincronización (ADR 0037)
+
+- **Vídeos confirmados** (comprobados por oEmbed el 19-nov-2026):
+
+  | Himno | URL | Canal | Origen / estado |
+  |---|---|---|---|
+  | Voa | `https://www.youtube.com/watch?v=mM8hILp6G8c` | Xoel López | `club_official` / `verified` |
+  | Fillos de Breogán | `https://www.youtube.com/watch?v=75fs6Wh-mk0` | Mar de Fondo (Jesús Suárez) | `other` / `pending_verification` |
+  | El Rock del Deportivo | `https://www.youtube.com/watch?v=TDuYKsOZ-x4` | videomusical | `other` / `pending_verification` |
+
+- **Reproductor**: `react-native-webview@14.0.1` (incluido en Expo SDK 58). El
+  WebView y el script de la IFrame API solo se cargan tras pulsar play; sin
+  autoplay. El iframe usa `youtube-nocookie.com`. Siempre hay salida «Abrir en
+  YouTube».
+- **Portada**: miniatura `https://i.ytimg.com/vi/<id>/hqdefault.jpg` con
+  `expo-image`; si falla, degradado estable por `id` desde tokens.
+- **Letras**: las tres se publican completas por decisión editorial del
+  responsable (19-nov-2026), con atribución, titulares y nota de que no se
+  afirma permiso de reutilización. `lyricsRights.status` sigue en `unknown`.
+- **Sincronización**: `Anthem.lyricsTimed` se rellena solo desde un `.lrc`
+  validado con tiempos crecientes. No hay `.lrc` para los himnos actuales y no
+  se inventan marcas: mientras no exista uno comprobado contra el vídeo, la app
+  usa la letra sin sincronizar. El formato y las reglas están en
+  `data/manual/himnos/README.md`.
+
 ## Comandos
 
 ```bash

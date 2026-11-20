@@ -233,7 +233,7 @@ Probar en iPhone: pestaña Noticias con historias agrupadas por día, búsqueda 
 - **Contrato `club.json`:** nuevo objeto raíz `{ updatedAt, identity, anthems, crests, kits, stadium, tickets, museum, trainingCenter, board, sponsors, titles, rivalries, facts, links }` (32 KB). Pydantic → JSON Schema → Zod con `default(null)`/`default([])`. Lo desconocido queda en `null`; el aforo publica fuente, confianza y estado, y el museo incluye una galería opcional. `club.json` se valida como el resto de ficheros, pero se excluye del `dataHash` deportivo (`SPORTS_FILES`): un cambio editorial no invalida la caché de clasificación/plantilla/partidos.
 - **Aforo coherente:** `Capacity.total` se valida contra la suma de `breakdown` en Pydantic y en la app. Se publica **32.490 localidades sentadas**, según la web oficial y con contraste independiente; las cifras de palco/VIP/Área 1906/medios no se agregan sin confirmar que sean asientos adicionales. El valor alternativo 34.611 sigue fuera por falta de fuente identificada.
 - **Imágenes locales:** 58 originales + 13 miniaturas WebP en `data/public/v1/img/club/` (14 escudos + 44 equipaciones: 43 vectoriales SVG y la local 2026-27 en JPEG). El contrato guarda rutas relativas (`img/club/escudos/1906.png`, `img/club/escudos/1906-thumb.webp`, `img/club/equipaciones/1999-00-home.svg`); `clubImageUrl` las resuelve contra la base de datos y `ClubImage` encadena medio verificado → miniatura → original (o un marcador si todo falla). La línea de tiempo de Escudo usa la miniatura; el modal conserva el PNG de 512 px. `docs/kits_coverage.md` registra la cobertura real: 42 temporadas, 44 equipaciones, 44 con imagen.
-- **Himnos:** «Voa» (oficial, 2026, Xoel López y créditos), «Fillos de Breogán» (no oficial, 2020, Jesús Suárez / Mar de Fondo) y «El Rock del Deportivo» (popular/histórico, 1987, Gandy Cacahué). Las letras viven en `data/manual/himnos/<id>.txt`; la app solo las muestra si `lyricsRights.status` autoriza su visualización. Las no autorizadas quedan enlazadas a su fuente cuando está declarada. Para «Voa», el botón de reproducir abre la página oficial del videoclip bajo pulsación; no se incorpora WebView (ADR 0033).
+- **Himnos:** «Voa» (oficial, 2026, Xoel López y créditos), «Fillos de Breogán» (no oficial, 2020, Jesús Suárez / Mar de Fondo) y «El Rock del Deportivo» (popular/histórico, 1987, Gandy Cacahué). Las letras viven en `data/manual/himnos/<id>.txt` y se muestran completas por decisión editorial con `lyricsRights.status = unknown` (ADR 0037). Los tres vídeos se reproducen dentro de la app con un WebView perezoso; el de «Voa» es oficial y los otros dos se etiquetan «Vídeo no oficial». Véase H7.5.
 - **Pantallas:** pestaña Club con identidad, datos y accesos; ruta dinámica `/club/[section]` para himnos, escudo (línea temporal vertical y modal ampliado), equipaciones (SectionList por década con selector rápido, imagen o marcador, tipo, fabricante y patrocinadores), estadio (aforo total y por zona, mapa nativo con caída a Google Maps), museo, ciudad deportiva, junta (entrenador desde `squad.json`, sin duplicarlo), patrocinadores, títulos, rivalidades y redes/contacto. Todas cubren carga, vacío, error con reintento y offline con `FreshnessBanner`.
 - **Ajustes:** «Borrar caché de datos» elimina solo la caché persistida de TanStack Query (`persister.removeClient()`), con confirmación, sin tocar ajustes ni recordatorios. La caché vive en una clave por consulta (`deporhub-query:<hash>`), no en un único documento. Muestra versión de la app, `meta.dataHash`, `updatedAt` y enlace a Acerca de.
 - **Acerca de:** nombre y versión, aviso de proyecto no oficial, contacto (incidencias del proyecto) y licencias de terceros agrupadas. `npm run licenses` genera de forma determinista `apps/mobile/src/data/licenses.json` desde `package-lock.json`: **729 paquetes de producción en 15 grupos** (~68 KB, sin fecha). No se listan fuentes de datos.
@@ -292,6 +292,50 @@ Probar en iPhone: pestaña Noticias con historias agrupadas por día, búsqueda 
   iPhone físico.
 - Verificación actual: Node 22 `typecheck`, `lint` y **302 tests / 35 suites**
   pasan; la suite Python no tuvo cambios desde los **229 pytest** verdes de H7.3.
+
+### H7.5 — Himnos como reproductor: vídeo, letra y créditos (hecho, ADR 0037)
+
+- **Contrato:** `Anthem.lyricsTimed` opcional (`TimedLyric[{ timeMs, text }]`,
+  `null` por defecto). El publicador lee un `.lrc` opcional con
+  `read_timed_lyrics`: `[mm:ss]`, `[mm:ss.xx]`, `[mm:ss:xx]`, varias marcas por
+  línea, metadatos `[ar:]`/`[ti:]`/`[offset:]` y comentarios `#`. Exige tiempos
+  estrictamente crecientes y rechaza líneas sin marca; las pausas sin texto se
+  omiten. Sin `.txt`, la letra plana se deriva de las líneas del `.lrc`. No hay
+  `.lrc` publicados: no se inventan tiempos.
+- **Medios:** «Voa» pasa al vídeo de Xoel López (`mM8hILp6G8c`, oficial y
+  verificado); «Fillos de Breogán» (`75fs6Wh-mk0`) y «El Rock del Deportivo»
+  (`TDuYKsOZ-x4`) quedan `other` / `pending_verification` y se etiquetan «Vídeo
+  no oficial». Los tres se reproducen.
+- **Reproductor:** `react-native-webview@14.0.1`, montado solo tras pulsar play;
+  el script de la IFrame API se inyecta en ese momento, sin autoplay. Iframe y
+  `baseUrl` en `youtube-nocookie.com`; estados de carga, error con reintento,
+  offline y salida «Abrir en YouTube». `?play=1` desde la lista arranca el vídeo
+  como gesto de usuario; la ruta directa no.
+- **Portada y lista:** miniatura `i.ytimg.com/vi/<id>/hqdefault.jpg` con
+  `expo-image`, degradado estable por `id` desde tokens como respaldo y
+  tarjetas con vídeo/letra. La nota de privacidad de YouTube vive en «Acerca
+  de».
+- **Letras y créditos:** las tres letras se muestran completas con atribución,
+  titulares declarados y aviso de riesgo editorial (19-nov-2026), sin usar
+  `lyricsRights.status` para ocultarlas. Con `.lrc` y vídeo iniciado, karaoke
+  con auto-scroll solo mientras reproduce y salto al tocar una línea; al pausar
+  se conserva la línea activa. Sin sincronía, letra editorial en Source Serif 4,
+  seleccionable y con «Compartir letra». Los créditos conservan
+  `role`/`names`/`text`: chips de rol con icono, avatar de iniciales y mini-chips
+  de instrumentos solo cuando la línea sigue `Persona: instrumento, ...`; el
+  resto se muestra literal.
+- **Caché:** `club.json` no entra en el `dataHash` deportivo; el `buster` sube a
+  `data-v10` para no reutilizar la ficha antigua.
+- **Documentación:** ADR 0037, nota de superado parcial en ADR 0033,
+  `docs/sources.md`, `docs/licenses.md`, `data/manual/himnos/README.md` y
+  `npm run licenses` (731 paquetes en 15 licencias).
+- **Dependencia nativa:** `react-native-webview@14.0.1` está incluido en Expo
+  SDK 58 / Expo Go, pero el APK `preview` anterior no lo contiene: hay que
+  regenerar el build para probarlo fuera de Expo Go.
+- **Verificación:** Ruff y **276 pytest**; Node 22 `typecheck`, `lint`,
+  **444 tests / 48 suites**, `format:check` y `audit` (3 altas en toolchain
+  aceptada, 26 avisos) en verde. `python -m depor_hub.cli schemas` no deja diff
+  en `packages/schemas`.
 
 ### Verificación H7
 

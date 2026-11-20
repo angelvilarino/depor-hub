@@ -12,6 +12,7 @@ Depor Hub es un proyecto de aficionados sin vinculación oficial con el Real Clu
 | `react-native-gesture-handler` | 3.3.0 | MIT | Gesto táctil del gráfico; versión recomendada por el mapa local del SDK 58 |
 | `react-native-reanimated` / `react-native-worklets` | 4.7.1 / 0.13.0 | MIT | Movimiento reducible y guía animada |
 | `expo-font`, `expo-linear-gradient`, `expo-image` | SDK 58 | MIT | Fuentes, tarjetas Cartel y miniaturas con caché |
+| `react-native-webview` | 14.0.1 | MIT | Reproductor de YouTube embebido y perezoso de los himnos (ADR 0037) |
 | `@react-native-community/netinfo` | 12.0.1 | MIT | Estado de conexión |
 | Resto de dependencias npm | según `package-lock.json` | MIT / Apache-2.0 / BSD | Se consultan en su paquete |
 
@@ -29,12 +30,16 @@ El texto completo de la licencia MIT de la plantilla está en `apps/mobile/LICEN
 | **Wikipedia / Wikidata / Commons** | CC BY-SA / CC0 según la ficha | Fichas de jugador, entrenador y escudos (ADR 0008, 0009, 0012) |
 | **Web oficial del club** | Uso editorial; sin licencia de reutilización | Crédito «© RC Deportivo de La Coruña» en las fotos |
 | **RSS/Atom de medios y YouTube** | Solo titular, enlace, fecha, miniatura y resumen tal como los publica el feed | Nombre del medio y enlace al original |
-| **Letras de himnos** | Uso editorial; `lyricsRights.status = unknown` hasta permiso expreso | Autoría y titular en `club.json` (`lyricsRights`) |
+| **Letras de himnos** | Uso editorial; `lyricsRights.status = unknown` hasta permiso expreso | Autoría, titulares y nota en `club.json` (`lyricsRights`) y en la ficha |
+| **Vídeos de YouTube** | Reproducción embebida desde `youtube-nocookie.com`; solo se carga al pulsar play. No se descargan ni copian los vídeos | `credit` del canal y enlace «Abrir en YouTube» |
+| **Miniaturas de YouTube** | Se enlazan desde `i.ytimg.com`; no se copian al repositorio | Portada de la ficha y de la lista |
 | **Medios externos nuevos** | Solo URL, licencia y crédito; no se copian binarios | `credit` + enlace a `sourceUrl` |
 
 No se copian binarios de imágenes ni HTML de terceros al repositorio. Las fotos y escudos se enlazan por URL y conservan su crédito. Los datos desconocidos se publican como `null`; no se completan por deducción.
 
-Las tres letras publicadas (`Voa`, `Fillos de Breogán` y `El Rock del Deportivo`) se mantienen por decisión del responsable. `club.json` las acompaña de `lyricsRights` con estado `unknown`, titular, nota de uso editorial y `verifiedAt`; la app no las presenta como reutilizables. Si se obtiene permiso, se actualiza el estado y la licencia en `data/manual/club.yml`.
+Las tres letras publicadas (`Voa`, `Fillos de Breogán` y `El Rock del Deportivo`) se muestran completas dentro de la app por decisión editorial del responsable del proyecto con fecha **19-nov-2026** (ADR 0037). `club.json` las acompaña de `lyricsRights` con estado `unknown`, titular, nota de uso editorial y `verifiedAt`; la app no las presenta como reutilizables y muestra la atribución y el aviso de riesgo asumido. Si se obtiene permiso, se actualiza el estado y la licencia en `data/manual/club.yml`.
+
+Los tres vídeos se reproducen con el reproductor de YouTube sin cookies y solo después de una pulsación. Los dos que no proceden del canal oficial se etiquetan como «Vídeo no oficial»; la etiqueta no afirma titularidad ni permiso. La nota de privacidad de YouTube está en «Acerca de».
 
 ## Marcas
 
