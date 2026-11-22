@@ -1166,6 +1166,16 @@ def _collect_media_tree(
                             ),
                         )
                 continue
+            if (
+                key in {"logo", "photo"}
+                and isinstance(value, dict)
+                and value.get("url")
+            ):
+                _merge_candidate(
+                    candidates,
+                    _media_candidate(value, child, source_file),
+                )
+                continue
             if key == "image" and isinstance(value, str) and value:
                 if value.startswith(("http://", "https://")):
                     _merge_candidate(

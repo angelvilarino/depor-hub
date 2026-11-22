@@ -1,0 +1,14 @@
+# Datos aportados por la dirección del proyecto que la web oficial no publica.
+# `python -m depor_hub.cli club official` los mezcla en la propuesta; no se
+# publican sin revisión. No se inventan día ni mes cuando solo hay año.
+board:
+  - name: Michelle Clemente Escotet
+    since: "2023"
+    note: >-
+      Año aportado por la dirección del proyecto. La web del club no publica la
+      fecha de su nombramiento.
+  - name: Massimo Adalberto Benassi
+    since: "2022"
+    note: >-
+      Año de incorporación al RC Deportivo aportado por la dirección del
+      proyecto. No es la fecha de su nombramiento en el consejo.

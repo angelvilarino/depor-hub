@@ -20,7 +20,7 @@ from . import source_models as s
 from . import transform as t
 from .cadence import is_due, load_fixtures, plan_matchday, read_last_refresh, write_last_refresh
 from .client import Client
-from .enrich import bdfutbol, crests, official, proposal, wikidata, wikipedia
+from .enrich import bdfutbol, club_official, crests, official, proposal, wikidata, wikipedia
 from .enrich import coach as coach_enrich
 from .enrich.http import PoliteClient, SourceBlocked, SourceError, contact_from_env
 from .extras import (
@@ -905,6 +905,34 @@ def cmd_club_rivalries(args: argparse.Namespace) -> int:
         f"withHistory={with_history}"
     )
     _gh_output(changed="true" if changed else "false")
+    return 0
+
+
+def cmd_club_official(args: argparse.Namespace) -> int:
+    """Propone patrocinadores y consejo desde la web oficial, sin aplicar nada."""
+    now = args.now or datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
+    http = PoliteClient(
+        cache_dir=Path(args.raw) / "enrich" / "club-official",
+        contact=contact_from_env(),
+        interval=args.interval,
+        offline=args.offline,
+    )
+    try:
+        result = club_official.run(
+            http,
+            club_path=Path(args.club),
+            overrides_path=Path(args.overrides),
+            proposal_path=Path(args.proposal),
+            sponsors_url=args.sponsors_url,
+            board_url=args.board_url,
+            now=now,
+        )
+    finally:
+        http.close()
+    print(
+        f"propuesta={result['proposal']} patrocinadores={result['sponsors']} "
+        f"consejo={result['board']}"
+    )
     return 0
 
 
@@ -1808,6 +1836,29 @@ def main(argv: list[str] | None = None) -> int:
     rivalries.add_argument("--force", action="store_true")
     rivalries.add_argument("--offline", action="store_true")
     rivalries.set_defaults(fn=cmd_club_rivalries)
+
+    official_club = club_sub.add_parser(
+        "official",
+        help="Propone patrocinadores y consejo desde la web oficial (solo propuesta)",
+    )
+    official_club.add_argument("--club", default="data/manual/club.yml")
+    official_club.add_argument(
+        "--overrides", default="data/manual/club_official.overrides.yml"
+    )
+    official_club.add_argument(
+        "--proposal", default="data/manual/club_official.proposed.yml"
+    )
+    official_club.add_argument("--sponsors-url", default=club_official.SPONSORS_URL)
+    official_club.add_argument("--board-url", default=club_official.BOARD_URL)
+    official_club.add_argument("--raw", default="data/raw")
+    official_club.add_argument("--interval", type=float, default=1.0)
+    official_club.add_argument("--offline", action="store_true")
+    official_club.add_argument(
+        "--now",
+        default=None,
+        help="Fecha ISO para una propuesta reproducible (por defecto, ahora)",
+    )
+    official_club.set_defaults(fn=cmd_club_official)
 
     probe_media = club_sub.add_parser(
         "probe-media",

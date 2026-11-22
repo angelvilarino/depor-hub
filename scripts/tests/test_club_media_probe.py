@@ -99,6 +99,40 @@ sources:
     assert by_context["rivalries[0].media[0]"]["kind"] == "video"
 
 
+def test_collect_media_candidates_reads_sponsor_logos_and_board_photos(tmp_path: Path):
+    club = _write_yaml(
+        tmp_path / "club.yml",
+        """
+sponsors:
+  details:
+    - name: ABANCA
+      logo:
+        url: https://example.org/logo.svg
+        kind: logo
+        origin: club_official
+        credit: Logotipo oficial
+board:
+  president_profile:
+    name: Presidenta
+    photo:
+      url: https://example.org/foto.jpg
+      kind: photo
+      origin: club_official
+      credit: © RC Deportivo
+""",
+    )
+
+    candidates = collect_media_candidates(club)
+
+    by_context = {item["context"]: item for item in candidates}
+    assert by_context["sponsors.details[0].logo"]["kind"] == "logo"
+    assert by_context["sponsors.details[0].logo"]["origin"] == "club_official"
+    assert by_context["board.president_profile.photo"]["kind"] == "photo"
+    assert by_context["board.president_profile.photo"]["url"] == (
+        "https://example.org/foto.jpg"
+    )
+
+
 def test_probe_club_media_reports_ok_broken_blocked_local_and_missing(tmp_path: Path):
     public_root = tmp_path / "public"
     (public_root / "img" / "club").mkdir(parents=True)
