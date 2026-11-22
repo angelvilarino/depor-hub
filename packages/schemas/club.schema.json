@@ -296,6 +296,17 @@
           "default": null,
           "title": "President"
         },
+        "presidentProfile": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/BoardMember"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
         "sportingDirector": {
           "anyOf": [
             {
@@ -315,9 +326,51 @@
     "BoardMember": {
       "additionalProperties": false,
       "properties": {
+        "bio": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Bio"
+        },
         "name": {
           "title": "Name",
           "type": "string"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        },
+        "photo": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MediaRef"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "responsibilities": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Responsibilities",
+          "type": "array"
         },
         "role": {
           "anyOf": [
@@ -330,6 +383,51 @@
           ],
           "default": null,
           "title": "Role"
+        },
+        "since": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Since"
+        },
+        "sourceUrl": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sourceurl"
+        },
+        "status": {
+          "default": "pending_verification",
+          "enum": [
+            "verified",
+            "pending_verification"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "verifiedAt": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Verifiedat"
         }
       },
       "required": [
@@ -1072,6 +1170,7 @@
           "default": "photo",
           "enum": [
             "photo",
+            "logo",
             "video",
             "audio",
             "document"
@@ -1362,6 +1461,17 @@
           ],
           "default": null,
           "title": "Category"
+        },
+        "logo": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MediaRef"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
         },
         "name": {
           "title": "Name",

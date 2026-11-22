@@ -638,7 +638,7 @@ class ClubIdentity(Public):
     contact: ClubContact = Field(default_factory=ClubContact)
 
 
-MediaKind = Literal["photo", "video", "audio", "document"]
+MediaKind = Literal["photo", "logo", "video", "audio", "document"]
 MediaOrigin = Literal["commons", "club_official", "press", "other"]
 # H2: un dato manual sin contraste suficiente se publica, pero marcado. La UI
 # futura puede ocultarlo o enseñarlo como «pendiente de verificar».
@@ -666,6 +666,19 @@ class MediaRef(Public):
     origin: MediaOrigin = "other"
     verified_at: Optional[str] = None
     status: DataStatus = "pending_verification"
+
+
+def _validate_club_media(value: Optional[MediaRef], field: str) -> Optional[MediaRef]:
+    """Un logo o una foto de junta solo vale si el club la publica y se atribuye."""
+    if value is None:
+        return None
+    if value.origin != "club_official":
+        raise ValueError(f"{field}.origin debe ser club_official")
+    if not value.url.startswith("https://"):
+        raise ValueError(f"{field}.url debe ser https")
+    if not (value.credit or "").strip():
+        raise ValueError(f"{field}.credit no puede estar vacío")
+    return value
 
 
 LyricsRightsStatus = Literal[
@@ -904,10 +917,46 @@ class TrainingCenter(Public):
 class BoardMember(Public):
     name: str
     role: Optional[str] = None
+    photo: Optional[MediaRef] = None
+    responsibilities: list[str] = Field(default_factory=list)
+    since: Optional[str] = None
+    bio: Optional[str] = None
+    note: Optional[str] = None
+    source_url: Optional[str] = None
+    verified_at: Optional[str] = None
+    status: DataStatus = "pending_verification"
+
+    @field_validator("since")
+    @classmethod
+    def _partial_date(cls, v: Optional[str]) -> Optional[str]:
+        if v is not None and not _PARTIAL_DATE.fullmatch(v):
+            raise ValueError("fecha parcial debe ser AAAA, AAAA-MM o AAAA-MM-DD")
+        return v
+
+    @field_validator("photo")
+    @classmethod
+    def _photo(cls, v: Optional[MediaRef]) -> Optional[MediaRef]:
+        if v is None:
+            return None
+        updates: dict[str, str] = {}
+        if not (v.credit or "").strip():
+            updates["credit"] = "© RC Deportivo de La Coruña"
+        if not (v.license or "").strip():
+            updates["license"] = "Uso editorial del club (sin licencia de reutilización)"
+        if updates:
+            v = v.model_copy(update=updates)
+        return _validate_club_media(v, "photo")
+
+    @model_validator(mode="after")
+    def _verified_needs_date(self) -> "BoardMember":
+        if self.status == "verified" and not self.verified_at:
+            raise ValueError("status verified requiere verified_at")
+        return self
 
 
 class Board(Public):
     president: Optional[str] = None
+    president_profile: Optional[BoardMember] = None
     members: list[BoardMember] = Field(default_factory=list)
     sporting_director: Optional[str] = None
     note: Optional[str] = None
@@ -926,9 +975,21 @@ class Sponsor(Public):
     until_year: Optional[int] = Field(default=None, ge=1800, le=2100)
     url: Optional[str] = None
     note: Optional[str] = None
+    logo: Optional[MediaRef] = None
     source_url: Optional[str] = None
     verified_at: Optional[str] = None
     status: DataStatus = "pending_verification"
+
+    @field_validator("logo")
+    @classmethod
+    def _logo(cls, v: Optional[MediaRef]) -> Optional[MediaRef]:
+        return _validate_club_media(v, "logo")
+
+    @model_validator(mode="after")
+    def _verified_needs_date(self) -> "Sponsor":
+        if self.status == "verified" and not self.verified_at:
+            raise ValueError("status verified requiere verified_at")
+        return self
 
 
 class Sponsors(Public):

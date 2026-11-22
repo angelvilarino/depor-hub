@@ -413,7 +413,7 @@ export const ClubIdentity = z.object({
 
 export const AnthemKind = z.enum(['oficial', 'no_oficial', 'popular']);
 
-export const MediaKind = z.enum(['photo', 'video', 'audio', 'document']);
+export const MediaKind = z.enum(['photo', 'logo', 'video', 'audio', 'document']);
 export const MediaOrigin = z.enum(['commons', 'club_official', 'press', 'other']);
 export const DataStatus = z.enum(['verified', 'pending_verification']);
 
@@ -634,10 +634,19 @@ export const TrainingCenter = z.object({
 export const BoardMember = z.object({
   name: z.string(),
   role: optionalNull(),
+  photo: MediaRef.nullable().default(null),
+  responsibilities: z.array(z.string()).default([]),
+  since: optionalNull(),
+  bio: optionalNull(),
+  note: optionalNull(),
+  sourceUrl: optionalNull(),
+  verifiedAt: optionalNull(),
+  status: DataStatus.default('pending_verification'),
 });
 
 export const Board = z.object({
   president: optionalNull(),
+  presidentProfile: BoardMember.nullable().default(null),
   members: z.array(BoardMember).default([]),
   sportingDirector: optionalNull(),
   note: optionalNull(),
@@ -653,6 +662,7 @@ export const Sponsor = z.object({
   untilYear: z.number().int().min(1800).max(2100).nullable().default(null),
   url: optionalNull(),
   note: optionalNull(),
+  logo: MediaRef.nullable().default(null),
   sourceUrl: optionalNull(),
   verifiedAt: optionalNull(),
   status: DataStatus.default('pending_verification'),

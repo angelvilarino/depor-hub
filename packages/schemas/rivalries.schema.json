@@ -188,6 +188,7 @@
           "default": "photo",
           "enum": [
             "photo",
+            "logo",
             "video",
             "audio",
             "document"

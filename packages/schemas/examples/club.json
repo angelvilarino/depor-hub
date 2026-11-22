@@ -224,11 +224,57 @@
     "members": [
       {
         "name": "Consejero de ejemplo",
-        "role": "Consejero"
+        "role": "Consejero",
+        "photo": {
+          "url": "https://example.org/foto-consejero.jpg",
+          "kind": "photo",
+          "width": 401,
+          "height": 600,
+          "license": "Uso editorial del club (sin licencia de reutilización)",
+          "licenseUrl": null,
+          "author": null,
+          "credit": "© RC Deportivo de La Coruña",
+          "sourceUrl": "https://example.org/club/junta",
+          "origin": "club_official",
+          "verifiedAt": "2026-11-21",
+          "status": "verified"
+        },
+        "responsibilities": [],
+        "since": "2023",
+        "bio": "Perfil sintético de consejero para el ejemplo del contrato.",
+        "note": null,
+        "sourceUrl": "https://example.org/club/junta",
+        "verifiedAt": "2026-11-21",
+        "status": "verified"
       }
     ],
     "sportingDirector": "Director deportivo de ejemplo",
-    "note": "Organigrama sintético."
+    "note": "Organigrama sintético.",
+    "presidentProfile": {
+      "name": "Presidente de ejemplo",
+      "role": "Presidente",
+      "photo": {
+        "url": "https://example.org/foto-presidente.jpg",
+        "kind": "photo",
+        "width": 401,
+        "height": 600,
+        "license": "Uso editorial del club (sin licencia de reutilización)",
+        "licenseUrl": null,
+        "author": null,
+        "credit": "© RC Deportivo de La Coruña",
+        "sourceUrl": "https://example.org/club/junta",
+        "origin": "club_official",
+        "verifiedAt": "2026-11-21",
+        "status": "verified"
+      },
+      "responsibilities": [],
+      "since": "2024",
+      "bio": "Perfil sintético de presidencia para el ejemplo del contrato.",
+      "note": null,
+      "sourceUrl": "https://example.org/club/junta",
+      "verifiedAt": "2026-11-21",
+      "status": "verified"
+    }
   },
   "sponsors": {
     "principal": "Patrocinador principal de ejemplo",
@@ -251,7 +297,21 @@
         "note": null,
         "sourceUrl": "https://example.org/club",
         "verifiedAt": "2026-11-06",
-        "status": "verified"
+        "status": "verified",
+        "logo": {
+          "url": "https://example.org/logo-patrocinador.png",
+          "kind": "logo",
+          "width": 736,
+          "height": 343,
+          "license": null,
+          "licenseUrl": null,
+          "author": null,
+          "credit": "Logotipo oficial publicado por el RC Deportivo de La Coruña.",
+          "sourceUrl": "https://example.org/club/patrocinadores",
+          "origin": "club_official",
+          "verifiedAt": "2026-11-21",
+          "status": "verified"
+        }
       }
     ]
   },
