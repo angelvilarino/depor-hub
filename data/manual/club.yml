@@ -775,20 +775,158 @@ training_center:
 
 board:
   president: Juan Carlos Escotet Rodríguez
+  president_profile:
+    name: Juan Carlos Escotet Rodríguez
+    role: Presidente
+    photo:
+      url: https://scdn.ovixia.app/images/scn1tr4b/production/5dce9dcb544f7483d17f8de2bf4a0cb3e22fd9af-401x600.jpg
+      kind: photo
+      width: 401
+      height: 600
+      license: Uso editorial del club (sin licencia de reutilización)
+      credit: © RC Deportivo de La Coruña
+      source_url: https://www.rcdeportivo.es/es/consejo-de-administracion
+      origin: club_official
+      verified_at: '2026-11-22'
+      status: verified
+    responsibilities: []
+    since: '2024'
+    bio: Juan Carlos Escotet Rodríguez es presidente del RC Deportivo desde 2024. Banquero
+      y empresario, es presidente de ABANCA y fundador y presidente de Banesco Internacional.
+      Al frente del Club impulsa un proyecto basado en la estabilidad institucional, la solvencia
+      económica y el crecimiento sostenible, con una visión de largo plazo. Bajo su liderazgo,
+      el RC Deportivo ha regresado al fútbol profesional.
+    note: null
+    source_url: https://www.rcdeportivo.es/es/consejo-de-administracion
+    verified_at: '2026-11-22'
+    status: verified
   members:
     - name: Michelle Clemente Escotet
       role: Vicepresidenta
+      photo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/f8b0b6a671326934ea61db9a4a80f30abb711667-401x600.jpg
+        kind: photo
+        width: 401
+        height: 600
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: © RC Deportivo de La Coruña
+        source_url: https://www.rcdeportivo.es/es/consejo-de-administracion
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      responsibilities: []
+      since: '2023'
+      bio: B.A. en Business Management por la Universidad de Carolina del Norte de Chapel
+        Hill. Ha sido jugadora del Dépor ABANCA y de la selección venezolana Sub-17 y Sub-20.
+        Participó en el Mundial Sub-17 en 2010, en el Campeonato Sudamericano Sub-17 y Sub-20
+        y disputó la Copa Libertadores en 2011. Es experta en análisis financiero, optimización
+        de procesos y cumplimiento normativo. Anteriormente, ha desarrollado su carrera en
+        las áreas de Medios de Pago, Hospitality, Marketing y Responsabilidad Social Corporativa.
+      note: Año aportado por la dirección del proyecto. La web del club no publica la fecha
+        de su nombramiento.
+      source_url: https://www.rcdeportivo.es/es/consejo-de-administracion
+      verified_at: '2026-11-22'
+      status: verified
     - name: Massimo Adalberto Benassi
       role: Consejero delegado
+      photo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/3d998fb7da38f7a368585b9f777df31db9ad286c-401x600.jpg
+        kind: photo
+        width: 401
+        height: 600
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: © RC Deportivo de La Coruña
+        source_url: https://www.rcdeportivo.es/es/consejo-de-administracion
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      responsibilities: []
+      since: '2022'
+      bio: Licenciado en derecho, con proyecto de fin de carrera en el ámbito del derecho
+        deportivo, es máster en derecho deportivo por la Universidad de Bolonia y MBA en gestión
+        de entidades deportivas de la Escuela Universitaria del Real Madrid. Massimo Adalberto
+        Benassi se incorporó al RC Deportivo el 21 de junio de 2022 como director de desarrollo
+        de negocio. Hasta ese momento, Benassi había ejercido como director de desarrollo
+        de negocio y marketing de la UD Ibiza. Antes de incorporarse al club insular, en septiembre
+        de 2018, ejerció de asistente del director general del CD Leganés en la temporada
+        2017-2018.
+      note: Año de incorporación al RC Deportivo aportado por la dirección del proyecto. No
+        es la fecha de su nombramiento en el consejo.
+      source_url: https://www.rcdeportivo.es/es/consejo-de-administracion
+      verified_at: '2026-11-22'
+      status: verified
     - name: Carlos Alberto Ballesta Edreira
       role: Consejero
+      photo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/c80cad45d8aca3cb51610ee8b054f8945a703713-401x600.jpg
+        kind: photo
+        width: 401
+        height: 600
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: © RC Deportivo de La Coruña
+        source_url: https://www.rcdeportivo.es/es/consejo-de-administracion
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      responsibilities: []
+      since: '2023-07-17'
+      bio: Vinculado al Deportivo como futbolista, entrenador y ojeador durante casi 40 años.
+        Llegó al equipo Juvenil en 1970, subió al Fabril en 1973, saltó al primer equipo en
+        1974 y en él jugó 278 encuentros oficiales hasta que se retiró en 1985. Entre 1986
+        y 1995 ejerció como segundo entrenador con Eusebio Ríos, Luis Rodríguez Vaz y con
+        Arsenio Iglesias y desde 1995 hasta 1999 como técnico del Fabril. Es consejero del
+        RC Deportivo desde el 17 de julio de 2023.
+      note: null
+      source_url: https://www.rcdeportivo.es/es/consejo-de-administracion
+      verified_at: '2026-11-22'
+      status: verified
     - name: Benito Couceiro
       role: Consejero
+      photo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/492dd18d9f98990138d45f962b76a3bedb979f1f-401x600.jpg
+        kind: photo
+        width: 401
+        height: 600
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: © RC Deportivo de La Coruña
+        source_url: https://www.rcdeportivo.es/es/consejo-de-administracion
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      responsibilities: []
+      since: '2024-10-11'
+      bio: Doctor en derecho y profesor universitario. Es director de las áreas de Operaciones
+        de Capital Humano y Socios de Negocio de Servicios Centrales de ABANCA y responsable
+        de Relaciones Laborales. Es consejero del RC Deportivo desde el 11 de octubre de 2024.
+      note: null
+      source_url: https://www.rcdeportivo.es/es/consejo-de-administracion
+      verified_at: '2026-11-22'
+      status: verified
     - name: Marta Fernández Currás
       role: Consejera
+      photo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/954dae658cd53d5af898ededf4da0531d1646475-401x600.jpg
+        kind: photo
+        width: 401
+        height: 600
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: © RC Deportivo de La Coruña
+        source_url: https://www.rcdeportivo.es/es/consejo-de-administracion
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      responsibilities: []
+      since: 2024-10
+      bio: Licenciada en Ciencias Empresariales. Ha ejercido de Inspectora de Hacienda e interventora
+        y auditora del Estado. Además de ser ex conselleira de Facenda de la Xunta. En la
+        actualidad es consejera independiente de Ecoener. Es consejera del RC Deportivo desde
+        octubre de 2024.
+      note: null
+      source_url: https://www.rcdeportivo.es/es/consejo-de-administracion
+      verified_at: '2026-11-22'
+      status: verified
   sporting_director: null
   note: Composición publicada por el club.
-
 sponsors:
   principal: ABANCA
   technical: Nike
@@ -818,20 +956,399 @@ sponsors:
       category: banca
       since_year: null
       until_year: null
-      url: https://www.abanca.com
+      url: https://www.abanca.com/es/
       note: Patrocinador principal y titular de los derechos de nombre del estadio.
-      source_url: https://www.rcdeportivo.es
-      verified_at: "2026-11-06"
+      logo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/1e9eeb9a3ec35019bf2166b8d13bc54a493d255b-159x27.svg
+        kind: logo
+        width: 159
+        height: 27
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: Logotipo oficial publicado por el RC Deportivo de La Coruña.
+        source_url: https://www.rcdeportivo.es/es/sponsors
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      source_url: https://www.rcdeportivo.es/es/sponsors
+      verified_at: '2026-11-22'
+      status: verified
+    - name: Estrella Galicia
+      role: principal
+      category: null
+      since_year: null
+      until_year: null
+      url: https://estrellagalicia.es/
+      note: null
+      logo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/61241fc5b6c11fb38a1465d58c50db1c53f7e823-842x596.svg
+        kind: logo
+        width: 842
+        height: 596
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: Logotipo oficial publicado por el RC Deportivo de La Coruña.
+        source_url: https://www.rcdeportivo.es/es/sponsors
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      source_url: https://www.rcdeportivo.es/es/sponsors
+      verified_at: '2026-11-22'
       status: verified
     - name: Nike
       role: technical
       category: equipación
       since_year: 2026
       until_year: null
-      url: https://www.nike.com
+      url: https://www.nike.com/es/
       note: Proveedor técnico desde la temporada 2026-27.
-      source_url: https://www.rcdeportivo.es
-      verified_at: "2026-11-06"
+      logo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/42d704beee17b1efb10e5009998322809b7b419a-1024x581.svg
+        kind: logo
+        width: 1024
+        height: 581
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: Logotipo oficial publicado por el RC Deportivo de La Coruña.
+        source_url: https://www.rcdeportivo.es/es/sponsors
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      source_url: https://www.rcdeportivo.es/es/sponsors
+      verified_at: '2026-11-22'
+      status: verified
+    - name: Bualá
+      role: official
+      category: null
+      since_year: null
+      until_year: null
+      url: https://buala.es/
+      note: null
+      logo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/bc181b42-43da-4731-bcca-d75a8f5668cd-736x343.png
+        kind: logo
+        width: 736
+        height: 343
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: Logotipo oficial publicado por el RC Deportivo de La Coruña.
+        source_url: https://www.rcdeportivo.es/es/sponsors
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      source_url: https://www.rcdeportivo.es/es/sponsors
+      verified_at: '2026-11-22'
+      status: verified
+    - name: Novomóvil BMW
+      role: official
+      category: null
+      since_year: null
+      until_year: null
+      url: https://bmwnovomovil.com/
+      note: null
+      logo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/320cb96b-769c-4348-8743-2f71f83421c1-529x215.png
+        kind: logo
+        width: 529
+        height: 215
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: Logotipo oficial publicado por el RC Deportivo de La Coruña.
+        source_url: https://www.rcdeportivo.es/es/sponsors
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      source_url: https://www.rcdeportivo.es/es/sponsors
+      verified_at: '2026-11-22'
+      status: verified
+    - name: Fútbol Emotion
+      role: official
+      category: null
+      since_year: null
+      until_year: null
+      url: https://www.futbolemotion.com/
+      note: null
+      logo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/f4f9dc12-92d7-4c7d-8e4f-3d474701c83b-1279x303.svg
+        kind: logo
+        width: 1279
+        height: 303
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: Logotipo oficial publicado por el RC Deportivo de La Coruña.
+        source_url: https://www.rcdeportivo.es/es/sponsors
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      source_url: https://www.rcdeportivo.es/es/sponsors
+      verified_at: '2026-11-22'
+      status: verified
+    - name: FEIRACO
+      role: official
+      category: null
+      since_year: null
+      until_year: null
+      url: https://feiraco.es/es/
+      note: null
+      logo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/0dfe4d97-9978-427b-b8a1-e6478e09f28e-427x116.png
+        kind: logo
+        width: 427
+        height: 116
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: Logotipo oficial publicado por el RC Deportivo de La Coruña.
+        source_url: https://www.rcdeportivo.es/es/sponsors
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      source_url: https://www.rcdeportivo.es/es/sponsors
+      verified_at: '2026-11-22'
+      status: verified
+    - name: Marineda City
+      role: official
+      category: null
+      since_year: null
+      until_year: null
+      url: https://marinedacity.com/ES
+      note: null
+      logo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/365218b6-68c6-4d9c-a734-928b354407a4-729x280.png
+        kind: logo
+        width: 729
+        height: 280
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: Logotipo oficial publicado por el RC Deportivo de La Coruña.
+        source_url: https://www.rcdeportivo.es/es/sponsors
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      source_url: https://www.rcdeportivo.es/es/sponsors
+      verified_at: '2026-11-22'
+      status: verified
+    - name: Laberit
+      role: official
+      category: null
+      since_year: null
+      until_year: null
+      url: https://www.laberit.com/
+      note: null
+      logo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/8d014d52-f064-4e3e-bd2b-dd027a8d3113-802x150.png
+        kind: logo
+        width: 802
+        height: 150
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: Logotipo oficial publicado por el RC Deportivo de La Coruña.
+        source_url: https://www.rcdeportivo.es/es/sponsors
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      source_url: https://www.rcdeportivo.es/es/sponsors
+      verified_at: '2026-11-22'
+      status: verified
+    - name: Sotelo
+      role: official
+      category: null
+      since_year: null
+      until_year: null
+      url: https://www.sotelo.io/
+      note: null
+      logo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/f4a7228b-c7be-4b25-88b8-b6d1d8fc90ec-691x202.png
+        kind: logo
+        width: 691
+        height: 202
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: Logotipo oficial publicado por el RC Deportivo de La Coruña.
+        source_url: https://www.rcdeportivo.es/es/sponsors
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      source_url: https://www.rcdeportivo.es/es/sponsors
+      verified_at: '2026-11-22'
+      status: verified
+    - name: HM Hospitales
+      role: official
+      category: null
+      since_year: null
+      until_year: null
+      url: https://www.hmhospitales.com/
+      note: null
+      logo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/9fc0ce61-7609-4144-b55a-630c4a1db468-504x214.png
+        kind: logo
+        width: 504
+        height: 214
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: Logotipo oficial publicado por el RC Deportivo de La Coruña.
+        source_url: https://www.rcdeportivo.es/es/sponsors
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      source_url: https://www.rcdeportivo.es/es/sponsors
+      verified_at: '2026-11-22'
+      status: verified
+    - name: Total Renting
+      role: official
+      category: null
+      since_year: null
+      until_year: null
+      url: https://totalrenting.es/
+      note: null
+      logo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/e750a722-776c-467c-9f0f-94ac0cd3964d-527x128.png
+        kind: logo
+        width: 527
+        height: 128
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: Logotipo oficial publicado por el RC Deportivo de La Coruña.
+        source_url: https://www.rcdeportivo.es/es/sponsors
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      source_url: https://www.rcdeportivo.es/es/sponsors
+      verified_at: '2026-11-22'
+      status: verified
+    - name: Coca-Cola
+      role: official
+      category: null
+      since_year: null
+      until_year: null
+      url: https://www.cocacolaep.com/es/
+      note: null
+      logo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/214ff4b8-1482-4782-b563-d9877deebfee-400x126.png
+        kind: logo
+        width: 400
+        height: 126
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: Logotipo oficial publicado por el RC Deportivo de La Coruña.
+        source_url: https://www.rcdeportivo.es/es/sponsors
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      source_url: https://www.rcdeportivo.es/es/sponsors
+      verified_at: '2026-11-22'
+      status: verified
+    - name: Coren
+      role: official
+      category: null
+      since_year: null
+      until_year: null
+      url: https://www.coren.es/
+      note: null
+      logo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/42594b88-2de7-442a-9fee-173447d3391c-302x148.png
+        kind: logo
+        width: 302
+        height: 148
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: Logotipo oficial publicado por el RC Deportivo de La Coruña.
+        source_url: https://www.rcdeportivo.es/es/sponsors
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      source_url: https://www.rcdeportivo.es/es/sponsors
+      verified_at: '2026-11-22'
+      status: verified
+    - name: MGS Seguros
+      role: official
+      category: null
+      since_year: null
+      until_year: null
+      url: https://www.mgs.es/wps/
+      note: null
+      logo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/00010d6c-bdb0-4a56-8df6-9e5a4ed4d136-426x179.png
+        kind: logo
+        width: 426
+        height: 179
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: Logotipo oficial publicado por el RC Deportivo de La Coruña.
+        source_url: https://www.rcdeportivo.es/es/sponsors
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      source_url: https://www.rcdeportivo.es/es/sponsors
+      verified_at: '2026-11-22'
+      status: verified
+    - name: iO.GENIX
+      role: official
+      category: null
+      since_year: null
+      until_year: null
+      url: https://tienda.iogenixnutrition.com/
+      note: null
+      logo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/7ed9ac2b-b6b8-469f-ae4d-5de7c1353ce8-528x88.png
+        kind: logo
+        width: 528
+        height: 88
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: Logotipo oficial publicado por el RC Deportivo de La Coruña.
+        source_url: https://www.rcdeportivo.es/es/sponsors
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      source_url: https://www.rcdeportivo.es/es/sponsors
+      verified_at: '2026-11-22'
+      status: verified
+    - name: Deputación da Coruña
+      role: official
+      category: null
+      since_year: null
+      until_year: null
+      url: https://www.dacoruna.gal/portada
+      note: null
+      logo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/bd667191-e301-40d6-aabf-1885f1c338b9-703x169.png
+        kind: logo
+        width: 703
+        height: 169
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: Logotipo oficial publicado por el RC Deportivo de La Coruña.
+        source_url: https://www.rcdeportivo.es/es/sponsors
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      source_url: https://www.rcdeportivo.es/es/sponsors
+      verified_at: '2026-11-22'
+      status: verified
+    - name: Xunta de Galicia
+      role: official
+      category: null
+      since_year: null
+      until_year: null
+      url: https://www.xunta.gal/portada
+      note: null
+      logo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/2cf572cc-e1c0-481d-a3ee-863b76ff7fb2-814x233.png
+        kind: logo
+        width: 814
+        height: 233
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: Logotipo oficial publicado por el RC Deportivo de La Coruña.
+        source_url: https://www.rcdeportivo.es/es/sponsors
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      source_url: https://www.rcdeportivo.es/es/sponsors
+      verified_at: '2026-11-22'
+      status: verified
+    - name: Xacobeo
+      role: official
+      category: null
+      since_year: null
+      until_year: null
+      url: https://www.xunta.gal/es/identidade-corporativa/xacobeo-2027
+      note: null
+      logo:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/4227899ebe22edde451f6e74df8b12df144d0635-460x218.svg
+        kind: logo
+        width: 460
+        height: 218
+        license: Uso editorial del club (sin licencia de reutilización)
+        credit: Logotipo oficial publicado por el RC Deportivo de La Coruña.
+        source_url: https://www.rcdeportivo.es/es/sponsors
+        origin: club_official
+        verified_at: '2026-11-22'
+        status: verified
+      source_url: https://www.rcdeportivo.es/es/sponsors
+      verified_at: '2026-11-22'
       status: verified
 
 titles:

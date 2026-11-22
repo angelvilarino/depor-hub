@@ -1,3 +1,4 @@
+import json
 from pathlib import Path
 
 import pytest
@@ -129,10 +130,30 @@ def test_board_since_accepts_partial_dates_and_rejects_unknown_shapes():
 
 
 def test_old_club_json_still_validates_with_new_optional_fields():
-    club = m.Club.model_validate_json(PUBLIC_CLUB.read_text(encoding="utf-8"))
+    # Simula el club.json anterior a H1: la junta solo tenía name/role y los
+    # patrocinadores no tenían logo. Los campos nuevos deben tener defaults.
+    payload = json.loads(PUBLIC_CLUB.read_text(encoding="utf-8"))
+    payload["board"].pop("presidentProfile", None)
+    for member in payload["board"]["members"]:
+        for key in (
+            "photo",
+            "responsibilities",
+            "since",
+            "bio",
+            "note",
+            "sourceUrl",
+            "verifiedAt",
+            "status",
+        ):
+            member.pop(key, None)
+    for detail in payload["sponsors"]["details"]:
+        detail.pop("logo", None)
+
+    club = m.Club.model_validate(payload)
 
     assert club.board is not None
     assert club.board.president_profile is None
     assert all(member.photo is None for member in club.board.members)
+    assert all(member.status == "pending_verification" for member in club.board.members)
     assert club.sponsors is not None
     assert all(detail.logo is None for detail in club.sponsors.details)
