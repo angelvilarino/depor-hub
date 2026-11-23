@@ -53,3 +53,8 @@ export const SHOW_CLUB_CREST_AS_BRAND = true;
 
 // Rival player photos/stats are intentionally omitted until a reliable free source is chosen.
 export const SHOW_RIVAL_PHOTOS = false;
+
+// ADR 0038: logotipos y fotos oficiales enlazados desde el CDN del club.
+// Si se desactivan, la UI cae a monogramas/iniciales sin tocar los datos.
+export const SHOW_SPONSOR_LOGOS = true;
+export const SHOW_BOARD_PHOTOS = true;

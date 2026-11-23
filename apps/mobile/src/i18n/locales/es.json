@@ -845,6 +845,18 @@
       "timeline": "Vigencia de acuerdos verificados",
       "openSite": "Abrir web de {{name}}",
       "until": "Hasta {{year}}",
+      "chip": {
+        "principal": "Principal",
+        "technical": "Proveedor técnico"
+      },
+      "openDetails": "Ver información de {{name}}, {{role}}",
+      "openDetailsHint": "Abre la ficha con la fuente y el crédito del logotipo.",
+      "category": "Categoría",
+      "tenure": "Vigencia",
+      "note": "Nota",
+      "logoCredit": "Logotipo: {{credit}}",
+      "verifiedAt": "Verificado el {{date}}",
+      "noDetails": "El club no publica más información sobre este patrocinador.",
       "roles": {
         "principal": "Patrocinador principal",
         "technical": "Proveedor técnico",

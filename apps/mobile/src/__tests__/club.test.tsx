@@ -390,21 +390,33 @@ describe('secciones del Club', () => {
     expect(mockPush).toHaveBeenCalledWith('/coach');
   });
 
-  it('ordena patrocinadores por categoría y limita la cronología a tenencias verificadas', async () => {
+  it('muestra una cuadrícula de patrocinadores y abre su ficha con fuente', async () => {
     mockParams = { section: 'patrocinadores' };
     await render(<ClubSectionScreen />);
 
-    expect(screen.getByText('Patrocinador principal')).toBeTruthy();
+    expect(screen.getByText('Patrocinio')).toBeTruthy();
+    expect(screen.getAllByText('Principal')).toHaveLength(2);
     expect(screen.getByText('Proveedor técnico')).toBeTruthy();
-    expect(screen.getByText('Patrocinadores oficiales')).toBeTruthy();
+    expect(screen.getAllByRole('button', { name: /^Ver información de / })).toHaveLength(
+      clubData.sponsors?.details.length ?? 0,
+    );
     expect(screen.getByText('ABANCA')).toBeTruthy();
-    expect(screen.getByRole('link', { name: 'Abrir web de ABANCA' })).toBeTruthy();
+    expect(screen.getAllByText('Nike')).toHaveLength(2);
+    expect(screen.getByText('2026–actualidad')).toBeTruthy();
+
+    fireEvent.press(
+      screen.getByRole('button', { name: 'Ver información de ABANCA, Patrocinador principal' }),
+    );
+    await waitFor(() => expect(screen.getByTestId('sponsor-detail-sheet')).toBeTruthy());
     expect(
       screen.getByText('Patrocinador principal y titular de los derechos de nombre del estadio.'),
     ).toBeTruthy();
-    expect(screen.getByText('2026–actualidad')).toBeTruthy();
-    expect(screen.getAllByText('Nike')).toHaveLength(2);
-    expect(screen.getAllByText('ABANCA')).toHaveLength(1);
+    expect(screen.getByRole('link', { name: 'Abrir web de ABANCA' })).toBeTruthy();
+    expect(screen.getByRole('link', { name: 'Abrir fuente' })).toBeTruthy();
+    expect(screen.getByText(/^Logotipo: /)).toBeTruthy();
+
+    fireEvent.press(screen.getAllByLabelText('Cerrar')[0]!);
+    await waitFor(() => expect(screen.queryByTestId('sponsor-detail-sheet')).toBeNull());
   });
 
   it('muestra detalles de finales verificadas cuando están publicados', async () => {

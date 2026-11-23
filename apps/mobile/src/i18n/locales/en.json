@@ -845,6 +845,18 @@
       "timeline": "Verified agreement tenures",
       "openSite": "Open {{name}} website",
       "until": "Until {{year}}",
+      "chip": {
+        "principal": "Main",
+        "technical": "Kit supplier"
+      },
+      "openDetails": "View {{name}} details, {{role}}",
+      "openDetailsHint": "Opens the details with the source and the logo credit.",
+      "category": "Category",
+      "tenure": "Tenure",
+      "note": "Note",
+      "logoCredit": "Logo: {{credit}}",
+      "verifiedAt": "Verified on {{date}}",
+      "noDetails": "The club does not publish more information about this sponsor.",
       "roles": {
         "principal": "Main sponsor",
         "technical": "Kit supplier",

@@ -182,6 +182,14 @@ export const anthemGradients = [
   ['#2A0F1A', '#5E1B2E', '#8A2B4A'],
 ] as const;
 export type AnthemGradient = (typeof anthemGradients)[number];
+// ADR 0038: los 19 logotipos oficiales son blancos. El plato debe ser oscuro
+// y neutro en ambos temas para no recolorear la marca ni perder contraste.
+export const sponsorPlate = {
+  background: '#1B2430',
+  text: '#FFFFFF',
+  muted: '#C9D4E0',
+  border: 'rgba(255,255,255,0.18)',
+} as const;
 export const radius = { sm: 8, md: 12, lg: 20, poster: 24, pill: 999 } as const;
 export const minTouch = 44;
 export const elevation = { paper: 1, poster: 4 } as const;

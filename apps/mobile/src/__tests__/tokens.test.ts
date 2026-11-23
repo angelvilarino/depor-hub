@@ -4,6 +4,7 @@ import {
   darkColors,
   imageTokens,
   lightColors,
+  sponsorPlate,
 } from '@/theme/tokens';
 import { contrastRatio } from '@/utils/contrast';
 
@@ -64,6 +65,14 @@ describe.each([
     ['draw', c.poster.outcome.drawText, c.poster.outcome.drawBackground],
     ['loss', c.poster.outcome.lossText, c.poster.outcome.lossBackground],
   ])('poster outcome %s >= 4.5', (_label, fg, bg) => {
+    expect(contrastRatio(fg, bg)).toBeGreaterThanOrEqual(AA);
+  });
+
+  // ADR 0038: los logotipos son blancos y el plato es el mismo en ambos temas.
+  it.each([
+    ['sponsor monogram', sponsorPlate.text, sponsorPlate.background],
+    ['sponsor muted', sponsorPlate.muted, sponsorPlate.background],
+  ])('%s >= 4.5', (_label, fg, bg) => {
     expect(contrastRatio(fg, bg)).toBeGreaterThanOrEqual(AA);
   });
 
