@@ -256,7 +256,7 @@ Probar en iPhone: pestaña Noticias con historias agrupadas por día, búsqueda 
 - **Equipaciones:** filtro por tipo y SectionList por década; las ilustraciones existentes se etiquetan explícitamente «Ilustración». Cobertura regenerada: **3 fotos verificadas** (1987-88 y 1999-00, Wikimedia Commons, CC0; 2026-27, Deportienda, derechos reservados), todas con fuente y crédito visibles; las tres URL responden HTTP 200 `image/jpeg`. Las otras **41 equipaciones** conservan ilustración SVG. No se reasignaron fotos por suposición.
 - **Himnos:** «Voa» tiene una acción de reproducción externa a su publicación oficial; se verifica `origin=club_official` y `status=verified`. No se carga WebView. La app oculta letras sin un estado de derechos autorizado.
 - **Estadio y museo:** aforo animado con fuente/confianza; capacidad oficial corregida a 32.490, cronología de inauguración/reforma y acceso nativo a mapas. El museo ofrece mapas y galería modal solo para fotos verificadas con crédito; no hay fotos u horarios verificados, así que se ocultan la galería vacía y el estado Abierto/Cerrado.
-- **Junta y patrocinadores:** organigrama visual con iniciales, consejo publicado y entrenador enlazado desde `squad.json`; dirección deportiva ausente oculta. Patrocinadores agrupados por papel como lista tipográfica con nota y enlace (sin monogramas ni cajas por marca). La cronología solo incluye acuerdos con fechas verificadas (Nike desde 2026); no se inventa la antigüedad de ABANCA.
+- **Junta y patrocinadores:** organigrama visual con iniciales, consejo publicado y entrenador enlazado desde `squad.json`; dirección deportiva ausente oculta. Patrocinadores agrupados por papel como lista tipográfica con nota y enlace (sin monogramas ni cajas por marca). La cronología solo incluye acuerdos con fechas verificadas (Nike desde 2026); no se inventa la antigüedad de ABANCA. **Superado por H7.6 (ADR 0038):** fotos y fichas ampliadas en la junta y rejilla de logotipos en patrocinadores.
 - **Cronología transversal:** filtros por escudo, estadio, títulos, patrocinadores y junta; usa años explícitos de los datos publicados. Los acuerdos sin tenencia verificada quedan fuera. Los filtros se despliegan a demanda bajo un único control de 44 pt.
 - **Validación del rediseño Club:** Node 22 `typecheck`, `lint` y suite móvil (34 suites, 300 pruebas); claves ES/EN en paridad (712/712). El hito de cronología no cambia el contrato.
 - **Validación del hito de equipaciones:** `.venv/bin/ruff check scripts` y `.venv/bin/pytest scripts/tests` (230 passed); Node 22 `typecheck`, `lint` y `npm test -w apps/mobile -- --ci` (35 suites, 302 passed). La prueba de render comprueba crédito visible y fallback desde foto remota a SVG local.
@@ -336,6 +336,42 @@ Probar en iPhone: pestaña Noticias con historias agrupadas por día, búsqueda 
   **444 tests / 48 suites**, `format:check` y `audit` (3 altas en toolchain
   aceptada, 26 avisos) en verde. `python -m depor_hub.cli schemas` no deja diff
   en `packages/schemas`.
+
+### H7.6 — Patrocinadores y junta desde la web oficial (hecho, ADR 0038)
+
+- **Contrato aditivo:** `MediaKind` admite `logo`; `Sponsor` gana `logo`,
+  `sourceUrl`, `verifiedAt` y `status`; `BoardMember` gana `photo`,
+  `responsibilities`, `since`, `bio`, `note`, `sourceUrl`, `verifiedAt` y
+  `status`; `Board` gana `presidentProfile`. Todo con `null`/`[]` por defecto.
+  Las listas heredadas (`principal`, `technical`, `official`, `collaborators`)
+  se conservan y `Sponsors.details` cubre los 19 patrocinadores.
+- **Ingesta:** `python -m depor_hub.cli club official` lee las páginas oficiales
+  con `PoliteClient` y escribe **solo**
+  `data/manual/club_official.proposed.yml`; nunca aplica a `club.yml`/`club.json`.
+  Elimina parámetros de seguimiento y recorta las biografías para no publicar
+  lugar ni año de nacimiento. `club probe-media` valida logos y fotos.
+- **Datos aplicados:** 19 patrocinadores (ABANCA y Estrella Galicia
+  `principal`, Nike `technical`, 16 `official`) y 6 miembros del consejo, con
+  foto, crédito, fuente y fecha de verificación. `since` solo cuando está
+  publicado o lo aporta la dirección del proyecto (`2024` Escotet, `2023-07-17`
+  Ballesta, `2024-10-11` Couceiro, `2024-10` Marta, `2023` Michelle, `2022`
+  Benassi como incorporación al club, con nota aclaratoria).
+- **Interfaz:** rejilla única de patrocinadores a dos columnas, tarjetas 1:1,
+  plato oscuro `sponsorPlate`, chips Principal/Proveedor técnico, monograma de
+  respaldo y hoja de detalle con crédito, web y fuente. Junta en jerarquía
+  Presidencia → Consejo → Entrenador, con foto o iniciales, `since`, ficha con
+  biografía profesional y fuente; el entrenador sigue viniendo de `squad.json`.
+  `SHOW_SPONSOR_LOGOS` y `SHOW_BOARD_PHOTOS` permiten desactivar los medios sin
+  tocar los datos. Una columna a 2× de escala o menos de 360 pt.
+- **Accesibilidad:** objetivos de 44 pt, etiqueta y rol en cada tarjeta, estado
+  `expanded`, hoja modal con cierre por botón/fondo/atrás y respeto a Reducir
+  movimiento. Paridad ES/EN y contraste AA del plato.
+- **Riesgo legal:** logotipos y fotos enlazados en caliente desde el CDN del
+  club, con crédito y sin relicenciar; la autorización es del responsable del
+  proyecto (2026-11-23), no del club, y queda registrada en ADR 0038.
+- **Verificación:** Ruff limpio y **299 pytest**; Node 22 `typecheck`, `lint`
+  sin errores y **459 tests / 50 suites**. `club` idempotente, `schemas` sin
+  diferencias y propuesta estable con `--now` fijo.
 
 ### Verificación H7
 
