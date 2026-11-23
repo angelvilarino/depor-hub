@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { act, fireEvent, render, screen, waitFor } from '@testing-library/react-native';
-import { Linking, Share } from 'react-native';
+import { Linking, Share, StyleSheet } from 'react-native';
 import ClubScreen from '../../app/(tabs)/club';
 import ClubSectionScreen from '../../app/club/[section]';
 import AnthemScreen from '../../app/club/himno/[id]';
@@ -399,6 +399,15 @@ describe('secciones del Club', () => {
     ).toBeTruthy();
     expect(screen.getByRole('link', { name: 'Abrir fuente' })).toBeTruthy();
     expect(screen.getByText('Verificado el 2026-11-22')).toBeTruthy();
+    expect(screen.getByTestId('board-detail-sheet').props.accessibilityViewIsModal).toBe(true);
+    expect(
+      screen.getByRole('button', {
+        name: 'Ver información de Juan Carlos Escotet Rodríguez, Presidente',
+      }).props.accessibilityState,
+    ).toEqual({ expanded: true });
+    expect(
+      StyleSheet.flatten(screen.getByTestId('detail-sheet-close').props.style),
+    ).toMatchObject({ width: 44, height: 44 });
 
     fireEvent.press(screen.getByTestId('detail-sheet-close'));
     await waitFor(() => expect(screen.queryByTestId('board-detail-sheet')).toBeNull());
@@ -460,9 +469,11 @@ describe('secciones del Club', () => {
     expect(screen.getAllByText('Nike')).toHaveLength(2);
     expect(screen.getByText('2026–actualidad')).toBeTruthy();
 
-    fireEvent.press(
-      screen.getByRole('button', { name: 'Ver información de ABANCA, Patrocinador principal' }),
-    );
+    const abancaCard = screen.getByRole('button', {
+      name: 'Ver información de ABANCA, Patrocinador principal',
+    });
+    expect(abancaCard.props.accessibilityState).toEqual({ expanded: false });
+    fireEvent.press(abancaCard);
     await waitFor(() => expect(screen.getByTestId('sponsor-detail-sheet')).toBeTruthy());
     expect(
       screen.getByText('Patrocinador principal y titular de los derechos de nombre del estadio.'),
@@ -470,9 +481,41 @@ describe('secciones del Club', () => {
     expect(screen.getByRole('link', { name: 'Abrir web de ABANCA' })).toBeTruthy();
     expect(screen.getByRole('link', { name: 'Abrir fuente' })).toBeTruthy();
     expect(screen.getByText(/^Logotipo: /)).toBeTruthy();
+    expect(screen.getByTestId('sponsor-detail-sheet').props.accessibilityViewIsModal).toBe(true);
+    expect(
+      screen.getByRole('button', {
+        name: 'Ver información de ABANCA, Patrocinador principal',
+      }).props.accessibilityState,
+    ).toEqual({ expanded: true });
+    expect(
+      StyleSheet.flatten(screen.getByTestId('detail-sheet-close').props.style),
+    ).toMatchObject({ width: 44, height: 44 });
 
     fireEvent.press(screen.getByTestId('detail-sheet-close'));
     await waitFor(() => expect(screen.queryByTestId('sponsor-detail-sheet')).toBeNull());
+  });
+
+  it('usa monogramas y conserva las listas heredadas sin detalles', async () => {
+    mockParams = { section: 'patrocinadores' };
+    mockUseClub.mockReturnValueOnce(
+      query({
+        ...clubData,
+        sponsors: { ...clubData.sponsors!, details: [] },
+      }),
+    );
+    await render(<ClubSectionScreen />);
+
+    expect(screen.getByText('AB', { includeHiddenElements: true })).toBeTruthy();
+    expect(screen.getAllByRole('button', { name: /^Ver información de / })).toHaveLength(19);
+
+    fireEvent.press(
+      screen.getByRole('button', { name: 'Ver información de ABANCA, Patrocinador principal' }),
+    );
+    await waitFor(() => expect(screen.getByTestId('sponsor-detail-sheet')).toBeTruthy());
+    expect(
+      screen.getByText('El club no publica más información sobre este patrocinador.'),
+    ).toBeTruthy();
+    expect(screen.queryByText(/^Logotipo: /)).toBeNull();
   });
 
   it('muestra detalles de finales verificadas cuando están publicados', async () => {

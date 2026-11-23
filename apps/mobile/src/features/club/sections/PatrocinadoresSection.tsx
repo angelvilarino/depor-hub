@@ -10,6 +10,7 @@ import { Card } from '@/components/Screen';
 import { EmptyState } from '@/components/StateViews';
 import { SHOW_SPONSOR_LOGOS } from '@/config';
 import type { ClubT, SponsorRoleT, SponsorT } from '@/data/schemas';
+import { gridColumns } from '@/features/club/layout';
 import { radius, spacing, sponsorPlate, text } from '@/theme/tokens';
 import { useReducedMotion } from '@/theme/useReducedMotion';
 import { useTheme } from '@/theme/useTheme';
@@ -268,8 +269,8 @@ export function PatrocinadoresSection({ club }: { club: ClubT }) {
   }
 
   // A 2× de escala el nombre y el chip no caben con holgura en dos columnas.
-  const oneColumn = fontScale >= 2 || width < 360;
-  const cardWidth = oneColumn ? '100%' : '48.5%';
+  const columns = gridColumns(fontScale, width);
+  const cardWidth = columns === 1 ? '100%' : '48.5%';
   const selected = selectedKey
     ? (entries.find((entry) => keyFor(entry.name) === selectedKey) ?? null)
     : null;

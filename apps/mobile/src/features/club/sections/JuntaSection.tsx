@@ -14,6 +14,7 @@ import { SHOW_BOARD_PHOTOS } from '@/config';
 import { useSquad } from '@/data/queries';
 import type { BoardMemberT, ClubT, MediaRefT } from '@/data/schemas';
 import { initials } from '@/features/squad/logic';
+import { gridColumns } from '@/features/club/layout';
 import { radius, spacing, text } from '@/theme/tokens';
 import { useReducedMotion } from '@/theme/useReducedMotion';
 import { useTheme } from '@/theme/useTheme';
@@ -152,6 +153,7 @@ function PresidentCard({
   photo,
   status,
   since,
+  expanded,
   reduceMotion,
   onPress,
 }: {
@@ -160,6 +162,7 @@ function PresidentCard({
   photo: MediaRefT | null;
   status: string;
   since: string | null;
+  expanded: boolean;
   reduceMotion: boolean;
   onPress?: () => void;
 }) {
@@ -208,6 +211,7 @@ function PresidentCard({
       accessibilityRole="button"
       accessibilityLabel={t('club.junta.openDetails', { name, role })}
       accessibilityHint={t('club.junta.openDetailsHint')}
+      accessibilityState={{ expanded }}
       onPress={onPress}
       style={({ pressed }) => [
         styles.presidentCard,
@@ -381,8 +385,8 @@ export function JuntaSection({ club }: { club: ClubT }) {
   }
 
   // A 2× de escala el nombre y el cargo no caben con holgura en dos columnas.
-  const oneColumn = fontScale >= 2 || width < 360;
-  const cardWidth = oneColumn ? '100%' : '48.5%';
+  const columns = gridColumns(fontScale, width);
+  const cardWidth = columns === 1 ? '100%' : '48.5%';
 
   return (
     <>
@@ -396,6 +400,7 @@ export function JuntaSection({ club }: { club: ClubT }) {
               photo={presidentProfile?.photo ?? null}
               status={presidentProfile?.status ?? 'pending_verification'}
               since={presidentProfile?.since ?? null}
+              expanded={selectedKey === keyFor(presidentName)}
               reduceMotion={reduceMotion}
               onPress={
                 presidentProfile ? () => setSelectedKey(keyFor(presidentName)) : undefined
