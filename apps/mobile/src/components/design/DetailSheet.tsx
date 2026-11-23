@@ -41,6 +41,7 @@ export function DetailSheet({ visible, onClose, title, children, testID }: Props
           accessibilityRole="button"
           onPress={onClose}
           style={styles.backdrop}
+          testID="detail-sheet-backdrop"
         />
         <View
           accessibilityViewIsModal
@@ -61,6 +62,7 @@ export function DetailSheet({ visible, onClose, title, children, testID }: Props
               accessibilityRole="button"
               onPress={onClose}
               style={[styles.close, { borderColor: colors.border }]}
+              testID="detail-sheet-close"
             >
               <Ionicons name="close" size={22} color={colors.text} />
             </Pressable>

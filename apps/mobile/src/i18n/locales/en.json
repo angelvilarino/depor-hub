@@ -831,7 +831,17 @@
       "president": "President",
       "members": "Board",
       "member": "Board member",
-      "sportingDirector": "Sporting director"
+      "sportingDirector": "Sporting director",
+      "since": "Since {{date}}",
+      "moreInfo": "More information",
+      "openDetails": "View {{name}} details, {{role}}",
+      "openDetailsHint": "Opens the details with their published background and source.",
+      "bio": "Background",
+      "responsibilities": "Responsibilities",
+      "note": "Note",
+      "verifiedAt": "Verified on {{date}}",
+      "noDetails": "The club does not publish more information about this person.",
+      "coachProfile": "View profile"
     },
     "patrocinadores": {
       "empty": "No sponsors have been documented.",

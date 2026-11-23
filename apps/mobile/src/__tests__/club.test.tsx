@@ -375,19 +375,75 @@ describe('secciones del Club', () => {
     await waitFor(() => expect(screen.queryByTestId('club-photo-fullscreen-viewer')).toBeNull());
   });
 
-  it('representa la junta como organigrama con avatares de iniciales', async () => {
+  it('representa la junta como organigrama con fotos, iniciales y ficha ampliada', async () => {
     mockParams = { section: 'junta' };
     await render(<ClubSectionScreen />);
 
     expect(screen.getByText('Juan Carlos Escotet Rodríguez')).toBeTruthy();
-    expect(screen.getByText('JC', { includeHiddenElements: true })).toBeTruthy();
+    expect(screen.getByLabelText('Juan Carlos Escotet Rodríguez')).toBeTruthy();
     expect(screen.getByText('Consejo')).toBeTruthy();
     expect(screen.getByText('Michelle Clemente Escotet')).toBeTruthy();
-    expect(screen.getByText('MC', { includeHiddenElements: true })).toBeTruthy();
+    expect(screen.getByLabelText('Michelle Clemente Escotet')).toBeTruthy();
+    expect(screen.getByText('Desde 2024')).toBeTruthy();
     expect(screen.queryByText('Dirección deportiva')).toBeNull();
     expect(screen.getByText('Antonio Hidalgo')).toBeTruthy();
+
+    fireEvent.press(
+      screen.getByRole('button', {
+        name: 'Ver información de Juan Carlos Escotet Rodríguez, Presidente',
+      }),
+    );
+    await waitFor(() => expect(screen.getByTestId('board-detail-sheet')).toBeTruthy());
+    expect(
+      screen.getByText(/^Juan Carlos Escotet Rodríguez es presidente del RC Deportivo/),
+    ).toBeTruthy();
+    expect(screen.getByRole('link', { name: 'Abrir fuente' })).toBeTruthy();
+    expect(screen.getByText('Verificado el 2026-11-22')).toBeTruthy();
+
+    fireEvent.press(screen.getByTestId('detail-sheet-close'));
+    await waitFor(() => expect(screen.queryByTestId('board-detail-sheet')).toBeNull());
+
     fireEvent.press(screen.getByText('Antonio Hidalgo'));
     expect(mockPush).toHaveBeenCalledWith('/coach');
+  });
+
+  it('cae a iniciales cuando una persona no tiene foto verificada', async () => {
+    mockParams = { section: 'junta' };
+    mockUseClub.mockReturnValueOnce(
+      query({
+        ...clubData,
+        board: {
+          president: null,
+          presidentProfile: null,
+          members: [
+            {
+              name: 'Ana Pérez',
+              role: 'Consejera',
+              photo: null,
+              responsibilities: [],
+              since: null,
+              bio: null,
+              note: null,
+              sourceUrl: null,
+              verifiedAt: null,
+              status: 'pending_verification',
+            },
+          ],
+          sportingDirector: null,
+          note: null,
+        },
+      }),
+    );
+    await render(<ClubSectionScreen />);
+
+    expect(screen.getByText('AP', { includeHiddenElements: true })).toBeTruthy();
+    fireEvent.press(
+      screen.getByRole('button', { name: 'Ver información de Ana Pérez, Consejera' }),
+    );
+    await waitFor(() => expect(screen.getByTestId('board-detail-sheet')).toBeTruthy());
+    expect(
+      screen.getByText('El club no publica más información sobre esta persona.'),
+    ).toBeTruthy();
   });
 
   it('muestra una cuadrícula de patrocinadores y abre su ficha con fuente', async () => {
@@ -415,7 +471,7 @@ describe('secciones del Club', () => {
     expect(screen.getByRole('link', { name: 'Abrir fuente' })).toBeTruthy();
     expect(screen.getByText(/^Logotipo: /)).toBeTruthy();
 
-    fireEvent.press(screen.getAllByLabelText('Cerrar')[0]!);
+    fireEvent.press(screen.getByTestId('detail-sheet-close'));
     await waitFor(() => expect(screen.queryByTestId('sponsor-detail-sheet')).toBeNull());
   });
 

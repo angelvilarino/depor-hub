@@ -1,9 +1,9 @@
-import { Ionicons } from '@expo/vector-icons';
 import { Image } from 'expo-image';
 import { useMemo, useState } from 'react';
 import { StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 import { Pressable } from '@/components/Pressable';
 import { useTranslation } from 'react-i18next';
+import { DetailLink } from '@/components/design/DetailLink';
 import { DetailSheet } from '@/components/design/DetailSheet';
 import { Timeline } from '@/components/club/Editorial';
 import { Card } from '@/components/Screen';
@@ -13,7 +13,6 @@ import type { ClubT, SponsorRoleT, SponsorT } from '@/data/schemas';
 import { radius, spacing, sponsorPlate, text } from '@/theme/tokens';
 import { useReducedMotion } from '@/theme/useReducedMotion';
 import { useTheme } from '@/theme/useTheme';
-import { openExternal } from '@/utils/openExternal';
 import { InfoRow, SectionTitle } from './ui';
 
 type SponsorEntry = {
@@ -142,24 +141,6 @@ function SponsorCard({
   );
 }
 
-function LinkButton({ label, url }: { label: string; url: string }) {
-  const { colors } = useTheme();
-  return (
-    <Pressable
-      accessibilityRole="link"
-      accessibilityLabel={label}
-      onPress={() => void openExternal(url)}
-      style={[styles.link, { borderColor: colors.border }]}
-    >
-      <Ionicons name="open-outline" size={18} color={colors.primary} />
-      <Text style={{ color: colors.primary, flex: 1, ...text.bodyLarge, fontWeight: '700' }}>
-        {label}
-      </Text>
-      <Ionicons name="chevron-forward" size={18} color={colors.textMuted} />
-    </Pressable>
-  );
-}
-
 function SponsorDetail({ entry }: { entry: SponsorEntry }) {
   const { t } = useTranslation();
   const { colors } = useTheme();
@@ -210,13 +191,13 @@ function SponsorDetail({ entry }: { entry: SponsorEntry }) {
       ) : null}
 
       {detail?.url ? (
-        <LinkButton
+        <DetailLink
           label={t('club.patrocinadores.openSite', { name: entry.name })}
           url={detail.url}
         />
       ) : null}
       {detail?.sourceUrl ? (
-        <LinkButton label={t('club.openSource')} url={detail.sourceUrl} />
+        <DetailLink label={t('club.openSource')} url={detail.sourceUrl} />
       ) : null}
 
       {!detail ? (
@@ -387,15 +368,5 @@ const styles = StyleSheet.create({
     borderWidth: StyleSheet.hairlineWidth,
     paddingHorizontal: spacing.sm,
     paddingVertical: spacing.xs,
-  },
-  link: {
-    minHeight: 48,
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: spacing.sm,
-    borderRadius: radius.sm,
-    borderWidth: StyleSheet.hairlineWidth,
-    paddingHorizontal: spacing.sm,
-    paddingVertical: spacing.sm,
   },
 });

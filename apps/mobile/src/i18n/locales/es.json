@@ -831,7 +831,17 @@
       "president": "Presidencia",
       "members": "Consejo",
       "member": "Consejero/a",
-      "sportingDirector": "Dirección deportiva"
+      "sportingDirector": "Dirección deportiva",
+      "since": "Desde {{date}}",
+      "moreInfo": "Más información",
+      "openDetails": "Ver información de {{name}}, {{role}}",
+      "openDetailsHint": "Abre la ficha con su trayectoria publicada y la fuente.",
+      "bio": "Trayectoria",
+      "responsibilities": "Responsabilidades",
+      "note": "Nota",
+      "verifiedAt": "Verificado el {{date}}",
+      "noDetails": "El club no publica más información sobre esta persona.",
+      "coachProfile": "Ver ficha"
     },
     "patrocinadores": {
       "empty": "No hay patrocinadores documentados.",
