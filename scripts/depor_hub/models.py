@@ -792,6 +792,71 @@ class StadiumCoordinates(Public):
     lon: float = Field(ge=-180, le=180)
 
 
+StadiumStand = Literal["tribuna", "marathon", "pabellon", "preferencia"]
+StadiumTier = Literal["upper", "lower"]
+StadiumServiceIcon = Literal[
+    "locker_room",
+    "sauna",
+    "medical",
+    "recovery",
+    "anti_doping",
+    "office",
+    "scoreboard",
+    "restroom",
+    "media",
+    "press_room",
+    "honor_box",
+    "vip_box",
+    "hospitality",
+    "store",
+    "accessibility",
+    "audio_description",
+    "other",
+]
+StadiumGalleryCategory = Literal[
+    "exterior", "interior", "pitch", "stands", "facilities", "history", "other"
+]
+
+
+class StadiumZone(Public):
+    """Grada publicada por el club, sin aforo propio (no se inventan asientos).
+
+    `stand` y `tier` permiten colocar la zona en el plano SVG; `name` conserva la
+    denominación oficial tal cual la publica el club.
+    """
+
+    id: str
+    name: str
+    stand: StadiumStand
+    tier: StadiumTier
+
+
+class StadiumService(Public):
+    """Servicio o instalación del estadio, tal como lo enumera el club.
+
+    `icon` es un vocabulario cerrado para que la app decida el pictograma sin
+    interpretar texto libre. `detail` conserva la cifra oficial cuando existe.
+    """
+
+    id: str
+    name: str
+    icon: StadiumServiceIcon = "other"
+    detail: Optional[str] = None
+    note: Optional[str] = None
+    source_url: Optional[str] = None
+    verified_at: Optional[str] = None
+    status: DataStatus = "pending_verification"
+
+
+class StadiumGalleryItem(MediaRef):
+    """Foto de la galería del estadio: solo medios verificados y atribuidos."""
+
+    id: str
+    caption: Optional[str] = None
+    category: StadiumGalleryCategory = "other"
+    featured: bool = False
+
+
 class CapacityZone(Public):
     zone: str
     seats: int = Field(ge=0)
@@ -868,6 +933,10 @@ class Stadium(Public):
     capacity_alternatives: list[CapacityAlternative] = Field(default_factory=list)
     tenants: list[Tenure] = Field(default_factory=list)
     media: list[MediaRef] = Field(default_factory=list)
+    zones: list[StadiumZone] = Field(default_factory=list)
+    services: list[StadiumService] = Field(default_factory=list)
+    gallery: list[StadiumGalleryItem] = Field(default_factory=list)
+    plan_url: Optional[str] = None
 
     @field_validator("opened_on")
     @classmethod
@@ -875,6 +944,28 @@ class Stadium(Public):
         if v is not None:
             datetime.strptime(v, "%Y-%m-%d")
         return v
+
+    @model_validator(mode="after")
+    def _unique_zones_and_services(self) -> Stadium:
+        for label, items in (("zones", self.zones), ("services", self.services)):
+            ids = [item.id for item in items]
+            if len(ids) != len(set(ids)):
+                raise ValueError(f"stadium.{label} no puede repetir id")
+        gallery_ids = [item.id for item in self.gallery]
+        if len(gallery_ids) != len(set(gallery_ids)):
+            raise ValueError("stadium.gallery no puede repetir id")
+        for item in self.gallery:
+            if item.status != "verified":
+                raise ValueError("stadium.gallery solo admite medios verificados")
+            if item.origin not in ("commons", "club_official"):
+                raise ValueError("stadium.gallery solo admite Commons o el club")
+            if not item.url.startswith("https://"):
+                raise ValueError("stadium.gallery exige URL https")
+            if not (item.license or "").strip():
+                raise ValueError("stadium.gallery exige licencia explícita")
+            if not (item.credit or "").strip():
+                raise ValueError("stadium.gallery exige crédito")
+        return self
 
 
 class Price(Public):

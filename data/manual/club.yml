@@ -726,6 +726,349 @@ stadium:
       source_url: https://www.rcdeportivo.es
       status: verified
   media: []
+  zones:
+    - id: tribuna-superior
+      name: Tribuna superior
+      stand: tribuna
+      tier: upper
+    - id: tribuna-inferior
+      name: Tribuna inferior
+      stand: tribuna
+      tier: lower
+    - id: marathon-superior
+      name: Marathón superior
+      stand: marathon
+      tier: upper
+    - id: marathon-inferior
+      name: Marathón inferior
+      stand: marathon
+      tier: lower
+    - id: pabellon-superior
+      name: Pabellón superior
+      stand: pabellon
+      tier: upper
+    - id: pabellon-inferior
+      name: Pabellón inferior
+      stand: pabellon
+      tier: lower
+    - id: preferencia-superior
+      name: Preferencia superior
+      stand: preferencia
+      tier: upper
+    - id: preferencia-inferior
+      name: Preferencia inferior
+      stand: preferencia
+      tier: lower
+  services:
+    - id: vestuarios
+      name: Vestuarios
+      icon: locker_room
+      source_url: https://www.rcdeportivo.es/es/estadio-abanca-riazor
+      verified_at: '2026-11-24'
+      status: verified
+    - id: sauna
+      name: Sauna
+      icon: sauna
+      source_url: https://www.rcdeportivo.es/es/estadio-abanca-riazor
+      verified_at: '2026-11-24'
+      status: verified
+    - id: clinica
+      name: Clínica
+      icon: medical
+      source_url: https://www.rcdeportivo.es/es/estadio-abanca-riazor
+      verified_at: '2026-11-24'
+      status: verified
+    - id: sala-recuperacion
+      name: Sala de recuperación
+      icon: recovery
+      source_url: https://www.rcdeportivo.es/es/estadio-abanca-riazor
+      verified_at: '2026-11-24'
+      status: verified
+    - id: antidopaje
+      name: Sala de control antidopaje
+      icon: anti_doping
+      source_url: https://www.rcdeportivo.es/es/estadio-abanca-riazor
+      verified_at: '2026-11-24'
+      status: verified
+    - id: oficinas
+      name: Zona de oficinas del Club
+      icon: office
+      source_url: https://www.rcdeportivo.es/es/estadio-abanca-riazor
+      verified_at: '2026-11-24'
+      status: verified
+    - id: videomarcadores
+      name: Videomarcadores
+      icon: scoreboard
+      detail: Dos pantallas de gran formato
+      source_url: https://www.rcdeportivo.es/es/estadio-abanca-riazor
+      verified_at: '2026-11-24'
+      status: verified
+    - id: aseos
+      name: Ambigús y aseos
+      icon: restroom
+      detail: Presentes en todas las gradas
+      source_url: https://www.rcdeportivo.es/es/estadio-abanca-riazor
+      verified_at: '2026-11-24'
+      status: verified
+    - id: area-medios
+      name: Área de medios
+      icon: media
+      detail: 96 puestos
+      source_url: https://www.rcdeportivo.es/es/estadio-abanca-riazor
+      verified_at: '2026-11-24'
+      status: verified
+    - id: sala-prensa
+      name: Sala de prensa
+      icon: press_room
+      detail: 50 profesionales y 4 protagonistas
+      note: Megafonía y posición para cámaras.
+      source_url: https://www.rcdeportivo.es/es/estadio-abanca-riazor
+      verified_at: '2026-11-24'
+      status: verified
+    - id: palco-honor
+      name: Palco de Honor
+      icon: honor_box
+      detail: 141 plazas
+      note: Grada de Tribuna Superior.
+      source_url: https://www.rcdeportivo.es/es/estadio-abanca-riazor
+      verified_at: '2026-11-24'
+      status: verified
+    - id: palcos-vip
+      name: Palcos VIP
+      icon: vip_box
+      detail: 38 palcos · 385 plazas
+      note: Grada de Preferencia.
+      source_url: https://www.rcdeportivo.es/es/estadio-abanca-riazor
+      verified_at: '2026-11-24'
+      status: verified
+    - id: area-1906
+      name: Área 1906
+      icon: hospitality
+      detail: 113 plazas
+      note: Grada de Tribuna Inferior.
+      source_url: https://www.rcdeportivo.es/es/estadio-abanca-riazor
+      verified_at: '2026-11-24'
+      status: verified
+    - id: deportienda
+      name: Deportienda
+      icon: store
+      detail: 300 m²
+      note: Tienda oficial en la esquina de Tribuna y Pabellón.
+      source_url: https://www.rcdeportivo.es/es/estadio-abanca-riazor
+      verified_at: '2026-11-24'
+      status: verified
+    - id: asistide
+      name: AsistiDÉ
+      icon: accessibility
+      detail: Acompañamiento gratuito con solicitud previa
+      note: 'Personas con movilidad reducida. Oficina de Atención al Deportivista: asistide@rcdeportivo.es · 981 259 500 (ext. 1).'
+      source_url: https://www.rcdeportivo.es/es/noticias/la-fundacion-rc-deportivo-y-cruz-roja-renuevan-el-servicio-asistide-en-abanca-riazor-para-esta-nueva-temporada
+      verified_at: '2026-11-24'
+      status: verified
+    - id: livevoice
+      name: LiveVoice
+      icon: audio_description
+      detail: Audio-descripción de los partidos desde el móvil
+      note: Servicio para personas con discapacidad visual.
+      source_url: https://www.rcdeportivo.es/es/noticias/la-fundacion-rc-deportivo-con-livevoice-mantiene-el-servicio-de-retransmision-de-los-partidos-del-depor-para-personas-con-discapacidad-visual
+      verified_at: '2026-11-24'
+      status: verified
+  gallery:
+    - id: vista-aerea
+      url: https://scdn.ovixia.app/images/scn1tr4b/production/28c0afcf0813f4db101b51b35a2a9d306bbfae02-4096x2304.jpg?w=1000&auto=format
+      kind: photo
+      width: 1000
+      height: 562
+      license: Uso editorial del club (sin licencia de reutilización)
+      credit: © RC Deportivo de La Coruña
+      source_url: https://www.rcdeportivo.es/es/estadio-abanca-riazor
+      origin: club_official
+      verified_at: '2026-11-24'
+      status: verified
+      caption: Vista aérea del estadio, la playa de Riazor y la Torre de Hércules.
+      category: exterior
+      featured: true
+    - id: gradas-sol
+      url: https://scdn.ovixia.app/images/scn1tr4b/production/42c511a1-0f17-49f8-b700-40fde9cd22ac-5694x3203.jpg?w=1000&auto=format
+      kind: photo
+      width: 1000
+      height: 562
+      license: Uso editorial del club (sin licencia de reutilización)
+      credit: © RC Deportivo de La Coruña
+      source_url: https://www.rcdeportivo.es/es/estadio-abanca-riazor
+      origin: club_official
+      verified_at: '2026-11-24'
+      status: verified
+      caption: Gradas y césped de Abanca-Riazor en un día de sol.
+      category: stands
+      featured: false
+    - id: paseo-maritimo
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Estadio_de_Riazor.jpg/1280px-Estadio_de_Riazor.jpg
+      kind: photo
+      width: 1280
+      height: 960
+      license: CC BY-SA 2.0
+      license_url: https://creativecommons.org/licenses/by-sa/2.0
+      author: sporras
+      credit: Foto de sporras / Wikimedia Commons (CC BY-SA 2.0)
+      source_url: https://commons.wikimedia.org/wiki/File:Estadio_de_Riazor.jpg
+      origin: commons
+      verified_at: '2026-11-24'
+      status: verified
+      caption: El estadio desde el paseo marítimo y la playa de Riazor.
+      category: exterior
+      featured: false
+    - id: interior-anterior
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Estadio_de_Riazor.A_Corunha.Galiza.jpg/1280px-Estadio_de_Riazor.A_Corunha.Galiza.jpg
+      kind: photo
+      width: 1280
+      height: 960
+      license: CC BY-SA 3.0
+      license_url: https://creativecommons.org/licenses/by-sa/3.0/
+      author: Albert galiza
+      credit: Foto de Albert galiza / Wikimedia Commons (CC BY-SA 3.0)
+      source_url: https://commons.wikimedia.org/wiki/File:Estadio_de_Riazor.A_Corunha.Galiza.jpg
+      origin: commons
+      verified_at: '2026-11-24'
+      status: verified
+      caption: El estadio en la década de 2000, antes de la reforma de la cubierta.
+      category: stands
+      featured: false
+    - id: panoramica-nublada
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Estadio_de_Riazor_-_2.jpg/1280px-Estadio_de_Riazor_-_2.jpg
+      kind: photo
+      width: 1280
+      height: 720
+      license: CC BY 2.0
+      license_url: https://creativecommons.org/licenses/by/2.0
+      author: HausOf_Diegoo
+      credit: Foto de HausOf_Diegoo / Wikimedia Commons (CC BY 2.0)
+      source_url: https://commons.wikimedia.org/wiki/File:Estadio_de_Riazor_-_2.jpg
+      origin: commons
+      verified_at: '2026-11-24'
+      status: verified
+      caption: Panorámica del estadio con la Torre de Hércules al fondo.
+      category: exterior
+      featured: false
+    - id: cubierta-renovada
+      url: https://scdn.ovixia.app/images/scn1tr4b/production/35fa88b0830375154919bcb36bc6cbc4bbbde51c-5568x3712.jpg?w=1000&auto=format
+      kind: photo
+      width: 1000
+      height: 666
+      license: Uso editorial del club (sin licencia de reutilización)
+      credit: © RC Deportivo de La Coruña
+      source_url: https://www.rcdeportivo.es/es/estadio-abanca-riazor
+      origin: club_official
+      verified_at: '2026-11-24'
+      status: verified
+      caption: Interior del estadio con la cubierta renovada.
+      category: interior
+      featured: false
+    - id: partido-nocturno
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Estadio_Riazor.jpg/1280px-Estadio_Riazor.jpg
+      kind: photo
+      width: 1280
+      height: 960
+      license: CC BY-SA 2.5 es
+      license_url: https://creativecommons.org/licenses/by-sa/2.5/es/deed.en
+      author: Beninho
+      credit: Foto de Beninho / Wikimedia Commons (CC BY-SA 2.5 es)
+      source_url: https://commons.wikimedia.org/wiki/File:Estadio_Riazor.jpg
+      origin: commons
+      verified_at: '2026-11-24'
+      status: verified
+      caption: Partido nocturno en Riazor.
+      category: pitch
+      featured: false
+    - id: vestuario
+      url: https://scdn.ovixia.app/images/scn1tr4b/production/54c3bfb8c7fff8acaef92439d48cc8558a823b47-4000x5000.jpg?w=1000&auto=format
+      kind: photo
+      width: 1000
+      height: 1250
+      license: Uso editorial del club (sin licencia de reutilización)
+      credit: © RC Deportivo de La Coruña
+      source_url: https://www.rcdeportivo.es/es/estadio-abanca-riazor
+      origin: club_official
+      verified_at: '2026-11-24'
+      status: verified
+      caption: Vestuario del primer equipo.
+      category: facilities
+      featured: false
+    - id: sala-prensa-foto
+      url: https://scdn.ovixia.app/images/scn1tr4b/production/8ce983dd4824ad39aedc880248bc1cc6f3ca19a6-5854x3903.jpg?w=1000&auto=format
+      kind: photo
+      width: 1000
+      height: 666
+      license: Uso editorial del club (sin licencia de reutilización)
+      credit: © RC Deportivo de La Coruña
+      source_url: https://www.rcdeportivo.es/es/estadio-abanca-riazor
+      origin: club_official
+      verified_at: '2026-11-24'
+      status: verified
+      caption: Sala de prensa.
+      category: facilities
+      featured: false
+    - id: palco-vip
+      url: https://scdn.ovixia.app/images/scn1tr4b/production/dab6c0e1cd2c26eb7c8d094a6d38ae2ec68dd43e-5832x3888.jpg?w=1000&auto=format
+      kind: photo
+      width: 1000
+      height: 666
+      license: Uso editorial del club (sin licencia de reutilización)
+      credit: © RC Deportivo de La Coruña
+      source_url: https://www.rcdeportivo.es/es/estadio-abanca-riazor
+      origin: club_official
+      verified_at: '2026-11-24'
+      status: verified
+      caption: Palco VIP con vistas al terreno de juego.
+      category: facilities
+      featured: false
+    - id: monumento-mundial-82
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Estatuamundial82.JPG/1280px-Estatuamundial82.JPG
+      kind: photo
+      width: 1280
+      height: 1920
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0
+      author: Spirovski
+      credit: Foto de Spirovski / Wikimedia Commons (CC BY-SA 4.0)
+      source_url: https://commons.wikimedia.org/wiki/File:Estatuamundial82.JPG
+      origin: commons
+      verified_at: '2026-11-24'
+      status: verified
+      caption: Monumento a la Copa del Mundo de 1982.
+      category: history
+      featured: false
+    - id: placa-conmemorativa
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Placa_no_estadio_de_Riazor.jpg/1280px-Placa_no_estadio_de_Riazor.jpg
+      kind: photo
+      width: 1280
+      height: 720
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0
+      author: Jglamela
+      credit: Foto de Jglamela / Wikimedia Commons (CC BY-SA 4.0)
+      source_url: https://commons.wikimedia.org/wiki/File:Placa_no_estadio_de_Riazor.jpg
+      origin: commons
+      verified_at: '2026-11-24'
+      status: verified
+      caption: Placa conmemorativa de la construcción y ampliaciones del estadio.
+      category: history
+      featured: false
+    - id: trofeos
+      url: https://scdn.ovixia.app/images/scn1tr4b/production/cec366f13ab41f48b3da6675a2ca8bda5e35ba0c-5718x3812.jpg?w=1000&auto=format
+      kind: photo
+      width: 1000
+      height: 666
+      license: Uso editorial del club (sin licencia de reutilización)
+      credit: © RC Deportivo de La Coruña
+      source_url: https://www.rcdeportivo.es/es/estadio-abanca-riazor
+      origin: club_official
+      verified_at: '2026-11-24'
+      status: verified
+      caption: Trofeos del club expuestos en la tienda oficial.
+      category: history
+      featured: false
+  plan_url: null
 
 tickets:
   season: "2026-27"

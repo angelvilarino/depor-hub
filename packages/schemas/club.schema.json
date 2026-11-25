@@ -1738,6 +1738,13 @@
           "default": null,
           "title": "Dimensions"
         },
+        "gallery": {
+          "items": {
+            "$ref": "#/$defs/StadiumGalleryItem"
+          },
+          "title": "Gallery",
+          "type": "array"
+        },
         "media": {
           "items": {
             "$ref": "#/$defs/MediaRef"
@@ -1785,6 +1792,18 @@
           "default": null,
           "title": "Pitch"
         },
+        "planUrl": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Planurl"
+        },
         "renovations": {
           "items": {
             "type": "string"
@@ -1802,6 +1821,13 @@
             }
           ],
           "default": null
+        },
+        "services": {
+          "items": {
+            "$ref": "#/$defs/StadiumService"
+          },
+          "title": "Services",
+          "type": "array"
         },
         "tenants": {
           "items": {
@@ -1821,6 +1847,13 @@
           ],
           "default": null,
           "title": "Transport"
+        },
+        "zones": {
+          "items": {
+            "$ref": "#/$defs/StadiumZone"
+          },
+          "title": "Zones",
+          "type": "array"
         }
       },
       "required": [
@@ -1850,6 +1883,328 @@
         "lon"
       ],
       "title": "StadiumCoordinates",
+      "type": "object"
+    },
+    "StadiumGalleryItem": {
+      "additionalProperties": false,
+      "description": "Foto de la galer\u00eda del estadio: solo medios verificados y atribuidos.",
+      "properties": {
+        "author": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Author"
+        },
+        "caption": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Caption"
+        },
+        "category": {
+          "default": "other",
+          "enum": [
+            "exterior",
+            "interior",
+            "pitch",
+            "stands",
+            "facilities",
+            "history",
+            "other"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "credit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Credit"
+        },
+        "featured": {
+          "default": false,
+          "title": "Featured",
+          "type": "boolean"
+        },
+        "height": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Height"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "kind": {
+          "default": "photo",
+          "enum": [
+            "photo",
+            "logo",
+            "video",
+            "audio",
+            "document"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "license": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "License"
+        },
+        "licenseUrl": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Licenseurl"
+        },
+        "origin": {
+          "default": "other",
+          "enum": [
+            "commons",
+            "club_official",
+            "press",
+            "other"
+          ],
+          "title": "Origin",
+          "type": "string"
+        },
+        "sourceUrl": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sourceurl"
+        },
+        "status": {
+          "default": "pending_verification",
+          "enum": [
+            "verified",
+            "pending_verification"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "url": {
+          "title": "Url",
+          "type": "string"
+        },
+        "verifiedAt": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Verifiedat"
+        },
+        "width": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Width"
+        }
+      },
+      "required": [
+        "url",
+        "id"
+      ],
+      "title": "StadiumGalleryItem",
+      "type": "object"
+    },
+    "StadiumService": {
+      "additionalProperties": false,
+      "description": "Servicio o instalaci\u00f3n del estadio, tal como lo enumera el club.\n\n`icon` es un vocabulario cerrado para que la app decida el pictograma sin\ninterpretar texto libre. `detail` conserva la cifra oficial cuando existe.",
+      "properties": {
+        "detail": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Detail"
+        },
+        "icon": {
+          "default": "other",
+          "enum": [
+            "locker_room",
+            "sauna",
+            "medical",
+            "recovery",
+            "anti_doping",
+            "office",
+            "scoreboard",
+            "restroom",
+            "media",
+            "press_room",
+            "honor_box",
+            "vip_box",
+            "hospitality",
+            "store",
+            "accessibility",
+            "audio_description",
+            "other"
+          ],
+          "title": "Icon",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        },
+        "sourceUrl": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sourceurl"
+        },
+        "status": {
+          "default": "pending_verification",
+          "enum": [
+            "verified",
+            "pending_verification"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "verifiedAt": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Verifiedat"
+        }
+      },
+      "required": [
+        "id",
+        "name"
+      ],
+      "title": "StadiumService",
+      "type": "object"
+    },
+    "StadiumZone": {
+      "additionalProperties": false,
+      "description": "Grada publicada por el club, sin aforo propio (no se inventan asientos).\n\n`stand` y `tier` permiten colocar la zona en el plano SVG; `name` conserva la\ndenominaci\u00f3n oficial tal cual la publica el club.",
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "stand": {
+          "enum": [
+            "tribuna",
+            "marathon",
+            "pabellon",
+            "preferencia"
+          ],
+          "title": "Stand",
+          "type": "string"
+        },
+        "tier": {
+          "enum": [
+            "upper",
+            "lower"
+          ],
+          "title": "Tier",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "stand",
+        "tier"
+      ],
+      "title": "StadiumZone",
       "type": "object"
     },
     "Tenure": {

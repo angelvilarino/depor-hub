@@ -86,5 +86,35 @@ class CommonsClient:
             return None
         return parse_imageinfo(payload, file)
 
+    def search(self, query: str, limit: int = 20, width: int = 1200) -> list[CommonsImage]:
+        """Busca imágenes en el espacio de nombres de ficheros (sin descargarlas)."""
+        if not query.strip():
+            return []
+        url = API + "?" + urlencode({
+            "action": "query",
+            "generator": "search",
+            "gsrsearch": query,
+            "gsrnamespace": 6,
+            "gsrlimit": min(max(limit, 1), 50),
+            "prop": "imageinfo",
+            "iiprop": "url|size|extmetadata",
+            "iiurlwidth": width,
+            "format": "json",
+            "formatversion": "2",
+        })
+        try:
+            payload = self.http.get_json(url)
+        except SourceError:
+            return []
+        pages = payload.get("query", {}).get("pages", [])
+        if isinstance(pages, dict):
+            pages = list(pages.values())
+        found: list[CommonsImage] = []
+        for page in pages:
+            image = parse_imageinfo({"query": {"pages": [page]}}, page.get("title", ""))
+            if image is not None and image.url:
+                found.append(image)
+        return found
+
 
 __all__ = ["CommonsClient", "CommonsImage", "parse_imageinfo"]

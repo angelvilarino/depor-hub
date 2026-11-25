@@ -20,3 +20,4 @@ Las decisiones numeradas conservan el orden histórico de asignación. El númer
 | [0036](0036-higiene-contrato-auditoria.md)            | Higiene del contrato, auditoría y documentación               |
 | [0037](0037-himnos-reproductor-letra-sincronizada.md) | Himnos: reproductor, letra sincronizada y atribución          |
 | [0038](0038-patrocinadores-junta-web-oficial.md)      | Patrocinadores y junta desde la web oficial del club          |
+| [0039](0039-escudo-estadio-plano-galeria.md)          | Escudo y estadio: comparador fuera, plano y galería verificada |

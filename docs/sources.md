@@ -183,7 +183,7 @@ La ficha del club se cura a mano en `data/manual/club.yml`; cada bloque lleva su
 | Himnos y créditos | Páginas oficiales del club y notas de estreno; créditos de «Voa» revisados en el YAML | La letra se lee de `data/manual/himnos/<id>.txt`; solo se publica el bloque posterior a `Letra`. Sin audio |
 | Escudos históricos | 1000logos para 13 versiones y la web de identidad corporativa para el vigente (SVG) | Las 14 versiones enlazan su fuente en `MediaCredit`; la licencia de reutilización de 1000logos y la de la imagen oficial no están verificadas |
 | Equipaciones | Recopilación de temporadas publicadas (fabricante, patrocinador y colores); Commons para fotos históricas identificadas explícitamente por temporada; tienda para la local 2026-27 | 42 temporadas y 44 equipaciones: 3 fotos con URL verificada y crédito visible (1987-88 y 1999-00, Wikimedia Commons, CC0; 2026-27, Deportienda, derechos reservados) y 41 ilustraciones SVG. No se asignan fotos por suposición |
-| Estadio y aforo | [Página oficial del Estadio Abanca-Riazor](https://www.rcdeportivo.es/es/estadio-abanca-riazor); capacidad contrastada con [Wikipedia](https://es.wikipedia.org/wiki/Estadio_de_Riazor) | **32.490 localidades sentadas**. Los 34.611 mencionados en notas anteriores no tienen fuente identificada y no se publican; tampoco se suman los sectores específicos sin confirmar que sean adicionales |
+| Estadio, gradas y servicios | [Página oficial del Estadio Abanca-Riazor](https://www.rcdeportivo.es/es/estadio-abanca-riazor) y notas oficiales de accesibilidad; capacidad contrastada con [Wikipedia](https://es.wikipedia.org/wiki/Estadio_de_Riazor) | **32.490 localidades sentadas**. Los 34.611 mencionados en notas anteriores no tienen fuente identificada y no se publican; las 8 gradas oficiales se listan sin aforo por zona y no se suman sectores. Servicios solo los publicados por el club. El plano es una ilustración esquemática propia, no un plano oficial. Galería: Commons CC0/CC BY/CC BY-SA y fotos oficiales con crédito, solo `verified` (ver [ADR 0039](adr/0039-escudo-estadio-plano-galeria.md)) |
 | Museo, visitas y entradas | `ticketing.museo.rcdeportivo.es` y `rcdeportivo.es/es/museo-and-tour` | Horarios no verificados: no se calcula estado Abierto/Cerrado. La galería solo muestra fotos verificadas con crédito |
 | Ciudad deportiva | Proyecto y datos publicados del Dépor Training Center en Abegondo | 140.000 m², 8 campos de tamaño Riazor y 3 de calentamiento, diseño Populous. Sin coordenadas verificadas: `coordinates: null` |
 | Junta y organigrama | Comunicaciones oficiales del club y `squad.json` | Organigrama presidencial → consejo publicado → dirección deportiva (solo si consta) → entrenador, con foto oficial o iniciales. El entrenador se lee de `squad.json` y enlaza a `/coach`. La ficha ampliada muestra la biografía profesional publicada (sin lugar ni año de nacimiento), fuente y fecha de verificación; las fechas no publicadas no se inventan (ver [ADR 0038](adr/0038-patrocinadores-junta-web-oficial.md)) |
@@ -284,6 +284,33 @@ La salida de `enrich` cuenta solo lo generado: los overrides se suman al aplicar
   `lyricsRights.status = unknown`, titular, nota de uso editorial y fecha de
   comprobación. No se afirma permiso de reutilización.
 
+### Estadio: gradas, servicios y galería (ADR 0039)
+
+- **Gradas**: la página oficial enumera Tribuna, Marathón, Pabellón y
+  Preferencia, cada una superior e inferior. Se publican las 8 con `stand` y
+  `tier`; no hay aforo por grada, así que `zones` no lleva asientos.
+- **Servicios**: vestuarios, sauna, clínica, sala de recuperación, control
+  antidopaje, oficinas, dos videomarcadores, ambigús y aseos, 96 puestos de
+  medios, sala de prensa (50 profesionales y 4 protagonistas), Palco de Honor
+  (141 plazas, Tribuna Superior), 38 palcos VIP (385 plazas, Preferencia), Área
+  1906 (113 plazas, Tribuna Inferior) y Deportienda (300 m²). Cada ficha guarda
+  su URL y fecha de comprobación.
+- **Accesibilidad**: AsistiDÉ (acompañamiento gratuito con solicitud previa,
+  Oficina de Atención al Deportivista) y LiveVoice (audio-descripción desde el
+  móvil) salen de notas oficiales de 2025, no de la ficha del estadio.
+- **Transporte y aparcamiento**: no se localizó una página oficial con detalle
+  verificable; `transport`, `parking` y `accessDetails` quedan `null` y la app
+  oculta esas filas. No se copian indicaciones de terceros.
+- **Plano**: `planUrl` queda `null` porque no hay plano oficial descargable. La
+  app dibuja un esquema SVG propio con las 8 gradas; no promete asientos ni
+  aforo.
+- **Galería**: 13 fotos verificadas (7 del club y 6 de Commons). Se comprobó la
+  imagen una a una para descartar personas identificables en primer plano. Las
+  del club usan `Uso editorial del club (sin licencia de reutilización)` y
+  `© RC Deportivo de La Coruña`; las de Commons llevan autor, licencia, enlace
+  al fichero y fecha. `club gallery --propose` busca candidatos en Commons y
+  escribe `data/manual/club_gallery.proposed.yml`, que no se aplica solo.
+
 ### Himnos: vídeo, letra y sincronización (ADR 0037)
 
 - **Vídeos confirmados** (comprobados por oEmbed el 19-nov-2026):
@@ -334,6 +361,7 @@ python -m depor_hub.cli club titles                  # publica titles.json y pro
 python -m depor_hub.cli club titles --offline        # compara con la caché de BDFutbol, sin red
 python -m depor_hub.cli club rivalries               # publica rivalries.json con el balance de BDFutbol
 python -m depor_hub.cli club probe-media             # sondea todos los medios y registra fallos en docs/sources.md
+python -m depor_hub.cli club gallery --propose --limit 20  # propone fotos libres del estadio (solo YAML de revisión)
 ```
 
 El workflow `News refresh` (`.github/workflows/news-refresh.yml`) ejecuta la ingesta cada 30 minutos. Data, News y Rivals comparten el grupo `main-write`, hacen rebase antes de empujar, reintentan cinco veces y despliegan Pages con el workflow reutilizable `publish.yml` solo cuando hay cambios; los deploys se serializan en `pages-deploy`. El club es estático: títulos, rivalidades, ficha e imágenes se regeneran a mano cuando cambian los YAML curados, sin workflow periódico.

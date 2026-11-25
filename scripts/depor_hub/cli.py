@@ -13,7 +13,7 @@ from pathlib import Path
 import yaml
 
 from . import club as club_data
-from . import club_extra
+from . import club_extra, club_gallery
 from . import models as m
 from . import rivals as rivals_ctx
 from . import source_models as s
@@ -933,6 +933,29 @@ def cmd_club_official(args: argparse.Namespace) -> int:
         f"propuesta={result['proposal']} patrocinadores={result['sponsors']} "
         f"consejo={result['board']}"
     )
+    return 0
+
+
+def cmd_club_gallery(args: argparse.Namespace) -> int:
+    """Propone fotos libres del estadio desde Commons, sin aplicar nada."""
+    http = PoliteClient(
+        cache_dir=Path(args.raw) / "enrich" / "club-gallery",
+        contact=contact_from_env(),
+        interval=args.interval,
+        offline=args.offline,
+    )
+    try:
+        queries = tuple(args.query) if args.query else club_gallery.DEFAULT_QUERIES
+        result = club_gallery.run(
+            http,
+            club_path=Path(args.club),
+            proposal_path=Path(args.proposal),
+            queries=queries,
+            limit=args.limit,
+        )
+    finally:
+        http.close()
+    print(f"propuesta={result['proposal']} candidatos={result['candidates']}")
     return 0
 
 
@@ -1859,6 +1882,30 @@ def main(argv: list[str] | None = None) -> int:
         help="Fecha ISO para una propuesta reproducible (por defecto, ahora)",
     )
     official_club.set_defaults(fn=cmd_club_official)
+
+    gallery = club_sub.add_parser(
+        "gallery",
+        help="Propone fotos libres del estadio desde Wikimedia Commons (solo propuesta)",
+    )
+    gallery.add_argument(
+        "--propose",
+        action="store_true",
+        required=True,
+        help="Escribe data/manual/club_gallery.proposed.yml sin aplicar cambios",
+    )
+    gallery.add_argument("--club", default="data/manual/club.yml")
+    gallery.add_argument("--proposal", default="data/manual/club_gallery.proposed.yml")
+    gallery.add_argument(
+        "--query",
+        action="append",
+        default=None,
+        help="Búsqueda de Commons; repetible (por defecto, las consultas del módulo)",
+    )
+    gallery.add_argument("--limit", type=int, default=20)
+    gallery.add_argument("--raw", default="data/raw")
+    gallery.add_argument("--interval", type=float, default=1.0)
+    gallery.add_argument("--offline", action="store_true")
+    gallery.set_defaults(fn=cmd_club_gallery)
 
     probe_media = club_sub.add_parser(
         "probe-media",

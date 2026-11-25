@@ -574,6 +574,64 @@ export const Capacity = z
     'capacity.total debe ser la suma del desglose',
   );
 
+export const StadiumStand = z.enum(['tribuna', 'marathon', 'pabellon', 'preferencia']);
+export const StadiumTier = z.enum(['upper', 'lower']);
+export const StadiumServiceIcon = z.enum([
+  'locker_room',
+  'sauna',
+  'medical',
+  'recovery',
+  'anti_doping',
+  'office',
+  'scoreboard',
+  'restroom',
+  'media',
+  'press_room',
+  'honor_box',
+  'vip_box',
+  'hospitality',
+  'store',
+  'accessibility',
+  'audio_description',
+  'other',
+]);
+export const StadiumGalleryCategory = z.enum([
+  'exterior',
+  'interior',
+  'pitch',
+  'stands',
+  'facilities',
+  'history',
+  'other',
+]);
+
+// ADR 0039: gradas y servicios oficiales. `name` conserva la denominación del
+// club; la app traduce los servicios conocidos por `id` y cae al nombre.
+export const StadiumZone = z.object({
+  id: z.string(),
+  name: z.string(),
+  stand: StadiumStand,
+  tier: StadiumTier,
+});
+
+export const StadiumService = z.object({
+  id: z.string(),
+  name: z.string(),
+  icon: StadiumServiceIcon.default('other'),
+  detail: optionalNull(),
+  note: optionalNull(),
+  sourceUrl: optionalNull(),
+  verifiedAt: optionalNull(),
+  status: DataStatus.default('pending_verification'),
+});
+
+export const StadiumGalleryItem = MediaRef.extend({
+  id: z.string(),
+  caption: optionalNull(),
+  category: StadiumGalleryCategory.default('other'),
+  featured: z.boolean().default(false),
+});
+
 export const Stadium = z.object({
   name: z.string(),
   address: optionalNull(),
@@ -592,6 +650,10 @@ export const Stadium = z.object({
   capacityAlternatives: z.array(CapacityAlternative).default([]),
   tenants: z.array(Tenure).default([]),
   media: z.array(MediaRef).default([]),
+  zones: z.array(StadiumZone).default([]),
+  services: z.array(StadiumService).default([]),
+  gallery: z.array(StadiumGalleryItem).default([]),
+  planUrl: optionalNull(),
 });
 
 export const Price = z.object({
@@ -995,6 +1057,9 @@ export type CrestVersionT = z.infer<typeof CrestVersion>;
 export type SeasonKitsT = z.infer<typeof SeasonKits>;
 export type KitT = z.infer<typeof Kit>;
 export type StadiumT = z.infer<typeof Stadium>;
+export type StadiumZoneT = z.infer<typeof StadiumZone>;
+export type StadiumServiceT = z.infer<typeof StadiumService>;
+export type StadiumGalleryItemT = z.infer<typeof StadiumGalleryItem>;
 export type CapacityT = z.infer<typeof Capacity>;
 export type CapacityZoneT = z.infer<typeof CapacityZone>;
 export type CapacityAlternativeT = z.infer<typeof CapacityAlternative>;

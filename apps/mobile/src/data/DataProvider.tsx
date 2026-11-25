@@ -39,7 +39,7 @@ export function DataProvider({
         // v10: himnos con vídeo y letra sincronizada (ADR 0037); v9: caché por
         // consulta (F3-04); v8: plantilla resumen + detalle por jugador (D1-03);
         // v7: club ampliado (ADR 0032).
-        buster: 'data-v10',
+        buster: 'data-v11',
         dehydrateOptions: { shouldDehydrateQuery: (q) => q.state.status === 'success' },
       }}
     >
