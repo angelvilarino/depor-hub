@@ -865,6 +865,12 @@
       },
       "galleryNote": "Official club photos and Wikimedia Commons images, with licence and credit."
     },
+    "more": "Show more",
+    "less": "Show less",
+    "carousel": {
+      "previous": "Previous photo",
+      "next": "Next photo"
+    },
     "museo": {
       "empty": "No museum data.",
       "location": "Location",

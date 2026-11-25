@@ -104,11 +104,17 @@ export function StatCounter({
   label,
   suffix,
   locale,
+  icon,
+  status,
+  statusLabel,
 }: {
   value: number;
   label: string;
   suffix?: string;
   locale?: string;
+  icon?: IconName;
+  status?: string;
+  statusLabel?: string;
 }) {
   const reduceMotion = useReducedMotion();
   const animated = useMemo(() => new Animated.Value(0), []);
@@ -131,14 +137,20 @@ export function StatCounter({
   const formatter = new Intl.NumberFormat(locale);
   return (
     <View style={[styles.stat, { backgroundColor: colors.surface, borderColor: colors.border }]}>
-      <Text
-        accessibilityLabel={`${formatter.format(value)}${suffix ?? ''} ${label}`}
-        style={{ color: colors.primary, ...text.heading, fontWeight: '900' }}
-      >
-        {formatter.format(displayed)}
-        {suffix ?? ''}
-      </Text>
+      <View style={styles.statTop}>
+        {icon ? <Ionicons name={icon} size={18} color={colors.primary} /> : null}
+        <Text
+          accessibilityLabel={`${formatter.format(value)}${suffix ?? ''} ${label}`}
+          style={{ color: colors.primary, ...text.heading, fontWeight: '900' }}
+        >
+          {formatter.format(displayed)}
+          {suffix ?? ''}
+        </Text>
+      </View>
       <Text style={{ color: colors.textMuted, ...text.caption, fontWeight: '600' }}>{label}</Text>
+      {status && status !== 'verified' ? (
+        <ConfidenceBadge label={statusLabel ?? label} status={status} />
+      ) : null}
     </View>
   );
 }
@@ -348,6 +360,7 @@ export function PhotoGallery({ photos }: { photos: GalleryPhoto[] }) {
           {selected ? (
             <View
               accessibilityViewIsModal
+              onAccessibilityEscape={() => setSelected(null)}
               testID="club-photo-fullscreen-viewer"
               style={{
                 width,
@@ -528,6 +541,7 @@ const styles = StyleSheet.create({
     padding: spacing.sm,
     gap: spacing.xs,
   },
+  statTop: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs },
   filterToggle: {
     minHeight: 44,
     flexDirection: 'row',

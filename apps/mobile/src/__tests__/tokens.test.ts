@@ -4,6 +4,7 @@ import {
   darkColors,
   imageTokens,
   lightColors,
+  roomAccents,
   sponsorPlate,
 } from '@/theme/tokens';
 import { contrastRatio } from '@/utils/contrast';
@@ -88,5 +89,24 @@ describe('separación de superficies (D-12)', () => {
     expect(
       contrastRatio(darkColors.paper.background, darkColors.background),
     ).toBeGreaterThanOrEqual(1.3);
+  });
+});
+
+describe('acentos de salas del museo AA (ADR 0040)', () => {
+  it.each([
+    ['light/white/text', roomAccents.light.white.text, roomAccents.light.white.background],
+    ['light/white/icon', roomAccents.light.white.icon, roomAccents.light.white.background],
+    ['light/gold/text', roomAccents.light.gold.text, roomAccents.light.gold.background],
+    ['light/gold/icon', roomAccents.light.gold.icon, roomAccents.light.gold.background],
+    ['light/blue/text', roomAccents.light.blue.text, roomAccents.light.blue.background],
+    ['light/blue/icon', roomAccents.light.blue.icon, roomAccents.light.blue.background],
+    ['dark/white/text', roomAccents.dark.white.text, roomAccents.dark.white.background],
+    ['dark/white/icon', roomAccents.dark.white.icon, roomAccents.dark.white.background],
+    ['dark/gold/text', roomAccents.dark.gold.text, roomAccents.dark.gold.background],
+    ['dark/gold/icon', roomAccents.dark.gold.icon, roomAccents.dark.gold.background],
+    ['dark/blue/text', roomAccents.dark.blue.text, roomAccents.dark.blue.background],
+    ['dark/blue/icon', roomAccents.dark.blue.icon, roomAccents.dark.blue.background],
+  ])('%s >= 4.5', (_label, fg, bg) => {
+    expect(contrastRatio(fg, bg)).toBeGreaterThanOrEqual(AA);
   });
 });

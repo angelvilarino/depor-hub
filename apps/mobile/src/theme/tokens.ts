@@ -190,6 +190,26 @@ export const sponsorPlate = {
   muted: '#C9D4E0',
   border: 'rgba(255,255,255,0.18)',
 } as const;
+// ADR 0040: acentos de salas del museo (Blanca, Dorada, Azul) con contraste AA >= 4,5:1
+// en claro y oscuro, verificados en `tokens.test.ts`.
+export type RoomAccentToken = {
+  background: string;
+  border: string;
+  text: string;
+  icon: string;
+};
+export const roomAccents: Record<'light' | 'dark', Record<'white' | 'gold' | 'blue', RoomAccentToken>> = {
+  light: {
+    white: { background: '#F1F5F9', border: '#CBD5E1', text: '#0F172A', icon: '#1E3A5F' },
+    gold: { background: '#FEF7E0', border: '#D9A429', text: '#5C3D00', icon: '#7A5200' },
+    blue: { background: '#E6F0FA', border: '#7EB0E6', text: '#00366E', icon: '#00478F' },
+  },
+  dark: {
+    white: { background: '#1E293B', border: '#475569', text: '#F8FAFC', icon: '#CBD5E1' },
+    gold: { background: '#2E230B', border: '#8A6512', text: '#FDE68A', icon: '#F4C542' },
+    blue: { background: '#0F2544', border: '#2D5A9E', text: '#DBEAFE', icon: '#93C5FD' },
+  },
+};
 export const radius = { sm: 8, md: 12, lg: 20, poster: 24, pill: 999 } as const;
 export const minTouch = 44;
 export const elevation = { paper: 1, poster: 4 } as const;
