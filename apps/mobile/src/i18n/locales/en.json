@@ -879,7 +879,36 @@
       "visit": "The visit",
       "pieces": "pieces in the collection",
       "prices": "Visits",
-      "links": "Links"
+      "links": "Links",
+      "rooms": "Rooms",
+      "services": "Services",
+      "serviceKeys": {
+        "guided_tour": "Guided tour",
+        "free_entry": "Free entry",
+        "self_guided": "Self-guided",
+        "families": "Families",
+        "groups": "Groups",
+        "audio_guide": "Audio guide",
+        "accessibility": "Accessibility"
+      },
+      "practical": "Practical info",
+      "transport": "Public transport",
+      "parking": "Parking",
+      "accessibility": "Accessibility",
+      "trophies": "Featured trophies",
+      "trophiesSubtitle": "From the club honours",
+      "highlights": "Featured pieces",
+      "pieceCategories": {
+        "jersey": "Shirt",
+        "ball": "Ball",
+        "trophy": "Trophy",
+        "document": "Document",
+        "boot": "Boots",
+        "photo": "Photograph",
+        "other": "Item"
+      },
+      "gallery": "Museum gallery",
+      "source": "View official source"
     },
     "training": {
       "empty": "No training centre data.",
