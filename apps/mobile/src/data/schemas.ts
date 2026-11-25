@@ -675,6 +675,66 @@ export const ClubLink = z.object({
   url: z.string(),
 });
 
+export const RoomAccent = z.enum(['white', 'gold', 'blue']);
+export const PieceCategory = z.enum([
+  'jersey',
+  'ball',
+  'trophy',
+  'document',
+  'boot',
+  'photo',
+  'other',
+]);
+export const FacilityCategory = z.enum([
+  'pitch',
+  'gym',
+  'medical',
+  'residence',
+  'office',
+  'sustainability',
+  'other',
+]);
+export const TrainingGalleryCategory = z.enum([
+  'pitches',
+  'buildings',
+  'aerial',
+  'facilities',
+  'other',
+]);
+
+export const MuseumRoom = z.object({
+  id: z.string(),
+  name: z.string(),
+  accent: RoomAccent,
+  description: optionalNull(),
+  media: z.array(MediaRef).default([]),
+  sourceUrl: optionalNull(),
+  status: DataStatus.default('pending_verification'),
+});
+
+export const MuseumPractical = z.object({
+  schedule: VenueSchedule.nullable().default(null),
+  access: VenueAccess.nullable().default(null),
+  sourceUrl: optionalNull(),
+  status: DataStatus.default('pending_verification'),
+});
+
+export const MuseumPiece = z.object({
+  id: z.string(),
+  title: z.string(),
+  category: PieceCategory.default('other'),
+  year: z.number().int().min(1800).max(2100).nullable().default(null),
+  description: optionalNull(),
+  media: MediaRef.nullable().default(null),
+  sourceUrl: optionalNull(),
+  status: DataStatus.default('pending_verification'),
+});
+
+export const MuseumTrophyRef = z.object({
+  competition: z.string(),
+  year: z.number().int().min(1800).max(2100),
+});
+
 export const Museum = z.object({
   name: optionalNull(),
   location: optionalNull(),
@@ -683,6 +743,37 @@ export const Museum = z.object({
   media: z.array(MediaRef).default([]),
   prices: z.array(Price).default([]),
   links: z.array(ClubLink).default([]),
+  collectionCount: z.number().int().nonnegative().nullable().default(null),
+  rooms: z.array(MuseumRoom).default([]),
+  services: z.array(z.string()).default([]),
+  practical: MuseumPractical.nullable().default(null),
+  pieces: z.array(MuseumPiece).default([]),
+  trophyEditions: z.array(MuseumTrophyRef).default([]),
+});
+
+export const VenueStat = z.object({
+  key: z.string(),
+  value: z.number(),
+  unit: optionalNull(),
+  label: optionalNull(),
+  sourceUrl: optionalNull(),
+  status: DataStatus.default('pending_verification'),
+});
+
+export const Facility = z.object({
+  id: z.string(),
+  name: z.string(),
+  category: FacilityCategory.default('other'),
+  description: optionalNull(),
+  media: MediaRef.nullable().default(null),
+  sourceUrl: optionalNull(),
+  status: DataStatus.default('pending_verification'),
+});
+
+export const TrainingGalleryItem = MediaRef.extend({
+  id: optionalNull(),
+  caption: optionalNull(),
+  category: TrainingGalleryCategory.default('other'),
 });
 
 export const TrainingCenter = z.object({
@@ -691,6 +782,12 @@ export const TrainingCenter = z.object({
   description: optionalNull(),
   facilities: z.array(z.string()).default([]),
   coordinates: StadiumCoordinates.nullable().default(null),
+  gallery: z.array(TrainingGalleryItem).default([]),
+  plan: MediaRef.nullable().default(null),
+  stats: z.array(VenueStat).default([]),
+  facilityDetails: z.array(Facility).default([]),
+  highlights: z.array(z.string()).default([]),
+  sourceUrl: optionalNull(),
 });
 
 export const BoardMember = z.object({

@@ -352,3 +352,49 @@ describe('compatibilidad con JSON anterior a ADR 0032 (Titles / Rivalries)', () 
     if (r.success) expect(r.data.rivalries).toEqual([]);
   });
 });
+
+describe('compatibilidad con JSON anterior a ADR 0040 (TrainingCenter / Museum)', () => {
+  const published = JSON.parse(
+    fs.readFileSync(path.resolve(__dirname, '../../../../data/public/v1/club.json'), 'utf8'),
+  ) as Record<string, unknown>;
+
+  it('un club.json sin campos visuales de museo ni ciudad deportiva rellena con null/[]', () => {
+    const legacy = structuredClone(published) as {
+      museum: Record<string, unknown>;
+      trainingCenter: Record<string, unknown>;
+    };
+    for (const key of [
+      'collectionCount',
+      'rooms',
+      'services',
+      'practical',
+      'pieces',
+      'trophyEditions',
+    ]) {
+      delete legacy.museum[key];
+    }
+    for (const key of [
+      'gallery',
+      'plan',
+      'stats',
+      'facilityDetails',
+      'highlights',
+      'sourceUrl',
+    ]) {
+      delete legacy.trainingCenter[key];
+    }
+    const parsed = Club.parse(legacy);
+    expect(parsed.museum?.collectionCount).toBeNull();
+    expect(parsed.museum?.rooms).toEqual([]);
+    expect(parsed.museum?.services).toEqual([]);
+    expect(parsed.museum?.practical).toBeNull();
+    expect(parsed.museum?.pieces).toEqual([]);
+    expect(parsed.museum?.trophyEditions).toEqual([]);
+    expect(parsed.trainingCenter?.gallery).toEqual([]);
+    expect(parsed.trainingCenter?.plan).toBeNull();
+    expect(parsed.trainingCenter?.stats).toEqual([]);
+    expect(parsed.trainingCenter?.facilityDetails).toEqual([]);
+    expect(parsed.trainingCenter?.highlights).toEqual([]);
+    expect(parsed.trainingCenter?.sourceUrl).toBeNull();
+  });
+});

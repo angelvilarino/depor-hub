@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-25T16:46:37Z",
+  "updatedAt": "2026-11-25T18:13:01Z",
   "identity": {
     "officialName": "Real Club Deportivo de La Coruña, S.A.D.",
     "shortName": "RC Deportivo",
@@ -1905,7 +1905,13 @@
         "label": "Museo y Tour",
         "url": "https://www.rcdeportivo.es/es/museo-and-tour"
       }
-    ]
+    ],
+    "collectionCount": null,
+    "rooms": [],
+    "services": [],
+    "practical": null,
+    "pieces": [],
+    "trophyEditions": []
   },
   "trainingCenter": {
     "name": "Dépor Training Center",
@@ -1918,7 +1924,13 @@
       "Diseño del estudio Populous",
       "Energías renovables y reutilización de agua"
     ],
-    "coordinates": null
+    "coordinates": null,
+    "gallery": [],
+    "plan": null,
+    "stats": [],
+    "facilityDetails": [],
+    "highlights": [],
+    "sourceUrl": null
   },
   "board": {
     "president": "Juan Carlos Escotet Rodríguez",

@@ -424,3 +424,23 @@ def test_published_crest_thumbnails_exist_and_stay_under_the_budget():
         assert target.stat().st_size <= CREST_THUMB_MAX_BYTES
     section_bytes = sum((ROOT / "data" / "public" / "v1" / thumb).stat().st_size for thumb in thumbs)
     assert section_bytes < 300_000
+
+
+def test_museum_and_training_center_accept_legacy_and_visual_fields():
+    from depor_hub.models import Museum, TrainingCenter
+
+    legacy_museum = Museum.model_validate({"name": "Museo", "schedule": None})
+    assert legacy_museum.collection_count is None
+    assert legacy_museum.rooms == []
+    assert legacy_museum.services == []
+    assert legacy_museum.practical is None
+    assert legacy_museum.pieces == []
+    assert legacy_museum.trophy_editions == []
+
+    legacy_training = TrainingCenter.model_validate({"name": "Abegondo", "facilities": ["Campo 1"]})
+    assert legacy_training.gallery == []
+    assert legacy_training.plan is None
+    assert legacy_training.stats == []
+    assert legacy_training.facility_details == []
+    assert legacy_training.highlights == []
+    assert legacy_training.source_url is None

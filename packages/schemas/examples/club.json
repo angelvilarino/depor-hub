@@ -204,6 +204,73 @@
         "label": "Museo",
         "url": "https://example.org/museo"
       }
+    ],
+    "collectionCount": 250,
+    "rooms": [
+      {
+        "id": "sala-blanca",
+        "name": "Sala Blanca",
+        "accent": "white",
+        "description": "Sala sintética de historia inicial.",
+        "media": [],
+        "sourceUrl": "https://example.org/museo",
+        "status": "pending_verification"
+      }
+    ],
+    "services": [
+      "guided_tour",
+      "free_entry"
+    ],
+    "practical": {
+      "schedule": {
+        "days": null,
+        "hours": null,
+        "note": "Consultar en la web oficial",
+        "sourceUrl": "https://example.org/museo",
+        "verifiedAt": null,
+        "status": "pending_verification"
+      },
+      "access": {
+        "publicTransport": "Bus urbano",
+        "parking": null,
+        "accessibility": "Acceso adaptado",
+        "note": null,
+        "sourceUrl": "https://example.org/museo",
+        "status": "pending_verification"
+      },
+      "sourceUrl": "https://example.org/museo",
+      "status": "pending_verification"
+    },
+    "pieces": [
+      {
+        "id": "pieza-ejemplo",
+        "title": "Camiseta histórica de ejemplo",
+        "category": "jersey",
+        "year": 2000,
+        "description": "Pieza sintética para validar el contrato.",
+        "media": {
+          "url": "https://example.org/pieza.jpg",
+          "kind": "photo",
+          "width": 800,
+          "height": 600,
+          "license": "CC0",
+          "licenseUrl": null,
+          "author": "Ejemplo",
+          "credit": "Archivo de ejemplo",
+          "sourceUrl": "https://example.org/museo",
+          "origin": "commons",
+          "verifiedAt": "2026-11-25",
+          "status": "verified"
+        },
+        "sourceUrl": "https://example.org/museo",
+        "status": "verified"
+      }
+    ],
+    "trophyEditions": [
+      {
+        "competition": "Primera División",
+        "year": 2000
+      }
     ]
   },
   "trainingCenter": {
@@ -217,7 +284,52 @@
     "coordinates": {
       "lat": 43.1,
       "lon": -8.1
-    }
+    },
+    "gallery": [
+      {
+        "url": "https://example.org/abegondo.jpg",
+        "kind": "photo",
+        "width": 1200,
+        "height": 800,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": null,
+        "author": "Ejemplo",
+        "credit": "Ejemplo / Commons",
+        "sourceUrl": "https://example.org/abegondo",
+        "origin": "commons",
+        "verifiedAt": "2026-11-25",
+        "status": "verified",
+        "id": "abegondo-1",
+        "caption": "Vista sintética",
+        "category": "pitches"
+      }
+    ],
+    "plan": null,
+    "stats": [
+      {
+        "key": "area",
+        "value": 140000,
+        "unit": "m²",
+        "label": "Superficie total",
+        "sourceUrl": "https://example.org/abegondo",
+        "status": "verified"
+      }
+    ],
+    "facilityDetails": [
+      {
+        "id": "campos-riazor",
+        "name": "Campos de fútbol",
+        "category": "pitch",
+        "description": "Campos sintéticos de entrenamiento.",
+        "media": null,
+        "sourceUrl": "https://example.org/abegondo",
+        "status": "verified"
+      }
+    ],
+    "highlights": [
+      "Diseño de estudio de arquitectura de ejemplo"
+    ],
+    "sourceUrl": "https://example.org/abegondo"
   },
   "board": {
     "president": "Presidente de ejemplo",

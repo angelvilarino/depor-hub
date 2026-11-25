@@ -987,6 +987,55 @@ class ClubLink(Public):
     url: str
 
 
+RoomAccent = Literal["white", "gold", "blue"]
+PieceCategory = Literal["jersey", "ball", "trophy", "document", "boot", "photo", "other"]
+FacilityCategory = Literal[
+    "pitch", "gym", "medical", "residence", "office", "sustainability", "other"
+]
+TrainingGalleryCategory = Literal["pitches", "buildings", "aerial", "facilities", "other"]
+
+
+class MuseumRoom(Public):
+    """Sala temática del museo con acento visual propio y fotos opcionales."""
+
+    id: str
+    name: str
+    accent: RoomAccent
+    description: Optional[str] = None
+    media: list[MediaRef] = Field(default_factory=list)
+    source_url: Optional[str] = None
+    status: DataStatus = "pending_verification"
+
+
+class MuseumPractical(Public):
+    """Información práctica estructurada del museo (horarios y acceso)."""
+
+    schedule: Optional[VenueSchedule] = None
+    access: Optional[VenueAccess] = None
+    source_url: Optional[str] = None
+    status: DataStatus = "pending_verification"
+
+
+class MuseumPiece(Public):
+    """Pieza destacada del museo con procedencia y foto verificada opcional."""
+
+    id: str
+    title: str
+    category: PieceCategory = "other"
+    year: Optional[int] = Field(default=None, ge=1800, le=2100)
+    description: Optional[str] = None
+    media: Optional[MediaRef] = None
+    source_url: Optional[str] = None
+    status: DataStatus = "pending_verification"
+
+
+class MuseumTrophyRef(Public):
+    """Filtro opcional hacia ediciones de `titles.json` expuestas en el museo."""
+
+    competition: str
+    year: int = Field(ge=1800, le=2100)
+
+
 class Museum(Public):
     name: Optional[str] = None
     location: Optional[str] = None
@@ -995,6 +1044,43 @@ class Museum(Public):
     media: list[MediaRef] = Field(default_factory=list)
     prices: list[Price] = Field(default_factory=list)
     links: list[ClubLink] = Field(default_factory=list)
+    collection_count: Optional[int] = Field(default=None, ge=0)
+    rooms: list[MuseumRoom] = Field(default_factory=list)
+    services: list[str] = Field(default_factory=list)
+    practical: Optional[MuseumPractical] = None
+    pieces: list[MuseumPiece] = Field(default_factory=list)
+    trophy_editions: list[MuseumTrophyRef] = Field(default_factory=list)
+
+
+class VenueStat(Public):
+    """Cifra destacada de una instalación con unidad y procedencia."""
+
+    key: str
+    value: float
+    unit: Optional[str] = None
+    label: Optional[str] = None
+    source_url: Optional[str] = None
+    status: DataStatus = "pending_verification"
+
+
+class Facility(Public):
+    """Instalación documentada de la ciudad deportiva."""
+
+    id: str
+    name: str
+    category: FacilityCategory = "other"
+    description: Optional[str] = None
+    media: Optional[MediaRef] = None
+    source_url: Optional[str] = None
+    status: DataStatus = "pending_verification"
+
+
+class TrainingGalleryItem(MediaRef):
+    """Foto de la galería de la ciudad deportiva con categoría opcional."""
+
+    id: Optional[str] = None
+    caption: Optional[str] = None
+    category: TrainingGalleryCategory = "other"
 
 
 class TrainingCenter(Public):
@@ -1003,6 +1089,12 @@ class TrainingCenter(Public):
     description: Optional[str] = None
     facilities: list[str] = Field(default_factory=list)
     coordinates: Optional[StadiumCoordinates] = None
+    gallery: list[TrainingGalleryItem] = Field(default_factory=list)
+    plan: Optional[MediaRef] = None
+    stats: list[VenueStat] = Field(default_factory=list)
+    facility_details: list[Facility] = Field(default_factory=list)
+    highlights: list[str] = Field(default_factory=list)
+    source_url: Optional[str] = None
 
 
 class BoardMember(Public):

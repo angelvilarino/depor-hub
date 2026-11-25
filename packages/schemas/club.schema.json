@@ -1012,6 +1012,84 @@
       "title": "CrestVersion",
       "type": "object"
     },
+    "Facility": {
+      "additionalProperties": false,
+      "description": "Instalaci\u00f3n documentada de la ciudad deportiva.",
+      "properties": {
+        "category": {
+          "default": "other",
+          "enum": [
+            "pitch",
+            "gym",
+            "medical",
+            "residence",
+            "office",
+            "sustainability",
+            "other"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "media": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MediaRef"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "sourceUrl": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sourceurl"
+        },
+        "status": {
+          "default": "pending_verification",
+          "enum": [
+            "verified",
+            "pending_verification"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name"
+      ],
+      "title": "Facility",
+      "type": "object"
+    },
     "Kit": {
       "additionalProperties": false,
       "properties": {
@@ -1273,6 +1351,19 @@
     "Museum": {
       "additionalProperties": false,
       "properties": {
+        "collectionCount": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Collectioncount"
+        },
         "description": {
           "anyOf": [
             {
@@ -1323,11 +1414,36 @@
           "default": null,
           "title": "Name"
         },
+        "pieces": {
+          "items": {
+            "$ref": "#/$defs/MuseumPiece"
+          },
+          "title": "Pieces",
+          "type": "array"
+        },
+        "practical": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MuseumPractical"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
         "prices": {
           "items": {
             "$ref": "#/$defs/Price"
           },
           "title": "Prices",
+          "type": "array"
+        },
+        "rooms": {
+          "items": {
+            "$ref": "#/$defs/MuseumRoom"
+          },
+          "title": "Rooms",
           "type": "array"
         },
         "schedule": {
@@ -1341,9 +1457,258 @@
           ],
           "default": null,
           "title": "Schedule"
+        },
+        "services": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Services",
+          "type": "array"
+        },
+        "trophyEditions": {
+          "items": {
+            "$ref": "#/$defs/MuseumTrophyRef"
+          },
+          "title": "Trophyeditions",
+          "type": "array"
         }
       },
       "title": "Museum",
+      "type": "object"
+    },
+    "MuseumPiece": {
+      "additionalProperties": false,
+      "description": "Pieza destacada del museo con procedencia y foto verificada opcional.",
+      "properties": {
+        "category": {
+          "default": "other",
+          "enum": [
+            "jersey",
+            "ball",
+            "trophy",
+            "document",
+            "boot",
+            "photo",
+            "other"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "media": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MediaRef"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "sourceUrl": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sourceurl"
+        },
+        "status": {
+          "default": "pending_verification",
+          "enum": [
+            "verified",
+            "pending_verification"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "year": {
+          "anyOf": [
+            {
+              "maximum": 2100,
+              "minimum": 1800,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Year"
+        }
+      },
+      "required": [
+        "id",
+        "title"
+      ],
+      "title": "MuseumPiece",
+      "type": "object"
+    },
+    "MuseumPractical": {
+      "additionalProperties": false,
+      "description": "Informaci\u00f3n pr\u00e1ctica estructurada del museo (horarios y acceso).",
+      "properties": {
+        "access": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/VenueAccess"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "schedule": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/VenueSchedule"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "sourceUrl": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sourceurl"
+        },
+        "status": {
+          "default": "pending_verification",
+          "enum": [
+            "verified",
+            "pending_verification"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "title": "MuseumPractical",
+      "type": "object"
+    },
+    "MuseumRoom": {
+      "additionalProperties": false,
+      "description": "Sala tem\u00e1tica del museo con acento visual propio y fotos opcionales.",
+      "properties": {
+        "accent": {
+          "enum": [
+            "white",
+            "gold",
+            "blue"
+          ],
+          "title": "Accent",
+          "type": "string"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "media": {
+          "items": {
+            "$ref": "#/$defs/MediaRef"
+          },
+          "title": "Media",
+          "type": "array"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "sourceUrl": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sourceurl"
+        },
+        "status": {
+          "default": "pending_verification",
+          "enum": [
+            "verified",
+            "pending_verification"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "accent"
+      ],
+      "title": "MuseumRoom",
+      "type": "object"
+    },
+    "MuseumTrophyRef": {
+      "additionalProperties": false,
+      "description": "Filtro opcional hacia ediciones de `titles.json` expuestas en el museo.",
+      "properties": {
+        "competition": {
+          "title": "Competition",
+          "type": "string"
+        },
+        "year": {
+          "maximum": 2100,
+          "minimum": 1800,
+          "title": "Year",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "competition",
+        "year"
+      ],
+      "title": "MuseumTrophyRef",
       "type": "object"
     },
     "Price": {
@@ -2409,6 +2774,27 @@
           "title": "Facilities",
           "type": "array"
         },
+        "facilityDetails": {
+          "items": {
+            "$ref": "#/$defs/Facility"
+          },
+          "title": "Facilitydetails",
+          "type": "array"
+        },
+        "gallery": {
+          "items": {
+            "$ref": "#/$defs/TrainingGalleryItem"
+          },
+          "title": "Gallery",
+          "type": "array"
+        },
+        "highlights": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Highlights",
+          "type": "array"
+        },
         "location": {
           "anyOf": [
             {
@@ -2432,9 +2818,220 @@
           ],
           "default": null,
           "title": "Name"
+        },
+        "plan": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MediaRef"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "sourceUrl": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sourceurl"
+        },
+        "stats": {
+          "items": {
+            "$ref": "#/$defs/VenueStat"
+          },
+          "title": "Stats",
+          "type": "array"
         }
       },
       "title": "TrainingCenter",
+      "type": "object"
+    },
+    "TrainingGalleryItem": {
+      "additionalProperties": false,
+      "description": "Foto de la galer\u00eda de la ciudad deportiva con categor\u00eda opcional.",
+      "properties": {
+        "author": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Author"
+        },
+        "caption": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Caption"
+        },
+        "category": {
+          "default": "other",
+          "enum": [
+            "pitches",
+            "buildings",
+            "aerial",
+            "facilities",
+            "other"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "credit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Credit"
+        },
+        "height": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Height"
+        },
+        "id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Id"
+        },
+        "kind": {
+          "default": "photo",
+          "enum": [
+            "photo",
+            "logo",
+            "video",
+            "audio",
+            "document"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "license": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "License"
+        },
+        "licenseUrl": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Licenseurl"
+        },
+        "origin": {
+          "default": "other",
+          "enum": [
+            "commons",
+            "club_official",
+            "press",
+            "other"
+          ],
+          "title": "Origin",
+          "type": "string"
+        },
+        "sourceUrl": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sourceurl"
+        },
+        "status": {
+          "default": "pending_verification",
+          "enum": [
+            "verified",
+            "pending_verification"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "url": {
+          "title": "Url",
+          "type": "string"
+        },
+        "verifiedAt": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Verifiedat"
+        },
+        "width": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Width"
+        }
+      },
+      "required": [
+        "url"
+      ],
+      "title": "TrainingGalleryItem",
       "type": "object"
     },
     "VenueAccess": {
@@ -2587,6 +3184,71 @@
         }
       },
       "title": "VenueSchedule",
+      "type": "object"
+    },
+    "VenueStat": {
+      "additionalProperties": false,
+      "description": "Cifra destacada de una instalaci\u00f3n con unidad y procedencia.",
+      "properties": {
+        "key": {
+          "title": "Key",
+          "type": "string"
+        },
+        "label": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Label"
+        },
+        "sourceUrl": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sourceurl"
+        },
+        "status": {
+          "default": "pending_verification",
+          "enum": [
+            "verified",
+            "pending_verification"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unit"
+        },
+        "value": {
+          "title": "Value",
+          "type": "number"
+        }
+      },
+      "required": [
+        "key",
+        "value"
+      ],
+      "title": "VenueStat",
       "type": "object"
     }
   },
