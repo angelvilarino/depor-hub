@@ -754,16 +754,18 @@
     },
     "escudo": {
       "empty": "No hay versiones del escudo documentadas.",
-      "introTitle": "La identidad blanquiazul",
-      "intro": "El escudo ha cambiado con el club: de las iniciales de la Sala Calvet a la bandera gallega, la cruz de Santiago y la corona. Cada versión conserva la huella de su época.",
-      "zoomHint": "Toca cualquier escudo para verlo en grande.",
       "present": "actualidad",
       "versionName": "Escudo de {{years}}",
-      "compare": "Comparar transición",
-      "compareTransition": "Comparar {{before}} con {{after}}",
-      "comparisonTitle": "Antes y después",
-      "before": "Antes · {{years}}",
-      "after": "Después · {{years}}"
+      "openVersion": "Abrir el escudo de {{years}}",
+      "previous": "Escudo anterior",
+      "next": "Escudo siguiente",
+      "position": "{{current}} de {{total}}",
+      "axisA11y": "Eje temporal de {{from}} a {{to}}",
+      "axisHint": "El ancho de cada tramo representa los años que duró esa versión.",
+      "featuredDecade": "Década destacada · {{decade}}",
+      "openFullscreen": "Ver en grande",
+      "zoomHint": "Pellizca para ampliar",
+      "swipeHint": "Desliza para cambiar de versión. Toca dos veces para ampliar."
     },
     "equipaciones": {
       "empty": "No hay equipaciones documentadas.",

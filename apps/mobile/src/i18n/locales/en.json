@@ -754,16 +754,18 @@
     },
     "escudo": {
       "empty": "No crest versions have been documented.",
-      "introTitle": "The blue and white identity",
-      "intro": "The crest has changed with the club: from the Sala Calvet initials to the Galician flag, the cross of Saint James and the crown. Each version keeps the mark of its time.",
-      "zoomHint": "Tap any crest to see it full size.",
       "present": "present",
       "versionName": "{{years}} crest",
-      "compare": "Compare transition",
-      "compareTransition": "Compare {{before}} with {{after}}",
-      "comparisonTitle": "Before and after",
-      "before": "Before · {{years}}",
-      "after": "After · {{years}}"
+      "openVersion": "Open the {{years}} crest",
+      "previous": "Previous crest",
+      "next": "Next crest",
+      "position": "{{current}} of {{total}}",
+      "axisA11y": "Timeline from {{from}} to {{to}}",
+      "axisHint": "Each segment's width shows how many years that version lasted.",
+      "featuredDecade": "Featured decade · {{decade}}",
+      "openFullscreen": "View full size",
+      "zoomHint": "Pinch to zoom",
+      "swipeHint": "Swipe to change version. Double tap to zoom."
     },
     "equipaciones": {
       "empty": "No kits have been documented.",

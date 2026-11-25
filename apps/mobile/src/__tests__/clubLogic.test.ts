@@ -11,6 +11,9 @@ import {
   capacityShare,
   capacitySum,
   creditRoleLabel,
+  crestAxisSegments,
+  crestDuration,
+  crestEndYear,
   crestYearRange,
   currentCrest,
   decadeLabel,
@@ -92,6 +95,17 @@ describe('lógica del Club', () => {
     expect(current?.yearTo).toBeNull();
     expect(crestYearRange(current!, 'actualidad')).toBe('2026-actualidad');
     expect(crestYearRange(club.crests[0]!, 'actualidad')).toBe('1906-1908');
+  });
+
+  it('reparte el eje temporal según la duración real de cada escudo', () => {
+    const currentYear = 2026;
+    const segments = crestAxisSegments(club.crests, currentYear);
+    expect(segments).toHaveLength(14);
+    expect(segments[0]?.duration).toBe(3);
+    expect(segments.at(-1)?.duration).toBe(1);
+    expect(segments.reduce((sum, segment) => sum + segment.share, 0)).toBeCloseTo(1, 10);
+    expect(crestEndYear(club.crests.at(-1)!, currentYear)).toBe(currentYear);
+    expect(crestDuration(club.crests.at(-1)!, currentYear)).toBe(1);
   });
 
   it('construye URLs de mapa nativas y alternativa web', () => {

@@ -205,28 +205,28 @@ describe('secciones del Club', () => {
     );
   });
 
-  it('muestra la línea temporal del escudo y lo amplía en un modal', async () => {
+  it('recorre el carrusel del escudo y lo amplía en un modal', async () => {
     mockParams = { section: 'escudo' };
     await render(<ClubSectionScreen />);
 
     expect(clubData.crests).toHaveLength(14);
-    expect(screen.getByText('1906-1908')).toBeTruthy();
-    expect(screen.getByText('2026-actualidad')).toBeTruthy();
+    expect(screen.getAllByText('1906-1908').length).toBeGreaterThan(0);
+    expect(screen.getByText('Década destacada · 1900s')).toBeTruthy();
     expect(
       screen.getAllByLabelText('Crédito de imagen: Fuente: 1000logos.net · Licencia no verificada'),
-    ).toHaveLength(13);
+    ).toHaveLength(1);
 
-    fireEvent.press(screen.getByLabelText('Comparar 1906-1908 con 1908-1910'));
+    fireEvent.press(screen.getByLabelText('Escudo siguiente'));
     await waitFor(() => {
-      expect(screen.getByText('Antes · 1906-1908')).toBeTruthy();
-      expect(screen.getByText('Después · 1908-1910')).toBeTruthy();
+      expect(screen.getAllByText('1908-1910').length).toBeGreaterThan(0);
+      expect(screen.getByText('1 de 14')).toBeTruthy();
     });
 
-    fireEvent.press(screen.getByLabelText('Ver imagen ampliada de Escudo de 1906-1908'));
+    fireEvent.press(screen.getByLabelText('Abrir el escudo de 1908-1910'));
     await waitFor(() => {
-      expect(screen.getAllByText('1906-1908').length).toBeGreaterThan(1);
+      expect(screen.getByTestId('crest-fullscreen-viewer')).toBeTruthy();
     });
-    expect(screen.getByTestId('crest-fullscreen-viewer')).toBeTruthy();
+    expect(screen.getAllByTestId(/^crest-zoom-/).length).toBeGreaterThan(0);
     expect(screen.getByText('Cerrar')).toBeTruthy();
   });
 

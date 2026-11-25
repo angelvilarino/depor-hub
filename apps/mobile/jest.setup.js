@@ -39,13 +39,33 @@ jest.mock('react-native-reanimated', () => {
 jest.mock('react-native-gesture-handler', () => {
   const React = require('react');
   const { View } = require('react-native');
-  const gesture = {
-    minDistance: () => gesture,
-    onBegin: () => gesture,
-    onUpdate: () => gesture,
-  };
+  const gesture = {};
+  for (const method of [
+    'minDistance',
+    'minPointers',
+    'maxPointers',
+    'numberOfTaps',
+    'onBegin',
+    'onStart',
+    'onUpdate',
+    'onEnd',
+    'onFinalize',
+    'onChange',
+    'enabled',
+    'runOnJS',
+    'simultaneousWith',
+  ]) {
+    gesture[method] = () => gesture;
+  }
   return {
-    Gesture: { Pan: () => gesture },
+    Gesture: {
+      Pan: () => gesture,
+      Pinch: () => gesture,
+      Tap: () => gesture,
+      Exclusive: () => gesture,
+      Simultaneous: () => gesture,
+      Race: () => gesture,
+    },
     GestureDetector: ({ children }) => React.createElement(View, null, children),
     GestureHandlerRootView: View,
   };
