@@ -206,7 +206,9 @@ export function EscudoSection({ club }: { club: ClubT }) {
             );
           })}
         </View>
-        <Text style={{ color: colors.textMuted, ...text.caption }}>{t('club.escudo.axisHint')}</Text>
+        <Text style={{ color: colors.textMuted, ...text.caption }}>
+          {t('club.escudo.axisHint')}
+        </Text>
       </View>
 
       <Card>
@@ -218,9 +220,7 @@ export function EscudoSection({ club }: { club: ClubT }) {
             >
               {selectedYears}
             </Text>
-            <View
-              style={[styles.decadeBadge, { backgroundColor: colors.background }]}
-            >
+            <View style={[styles.decadeBadge, { backgroundColor: colors.background }]}>
               <Ionicons name="time-outline" size={16} color={colors.primary} />
               <Text style={{ color: colors.primary, ...text.caption, fontWeight: '700' }}>
                 {t('club.escudo.featuredDecade', { decade: selectedDecade })}
@@ -242,10 +242,7 @@ export function EscudoSection({ club }: { club: ClubT }) {
           </Text>
         ) : null}
         {selected.media ? <MediaCredit media={selected.media} inline /> : null}
-        <Button
-          label={t('club.escudo.openFullscreen')}
-          onPress={() => setModalOpen(true)}
-        />
+        <Button label={t('club.escudo.openFullscreen')} onPress={() => setModalOpen(true)} />
       </Card>
 
       <Modal

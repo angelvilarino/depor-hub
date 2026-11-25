@@ -254,10 +254,8 @@ export function PatrocinadoresSection({ club }: { club: ClubT }) {
   const timelineEntries = verifiedDetails
     .filter((sponsor) => sponsor.sinceYear !== null || sponsor.untilYear !== null)
     .map((sponsor) => {
-      const year = tenureFor(
-        sponsor,
-        t('club.present'),
-        (untilYear) => t('club.patrocinadores.until', { year: untilYear }),
+      const year = tenureFor(sponsor, t('club.present'), (untilYear) =>
+        t('club.patrocinadores.until', { year: untilYear }),
       );
       const role = t(`club.patrocinadores.roles.${sponsor.role}`);
       const detail = [role, sponsor.category, sponsor.note].filter(Boolean).join(' · ');

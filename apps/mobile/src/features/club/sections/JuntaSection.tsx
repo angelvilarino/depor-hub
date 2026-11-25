@@ -274,7 +274,10 @@ function DirectorCard({ name, reduceMotion }: { name: string; reduceMotion: bool
     <View
       accessible
       accessibilityLabel={`${role}: ${name}`}
-      style={[styles.presidentCard, { backgroundColor: colors.surface, borderColor: colors.border }]}
+      style={[
+        styles.presidentCard,
+        { backgroundColor: colors.surface, borderColor: colors.border },
+      ]}
     >
       <BoardAvatar
         name={name}
@@ -294,7 +297,10 @@ function DirectorCard({ name, reduceMotion }: { name: string; reduceMotion: bool
 function Connector() {
   const { colors } = useTheme();
   return (
-    <View accessibilityElementsHidden style={[styles.connector, { backgroundColor: colors.border }]} />
+    <View
+      accessibilityElementsHidden
+      style={[styles.connector, { backgroundColor: colors.border }]}
+    />
   );
 }
 
@@ -402,9 +408,7 @@ export function JuntaSection({ club }: { club: ClubT }) {
               since={presidentProfile?.since ?? null}
               expanded={selectedKey === keyFor(presidentName)}
               reduceMotion={reduceMotion}
-              onPress={
-                presidentProfile ? () => setSelectedKey(keyFor(presidentName)) : undefined
-              }
+              onPress={presidentProfile ? () => setSelectedKey(keyFor(presidentName)) : undefined}
             />
           ) : null}
           {hasPresident && (hasMembers || hasDirector || hasCoach) ? <Connector /> : null}
