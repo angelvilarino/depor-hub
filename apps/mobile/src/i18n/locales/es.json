@@ -781,6 +781,15 @@
     },
     "estadio": {
       "empty": "No hay datos del estadio.",
+      "anchors": {
+        "ficha": "Ficha",
+        "gradas": "Gradas",
+        "servicios": "Servicios",
+        "historia": "Historia",
+        "galeria": "Galería"
+      },
+      "chipsA11y": "Secciones del estadio",
+      "openedYear": "Inauguración",
       "address": "Dirección",
       "opened": "Inaugurado",
       "pitch": "Césped",
@@ -806,7 +815,55 @@
       "visit": "Cómo llegar",
       "access": "Acceso",
       "transport": "Transporte",
-      "parking": "Aparcamiento"
+      "parking": "Aparcamiento",
+      "planA11y": "Plano esquemático de las gradas de Abanca-Riazor",
+      "planHint": "Ilustración esquemática de las gradas. No es un plano de asientos ni reparte el aforo.",
+      "planOpen": "Ver plano oficial",
+      "zoneA11y": "Abrir la grada {{name}}",
+      "zoneTier": "{{tier}}",
+      "zoneSheetNote": "El plano es una ilustración de las gradas publicadas por el club; no indica asientos ni aforo por zona.",
+      "tiers": {
+        "upper": "Grada superior",
+        "lower": "Grada inferior"
+      },
+      "stands": {
+        "tribuna": "Tribuna",
+        "marathon": "Marathón",
+        "pabellon": "Pabellón",
+        "preferencia": "Preferencia"
+      },
+      "servicesNote": "Solo instalaciones publicadas por el club.",
+      "servicesSource": "Consultar la ficha oficial",
+      "serviceNames": {
+        "vestuarios": "Vestuarios",
+        "sauna": "Sauna",
+        "clinica": "Clínica",
+        "sala-recuperacion": "Sala de recuperación",
+        "antidopaje": "Sala de control antidopaje",
+        "oficinas": "Zona de oficinas del Club",
+        "videomarcadores": "Videomarcadores",
+        "aseos": "Ambigús y aseos",
+        "area-medios": "Área de medios",
+        "sala-prensa": "Sala de prensa",
+        "palco-honor": "Palco de Honor",
+        "palcos-vip": "Palcos VIP",
+        "area-1906": "Área 1906",
+        "deportienda": "Deportienda",
+        "asistide": "AsistiDÉ",
+        "livevoice": "LiveVoice"
+      },
+      "galleryAll": "Todas",
+      "galleryFilterA11y": "Filtrar la galería por categoría",
+      "galleryCategories": {
+        "exterior": "Exterior",
+        "interior": "Interior",
+        "pitch": "Césped",
+        "stands": "Gradas",
+        "facilities": "Instalaciones",
+        "history": "Historia",
+        "other": "Otras"
+      },
+      "galleryNote": "Fotos oficiales del club y de Wikimedia Commons, con licencia y crédito."
     },
     "museo": {
       "empty": "No hay datos del museo.",

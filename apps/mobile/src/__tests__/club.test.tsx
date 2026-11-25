@@ -280,7 +280,7 @@ describe('secciones del Club', () => {
     expect(screen.getByLabelText('32.490 espectadores')).toBeTruthy();
     expect(screen.getByText('32.490')).toBeTruthy();
     expect(screen.getByText('Fuente oficial · Confianza: contrastado')).toBeTruthy();
-    expect(screen.getByText('1944')).toBeTruthy();
+    expect(screen.getAllByText('1944').length).toBeGreaterThan(0);
     expect(screen.getByText('Inauguración de Riazor')).toBeTruthy();
     expect(screen.queryByText('Cifras alternativas publicadas')).toBeNull();
 
@@ -288,6 +288,38 @@ describe('secciones del Club', () => {
     await waitFor(() => expect(linking).toHaveBeenCalled());
     expect(String(linking.mock.calls[0]?.[0])).toContain('maps.apple.com');
     linking.mockRestore();
+  });
+
+  it('abre la ficha de una grada desde el plano, lista servicios y filtra la galería', async () => {
+    mockParams = { section: 'estadio' };
+    mockReducedMotion = true;
+    await render(<ClubSectionScreen />);
+
+    expect(screen.getByTestId('estadio-plan-zone-tribuna-superior')).toBeTruthy();
+    fireEvent.press(screen.getAllByLabelText('Abrir la grada Tribuna superior')[0]!);
+    await waitFor(() => expect(screen.getByTestId('estadio-zone-sheet')).toBeTruthy());
+    expect(screen.getByText('Grada superior')).toBeTruthy();
+    fireEvent.press(screen.getByTestId('detail-sheet-close'));
+    await waitFor(() => expect(screen.queryByTestId('estadio-zone-sheet')).toBeNull());
+
+    expect(screen.getByText('Vestuarios')).toBeTruthy();
+    expect(screen.getByText('AsistiDÉ')).toBeTruthy();
+
+    expect(
+      screen.getByLabelText('Ver imagen ampliada de Vestuario del primer equipo.'),
+    ).toBeTruthy();
+    fireEvent.press(screen.getAllByText('Césped').at(-1)!);
+    await waitFor(() =>
+      expect(
+        screen.queryByLabelText('Ver imagen ampliada de Vestuario del primer equipo.'),
+      ).toBeNull(),
+    );
+    expect(
+      screen.getByLabelText('Ver imagen ampliada de Partido nocturno en Riazor.'),
+    ).toBeTruthy();
+    fireEvent.press(screen.getByLabelText('Ver imagen ampliada de Partido nocturno en Riazor.'));
+    await waitFor(() => expect(screen.getByTestId('club-photo-fullscreen-viewer')).toBeTruthy());
+    expect(screen.getByText('Partido nocturno en Riazor.')).toBeTruthy();
   });
 
   it('presenta cifras alternativas solo si incluyen fuente', async () => {
@@ -405,9 +437,10 @@ describe('secciones del Club', () => {
         name: 'Ver información de Juan Carlos Escotet Rodríguez, Presidente',
       }).props.accessibilityState,
     ).toEqual({ expanded: true });
-    expect(
-      StyleSheet.flatten(screen.getByTestId('detail-sheet-close').props.style),
-    ).toMatchObject({ width: 44, height: 44 });
+    expect(StyleSheet.flatten(screen.getByTestId('detail-sheet-close').props.style)).toMatchObject({
+      width: 44,
+      height: 44,
+    });
 
     fireEvent.press(screen.getByTestId('detail-sheet-close'));
     await waitFor(() => expect(screen.queryByTestId('board-detail-sheet')).toBeNull());
@@ -450,9 +483,7 @@ describe('secciones del Club', () => {
       screen.getByRole('button', { name: 'Ver información de Ana Pérez, Consejera' }),
     );
     await waitFor(() => expect(screen.getByTestId('board-detail-sheet')).toBeTruthy());
-    expect(
-      screen.getByText('El club no publica más información sobre esta persona.'),
-    ).toBeTruthy();
+    expect(screen.getByText('El club no publica más información sobre esta persona.')).toBeTruthy();
   });
 
   it('muestra una cuadrícula de patrocinadores y abre su ficha con fuente', async () => {
@@ -487,9 +518,10 @@ describe('secciones del Club', () => {
         name: 'Ver información de ABANCA, Patrocinador principal',
       }).props.accessibilityState,
     ).toEqual({ expanded: true });
-    expect(
-      StyleSheet.flatten(screen.getByTestId('detail-sheet-close').props.style),
-    ).toMatchObject({ width: 44, height: 44 });
+    expect(StyleSheet.flatten(screen.getByTestId('detail-sheet-close').props.style)).toMatchObject({
+      width: 44,
+      height: 44,
+    });
 
     fireEvent.press(screen.getByTestId('detail-sheet-close'));
     await waitFor(() => expect(screen.queryByTestId('sponsor-detail-sheet')).toBeNull());

@@ -301,11 +301,14 @@ export function MediaCredit({ media, inline = false }: { media: MediaRefT; inlin
   );
 }
 
-export function PhotoGallery({ photos }: { photos: MediaRefT[] }) {
-  const [selected, setSelected] = useState<MediaRefT | null>(null);
+type GalleryPhoto = MediaRefT & { caption?: string | null };
+
+export function PhotoGallery({ photos }: { photos: GalleryPhoto[] }) {
+  const [selected, setSelected] = useState<GalleryPhoto | null>(null);
   const { colors } = useTheme();
   const { t } = useTranslation();
   const { width, height } = useWindowDimensions();
+  const reduceMotion = useReducedMotion();
   const usable = photos.filter((photo) => photo.kind === 'photo');
   if (usable.length === 0) return null;
   return (
@@ -319,7 +322,9 @@ export function PhotoGallery({ photos }: { photos: MediaRefT[] }) {
           <GalleryThumb
             key={`${photo.url}-${index}`}
             photo={photo}
-            label={t('club.viewImage', { name: photo.credit ?? photo.author ?? `${index + 1}` })}
+            label={t('club.viewImage', {
+              name: photo.caption ?? photo.credit ?? photo.author ?? `${index + 1}`,
+            })}
             borderColor={colors.border}
             onPress={() => setSelected(photo)}
           />
@@ -328,7 +333,7 @@ export function PhotoGallery({ photos }: { photos: MediaRefT[] }) {
       <Modal
         visible={selected !== null}
         transparent
-        animationType="fade"
+        animationType={reduceMotion ? 'none' : 'fade'}
         presentationStyle="overFullScreen"
         onRequestClose={() => setSelected(null)}
       >
@@ -358,6 +363,18 @@ export function PhotoGallery({ photos }: { photos: MediaRefT[] }) {
                 width={width - spacing.lg * 2}
                 height={height * 0.68}
               />
+              {selected.caption ? (
+                <Text
+                  style={{
+                    color: imageTokens.text,
+                    ...text.body,
+                    textAlign: 'center',
+                    paddingHorizontal: spacing.lg,
+                  }}
+                >
+                  {selected.caption}
+                </Text>
+              ) : null}
               <MediaCredit media={selected} />
               <Pressable
                 accessibilityRole="button"
@@ -404,6 +421,8 @@ function GalleryThumb({
           onError={() => setFailed(true)}
           contentFit="cover"
           cachePolicy="memory-disk"
+          recyclingKey={photo.url}
+          priority="low"
           style={StyleSheet.absoluteFill}
         />
       ) : (

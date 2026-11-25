@@ -47,12 +47,12 @@ CC0, CC BY y CC BY-SA, con autor y enlace al fichero original.
 Se amplía `Stadium` sin romper JSON ni cachés anteriores. Todos los campos
 nuevos tienen valor por defecto (`[]`/`null`) y la app los tolera ausentes:
 
-| Campo | Tipo | Regla |
-|---|---|---|
-| `zones` | `StadiumZone[]` | `id`, `name`, `stand` (`tribuna`/`marathon`/`pabellon`/`preferencia`) y `tier` (`upper`/`lower`). Sin aforo por zona |
-| `services` | `StadiumService[]` | `id`, `name`, `icon` cerrado, `detail`, `note`, fuente y estado. Solo lo que publica el club |
-| `gallery` | `StadiumGalleryItem[]` | `MediaRef` + `id`, `caption`, `category`, `featured`. Solo `status=verified`, origen Commons o club, URL `https`, licencia y crédito no vacíos |
-| `planUrl` | `string \| null` | Solo si aparece un plano oficial. Si es `null`, la app no pinta botón |
+| Campo      | Tipo                   | Regla                                                                                                                                          |
+| ---------- | ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| `zones`    | `StadiumZone[]`        | `id`, `name`, `stand` (`tribuna`/`marathon`/`pabellon`/`preferencia`) y `tier` (`upper`/`lower`). Sin aforo por zona                           |
+| `services` | `StadiumService[]`     | `id`, `name`, `icon` cerrado, `detail`, `note`, fuente y estado. Solo lo que publica el club                                                   |
+| `gallery`  | `StadiumGalleryItem[]` | `MediaRef` + `id`, `caption`, `category`, `featured`. Solo `status=verified`, origen Commons o club, URL `https`, licencia y crédito no vacíos |
+| `planUrl`  | `string \| null`       | Solo si aparece un plano oficial. Si es `null`, la app no pinta botón                                                                          |
 
 `club gallery --propose` busca en Commons y escribe únicamente
 `data/manual/club_gallery.proposed.yml`; nunca publica ni aplica. La curación
@@ -78,15 +78,15 @@ categoría) es manual.
   cifras se animan una vez y respetan `useReducedMotion`.
 - **Ficha en baldosas** para los datos verificados. Las baldosas sin dato no se
   pintan.
-- **Chips de anclaje** *sticky* con scrollspy para Ficha, Gradas, Servicios,
+- **Chips de anclaje** _sticky_ con scrollspy para Ficha, Gradas, Servicios,
   Historia y Galería. El chip activo se anuncia con `accessibilityState`.
 - **Aforo 32.490** como cifra única. Los sectores no se suman.
 - **Plano SVG** esquemático con las 8 gradas oficiales. Tocar una grada abre una
   hoja inferior con su nombre y su posición; no promete aforo ni asientos.
 - **Servicios oficiales** en rejilla de dos columnas, con pictograma por `icon`
   y detalle cuando el club lo publica.
-- **Historia** en `Timeline` (1944, 1982, 1998, 2017) con las renovaciones ya
-  documentadas.
+- **Historia** en `Timeline` (1944, 1982 y 1998) con las renovaciones ya
+  documentadas; el cambio de nombre de 2017 se explica en la descripción.
 - **Galería filtrable** por categoría y visor a pantalla completa. Solo se
   muestran elementos `verified`; una URL rota se oculta, no se sustituye.
 

@@ -9,6 +9,7 @@ import { ClubGate } from '@/features/club/ClubGate';
 import type { ClubSectionId } from '@/features/club/logic';
 import { CLUB_SECTION_COMPONENTS } from '@/features/club/sections';
 import { EquipacionesSection } from '@/features/club/sections/EquipacionesSection';
+import { EstadioSection } from '@/features/club/sections/EstadioSection';
 import { spacing } from '@/theme/tokens';
 
 export default function ClubSectionScreen() {
@@ -30,7 +31,8 @@ export default function ClubSectionScreen() {
     );
   }
 
-  if (id === 'equipaciones') {
+  if (id === 'equipaciones' || id === 'estadio') {
+    const Section = id === 'equipaciones' ? EquipacionesSection : EstadioSection;
     return (
       <View style={styles.container}>
         {screenOptions}
@@ -55,7 +57,7 @@ export default function ClubSectionScreen() {
                 isError={query.isError}
               />
             </View>
-            <EquipacionesSection club={query.data} />
+            <Section club={query.data} />
           </>
         )}
       </View>

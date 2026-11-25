@@ -23,6 +23,7 @@ jest.mock('react-native-reanimated', () => {
     default: {
       View: Native.View,
       Text: Native.Text,
+      ScrollView: Native.ScrollView,
       createAnimatedComponent: (component) => component,
     },
     runOnJS: (callback) => callback,

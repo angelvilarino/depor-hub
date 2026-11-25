@@ -781,6 +781,15 @@
     },
     "estadio": {
       "empty": "No stadium data.",
+      "anchors": {
+        "ficha": "Overview",
+        "gradas": "Stands",
+        "servicios": "Facilities",
+        "historia": "History",
+        "galeria": "Gallery"
+      },
+      "chipsA11y": "Stadium sections",
+      "openedYear": "Opened",
       "address": "Address",
       "opened": "Opened",
       "pitch": "Pitch",
@@ -806,7 +815,55 @@
       "visit": "Getting there",
       "access": "Access",
       "transport": "Transport",
-      "parking": "Parking"
+      "parking": "Parking",
+      "planA11y": "Schematic plan of the Abanca-Riazor stands",
+      "planHint": "Schematic illustration of the stands. It is not a seat map and does not split the capacity.",
+      "planOpen": "View official plan",
+      "zoneA11y": "Open the {{name}} stand",
+      "zoneTier": "{{tier}}",
+      "zoneSheetNote": "The plan is an illustration of the stands published by the club; it shows neither seats nor capacity per area.",
+      "tiers": {
+        "upper": "Upper tier",
+        "lower": "Lower tier"
+      },
+      "stands": {
+        "tribuna": "Tribuna",
+        "marathon": "Marathón",
+        "pabellon": "Pabellón",
+        "preferencia": "Preferencia"
+      },
+      "servicesNote": "Only facilities published by the club.",
+      "servicesSource": "Open the official page",
+      "serviceNames": {
+        "vestuarios": "Locker rooms",
+        "sauna": "Sauna",
+        "clinica": "Medical clinic",
+        "sala-recuperacion": "Recovery room",
+        "antidopaje": "Anti-doping control room",
+        "oficinas": "Club offices",
+        "videomarcadores": "Video screens",
+        "aseos": "Ambigús and restrooms",
+        "area-medios": "Media area",
+        "sala-prensa": "Press room",
+        "palco-honor": "Palco de Honor",
+        "palcos-vip": "VIP boxes",
+        "area-1906": "Área 1906",
+        "deportienda": "Deportienda",
+        "asistide": "AsistiDÉ",
+        "livevoice": "LiveVoice"
+      },
+      "galleryAll": "All",
+      "galleryFilterA11y": "Filter the gallery by category",
+      "galleryCategories": {
+        "exterior": "Exterior",
+        "interior": "Interior",
+        "pitch": "Pitch",
+        "stands": "Stands",
+        "facilities": "Facilities",
+        "history": "History",
+        "other": "Other"
+      },
+      "galleryNote": "Official club photos and Wikimedia Commons images, with licence and credit."
     },
     "museo": {
       "empty": "No museum data.",

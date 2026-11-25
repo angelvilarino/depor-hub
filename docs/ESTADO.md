@@ -234,7 +234,7 @@ Probar en iPhone: pestaña Noticias con historias agrupadas por día, búsqueda 
 - **Aforo coherente:** `Capacity.total` se valida contra la suma de `breakdown` en Pydantic y en la app. Se publica **32.490 localidades sentadas**, según la web oficial y con contraste independiente; las cifras de palco/VIP/Área 1906/medios no se agregan sin confirmar que sean asientos adicionales. El valor alternativo 34.611 sigue fuera por falta de fuente identificada.
 - **Imágenes locales:** 58 originales + 13 miniaturas WebP en `data/public/v1/img/club/` (14 escudos + 44 equipaciones: 43 vectoriales SVG y la local 2026-27 en JPEG). El contrato guarda rutas relativas (`img/club/escudos/1906.png`, `img/club/escudos/1906-thumb.webp`, `img/club/equipaciones/1999-00-home.svg`); `clubImageUrl` las resuelve contra la base de datos y `ClubImage` encadena medio verificado → miniatura → original (o un marcador si todo falla). La línea de tiempo de Escudo usa la miniatura; el modal conserva el PNG de 512 px. `docs/kits_coverage.md` registra la cobertura real: 42 temporadas, 44 equipaciones, 44 con imagen.
 - **Himnos:** «Voa» (oficial, 2026, Xoel López y créditos), «Fillos de Breogán» (no oficial, 2020, Jesús Suárez / Mar de Fondo) y «El Rock del Deportivo» (popular/histórico, 1987, Gandy Cacahué). Las letras viven en `data/manual/himnos/<id>.txt` y se muestran completas por decisión editorial con `lyricsRights.status = unknown` (ADR 0037). Los tres vídeos se reproducen dentro de la app con un WebView perezoso; el de «Voa» es oficial y los otros dos se etiquetan «Vídeo no oficial». Véase H7.5.
-- **Pantallas:** pestaña Club con identidad, datos y accesos; ruta dinámica `/club/[section]` para himnos, escudo (línea temporal vertical y modal ampliado), equipaciones (SectionList por década con selector rápido, imagen o marcador, tipo, fabricante y patrocinadores), estadio (aforo total y por zona, mapa nativo con caída a Google Maps), museo, ciudad deportiva, junta (entrenador desde `squad.json`, sin duplicarlo), patrocinadores, títulos, rivalidades y redes/contacto. Todas cubren carga, vacío, error con reintento y offline con `FreshnessBanner`.
+- **Pantallas:** pestaña Club con identidad, datos y accesos; ruta dinámica `/club/[section]` para himnos, escudo (carrusel de 14 versiones, eje temporal proporcional y visor modal), equipaciones (SectionList por década con selector rápido, imagen o marcador, tipo, fabricante y patrocinadores), estadio (cabecera, ficha en baldosas, plano esquemático de las 8 gradas, servicios oficiales, historia y galería filtrable), museo, ciudad deportiva, junta (entrenador desde `squad.json`, sin duplicarlo), patrocinadores, títulos, rivalidades y redes/contacto. Todas cubren carga, vacío, error con reintento y offline con `FreshnessBanner`.
 - **Ajustes:** «Borrar caché de datos» elimina solo la caché persistida de TanStack Query (`persister.removeClient()`), con confirmación, sin tocar ajustes ni recordatorios. La caché vive en una clave por consulta (`deporhub-query:<hash>`), no en un único documento. Muestra versión de la app, `meta.dataHash`, `updatedAt` y enlace a Acerca de.
 - **Acerca de:** nombre y versión, aviso de proyecto no oficial, contacto (incidencias del proyecto) y licencias de terceros agrupadas. `npm run licenses` genera de forma determinista `apps/mobile/src/data/licenses.json` desde `package-lock.json`: **729 paquetes de producción en 15 grupos** (~68 KB, sin fecha). No se listan fuentes de datos.
 - **i18n:** ES/EN con paridad exacta; GL 212/713 sin claves extra y con caída a ES. Letras y nombres propios no se traducen. Las claves nuevas del Lote 6 se añaden a ES/EN y caen a ES en GL; las 501 claves restantes siguen pendientes de decisión.
@@ -252,7 +252,7 @@ Probar en iPhone: pestaña Noticias con historias agrupadas por día, búsqueda 
 ### H7.2 — Revisión editorial inicial del Club (implementado parcialmente, ADR 0033)
 
 - **Base compartida:** nuevos `HeroHeader`, `StatCounter` compatible con Reducir movimiento, `Timeline` filtrable/expandible, `PhotoGallery` con modal, `MediaCredit`, `ConfidenceBadge` y `MapActions`. La portada ahora presenta cabecera editorial, cifras, identidad jerarquizada y mosaico de secciones; incluye siempre el aviso no oficial.
-- **Escudo:** 14 versiones con años/contexto, comparación seleccionable antes/después entre versiones adyacentes y visor modal a pantalla completa. Cada versión muestra `MediaCredit`; las 13 fuentes de 1000logos quedan marcadas con licencia no verificada (no se afirma permiso de reutilización).
+- **Escudo:** 14 versiones con años/contexto, comparación seleccionable antes/después entre versiones adyacentes y visor modal a pantalla completa. Cada versión muestra `MediaCredit`; las 13 fuentes de 1000logos quedan marcadas con licencia no verificada (no se afirma permiso de reutilización). **Superado por H7.7 (ADR 0039):** el comparador se retira y el eje pasa a ser proporcional.
 - **Equipaciones:** filtro por tipo y SectionList por década; las ilustraciones existentes se etiquetan explícitamente «Ilustración». Cobertura regenerada: **3 fotos verificadas** (1987-88 y 1999-00, Wikimedia Commons, CC0; 2026-27, Deportienda, derechos reservados), todas con fuente y crédito visibles; las tres URL responden HTTP 200 `image/jpeg`. Las otras **41 equipaciones** conservan ilustración SVG. No se reasignaron fotos por suposición.
 - **Himnos:** «Voa» tiene una acción de reproducción externa a su publicación oficial; se verifica `origin=club_official` y `status=verified`. No se carga WebView. La app oculta letras sin un estado de derechos autorizado.
 - **Estadio y museo:** aforo animado con fuente/confianza; capacidad oficial corregida a 32.490, cronología de inauguración/reforma y acceso nativo a mapas. El museo ofrece mapas y galería modal solo para fotos verificadas con crédito; no hay fotos u horarios verificados, así que se ocultan la galería vacía y el estado Abierto/Cerrado.
@@ -373,6 +373,36 @@ Probar en iPhone: pestaña Noticias con historias agrupadas por día, búsqueda 
   sin errores y **459 tests / 50 suites**. `club` idempotente, `schemas` sin
   diferencias y propuesta estable con `--now` fijo.
 
+### H7.7 — Escudo y estadio rediseñados (hecho, ADR 0039)
+
+- **Contrato aditivo:** `Stadium.zones` (8 gradas oficiales, sin aforo por
+  zona), `Stadium.services` (16 instalaciones con icono cerrado, fuente y
+  estado), `Stadium.gallery` (`MediaRef` + `id`, `caption`, `category` y
+  `featured`) y `Stadium.planUrl` (`null` mientras no exista un plano oficial).
+  Todo con `null`/`[]` por defecto. `club gallery --propose` busca en Wikimedia
+  Commons y escribe solo `data/manual/club_gallery.proposed.yml`; la curación
+  visual es manual.
+- **Escudo:** se elimina por completo el comparador «antes/después» (UI,
+  estado, i18n y tests). El carrusel de 14 versiones usa `snapToInterval`; el eje
+  temporal reparte el ancho según los años de cada versión y resalta la década
+  de la seleccionada. El detalle muestra años, descripción, crédito y fuente, y
+  el visor modal conserva swipe, pellizco, doble toque y cierre accesible.
+- **Estadio:** cabecera con cifras animadas, ficha en baldosas, chips de anclaje
+  sticky con scrollspy, aforo único de **32.490** sin sumar sectores, plano SVG
+  esquemático de las 8 gradas con hoja inferior, servicios oficiales en rejilla,
+  historia en `Timeline` y galería filtrable por categoría con visor. El plano
+  es una ilustración propia: no promete asientos ni aforo por zona.
+- **Galería:** 13 fotos verificadas (7 del CDN del club y 6 de Commons con
+  CC0/CC BY/CC BY-SA), revisadas para descartar personas identificables en
+  primer plano. Una URL rota se oculta; no se sustituye por otra imagen.
+- **Riesgo legal:** las fotos del club se enlazan en caliente con crédito y sin
+  relicenciar; la autorización es del responsable del proyecto, no del club, y
+  queda registrada en ADR 0039.
+- **Verificación:** Ruff limpio y **302 pytest**; Node 22 `typecheck`, `lint`
+  sin errores y **461 tests / 50 suites**. `club` idempotente (`changed=false`
+  en la segunda pasada) y `schemas` sin diferencias. El arranque en dispositivo
+  real sigue pendiente de medición.
+
 ### Verificación H7
 
 ```bash
@@ -386,7 +416,7 @@ python -m depor_hub.cli club-images --offline
 npm run licenses                            # segunda pasada: sin cambios
 ```
 
-Probar en iPhone: Club y todas sus secciones en modo claro y oscuro; texto grande y Reducir movimiento; selector de década y crédito de foto en Equipaciones; modal/comparador del escudo; cómo llegar; museo con horarios ausentes; junta y patrocinadores; títulos y rivalidades; ajustes sin solape; Acerca de; modo avión, datos ausentes e imágenes bloqueadas. Comprobar contraste AA sobre fotos, etiquetas y objetivos táctiles de al menos 44 pt.
+Probar en iPhone: Club y todas sus secciones en modo claro y oscuro; texto grande y Reducir movimiento; selector de década y crédito de foto en Equipaciones; carrusel, eje y modal del escudo; plano, servicios y galería del estadio; cómo llegar; museo con horarios ausentes; junta y patrocinadores; títulos y rivalidades; ajustes sin solape; Acerca de; modo avión, datos ausentes e imágenes bloqueadas. Comprobar contraste AA sobre fotos, etiquetas y objetivos táctiles de al menos 44 pt.
 
 ## Reglas de trabajo que han evitado errores
 
