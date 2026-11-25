@@ -575,7 +575,7 @@ describe('secciones del Club', () => {
     await render(<ClubSectionScreen />);
 
     expect(screen.getByText('Dépor Training Center')).toBeTruthy();
-    expect(screen.getByText(/140\.000/)).toBeTruthy();
+    expect(screen.getByLabelText(/140\.000/)).toBeTruthy();
     expect(screen.getByText('superficie')).toBeTruthy();
     expect(screen.getByText('campos con las dimensiones de Riazor')).toBeTruthy();
     expect(screen.getByText('Energías renovables y reutilización de agua')).toBeTruthy();

@@ -886,7 +886,26 @@
       "location": "Location",
       "openMap": "Open in maps",
       "facilities": "Facilities",
-      "project": "Project figures"
+      "project": "Project figures",
+      "gallery": "Gallery",
+      "allCategories": "All",
+      "categories": {
+        "pitches": "Pitches",
+        "buildings": "Buildings",
+        "aerial": "Aerial",
+        "facilities": "Facilities",
+        "other": "Other"
+      },
+      "plan": "Official map",
+      "planTap": "Tap the map to enlarge.",
+      "moreInfo": "More information",
+      "source": "View official source",
+      "statKeys": {
+        "area": "surface area",
+        "riazor_pitches": "Riazor-sized pitches",
+        "warmup_pitches": "warm-up pitches",
+        "pitches": "training pitches"
+      }
     },
     "junta": {
       "empty": "No board data.",
