@@ -373,14 +373,7 @@ describe('compatibilidad con JSON anterior a ADR 0040 (TrainingCenter / Museum)'
     ]) {
       delete legacy.museum[key];
     }
-    for (const key of [
-      'gallery',
-      'plan',
-      'stats',
-      'facilityDetails',
-      'highlights',
-      'sourceUrl',
-    ]) {
+    for (const key of ['gallery', 'plan', 'stats', 'facilityDetails', 'highlights', 'sourceUrl']) {
       delete legacy.trainingCenter[key];
     }
     const parsed = Club.parse(legacy);

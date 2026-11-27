@@ -363,7 +363,7 @@ describe('secciones del Club', () => {
     expect(screen.queryByText('Horario')).toBeNull();
     expect(screen.queryByText('Abierto')).toBeNull();
     expect(screen.queryByText('Cerrado')).toBeNull();
-    expect(screen.getByLabelText('250 piezas en la colección')).toBeTruthy();
+    expect(screen.getByLabelText('+250 piezas en la colección')).toBeTruthy();
     expect(screen.getByText('Horario y disponibilidad en la web oficial.')).toBeTruthy();
     fireEvent.press(screen.getByLabelText('Cómo llegar'));
     await waitFor(() => expect(linking).toHaveBeenCalled());
@@ -576,8 +576,8 @@ describe('secciones del Club', () => {
 
     expect(screen.getByText('Dépor Training Center')).toBeTruthy();
     expect(screen.getByLabelText(/140\.000/)).toBeTruthy();
-    expect(screen.getByText('superficie')).toBeTruthy();
-    expect(screen.getByText('campos con las dimensiones de Riazor')).toBeTruthy();
+    expect(screen.getByText('de superficie')).toBeTruthy();
+    expect(screen.getByText('campos con dimensiones de Riazor')).toBeTruthy();
     expect(screen.getByText('Energías renovables y reutilización de agua')).toBeTruthy();
   });
 

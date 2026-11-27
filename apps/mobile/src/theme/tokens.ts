@@ -198,7 +198,10 @@ export type RoomAccentToken = {
   text: string;
   icon: string;
 };
-export const roomAccents: Record<'light' | 'dark', Record<'white' | 'gold' | 'blue', RoomAccentToken>> = {
+export const roomAccents: Record<
+  'light' | 'dark',
+  Record<'white' | 'gold' | 'blue', RoomAccentToken>
+> = {
   light: {
     white: { background: '#F1F5F9', border: '#CBD5E1', text: '#0F172A', icon: '#1E3A5F' },
     gold: { background: '#FEF7E0', border: '#D9A429', text: '#5C3D00', icon: '#7A5200' },

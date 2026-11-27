@@ -95,7 +95,22 @@ describe('H-B componentes compartidos de Club', () => {
 
   it('StatCounter con icon y useReducedMotion muestra el valor final de inmediato', async () => {
     mockReducedMotion = true;
-    await render(<StatCounter icon="resize-outline" value={140000} suffix=" m²" label="Superficie" locale="es" />);
+    await render(
+      <StatCounter
+        icon="resize-outline"
+        value={140000}
+        suffix=" m²"
+        label="Superficie"
+        locale="es"
+      />,
+    );
     expect(screen.getByText('140.000 m²')).toBeTruthy();
+  });
+
+  it('StatCounter respeta el prefijo de una cifra mínima', async () => {
+    mockReducedMotion = true;
+    await render(<StatCounter prefix="+" value={250} label="Piezas" locale="es" />);
+    expect(screen.getByText('+250')).toBeTruthy();
+    expect(screen.getByLabelText('+250 Piezas')).toBeTruthy();
   });
 });

@@ -79,8 +79,8 @@ export function MuseoSection({ club }: { club: ClubT }) {
   const practicalSchedule = museum.practical?.schedule;
   const hasVerifiedSchedule = Boolean(
     practicalSchedule &&
-      practicalSchedule.status === 'verified' &&
-      (practicalSchedule.days || practicalSchedule.hours),
+    practicalSchedule.status === 'verified' &&
+    (practicalSchedule.days || practicalSchedule.hours),
   );
   const scheduleText = hasVerifiedSchedule
     ? [practicalSchedule?.days, practicalSchedule?.hours].filter(Boolean).join(' · ')
@@ -95,16 +95,21 @@ export function MuseoSection({ club }: { club: ClubT }) {
         icon="business-outline"
         image={verifiedPhotos[0]?.url}
         credit={verifiedPhotos[0]}
+        chips={museum.location ? [museum.location] : []}
       />
 
       {piecesCount !== null ? (
-        <View style={styles.stats}>
-          <StatCounter
-            icon="albums-outline"
-            value={piecesCount}
-            label={t('club.museo.pieces')}
-            locale={i18n.language}
-          />
+        <View style={styles.section} testID="museum-collection-section">
+          <SectionTitle>{t('club.museo.collection')}</SectionTitle>
+          <View style={styles.stats}>
+            <StatCounter
+              icon="albums-outline"
+              prefix="+"
+              value={piecesCount}
+              label={t('club.museo.pieces')}
+              locale={i18n.language}
+            />
+          </View>
         </View>
       ) : null}
 
@@ -142,7 +147,9 @@ export function MuseoSection({ club }: { club: ClubT }) {
               >
                 <View style={styles.roomHeader}>
                   <Ionicons name={ROOM_ICONS[room.accent]} size={20} color={accent.icon} />
-                  <Text style={{ color: accent.text, ...text.subtitle, fontWeight: '800', flex: 1 }}>
+                  <Text
+                    style={{ color: accent.text, ...text.subtitle, fontWeight: '800', flex: 1 }}
+                  >
                     {room.name}
                   </Text>
                 </View>
@@ -204,6 +211,13 @@ export function MuseoSection({ club }: { club: ClubT }) {
             value={practicalAccess.accessibility}
           />
         ) : null}
+        {practicalAccess?.note ? (
+          <PracticalItem
+            icon="enter-outline"
+            label={t('club.museo.access')}
+            value={practicalAccess.note}
+          />
+        ) : null}
 
         {club.stadium?.coordinates ? (
           <MapActions
@@ -226,6 +240,9 @@ export function MuseoSection({ club }: { club: ClubT }) {
             </Text>
             <Ionicons name="open-outline" size={18} color={colors.primary} />
           </Pressable>
+        ) : null}
+        {museum.practical && museum.practical.status !== 'verified' ? (
+          <ConfidenceBadge label={t('club.museo.practical')} status={museum.practical.status} />
         ) : null}
       </Card>
 
@@ -268,7 +285,12 @@ export function MuseoSection({ club }: { club: ClubT }) {
                 <Pressable
                   accessibilityRole="button"
                   accessibilityLabel={`${item.competition} ${item.year}`}
-                  onPress={() => router.push('/club/titulos')}
+                  onPress={() =>
+                    router.push({
+                      pathname: '/club/titulos',
+                      params: { competition: item.competition, year: String(item.year) },
+                    })
+                  }
                   style={[
                     styles.trophyCard,
                     { backgroundColor: colors.surface, borderColor: colors.border },
@@ -453,23 +475,13 @@ export function MuseoSection({ club }: { club: ClubT }) {
   );
 }
 
-function PracticalItem({
-  icon,
-  label,
-  value,
-}: {
-  icon: IconName;
-  label: string;
-  value: string;
-}) {
+function PracticalItem({ icon, label, value }: { icon: IconName; label: string; value: string }) {
   const { colors } = useTheme();
   return (
     <View style={styles.practicalRow}>
       <Ionicons name={icon} size={18} color={colors.primary} />
       <View style={{ flex: 1, gap: spacing.xs / 2 }}>
-        <Text style={{ color: colors.textMuted, ...text.caption, fontWeight: '700' }}>
-          {label}
-        </Text>
+        <Text style={{ color: colors.textMuted, ...text.caption, fontWeight: '700' }}>{label}</Text>
         <Text style={{ color: colors.text, ...text.body }}>{value}</Text>
       </View>
     </View>

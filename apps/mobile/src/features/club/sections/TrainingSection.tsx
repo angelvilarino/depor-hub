@@ -22,6 +22,7 @@ const STAT_ICONS: Record<string, IconName> = {
   area: 'resize-outline',
   riazor_pitches: 'football-outline',
   warmup_pitches: 'fitness-outline',
+  main_building_area: 'business-outline',
   pitches: 'football-outline',
 };
 
@@ -79,38 +80,46 @@ export function TrainingSection({ club }: { club: ClubT }) {
         icon="football-outline"
         image={heroPhoto?.url}
         credit={heroPhoto}
-        chips={heroPhoto ? chips : []}
+        chips={chips}
       />
 
       {hasStats ? (
-        <View style={styles.stats}>
-          {training.stats.map((stat) => (
-            <StatCounter
-              key={stat.key}
-              icon={STAT_ICONS[stat.key] ?? 'stats-chart-outline'}
-              value={stat.value}
-              suffix={stat.unit ? ` ${stat.unit}` : undefined}
-              label={t(`club.training.statKeys.${stat.key}`, {
-                defaultValue: stat.label ?? stat.key,
-              })}
-              locale={i18n.language}
-              status={stat.status}
-              statusLabel={stat.label ?? stat.key}
-            />
-          ))}
+        <View style={styles.section} testID="training-stats-section">
+          <SectionTitle>{t('club.training.project')}</SectionTitle>
+          <View style={styles.stats}>
+            {training.stats.map((stat) => (
+              <StatCounter
+                key={stat.key}
+                icon={STAT_ICONS[stat.key] ?? 'stats-chart-outline'}
+                value={stat.value}
+                suffix={stat.unit ? ` ${stat.unit}` : undefined}
+                label={t(`club.training.statKeys.${stat.key}`, {
+                  defaultValue: stat.label ?? stat.key,
+                })}
+                locale={i18n.language}
+                status={stat.status}
+                statusLabel={stat.label ?? stat.key}
+              />
+            ))}
+          </View>
         </View>
       ) : legacy.facts.length > 0 ? (
-        <View style={styles.stats}>
-          {legacy.facts.map((fact, idx) => (
-            <StatCounter
-              key={`${fact.value}-${fact.label}`}
-              icon={idx === 0 ? 'resize-outline' : idx === 1 ? 'football-outline' : 'fitness-outline'}
-              value={fact.value}
-              suffix={fact.suffix ?? undefined}
-              label={fact.label}
-              locale={i18n.language}
-            />
-          ))}
+        <View style={styles.section}>
+          <SectionTitle>{t('club.training.project')}</SectionTitle>
+          <View style={styles.stats}>
+            {legacy.facts.map((fact, idx) => (
+              <StatCounter
+                key={`${fact.value}-${fact.label}`}
+                icon={
+                  idx === 0 ? 'resize-outline' : idx === 1 ? 'football-outline' : 'fitness-outline'
+                }
+                value={fact.value}
+                suffix={fact.suffix ?? undefined}
+                label={fact.label}
+                locale={i18n.language}
+              />
+            ))}
+          </View>
         </View>
       ) : null}
 
@@ -122,6 +131,7 @@ export function TrainingSection({ club }: { club: ClubT }) {
               <InfoCard
                 key={facility.id}
                 testID={`facility-card-${facility.id}`}
+                style={styles.gridItem}
                 icon={FACILITY_ICONS[facility.category] ?? 'information-circle-outline'}
                 title={facility.name}
                 description={facility.description}
@@ -131,9 +141,7 @@ export function TrainingSection({ club }: { club: ClubT }) {
                 status={facility.status}
                 statusLabel={facility.name}
                 onPress={
-                  facility.sourceUrl
-                    ? () => void openExternal(facility.sourceUrl!)
-                    : undefined
+                  facility.sourceUrl ? () => void openExternal(facility.sourceUrl!) : undefined
                 }
               />
             ))}
@@ -146,6 +154,7 @@ export function TrainingSection({ club }: { club: ClubT }) {
             {legacy.notes.map((note) => (
               <InfoCard
                 key={note}
+                style={styles.gridItem}
                 icon={/populous|diseño/i.test(note) ? 'compass-outline' : 'leaf-outline'}
                 title={note}
               />
@@ -284,7 +293,8 @@ export function TrainingSection({ club }: { club: ClubT }) {
 const styles = StyleSheet.create({
   section: { gap: spacing.sm },
   stats: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
-  grid: { gap: spacing.sm },
+  grid: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
+  gridItem: { flexBasis: '45%', flexGrow: 1, minWidth: 150 },
   chips: { gap: spacing.xs, flexDirection: 'row' },
   filterChip: {
     minHeight: minTouch,

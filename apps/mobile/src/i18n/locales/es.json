@@ -877,6 +877,7 @@
       "schedule": "Horario",
       "schedulePending": "Horario y disponibilidad en la web oficial.",
       "visit": "La visita",
+      "collection": "La colección",
       "pieces": "piezas en la colección",
       "prices": "Visitas",
       "links": "Enlaces",
@@ -895,6 +896,7 @@
       "transport": "Transporte público",
       "parking": "Aparcamiento",
       "accessibility": "Accesibilidad",
+      "access": "Acceso",
       "trophies": "Trofeos destacados",
       "trophiesSubtitle": "Desde el palmarés oficial",
       "highlights": "Piezas destacadas",
@@ -933,6 +935,7 @@
         "area": "de superficie",
         "riazor_pitches": "campos con dimensiones de Riazor",
         "warmup_pitches": "campos de calentamiento",
+        "main_building_area": "edificio principal",
         "pitches": "campos de entrenamiento"
       }
     },

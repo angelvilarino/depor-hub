@@ -877,6 +877,7 @@
       "schedule": "Opening hours",
       "schedulePending": "Opening hours and availability on the official website.",
       "visit": "The visit",
+      "collection": "The collection",
       "pieces": "pieces in the collection",
       "prices": "Visits",
       "links": "Links",
@@ -895,6 +896,7 @@
       "transport": "Public transport",
       "parking": "Parking",
       "accessibility": "Accessibility",
+      "access": "Access",
       "trophies": "Featured trophies",
       "trophiesSubtitle": "From the club honours",
       "highlights": "Featured pieces",
@@ -933,6 +935,7 @@
         "area": "surface area",
         "riazor_pitches": "Riazor-sized pitches",
         "warmup_pitches": "warm-up pitches",
+        "main_building_area": "main building",
         "pitches": "training pitches"
       }
     },

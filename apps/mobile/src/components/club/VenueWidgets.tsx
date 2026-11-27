@@ -6,9 +6,11 @@ import {
   Modal,
   type NativeScrollEvent,
   type NativeSyntheticEvent,
+  type StyleProp,
   StyleSheet,
   Text,
   View,
+  type ViewStyle,
   useWindowDimensions,
 } from 'react-native';
 import { useTranslation } from 'react-i18next';
@@ -38,15 +40,13 @@ export function PhotoViewerModal({
   const [offset, setOffset] = useState(0);
   const count = photos.length;
   const index =
-    initialIndex !== null && count > 0
-      ? (((initialIndex + offset) % count) + count) % count
-      : 0;
+    initialIndex !== null && count > 0 ? (((initialIndex + offset) % count) + count) % count : 0;
   const handleClose = () => {
     setOffset(0);
     onClose();
   };
 
-  const selected = initialIndex !== null ? photos[index] ?? null : null;
+  const selected = initialIndex !== null ? (photos[index] ?? null) : null;
 
   return (
     <Modal
@@ -77,9 +77,7 @@ export function PhotoViewerModal({
               width={width - spacing.lg * 2}
               height={height * 0.6}
             />
-            {selected.caption ? (
-              <Text style={styles.viewerCaption}>{selected.caption}</Text>
-            ) : null}
+            {selected.caption ? <Text style={styles.viewerCaption}>{selected.caption}</Text> : null}
             <MediaCredit media={selected} />
             {photos.length > 1 ? (
               <View style={styles.viewerPager}>
@@ -125,7 +123,15 @@ export function PhotoViewerModal({
   );
 }
 
-function ViewerImage({ photo, width, height }: { photo: MediaRefT; width: number; height: number }) {
+function ViewerImage({
+  photo,
+  width,
+  height,
+}: {
+  photo: MediaRefT;
+  width: number;
+  height: number;
+}) {
   const [failed, setFailed] = useState(false);
   return failed ? (
     <View testID="viewer-image-fallback" style={[styles.viewerFallback, { width, height }]}>
@@ -159,6 +165,7 @@ export function ImageCarousel({
   const [currentIndex, setCurrentIndex] = useState(0);
   const [viewerIndex, setViewerIndex] = useState<number | null>(null);
   const slideWidth = Math.max(240, windowWidth - spacing.md * 2);
+  const activeIndex = Math.min(currentIndex, Math.max(0, usable.length - 1));
 
   if (usable.length === 0) return null;
 
@@ -172,6 +179,7 @@ export function ImageCarousel({
     <View testID={testID} style={{ gap: spacing.xs }}>
       <View style={styles.carouselWrapper}>
         <FlatList
+          key={`carousel-${usable.length}`}
           horizontal
           pagingEnabled
           data={usable}
@@ -179,6 +187,13 @@ export function ImageCarousel({
           showsHorizontalScrollIndicator={false}
           decelerationRate="fast"
           snapToInterval={slideWidth}
+          getItemLayout={(_, index) => ({
+            length: slideWidth,
+            offset: slideWidth * index,
+            index,
+          })}
+          initialNumToRender={2}
+          windowSize={3}
           onMomentumScrollEnd={onMomentumEnd}
           renderItem={({ item, index }) => (
             <CarouselSlide
@@ -195,7 +210,7 @@ export function ImageCarousel({
         {usable.length > 1 ? (
           <View testID="carousel-counter" style={styles.counterBadge}>
             <Text style={styles.counterText}>
-              {currentIndex + 1}/{usable.length}
+              {activeIndex + 1}/{usable.length}
             </Text>
           </View>
         ) : null}
@@ -209,8 +224,8 @@ export function ImageCarousel({
               style={[
                 styles.dot,
                 {
-                  backgroundColor: index === currentIndex ? colors.primary : colors.border,
-                  width: index === currentIndex ? 16 : 6,
+                  backgroundColor: index === activeIndex ? colors.primary : colors.border,
+                  width: index === activeIndex ? 16 : 6,
                 },
               ]}
             />
@@ -261,6 +276,7 @@ function CarouselSlide({
           contentFit="cover"
           cachePolicy="memory-disk"
           recyclingKey={photo.url}
+          priority="low"
           style={StyleSheet.absoluteFill}
         />
       ) : (
@@ -283,6 +299,7 @@ export function InfoCard({
   media,
   onPress,
   testID,
+  style,
 }: {
   icon: IconName;
   title: string;
@@ -293,6 +310,7 @@ export function InfoCard({
   media?: MediaRefT | null;
   onPress?: () => void;
   testID?: string;
+  style?: StyleProp<ViewStyle>;
 }) {
   const { colors } = useTheme();
   const { t } = useTranslation();
@@ -302,10 +320,7 @@ export function InfoCard({
 
   const body = (
     <View
-      style={[
-        styles.infoCard,
-        { backgroundColor: colors.surface, borderColor: colors.border },
-      ]}
+      style={[styles.infoCard, { backgroundColor: colors.surface, borderColor: colors.border }]}
     >
       {media && media.kind === 'photo' ? (
         <View style={[styles.infoThumb, { backgroundColor: colors.background }]}>
@@ -363,10 +378,20 @@ export function InfoCard({
   );
 
   if (!onPress) {
-    return <View testID={testID}>{body}</View>;
+    return (
+      <View testID={testID} style={style}>
+        {body}
+      </View>
+    );
   }
   return (
-    <Pressable testID={testID} accessibilityRole="button" accessibilityLabel={title} onPress={onPress}>
+    <Pressable
+      testID={testID}
+      accessibilityRole="button"
+      accessibilityLabel={title}
+      onPress={onPress}
+      style={style}
+    >
       {body}
     </Pressable>
   );
@@ -376,10 +401,7 @@ export function ServiceChip({ icon, label }: { icon: IconName; label: string }) 
   const { colors } = useTheme();
   return (
     <View
-      style={[
-        styles.serviceChip,
-        { backgroundColor: colors.surface, borderColor: colors.border },
-      ]}
+      style={[styles.serviceChip, { backgroundColor: colors.surface, borderColor: colors.border }]}
     >
       <Ionicons name={icon} size={16} color={colors.primary} />
       <Text style={{ color: colors.text, ...text.body, fontWeight: '600' }}>{label}</Text>

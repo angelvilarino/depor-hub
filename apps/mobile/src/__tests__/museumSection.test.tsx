@@ -64,7 +64,17 @@ describe('Museo (MuseoSection)', () => {
 
   it('oculta galería de trofeos si titles.json devuelve 404/null y oculta bloques sin datos', async () => {
     mockUseTitles.mockReturnValue({ data: null });
-    await render(<MuseoSection club={baseClub} />);
+    const minimalMuseumClub: ClubT = {
+      ...baseClub,
+      museum: {
+        ...baseClub.museum!,
+        rooms: [],
+        services: [],
+        pieces: [],
+        media: [],
+      },
+    };
+    await render(<MuseoSection club={minimalMuseumClub} />);
 
     expect(screen.queryByTestId('museum-trophies-section')).toBeNull();
     expect(screen.queryByTestId('museum-rooms-section')).toBeNull();
@@ -87,7 +97,10 @@ describe('Museo (MuseoSection)', () => {
 
     expect(screen.getByTestId('museum-trophies-section')).toBeTruthy();
     await fireEvent.press(screen.getByRole('button', { name: 'Primera División 2000' }));
-    expect(mockPush).toHaveBeenCalledWith('/club/titulos');
+    expect(mockPush).toHaveBeenCalledWith({
+      pathname: '/club/titulos',
+      params: { competition: 'Primera División', year: '2000' },
+    });
   });
 
   it('renderiza salas, chips con fallback literal, piezas con modal y pending_verification', async () => {
@@ -127,9 +140,10 @@ describe('Museo (MuseoSection)', () => {
 
     await render(<MuseoSection club={richMuseumClub} />);
 
-    expect(screen.getByText('250')).toBeTruthy();
+    expect(screen.getByText('+250')).toBeTruthy();
     expect(screen.getByText('Visita guiada')).toBeTruthy();
     expect(screen.getByText('custom_service_key')).toBeTruthy();
+    expect(screen.getByText('Acceso por la puerta del Estadio ABANCA-RIAZOR.')).toBeTruthy();
     expect(screen.getByTestId('museum-room-blanca')).toBeTruthy();
     expect(screen.getAllByText(/Pendiente de verificación/).length).toBeGreaterThanOrEqual(1);
     expect(screen.getByTestId('museum-gallery-carousel')).toBeTruthy();

@@ -102,6 +102,7 @@ export function SectionHeader({
 export function StatCounter({
   value,
   label,
+  prefix,
   suffix,
   locale,
   icon,
@@ -110,6 +111,7 @@ export function StatCounter({
 }: {
   value: number;
   label: string;
+  prefix?: string;
   suffix?: string;
   locale?: string;
   icon?: IconName;
@@ -140,9 +142,10 @@ export function StatCounter({
       <View style={styles.statTop}>
         {icon ? <Ionicons name={icon} size={18} color={colors.primary} /> : null}
         <Text
-          accessibilityLabel={`${formatter.format(value)}${suffix ?? ''} ${label}`}
+          accessibilityLabel={`${prefix ?? ''}${formatter.format(value)}${suffix ?? ''} ${label}`}
           style={{ color: colors.primary, ...text.heading, fontWeight: '900' }}
         >
+          {prefix ?? ''}
           {formatter.format(displayed)}
           {suffix ?? ''}
         </Text>

@@ -67,7 +67,16 @@ describe('Ciudad deportiva (TrainingSection)', () => {
   });
 
   it('oculta galería, plano y MapActions cuando faltan fotos, plano y coordenadas', async () => {
-    await render(<TrainingSection club={baseClub} />);
+    const noMediaClub: ClubT = {
+      ...baseClub,
+      trainingCenter: {
+        ...baseClub.trainingCenter!,
+        gallery: [],
+        plan: null,
+        coordinates: null,
+      },
+    };
+    await render(<TrainingSection club={noMediaClub} />);
     expect(screen.getByText('Dépor Training Center')).toBeTruthy();
     expect(screen.getByTestId('training-location-card')).toBeTruthy();
     expect(screen.queryByTestId('training-gallery-section')).toBeNull();
@@ -131,7 +140,9 @@ describe('Ciudad deportiva (TrainingSection)', () => {
     await fireEvent.press(screen.getByRole('button', { name: 'Campos' }));
     expect(screen.queryByTestId('carousel-counter')).toBeNull();
 
-    await fireEvent.press(screen.getByRole('button', { name: 'Ver imagen ampliada de Plano oficial' }));
+    await fireEvent.press(
+      screen.getByRole('button', { name: 'Ver imagen ampliada de Plano oficial' }),
+    );
     await waitFor(() => {
       expect(screen.getByTestId('club-photo-fullscreen-viewer')).toBeTruthy();
     });

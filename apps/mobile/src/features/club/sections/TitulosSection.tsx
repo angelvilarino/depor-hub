@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useLocalSearchParams } from 'expo-router';
 import { Linking, StyleSheet, Text, View } from 'react-native';
 import { Pressable } from '@/components/Pressable';
 import { useTranslation } from 'react-i18next';
@@ -16,7 +17,10 @@ export function TitulosSection({ club }: { club: ClubT }) {
   const { t, i18n } = useTranslation();
   const { colors } = useTheme();
   const query = useTitles();
-  const [competition, setCompetition] = useState<string | null>(null);
+  const params = useLocalSearchParams<{ competition?: string; year?: string }>();
+  const paramCompetition = typeof params.competition === 'string' ? params.competition : null;
+  const paramYear = typeof params.year === 'string' ? Number(params.year) : null;
+  const [competition, setCompetition] = useState<string | null>(paramCompetition);
 
   const total = titleTotal(club.titles);
   const editions = query.data?.editions;
@@ -24,7 +28,14 @@ export function TitulosSection({ club }: { club: ClubT }) {
   const visibleEditions = (editions ?? [])
     .filter((edition) => !competition || edition.competition === competition)
     .slice()
-    .sort((a, b) => b.year - a.year);
+    .sort((a, b) => {
+      if (paramYear !== null && Number.isFinite(paramYear)) {
+        const aTarget = a.year === paramYear && a.competition === paramCompetition;
+        const bTarget = b.year === paramYear && b.competition === paramCompetition;
+        if (aTarget !== bTarget) return aTarget ? -1 : 1;
+      }
+      return b.year - a.year;
+    });
   if (club.titles.length === 0 && !editions?.length)
     return <EmptyState message={t('club.titulos.empty')} />;
 
