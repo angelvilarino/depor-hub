@@ -1084,7 +1084,171 @@ museum:
     Recorrido por la historia del club en las salas Blanca, Dorada y Azul, con más
     de 250 piezas. Incluye visita guiada, libre y gratuita.
   schedule: null
-  media: []
+  collection_count: 250
+  services:
+    - guided_tour
+    - self_guided
+    - free_entry
+  rooms:
+    - id: sala-blanca
+      name: Sala Blanca
+      accent: white
+      description: >-
+        Espacio de bienvenida abierto y gratuito sobre los valores del club, la
+        evolución del Estadio ABANCA-RIAZOR y los proyectos sociales de la RC
+        Deportivo Fundación.
+      media:
+        - url: https://scdn.ovixia.app/images/scn1tr4b/production/360482badead38267b1da7e0351837bd17563287-7319x3947.jpg?rect=276,0,4620,3947&w=800&auto=format
+          kind: photo
+          width: 4620
+          height: 3947
+          license: Uso editorial del club (sin licencia de reutilización)
+          license_url: null
+          author: null
+          credit: © RC Deportivo de La Coruña
+          source_url: https://www.rcdeportivo.es/es/museo-and-tour
+          origin: club_official
+          verified_at: "2026-11-26"
+          status: verified
+      source_url: https://www.rcdeportivo.es/es/noticias/inaugurado-el-depor-museo-and-tour-primer-museo-deportivo-de-galicia
+      status: verified
+    - id: sala-dorada
+      name: Sala Dorada
+      accent: gold
+      description: >-
+        Recorrido desde la fundación en 1906, la etapa multidisciplinar y la
+        consolidación del club hasta 1988, con documentos, equipaciones y objetos
+        históricos.
+      media: []
+      source_url: https://www.rcdeportivo.es/es/noticias/inaugurado-el-depor-museo-and-tour-primer-museo-deportivo-de-galicia
+      status: verified
+    - id: sala-azul
+      name: Sala Azul
+      accent: blue
+      description: >-
+        Dedicada a la etapa contemporánea, las noches europeas y la exhibición de
+        los siete títulos oficiales del club.
+      media:
+        - url: https://scdn.ovixia.app/images/scn1tr4b/production/58b99edb86e77dc75fb30fa2c983a97865c5674d-4096x2732.jpg?w=800&auto=format
+          kind: photo
+          width: 4096
+          height: 2732
+          license: Uso editorial del club (sin licencia de reutilización)
+          license_url: null
+          author: null
+          credit: © RC Deportivo de La Coruña
+          source_url: https://www.rcdeportivo.es/es/museo-and-tour
+          origin: club_official
+          verified_at: "2026-11-26"
+          status: verified
+      source_url: https://www.rcdeportivo.es/es/noticias/inaugurado-el-depor-museo-and-tour-primer-museo-deportivo-de-galicia
+      status: verified
+  practical:
+    schedule:
+      days: null
+      hours: null
+      note: Consultar horario y disponibilidad en la web oficial.
+      source_url: https://www.rcdeportivo.es/es/museo-and-tour
+      verified_at: "2026-11-26"
+      status: pending_verification
+    access:
+      public_transport: null
+      parking: null
+      accessibility: null
+      note: Acceso por la puerta del Estadio ABANCA-RIAZOR.
+      source_url: https://www.rcdeportivo.es/es/museo-and-tour
+      status: verified
+    source_url: https://www.rcdeportivo.es/es/museo-and-tour
+    status: pending_verification
+  trophy_editions:
+    - competition: Primera División
+      year: 2000
+    - competition: Copa del Rey
+      year: 1995
+    - competition: Copa del Rey
+      year: 2002
+    - competition: Supercopa de España
+      year: 1995
+    - competition: Supercopa de España
+      year: 2000
+    - competition: Supercopa de España
+      year: 2002
+    - competition: Concurso España
+      year: 1912
+  pieces: []
+  media:
+    - url: https://scdn.ovixia.app/images/scn1tr4b/production/174cadf2-c2d6-4a0e-a9d0-8b0a7ca7bac4-5294x3529.jpg?w=800&auto=format
+      kind: photo
+      width: 5294
+      height: 3529
+      license: Uso editorial del club (sin licencia de reutilización)
+      license_url: null
+      author: null
+      credit: © RC Deportivo de La Coruña
+      source_url: https://www.rcdeportivo.es/es/museo-and-tour
+      origin: club_official
+      verified_at: "2026-11-26"
+      status: verified
+    - url: https://scdn.ovixia.app/images/scn1tr4b/production/58b99edb86e77dc75fb30fa2c983a97865c5674d-4096x2732.jpg?w=800&auto=format
+      kind: photo
+      width: 4096
+      height: 2732
+      license: Uso editorial del club (sin licencia de reutilización)
+      license_url: null
+      author: null
+      credit: © RC Deportivo de La Coruña
+      source_url: https://www.rcdeportivo.es/es/museo-and-tour
+      origin: club_official
+      verified_at: "2026-11-26"
+      status: verified
+    - url: https://scdn.ovixia.app/images/scn1tr4b/production/360482badead38267b1da7e0351837bd17563287-7319x3947.jpg?rect=276,0,4620,3947&w=800&auto=format
+      kind: photo
+      width: 4620
+      height: 3947
+      license: Uso editorial del club (sin licencia de reutilización)
+      license_url: null
+      author: null
+      credit: © RC Deportivo de La Coruña
+      source_url: https://www.rcdeportivo.es/es/museo-and-tour
+      origin: club_official
+      verified_at: "2026-11-26"
+      status: verified
+    - url: https://scdn.ovixia.app/images/scn1tr4b/production/7ec015704ca58f7b7f42cfab0152cdc2bc422dba-6530x4355.jpg?rect=1020,390,3646,3965&w=800&auto=format
+      kind: photo
+      width: 3646
+      height: 3965
+      license: Uso editorial del club (sin licencia de reutilización)
+      license_url: null
+      author: null
+      credit: © RC Deportivo de La Coruña
+      source_url: https://www.rcdeportivo.es/es/museo-and-tour
+      origin: club_official
+      verified_at: "2026-11-26"
+      status: verified
+    - url: https://scdn.ovixia.app/images/scn1tr4b/production/571bbd75c6d7b089840f799a221f28c648ec22ea-5819x3273.jpg?w=800&auto=format
+      kind: photo
+      width: 5819
+      height: 3273
+      license: Uso editorial del club (sin licencia de reutilización)
+      license_url: null
+      author: null
+      credit: © RC Deportivo de La Coruña
+      source_url: https://www.rcdeportivo.es/es/museo-and-tour
+      origin: club_official
+      verified_at: "2026-11-26"
+      status: verified
+    - url: https://scdn.ovixia.app/images/scn1tr4b/production/0bb14af1-b571-4472-afb9-6e96f3b25071-4929x6161.jpg?rect=168,0,4570,6161&w=800&auto=format
+      kind: photo
+      width: 4570
+      height: 6161
+      license: Uso editorial del club (sin licencia de reutilización)
+      license_url: null
+      author: null
+      credit: © RC Deportivo de La Coruña
+      source_url: https://www.rcdeportivo.es/es/museo-and-tour
+      origin: club_official
+      verified_at: "2026-11-26"
+      status: verified
   prices:
     - label: Tour guiado
       price_eur: null
@@ -1109,12 +1273,262 @@ training_center:
   description: >-
     Proyecto de ciudad deportiva del club en Abegondo, concebido como «Onde nace
     o futuro» para conectar la cantera con el primer equipo.
+  source_url: https://www.rcdeportivo.es/es/depor-training-center
   facilities:
     - 140.000 m² de superficie
     - 8 campos con las dimensiones de Riazor
     - 3 campos de calentamiento
     - Diseño del estudio Populous
     - Energías renovables y reutilización de agua
+  stats:
+    - key: area
+      value: 140000
+      unit: m²
+      label: Superficie total
+      source_url: https://www.rcdeportivo.es/es/depor-training-center
+      status: verified
+    - key: riazor_pitches
+      value: 8
+      unit: null
+      label: Campos con las dimensiones de Riazor
+      source_url: https://www.rcdeportivo.es/es/depor-training-center
+      status: verified
+    - key: warmup_pitches
+      value: 3
+      unit: null
+      label: Campos de calentamiento
+      source_url: https://www.rcdeportivo.es/es/depor-training-center
+      status: verified
+    - key: main_building_area
+      value: 7650
+      unit: m²
+      label: Edificio principal para el primer equipo y el Fabril
+      source_url: https://populous.com/article/real-deportivo-de-la-coruna-unveils-new-populous-designed-training-center
+      status: verified
+  facility_details:
+    - id: campos-riazor
+      name: 8 campos con las dimensiones de Riazor
+      category: pitch
+      description: >-
+        Campos de entrenamiento con medidas reglamentarias del Estadio
+        ABANCA-RIAZOR; el campo principal lleva el nombre de Arsenio Iglesias.
+      media:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/153f39f83eff81cec0db8ff928b6494759de8473-5917x3945.jpg?w=800&auto=format
+        kind: photo
+        width: 5917
+        height: 3945
+        license: Uso editorial del club (sin licencia de reutilización)
+        license_url: null
+        author: null
+        credit: © RC Deportivo de La Coruña
+        source_url: https://www.rcdeportivo.es/es/depor-training-center
+        origin: club_official
+        verified_at: "2026-11-26"
+        status: verified
+      source_url: https://www.rcdeportivo.es/es/noticias/el-depor-presenta-el-depor-training-center-en-abegondo-un-lugar-donde-naceran-vidas-suenos-y-futuro
+      status: verified
+    - id: campos-calentamiento
+      name: 3 campos de calentamiento
+      category: pitch
+      description: Campos de apoyo de calentamiento para la preparación diaria del primer equipo y la cantera.
+      media: null
+      source_url: https://www.rcdeportivo.es/es/depor-training-center
+      status: verified
+    - id: gimnasio
+      name: Gimnasio y recuperación
+      category: gym
+      description: >-
+        Espacios de recuperación y bienestar con piscina, medicina deportiva,
+        fisioterapia, psicología y nutrición; el edificio de la cantera incluye
+        gimnasio.
+      media:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/7d4400b97b60230011f62f47d46195993dfc2461-2048x1365.jpg?w=800&auto=format
+        kind: photo
+        width: 2048
+        height: 1365
+        license: Uso editorial del club (sin licencia de reutilización)
+        license_url: null
+        author: null
+        credit: © RC Deportivo de La Coruña
+        source_url: https://www.rcdeportivo.es/es/depor-training-center
+        origin: club_official
+        verified_at: "2026-11-26"
+        status: verified
+      source_url: https://populous.com/article/real-deportivo-de-la-coruna-unveils-new-populous-designed-training-center
+      status: verified
+    - id: cantera
+      name: Edificio de la cantera
+      category: other
+      description: >-
+        Edificio de 2.055 m² con gimnasio, vestuarios auxiliares y una zona
+        exterior cubierta para eventos.
+      media: null
+      source_url: https://populous.com/article/real-deportivo-de-la-coruna-unveils-new-populous-designed-training-center
+      status: verified
+    - id: equipo-femenino
+      name: Instalación del equipo femenino
+      category: other
+      description: Instalación de 2.105 m² dedicada al equipo femenino, con recursos equiparables al primer equipo.
+      media: null
+      source_url: https://populous.com/article/real-deportivo-de-la-coruna-unveils-new-populous-designed-training-center
+      status: verified
+    - id: diseno-populous
+      name: Diseño del estudio Populous
+      category: other
+      description: Complejo de alto rendimiento de nueva generación proyectado por el estudio de arquitectura Populous.
+      media: null
+      source_url: https://populous.com/article/real-deportivo-de-la-coruna-unveils-new-populous-designed-training-center
+      status: verified
+    - id: sostenibilidad
+      name: Energías renovables y reutilización de agua
+      category: sustainability
+      description: >-
+        Placas fotovoltaicas, geotermia, recogida de agua de lluvia y materiales
+        de proximidad para reducir el impacto ambiental.
+      media:
+        url: https://scdn.ovixia.app/images/scn1tr4b/production/1fd31fe4f324cc2103836c9f7b5ab6f2d7d30a88-8192x5464.jpg?w=800&auto=format
+        kind: photo
+        width: 8192
+        height: 5464
+        license: Uso editorial del club (sin licencia de reutilización)
+        license_url: null
+        author: null
+        credit: © RC Deportivo de La Coruña
+        source_url: https://www.rcdeportivo.es/es/depor-training-center
+        origin: club_official
+        verified_at: "2026-11-26"
+        status: verified
+      source_url: https://www.rcdeportivo.es/es/depor-training-center
+      status: verified
+  highlights:
+    - Concebido como «Onde nace o futuro» para conectar la cantera con el primer equipo
+    - Campo principal dedicado a Arsenio Iglesias
+    - Diseño del estudio Populous con energías renovables y reutilización de agua
+    - Espacios de recuperación y bienestar con piscina, medicina deportiva, fisioterapia, psicología y nutrición
+    - Edificio de la cantera de 2.055 m² y edificio del equipo femenino de 2.105 m²
+    - Inversión aproximada de 40 millones de euros
+  gallery:
+    - id: abegondo-campo-atardecer
+      url: https://scdn.ovixia.app/images/scn1tr4b/production/2806f8cb52331a9a12a9f8c4307852c185a375c0-6000x4000.jpg?w=800&auto=format
+      kind: photo
+      width: 6000
+      height: 4000
+      license: Uso editorial del club (sin licencia de reutilización)
+      license_url: null
+      author: null
+      credit: © RC Deportivo de La Coruña
+      source_url: https://www.rcdeportivo.es/es/depor-training-center
+      origin: club_official
+      verified_at: "2026-11-26"
+      status: verified
+      caption: Campo de entrenamiento al atardecer
+      category: pitches
+    - id: abegondo-campo-grada
+      url: https://scdn.ovixia.app/images/scn1tr4b/production/153f39f83eff81cec0db8ff928b6494759de8473-5917x3945.jpg?w=800&auto=format
+      kind: photo
+      width: 5917
+      height: 3945
+      license: Uso editorial del club (sin licencia de reutilización)
+      license_url: null
+      author: null
+      credit: © RC Deportivo de La Coruña
+      source_url: https://www.rcdeportivo.es/es/depor-training-center
+      origin: club_official
+      verified_at: "2026-11-26"
+      status: verified
+      caption: Campo con grada
+      category: pitches
+    - id: abegondo-panoramica
+      url: https://scdn.ovixia.app/images/scn1tr4b/production/c24ceaf529b7eba04a1d4d6130e116284748661f-12407x8271.jpg?w=800&auto=format
+      kind: photo
+      width: 12407
+      height: 8271
+      license: Uso editorial del club (sin licencia de reutilización)
+      license_url: null
+      author: null
+      credit: © RC Deportivo de La Coruña
+      source_url: https://www.rcdeportivo.es/es/depor-training-center
+      origin: club_official
+      verified_at: "2026-11-26"
+      status: verified
+      caption: Panorámica del campo al atardecer
+      category: pitches
+    - id: abegondo-gimnasio
+      url: https://scdn.ovixia.app/images/scn1tr4b/production/7d4400b97b60230011f62f47d46195993dfc2461-2048x1365.jpg?w=800&auto=format
+      kind: photo
+      width: 2048
+      height: 1365
+      license: Uso editorial del club (sin licencia de reutilización)
+      license_url: null
+      author: null
+      credit: © RC Deportivo de La Coruña
+      source_url: https://www.rcdeportivo.es/es/depor-training-center
+      origin: club_official
+      verified_at: "2026-11-26"
+      status: verified
+      caption: Gimnasio del Dépor Training Center
+      category: facilities
+    - id: abegondo-sostenibilidad
+      url: https://scdn.ovixia.app/images/scn1tr4b/production/1fd31fe4f324cc2103836c9f7b5ab6f2d7d30a88-8192x5464.jpg?w=800&auto=format
+      kind: photo
+      width: 8192
+      height: 5464
+      license: Uso editorial del club (sin licencia de reutilización)
+      license_url: null
+      author: null
+      credit: © RC Deportivo de La Coruña
+      source_url: https://www.rcdeportivo.es/es/depor-training-center
+      origin: club_official
+      verified_at: "2026-11-26"
+      status: verified
+      caption: Placas solares en la cubierta
+      category: facilities
+    - id: abegondo-vestuario
+      url: https://scdn.ovixia.app/images/scn1tr4b/production/51a1c77197fef0e420901b71d2e531eb6588e000-2048x1366.jpg?w=800&auto=format
+      kind: photo
+      width: 2048
+      height: 1366
+      license: Uso editorial del club (sin licencia de reutilización)
+      license_url: null
+      author: null
+      credit: © RC Deportivo de La Coruña
+      source_url: https://www.rcdeportivo.es/es/depor-training-center
+      origin: club_official
+      verified_at: "2026-11-26"
+      status: verified
+      caption: Vestuario del primer equipo
+      category: buildings
+    - id: abegondo-pasillo
+      url: https://scdn.ovixia.app/images/scn1tr4b/production/972f5d3b9c6a65b4e320a6f07a9e935ff70c6d90-2048x1366.jpg?w=800&auto=format
+      kind: photo
+      width: 2048
+      height: 1366
+      license: Uso editorial del club (sin licencia de reutilización)
+      license_url: null
+      author: null
+      credit: © RC Deportivo de La Coruña
+      source_url: https://www.rcdeportivo.es/es/depor-training-center
+      origin: club_official
+      verified_at: "2026-11-26"
+      status: verified
+      caption: Interior de las instalaciones
+      category: buildings
+    - id: abegondo-entrenamiento
+      url: https://upload.wikimedia.org/wikipedia/commons/9/92/Entrenamento_do_Deportivo_da_Coru%C3%B1a_en_Abegondo.jpg
+      kind: photo
+      width: 1024
+      height: 665
+      license: CC BY 2.0
+      license_url: https://creativecommons.org/licenses/by/2.0
+      author: Borja Vilas
+      credit: Borja Vilas / Wikimedia Commons (CC BY 2.0)
+      source_url: https://commons.wikimedia.org/wiki/File:Entrenamento_do_Deportivo_da_Coru%C3%B1a_en_Abegondo.jpg
+      origin: commons
+      verified_at: "2026-11-26"
+      status: verified
+      caption: Entrenamiento en la Cidade Deportiva de Abegondo
+      category: pitches
+  plan: null
   coordinates: null
 
 board:

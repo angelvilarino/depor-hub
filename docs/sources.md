@@ -184,8 +184,8 @@ La ficha del club se cura a mano en `data/manual/club.yml`; cada bloque lleva su
 | Escudos históricos | 1000logos para 13 versiones y la web de identidad corporativa para el vigente (SVG) | Las 14 versiones enlazan su fuente en `MediaCredit`; la licencia de reutilización de 1000logos y la de la imagen oficial no están verificadas |
 | Equipaciones | Recopilación de temporadas publicadas (fabricante, patrocinador y colores); Commons para fotos históricas identificadas explícitamente por temporada; tienda para la local 2026-27 | 42 temporadas y 44 equipaciones: 3 fotos con URL verificada y crédito visible (1987-88 y 1999-00, Wikimedia Commons, CC0; 2026-27, Deportienda, derechos reservados) y 41 ilustraciones SVG. No se asignan fotos por suposición |
 | Estadio, gradas y servicios | [Página oficial del Estadio Abanca-Riazor](https://www.rcdeportivo.es/es/estadio-abanca-riazor) y notas oficiales de accesibilidad; capacidad contrastada con [Wikipedia](https://es.wikipedia.org/wiki/Estadio_de_Riazor) | **32.490 localidades sentadas**. Los 34.611 mencionados en notas anteriores no tienen fuente identificada y no se publican; las 8 gradas oficiales se listan sin aforo por zona y no se suman sectores. Servicios solo los publicados por el club. El plano es una ilustración esquemática propia, no un plano oficial. Galería: Commons CC0/CC BY/CC BY-SA y fotos oficiales con crédito, solo `verified` (ver [ADR 0039](adr/0039-escudo-estadio-plano-galeria.md)) |
-| Museo, visitas y entradas | `ticketing.museo.rcdeportivo.es` y `rcdeportivo.es/es/museo-and-tour` | Horarios no verificados: no se calcula estado Abierto/Cerrado. La galería solo muestra fotos verificadas con crédito |
-| Ciudad deportiva | Proyecto y datos publicados del Dépor Training Center en Abegondo | 140.000 m², 8 campos de tamaño Riazor y 3 de calentamiento, diseño Populous. Sin coordenadas verificadas: `coordinates: null` |
+| Museo, visitas y entradas | `ticketing.museo.rcdeportivo.es`, `rcdeportivo.es/es/museo-and-tour` y la [nota oficial de inauguración](https://www.rcdeportivo.es/es/noticias/inaugurado-el-depor-museo-and-tour-primer-museo-deportivo-de-galicia) | 250 piezas, salas Blanca, Dorada y Azul, servicios (`guided_tour`, `self_guided`, `free_entry`) y 7 trofeos derivados de `titles.json`. La descripción de cada sala se apoya en la nota oficial. Horarios no verificados: no se calcula estado Abierto/Cerrado. Fotos oficiales del museo con crédito; las salas Dorada y Azul no tienen foto propia verificada |
+| Ciudad deportiva | [Dépor Training Center](https://www.rcdeportivo.es/es/depor-training-center), [nota de presentación](https://www.rcdeportivo.es/es/noticias/el-depor-presenta-el-depor-training-center-en-abegondo-un-lugar-donde-naceran-vidas-suenos-y-futuro), [Populous](https://populous.com/article/real-deportivo-de-la-coruna-unveils-new-populous-designed-training-center) y Wikimedia Commons | 140.000 m², 8 campos de tamaño Riazor, 3 de calentamiento, campo principal Arsenio Iglesias, edificio principal de 7.650 m², gimnasio y bienestar, edificio de cantera (2.055 m²) y del equipo femenino (2.105 m²), diseño Populous y sostenibilidad. Galería con 7 fotos oficiales y 1 de Commons (CC BY 2.0, Borja Vilas). Sin coordenadas ni plano oficial verificados: `coordinates: null`, `plan: null` |
 | Junta y organigrama | Comunicaciones oficiales del club y `squad.json` | Organigrama presidencial → consejo publicado → dirección deportiva (solo si consta) → entrenador, con foto oficial o iniciales. El entrenador se lee de `squad.json` y enlaza a `/coach`. La ficha ampliada muestra la biografía profesional publicada (sin lugar ni año de nacimiento), fuente y fecha de verificación; las fechas no publicadas no se inventan (ver [ADR 0038](adr/0038-patrocinadores-junta-web-oficial.md)) |
 | Patrocinadores | Web oficial y camisetas oficiales de la temporada | Rejilla de dos columnas con los 19 patrocinadores y su logotipo sobre plato oscuro neutro (monograma si falta o falla). Chips solo para principal y proveedor técnico; el resto se explica en la ficha. La cronología solo muestra tenencias con fecha y estado verificados: Nike desde 2026; ABANCA no tiene fecha de inicio verificada (ver [ADR 0038](adr/0038-patrocinadores-junta-web-oficial.md)) |
 | Títulos y rivalidades | Palmarés y hechos publicados por el club y prensa | Se agrupan por competición y año; no se añaden títulos no documentados |
@@ -377,11 +377,62 @@ npm run mobile
 Arranca Expo y un servidor estático de solo lectura sobre `data/public` (puerto 8000). La app deriva la URL del host de Metro; no hay IPs fijas. Para usar los datos publicados, define `EXPO_PUBLIC_DATA_BASE_URL` en `apps/mobile/.env`. Detalles en `docs/adr/0009-fotos-y-fuente-oficial.md`.
 
 <!-- club-media:start -->
-### Sondeo de medios del club — 2026-11-08T16:49:44Z
+### Sondeo de medios del club — 2026-11-27T17:10:18Z
 
 Generado por `python -m depor_hub.cli club probe-media`. No sustituye ninguna URL: las rotas quedan en `null` y se listan aquí.
 
-OK: **58** · locales: **0** · rotas: **0** · bloqueadas: **0** · ausentes: **0**
+OK: **87** · locales: **0** · rotas: **43** · bloqueadas: **0** · ausentes: **0**
 
-Sin URLs rotas, bloqueadas ni ficheros locales ausentes en el último sondeo.
+| Estado | Contexto | URL o ruta | HTTP / MIME | Motivo |
+|---|---|---|---|---|
+| broken | kits[0].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1985-86-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1985-86-home.svg |
+| broken | kits[1].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1986-87-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1986-87-home.svg |
+| broken | kits[2].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1987-88-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1987-88-home.svg |
+| broken | kits[3].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1988-89-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1988-89-home.svg |
+| broken | kits[4].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1989-90-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1989-90-home.svg |
+| broken | kits[5].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1990-91-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1990-91-home.svg |
+| broken | kits[6].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1991-92-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1991-92-home.svg |
+| broken | kits[7].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1992-93-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1992-93-home.svg |
+| broken | kits[8].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1993-94-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1993-94-home.svg |
+| broken | kits[9].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1994-95-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1994-95-home.svg |
+| broken | kits[10].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1995-96-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1995-96-home.svg |
+| broken | kits[11].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1996-97-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1996-97-home.svg |
+| broken | kits[12].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1997-98-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1997-98-home.svg |
+| broken | kits[13].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1998-99-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1998-99-home.svg |
+| broken | kits[14].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1999-00-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1999-00-home.svg |
+| broken | kits[15].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2000-01-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2000-01-home.svg |
+| broken | kits[16].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2001-02-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2001-02-home.svg |
+| broken | kits[17].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2002-03-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2002-03-home.svg |
+| broken | kits[18].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2003-04-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2003-04-home.svg |
+| broken | kits[19].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2004-05-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2004-05-home.svg |
+| broken | kits[20].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2005-06-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2005-06-home.svg |
+| broken | kits[21].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2006-07-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2006-07-home.svg |
+| broken | kits[22].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2007-08-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2007-08-home.svg |
+| broken | kits[23].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2008-09-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2008-09-home.svg |
+| broken | kits[24].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2009-10-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2009-10-home.svg |
+| broken | kits[25].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2010-11-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2010-11-home.svg |
+| broken | kits[26].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2011-12-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2011-12-home.svg |
+| broken | kits[27].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2012-13-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2012-13-home.svg |
+| broken | kits[28].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2013-14-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2013-14-home.svg |
+| broken | kits[29].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2014-15-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2014-15-home.svg |
+| broken | kits[30].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2015-16-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2015-16-home.svg |
+| broken | kits[31].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2016-17-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2016-17-home.svg |
+| broken | kits[32].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2017-18-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2017-18-home.svg |
+| broken | kits[33].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2018-19-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2018-19-home.svg |
+| broken | kits[34].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2019-20-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2019-20-home.svg |
+| broken | kits[35].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2020-21-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2020-21-home.svg |
+| broken | kits[36].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2021-22-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2021-22-home.svg |
+| broken | kits[37].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2022-23-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2022-23-home.svg |
+| broken | kits[38].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2023-24-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2023-24-home.svg |
+| broken | kits[39].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2024-25-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2024-25-home.svg |
+| broken | kits[40].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2025-26-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2025-26-home.svg |
+| broken | kits[41].kits[1].image | https://scdn.ovixia.app/images/scn1tr4b/production/2026-27-away.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2026-27-away.svg |
+| broken | kits[41].kits[2].image | https://scdn.ovixia.app/images/scn1tr4b/production/2026-27-third.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2026-27-third.svg |
 <!-- club-media:end -->
+
+> **Nota (2026-11-27):** las 43 URLs rotas son las ilustraciones SVG de equipaciones
+> bajo `scdn.ovixia.app`, preexistentes y ajenas a este cambio. El host devuelve 404
+> también en su raíz mientras las fotos oficiales del club bajo
+> `/images/scn1tr4b/production/*.jpg` responden 200, por lo que se interpreta como una
+> caída externa del CDN. No se han sustituido ni eliminado esas URLs: la app ya usa el
+> patrón de respaldo cuando falta la imagen.

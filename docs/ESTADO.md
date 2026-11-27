@@ -403,6 +403,30 @@ Probar en iPhone: pestaña Noticias con historias agrupadas por día, búsqueda 
   en la segunda pasada) y `schemas` sin diferencias. El arranque en dispositivo
   real sigue pendiente de medición.
 
+### H7.8 — Ciudad deportiva y Museo visuales (hecho, ADR 0040)
+
+- **Contrato aditivo:** `TrainingCenter` gana `gallery`, `plan`, `stats`,
+  `facilityDetails`, `highlights` y `sourceUrl`; `Museum` gana `collectionCount`,
+  `rooms`, `services`, `practical`, `pieces` y `trophyEditions`. Todo con
+  `null`/`[]` por defecto sin romper JSON ni cachés anteriores.
+- **Componentes compartidos:** `ImageCarousel` (carrusel horizontal virtualizado
+  con paginación y contador `n/N`), `PhotoViewerModal` reutilizable con
+  `onAccessibilityEscape` y cierre de 44 pt, `InfoCard`, `ServiceChip` y
+  `StatCounter` con icono y estado.
+- **Ciudad deportiva:** hero visual con foto verificada de Abegondo, cifras animadas
+  con icono (140.000 m², 8 campos Riazor, 3 de calentamiento y edificio principal
+  de 7.650 m²), rejilla de instalaciones documentadas con Populous (gimnasio y
+  bienestar, cantera y equipo femenino), galería de 8 fotos filtrable con visor y
+  créditos, y ubicación textual (`coordinates: null` al no haber coordenadas
+  oficiales verificadas).
+- **Museo:** hero con cifra de 250 piezas, salas Blanca, Dorada y Azul con
+  acentos AA verificados en claro y oscuro, fotos oficiales con crédito, chips de
+  servicios con caída literal, datos prácticos escaneables sin Abierto/Cerrado
+  inventado, galería de trofeos derivada de `titles.json` (oculta si 404) y
+  soporte para piezas destacadas y galería general verificada.
+- **Ajustes en cabecera:** `SettingsHeaderAction` verificado como `Pressable`
+  transparente de 44 × 44 pt con separación derecha, cubierto por test.
+
 ### Verificación H7
 
 ```bash

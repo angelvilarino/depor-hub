@@ -1166,6 +1166,22 @@ def _collect_media_tree(
                             ),
                         )
                 continue
+            if key == "media" and isinstance(value, dict) and value.get("url"):
+                _merge_candidate(
+                    candidates,
+                    _media_candidate(value, child, source_file),
+                )
+                continue
+            if key == "gallery" and isinstance(value, list):
+                for index, entry in enumerate(value):
+                    if isinstance(entry, dict) and entry.get("url"):
+                        _merge_candidate(
+                            candidates,
+                            _media_candidate(
+                                entry, f"{child}[{index}]", source_file
+                            ),
+                        )
+                continue
             if (
                 key in {"logo", "photo"}
                 and isinstance(value, dict)

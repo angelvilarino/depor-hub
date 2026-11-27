@@ -133,6 +133,38 @@ board:
     )
 
 
+def test_collect_media_candidates_reads_single_media_and_gallery(tmp_path: Path):
+    club = _write_yaml(
+        tmp_path / "club.yml",
+        """
+training_center:
+  facility_details:
+    - id: gimnasio
+      media:
+        url: https://example.org/gym.jpg
+        kind: photo
+        origin: club_official
+  gallery:
+    - url: https://example.org/pitch.jpg
+      kind: photo
+      origin: club_official
+      caption: Campo
+""",
+    )
+
+    candidates = collect_media_candidates(club)
+
+    by_context = {item["context"]: item for item in candidates}
+    assert len(candidates) == 2
+    assert by_context["training_center.facility_details[0].media"]["url"] == (
+        "https://example.org/gym.jpg"
+    )
+    assert by_context["training_center.gallery[0]"]["kind"] == "photo"
+    assert by_context["training_center.gallery[0]"]["url"] == (
+        "https://example.org/pitch.jpg"
+    )
+
+
 def test_probe_club_media_reports_ok_broken_blocked_local_and_missing(tmp_path: Path):
     public_root = tmp_path / "public"
     (public_root / "img" / "club").mkdir(parents=True)
