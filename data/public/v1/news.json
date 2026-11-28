@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T19:03:29Z",
+  "updatedAt": "2026-11-28T20:03:53Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "ea84f904674273b2",
+      "title": "Voces vinculadas al Dépor analizan al Barça: «Es un equipo que te obliga a arriesgar»",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/27/barca-rival-obliga-arriesgar/00031795792456847597933.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-11-28T19:24:00Z",
+      "kind": "article",
+      "summary": "«El problema es el ecosistema, el entramado que construyen y la forma en que aparecen en los espacios», apuntan sobre el juego del cuadro…",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/Aj_VlPI5fRTGHBDIGyo9msjrnek=/768x/2026/11/27/00121795792681629428482/Foto/reu_20261031_205527835.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "255c84336545123a",
       "title": "Una semana lejos de Abegondo para el Deportivo: Portugalete y Santander con Bilbao como base",
@@ -2150,28 +2162,6 @@
         "partido"
       ],
       "alsoIn": []
-    },
-    {
-      "id": "8231db1690568946",
-      "title": "Alarma en el Deportivo: Aubameyang se ejercitó al margen por molestias en un tobillo y acudió a un hospital",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/19/alarma-deportivo-aubameyang-ejercito-margen-molestias-tobillo/00031795097547643139700.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-11-19T14:45:00Z",
-      "kind": "article",
-      "summary": "Al igual que Bright Ede, el delantero tuvo entrenamiento personalizado en una jornada en la que Zaka alternó tareas con el grupo y otras…",
-      "thumbnailUrl": "https://cflvdg.avoz.es/sc/JpKItLEBpIbVRXy4hiINcbdRS2E=/768x/2026/11/19/00121795098362410539333/Foto/h_20260827_140247000.jpg",
-      "tags": [
-        "lesiones",
-        "partido"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Susto en el Dépor: Aubameyang acude a un hospital para que le examinen unas molestias en un tobillo",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-19/susto-en-el-depor-aubameyang-acude-a-un-hospital-para-que-le-examinen-unas-molestias-en-un-tobilla-891914.html",
-          "publishedAt": "2026-11-19T13:16:47Z"
-        }
-      ]
     }
   ]
 }

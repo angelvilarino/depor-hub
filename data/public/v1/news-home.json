@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T19:03:29Z",
+  "updatedAt": "2026-11-28T20:03:53Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "ea84f904674273b2",
+      "title": "Voces vinculadas al Dépor analizan al Barça: «Es un equipo que te obliga a arriesgar»",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/27/barca-rival-obliga-arriesgar/00031795792456847597933.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-11-28T19:24:00Z",
+      "kind": "article",
+      "summary": "«El problema es el ecosistema, el entramado que construyen y la forma en que aparecen en los espacios», apuntan sobre el juego del cuadro…",
+      "thumbnailUrl": "img/news/852749de106e1eb1.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "255c84336545123a",
       "title": "Una semana lejos de Abegondo para el Deportivo: Portugalete y Santander con Bilbao como base",
@@ -103,21 +115,6 @@
       "summary": "Flick recupera al centrocampista y al portero, además de Lamine Yamal, para medirse al Dépor en Riazor",
       "thumbnailUrl": "img/news/913284396fc269ba.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "1ee1e232622bf83a",
-      "title": "Crónica | Unionistas retrata a un Fabril sin remedio (2-1)",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-11-28/cronica-unionistas-retrata-a-un-fabril-sin-remedio-2-893723.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-28T17:52:54Z",
-      "kind": "article",
-      "summary": "Óscar Gilsanz se estrena con victoria a costa de un filial blanquiazul que volvió a encajar dos goles a balón parado",
-      "thumbnailUrl": "img/news/40333e51352ed049.webp",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
