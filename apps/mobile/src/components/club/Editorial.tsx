@@ -469,17 +469,31 @@ function ModalPhoto({ photo, width, height }: { photo: MediaRefT; width: number;
   );
 }
 
-export function ConfidenceBadge({ label, status }: { label: string; status: string }) {
+export function ConfidenceBadge({
+  label,
+  status,
+  block = false,
+}: {
+  label?: string;
+  status: string;
+  block?: boolean;
+}) {
   const { colors } = useTheme();
   const { t } = useTranslation();
+  const statusText = t(`club.status.${status}`, { defaultValue: status });
+  const content = label ? `${label} · ${statusText}` : statusText;
   return status === 'verified' ? null : (
     <View
-      accessibilityLabel={`${label}: ${t(`club.status.${status}`, { defaultValue: status })}`}
-      style={[styles.confidence, { borderColor: colors.border }]}
+      accessibilityLabel={content}
+      style={[
+        styles.confidence,
+        block ? styles.confidenceBlock : null,
+        { borderColor: colors.border },
+      ]}
     >
       <Ionicons name="alert-circle-outline" size={14} color={colors.textMuted} />
-      <Text style={{ color: colors.textMuted, ...text.caption }}>
-        {label} · {t(`club.status.${status}`, { defaultValue: status })}
+      <Text style={{ color: colors.textMuted, ...text.caption, flexShrink: 1, minWidth: 0 }}>
+        {content}
       </Text>
     </View>
   );
@@ -620,6 +634,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: spacing.sm,
     paddingVertical: spacing.xs,
   },
+  confidenceBlock: { alignSelf: 'stretch' },
   mapAction: {
     minHeight: 48,
     paddingHorizontal: spacing.md,

@@ -1006,7 +1006,18 @@
       "source": "Consultar fuente",
       "total": "{{total}} títulos en {{competitions}} competiciones.",
       "count_one": "1 título",
-      "count_other": "{{count}} títulos"
+      "count_other": "{{count}} títulos",
+      "filters": "Filtros",
+      "filtersActive": "Filtros · {{active}}",
+      "filtersTitle": "Filtrar palmarés",
+      "competition": "Competición",
+      "decade": "Década",
+      "status": "Estado",
+      "allDecades": "Todas las décadas",
+      "allStatuses": "Todos los estados",
+      "decadeValue": "Años {{decade}}",
+      "clearFilters": "Limpiar filtros",
+      "noResults": "No hay títulos con estos filtros."
     },
     "rivalidades": {
       "empty": "No hay rivalidades documentadas.",

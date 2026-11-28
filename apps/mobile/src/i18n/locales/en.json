@@ -1006,7 +1006,18 @@
       "source": "Open source",
       "total": "{{total}} titles across {{competitions}} competitions.",
       "count_one": "1 title",
-      "count_other": "{{count}} titles"
+      "count_other": "{{count}} titles",
+      "filters": "Filters",
+      "filtersActive": "Filters · {{active}}",
+      "filtersTitle": "Filter honours",
+      "competition": "Competition",
+      "decade": "Decade",
+      "status": "Status",
+      "allDecades": "All decades",
+      "allStatuses": "All statuses",
+      "decadeValue": "{{decade}}s",
+      "clearFilters": "Clear filters",
+      "noResults": "No honours match these filters."
     },
     "rivalidades": {
       "empty": "No rivalries have been documented.",

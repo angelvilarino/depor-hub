@@ -570,6 +570,42 @@ describe('secciones del Club', () => {
     linking.mockRestore();
   });
 
+  it('mantiene la cabecera de cada título en columna, sin comprimir el nombre ni el año', async () => {
+    mockParams = { section: 'titulos' };
+    await render(<ClubSectionScreen />);
+
+    const headers = screen.getAllByTestId('title-edition-header');
+    expect(headers.length).toBeGreaterThan(0);
+    const headerStyle = StyleSheet.flatten(headers[0]!.props.style);
+    expect(headerStyle.flexDirection).toBeUndefined();
+    expect(headerStyle.alignItems).toBe('flex-start');
+
+    const competitionStyle = StyleSheet.flatten(
+      screen.getAllByTestId('title-edition-competition')[0]!.props.style,
+    );
+    expect(competitionStyle.minWidth).toBe(0);
+    expect(competitionStyle.flexShrink).toBe(1);
+
+    const yearStyle = StyleSheet.flatten(
+      screen.getAllByTestId('title-edition-year')[0]!.props.style,
+    );
+    expect(yearStyle.alignSelf).toBe('flex-start');
+  });
+
+  it('filtra el palmarés y ofrece un único control de filtros de 44 pt', async () => {
+    mockParams = { section: 'titulos', competition: 'Copa del Rey' };
+    await render(<ClubSectionScreen />);
+
+    // El muro de chips desaparece: solo queda el control «Filtros».
+    expect(screen.queryByRole('button', { name: 'Todas' })).toBeNull();
+    const filtersButton = screen.getByTestId('titles-filter-button');
+    expect(StyleSheet.flatten(filtersButton.props.style).minHeight).toBe(44);
+
+    expect(screen.getByText('Final ante Valencia CF')).toBeTruthy();
+    expect(screen.queryByText('Temporada 1999-2000.')).toBeNull();
+    expect(screen.getAllByText('Entrenador: Javier Irureta')).toHaveLength(1);
+  });
+
   it('presenta la ciudad deportiva con una cifra protagonista y sus notas', async () => {
     mockParams = { section: 'training' };
     await render(<ClubSectionScreen />);
