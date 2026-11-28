@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T16:04:21Z",
+  "updatedAt": "2026-11-28T17:32:35Z",
   "sources": [
     {
       "id": "riazor",
@@ -24,9 +24,31 @@
       "kind": "article",
       "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
       "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
+    },
+    {
+      "id": "marca",
+      "name": "Marca",
+      "group": "nacional",
+      "kind": "article",
+      "homepage": "https://www.marca.com/futbol/deportivo.html",
+      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
     }
   ],
   "stories": [
+    {
+      "id": "57b155c249f6984b",
+      "title": "Alineaciones probables de Dépor y Barça para el partido de la jornada 14 de LaLiga EA Sports",
+      "url": "https://marca.com/futbol/barcelona/2026/11/28/alineaciones-probables-depor-barca-partido-jornada-14-laliga-ea-sports.html",
+      "sourceId": "marca",
+      "publishedAt": "2026-11-28T17:29:33Z",
+      "kind": "article",
+      "summary": "Las alineaciones de Hidalgo y Flick",
+      "thumbnailUrl": "img/news/deaf42ae087ada3d.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "ff4b02a394c3a3de",
       "title": "Díaz de Mera y el Dépor: de la polémica expulsión de Quique al caso Fuenlabrada",
@@ -91,21 +113,6 @@
       "summary": "Catorce futbolistas del primer equipo del Barça jugaron después en el Dépor desde 1990. En sentido contrario solo viajó Rivaldo. El censo…",
       "thumbnailUrl": null,
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "a1f7b6d979c2aade",
-      "title": "El Fabril se mide al Unionistas de Gilsanz con la salida del descenso a tiro",
-      "url": "https://riazor.org/el-fabril-se-mide-al-unionistas-de-gilsanz-con-la-salida-del-descenso-a-tiro",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-28T10:00:40Z",
-      "kind": "article",
-      "summary": "El Fabril visita a Unionistas el sábado 28 de noviembre a las 16:30. Los dos suman 13 puntos, están en descenso y Óscar Gilsanz debuta en…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera",
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
