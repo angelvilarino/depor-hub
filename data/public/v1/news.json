@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T17:32:35Z",
+  "updatedAt": "2026-11-28T18:05:04Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,36 @@
     }
   ],
   "stories": [
+    {
+      "id": "1ee1e232622bf83a",
+      "title": "Crónica | Unionistas retrata a un Fabril sin remedio (2-1)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-11-28/cronica-unionistas-retrata-a-un-fabril-sin-remedio-2-893723.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-28T17:52:54Z",
+      "kind": "article",
+      "summary": "Óscar Gilsanz se estrena con victoria a costa de un filial blanquiazul que volvió a encajar dos goles a balón parado",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0b12f5aa0fd.r_d.818-438-0.jpeg",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "dedb6bf370a6bf54",
+      "title": "El balón parado vuelve a castigar al Fabril en el estreno perfecto de Gilsanz con Unionistas (2-1)",
+      "url": "https://riazor.org/balon-parado-fabril-estreno-gilsanz-unionistas",
+      "sourceId": "riazor",
+      "publishedAt": "2026-11-28T17:45:52Z",
+      "kind": "article",
+      "summary": "Crónica y resultado del Unionistas – Fabril de la jornada 14 de Primera Federación, que finalizó con derrota deportivista por 2-1. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "57b155c249f6984b",
       "title": "Alineaciones probables de Dépor y Barça para el partido de la jornada 14 de LaLiga EA Sports",
@@ -2134,32 +2164,6 @@
       "kind": "article",
       "summary": "El gaditano destaca las ganas del vestuario de volver a ganar y advierte de la dificultad del partido ante \"un rival directo\"",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/05/6aecc701ce367.r_d.1450-1028-0.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "01e846bc75fb1fa1",
-      "title": "El Dépor, del GTA V al GTA VI: tres ascensos, dos descensos y cuatro años en el barro",
-      "url": "https://riazor.org/depor-gta-v-al-gta-vi-tres-ascensos-dos-descensos-cuatro-anos-barro",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-19T09:01:05Z",
-      "kind": "article",
-      "summary": "GTA VI sale el 19 de noviembre de 2026. Cuando llegó GTA V, en 2013, el Deportivo estaba en Segunda y en concurso. Esto pasó entre uno y…",
-      "thumbnailUrl": null,
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "1619fa99d9751ecf",
-      "title": "Bil y Toni, dos delanteros que son más que gol",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-19/bil-y-toni-dos-delanteros-que-son-mas-que-gol-891752.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-19T04:00:00Z",
-      "kind": "article",
-      "summary": "Los puntas de Dépor y Alavés llegan al duelos del sábado como los menos eficaces de la Liga, pero son claves en el juego de sus equipos",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/18/6afdd12dd780f.r_d.1516-1098-0.jpg",
       "tags": [
         "partido"
       ],

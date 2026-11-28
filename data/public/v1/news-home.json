@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T17:32:35Z",
+  "updatedAt": "2026-11-28T18:05:04Z",
   "sources": [
     {
       "id": "riazor",
@@ -35,6 +35,36 @@
     }
   ],
   "stories": [
+    {
+      "id": "1ee1e232622bf83a",
+      "title": "Crónica | Unionistas retrata a un Fabril sin remedio (2-1)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-11-28/cronica-unionistas-retrata-a-un-fabril-sin-remedio-2-893723.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-28T17:52:54Z",
+      "kind": "article",
+      "summary": "Óscar Gilsanz se estrena con victoria a costa de un filial blanquiazul que volvió a encajar dos goles a balón parado",
+      "thumbnailUrl": "img/news/40333e51352ed049.webp",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "dedb6bf370a6bf54",
+      "title": "El balón parado vuelve a castigar al Fabril en el estreno perfecto de Gilsanz con Unionistas (2-1)",
+      "url": "https://riazor.org/balon-parado-fabril-estreno-gilsanz-unionistas",
+      "sourceId": "riazor",
+      "publishedAt": "2026-11-28T17:45:52Z",
+      "kind": "article",
+      "summary": "Crónica y resultado del Unionistas – Fabril de la jornada 14 de Primera Federación, que finalizó con derrota deportivista por 2-1. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "57b155c249f6984b",
       "title": "Alineaciones probables de Dépor y Barça para el partido de la jornada 14 de LaLiga EA Sports",
@@ -87,32 +117,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "aaaddb1445c6bda2",
-      "title": "Flick se deshace en elogios hacia Casadó: «Solo puedo decir cosas positivas, es un gran jugador y un gran profesional»",
-      "url": "https://riazor.org/flick-elogios-casado-cosas-positivas-profesional",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-28T13:30:07Z",
-      "kind": "article",
-      "summary": "Hansi Flick, en la rueda de prensa previa al Deportivo - Barcelona, alabó la figura de un Marc Casadó que podrá jugar este domingo ante el…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "24e4b14f8ee59d6e",
-      "title": "De Rekarte a Aubameyang, el puente aéreo que solo Rivaldo cruzó de vuelta",
-      "url": "https://riazor.org/de-rekarte-a-aubameyang-el-puente-aereo-que-solo-rivaldo-cruzo-de-vuelta",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-28T11:30:57Z",
-      "kind": "article",
-      "summary": "Catorce futbolistas del primer equipo del Barça jugaron después en el Dépor desde 1990. En sentido contrario solo viajó Rivaldo. El censo…",
-      "thumbnailUrl": null,
-      "tags": [],
       "alsoIn": []
     }
   ]
