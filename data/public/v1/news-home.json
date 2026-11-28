@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T18:33:01Z",
+  "updatedAt": "2026-11-28T19:03:29Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -32,29 +32,50 @@
       "kind": "article",
       "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
       "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
-    },
-    {
-      "id": "marca",
-      "name": "Marca",
-      "group": "nacional",
-      "kind": "article",
-      "homepage": "https://www.marca.com/futbol/deportivo.html",
-      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
     }
   ],
   "stories": [
     {
-      "id": "2edf00a8fe22c5fa",
-      "title": "Rueda de prensa de Manuel Pablo tras el Unionistas de Salamanca CF 2 - 1 Fabril",
-      "url": "https://youtube.com/watch?v=owLQws86On0",
+      "id": "255c84336545123a",
+      "title": "Una semana lejos de Abegondo para el Deportivo: Portugalete y Santander con Bilbao como base",
+      "url": "https://riazor.org/semana-deportivo-portugalete-santander-bilbao-base",
+      "sourceId": "riazor",
+      "publishedAt": "2026-11-28T19:00:41Z",
+      "kind": "article",
+      "summary": "El Deportivo se concentrará esta semana en Bilbao. No volverá a A Coruña tras la eliminatoria copera en Portugalete y viajará el viernes a…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "c44825d732dad34d",
+      "title": "Resumen del Unionistas de Salamanca CF 2 - 1 Fabril",
+      "url": "https://youtube.com/watch?v=MOIgGOnrALE",
       "sourceId": "youtube-club",
-      "publishedAt": "2026-11-28T18:30:13Z",
+      "publishedAt": "2026-11-28T18:44:45Z",
       "kind": "video",
       "summary": null,
-      "thumbnailUrl": "img/news/399b33b1fc7a1ccc.webp",
+      "thumbnailUrl": "img/news/25b3d16dfeaed94d.webp",
       "tags": [
         "cantera",
         "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "042497eae34b98bf",
+      "title": "El 1x1 del Unionistas-Fabril: Quique Teijo saca el orgullo",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-11-28/el-1x1-del-unionistas-fabril-quique-teijo-saca-el-orgullo-893724.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-28T18:44:21Z",
+      "kind": "article",
+      "summary": "Las notas de los jugadores del filial blanquiazul",
+      "thumbnailUrl": "img/news/1292c3e31ccfa86a.webp",
+      "tags": [
+        "cantera",
+        "opinion"
       ],
       "alsoIn": []
     },
@@ -95,35 +116,6 @@
       "thumbnailUrl": "img/news/40333e51352ed049.webp",
       "tags": [
         "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "dedb6bf370a6bf54",
-      "title": "El balón parado vuelve a castigar al Fabril en el estreno perfecto de Gilsanz con Unionistas (2-1)",
-      "url": "https://riazor.org/balon-parado-fabril-estreno-gilsanz-unionistas",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-28T17:45:52Z",
-      "kind": "article",
-      "summary": "Crónica y resultado del Unionistas – Fabril de la jornada 14 de Primera Federación, que finalizó con derrota deportivista por 2-1. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "57b155c249f6984b",
-      "title": "Alineaciones probables de Dépor y Barça para el partido de la jornada 14 de LaLiga EA Sports",
-      "url": "https://marca.com/futbol/barcelona/2026/11/28/alineaciones-probables-depor-barca-partido-jornada-14-laliga-ea-sports.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-11-28T17:29:33Z",
-      "kind": "article",
-      "summary": "Las alineaciones de Hidalgo y Flick",
-      "thumbnailUrl": "img/news/deaf42ae087ada3d.webp",
-      "tags": [
         "partido"
       ],
       "alsoIn": []

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T18:33:01Z",
+  "updatedAt": "2026-11-28T19:03:29Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,50 @@
     }
   ],
   "stories": [
+    {
+      "id": "255c84336545123a",
+      "title": "Una semana lejos de Abegondo para el Deportivo: Portugalete y Santander con Bilbao como base",
+      "url": "https://riazor.org/semana-deportivo-portugalete-santander-bilbao-base",
+      "sourceId": "riazor",
+      "publishedAt": "2026-11-28T19:00:41Z",
+      "kind": "article",
+      "summary": "El Deportivo se concentrará esta semana en Bilbao. No volverá a A Coruña tras la eliminatoria copera en Portugalete y viajará el viernes a…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "c44825d732dad34d",
+      "title": "Resumen del Unionistas de Salamanca CF 2 - 1 Fabril",
+      "url": "https://youtube.com/watch?v=MOIgGOnrALE",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-11-28T18:44:45Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i2.ytimg.com/vi/MOIgGOnrALE/hqdefault.jpg",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "042497eae34b98bf",
+      "title": "El 1x1 del Unionistas-Fabril: Quique Teijo saca el orgullo",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-11-28/el-1x1-del-unionistas-fabril-quique-teijo-saca-el-orgullo-893724.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-28T18:44:21Z",
+      "kind": "article",
+      "summary": "Las notas de los jugadores del filial blanquiazul",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0b12d9ecde0.r_d.560-720-0.jfif",
+      "tags": [
+        "cantera",
+        "opinion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "2edf00a8fe22c5fa",
       "title": "Rueda de prensa de Manuel Pablo tras el Unionistas de Salamanca CF 2 - 1 Fabril",
@@ -2128,47 +2172,6 @@
           "publishedAt": "2026-11-19T13:16:47Z"
         }
       ]
-    },
-    {
-      "id": "f43ab29955388ea3",
-      "title": "El tobillo de Aubameyang enciende las alarmas antes del Alavés – Deportivo",
-      "url": "https://riazor.org/tobillo-aubameyang-alarmas-alaves-deportivo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-19T13:30:24Z",
-      "kind": "article",
-      "summary": "Aubameyang se entrenó en solitario en la sesión de este jueves. El delantero tiene molestias en el tobillo y es duda para el encuentro de…",
-      "thumbnailUrl": null,
-      "tags": [
-        "lesiones"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "04e09150fdaef0bf",
-      "title": "Luismi: “El Alavés es un rival directo, tenemos que ir a por los tres puntos”",
-      "url": "https://marca.com/futbol/deportivo/2026/11/19/luismi-alaves-rival-directo-tres-puntos.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-11-19T13:25:16Z",
-      "kind": "article",
-      "summary": "El jugador se centra en lo inmediato y no mira a los posteriores duelos ante Barcelona y Real Madrid",
-      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/11/19/6afef7e6a479b.jpeg",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "51414f0fa98828a8",
-      "title": "Rueda de prensa de Alberto Rodríguez previa al FC Badalona Women - Dépor ABANCA",
-      "url": "https://youtube.com/watch?v=2mtWbJbfL3E",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-11-19T12:36:41Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i3.ytimg.com/vi/2mtWbJbfL3E/hqdefault.jpg",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
     }
   ]
 }
