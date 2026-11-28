@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:03:42Z",
+  "updatedAt": "2026-11-28T21:32:45Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "3a30badd101d2462",
+      "title": "El Dépor es el quinto equipo de Primera que peor se le da al Barça a domicilio",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-28/el-depor-es-el-quinto-equipo-de-primera-que-peor-se-le-da-al-barca-a-domicilio-893736.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-28T21:05:32Z",
+      "kind": "article",
+      "summary": "El conjunto azulgrana ha perdido el 39,1% de sus partidos ligueros en A Coruña, un porcentaje que solo empeoran Real Madrid, Athletic…",
+      "thumbnailUrl": "img/news/d90650f16bef7682.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "179ed011321819f4",
       "title": "El Dépor enseña las primeras prendas de su colección con Zara",
@@ -100,20 +114,6 @@
       "tags": [
         "cantera",
         "opinion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "19e634f95c8c196c",
-      "title": "Marc Casadó vuelve ante los suyos",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/28/marc-casado-vuelve-ante-suyos/00031795890017796657939.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-11-28T18:22:00Z",
-      "kind": "article",
-      "summary": "Aspira a su primera titularidad en Riazor desde su grave lesión ante el Betis y ante el equipo al que todavía pertenece y en el que lleva…",
-      "thumbnailUrl": "img/news/62863638547daeff.webp",
-      "tags": [
-        "lesiones"
       ],
       "alsoIn": []
     }
