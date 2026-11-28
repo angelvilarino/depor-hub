@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T20:32:54Z",
+  "updatedAt": "2026-11-28T21:03:42Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "179ed011321819f4",
+      "title": "El Dépor enseña las primeras prendas de su colección con Zara",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-28/el-depor-ensena-las-primeras-prendas-de-su-coleccion-con-zara-893808.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-28T20:36:36Z",
+      "kind": "article",
+      "summary": "Ximo, Quagliata, Leo Román, Yeremay y Altimira, entre otros, protagonizan las primeras imágenes de la línea especial por el 120…",
+      "thumbnailUrl": "img/news/c1582698fa8b0c05.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "59ada13b29c4d549",
       "title": "Resumen del Unionistas de Salamanca CF 2 - 1 Fabril",
@@ -103,18 +115,6 @@
       "tags": [
         "lesiones"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "1c67b917cde654ad",
-      "title": "Rodri y Joan García, novedades del Barça para visitar Riazor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-11-28/rodri-y-joan-garcia-novedades-del-barca-para-visitar-riazor-893742.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-28T18:03:49Z",
-      "kind": "article",
-      "summary": "Flick recupera al centrocampista y al portero, además de Lamine Yamal, para medirse al Dépor en Riazor",
-      "thumbnailUrl": "img/news/913284396fc269ba.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]

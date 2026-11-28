@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T20:32:54Z",
+  "updatedAt": "2026-11-28T21:03:42Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "179ed011321819f4",
+      "title": "El Dépor enseña las primeras prendas de su colección con Zara",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-28/el-depor-ensena-las-primeras-prendas-de-su-coleccion-con-zara-893808.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-28T20:36:36Z",
+      "kind": "article",
+      "summary": "Ximo, Quagliata, Leo Román, Yeremay y Altimira, entre otros, protagonizan las primeras imágenes de la línea especial por el 120…",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0b37baf33a6.r_d.1574-864-0.jfif",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "59ada13b29c4d549",
       "title": "Resumen del Unionistas de Salamanca CF 2 - 1 Fabril",
@@ -2144,20 +2156,6 @@
       "kind": "article",
       "summary": "Elige el once del Deportivo ante el Alavés · Jornada 13 de LaLiga EA Sports. Votación abierta hasta el sábado 21 de noviembre a las 11:00…",
       "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "7c906a68d5a2008a",
-      "title": "Quique Sánchez Flores: \"El Dépor es de nuestra liga, pero con un músculo que no tienen muchos en Primera\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-19/quique-sanchez-flores-el-depor-es-de-nuestra-liga-pero-con-un-musculo-que-no-tienen-muchos-en-primera-891955.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-19T16:21:16Z",
-      "kind": "article",
-      "summary": "El técnico del Alavés analiza el encuentro ante el conjunto blanquiazul y admite que lleva \"imaginando ese partido bastante tiempo\"",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/19/6aff212f63924.r_d.636-466-0.png",
       "tags": [
         "partido"
       ],
