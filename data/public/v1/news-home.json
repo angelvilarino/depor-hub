@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-11-28T18:05:04Z",
+  "updatedAt": "2026-11-28T18:33:01Z",
   "sources": [
+    {
+      "id": "youtube-club",
+      "name": "RC Deportivo (YouTube)",
+      "group": "club",
+      "kind": "video",
+      "homepage": "https://www.youtube.com/@rcdeportivo",
+      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -35,6 +43,47 @@
     }
   ],
   "stories": [
+    {
+      "id": "2edf00a8fe22c5fa",
+      "title": "Rueda de prensa de Manuel Pablo tras el Unionistas de Salamanca CF 2 - 1 Fabril",
+      "url": "https://youtube.com/watch?v=owLQws86On0",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-11-28T18:30:13Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/399b33b1fc7a1ccc.webp",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "19e634f95c8c196c",
+      "title": "Marc Casadó vuelve ante los suyos",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/28/marc-casado-vuelve-ante-suyos/00031795890017796657939.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-11-28T18:22:00Z",
+      "kind": "article",
+      "summary": "Aspira a su primera titularidad en Riazor desde su grave lesión ante el Betis y ante el equipo al que todavía pertenece y en el que lleva…",
+      "thumbnailUrl": "img/news/62863638547daeff.webp",
+      "tags": [
+        "lesiones"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "1c67b917cde654ad",
+      "title": "Rodri y Joan García, novedades del Barça para visitar Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-11-28/rodri-y-joan-garcia-novedades-del-barca-para-visitar-riazor-893742.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-28T18:03:49Z",
+      "kind": "article",
+      "summary": "Flick recupera al centrocampista y al portero, además de Lamine Yamal, para medirse al Dépor en Riazor",
+      "thumbnailUrl": "img/news/913284396fc269ba.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "1ee1e232622bf83a",
       "title": "Crónica | Unionistas retrata a un Fabril sin remedio (2-1)",
@@ -74,46 +123,6 @@
       "kind": "article",
       "summary": "Las alineaciones de Hidalgo y Flick",
       "thumbnailUrl": "img/news/deaf42ae087ada3d.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "ff4b02a394c3a3de",
-      "title": "Díaz de Mera y el Dépor: de la polémica expulsión de Quique al caso Fuenlabrada",
-      "url": "https://riazor.org/diaz-de-mera-depor-expulsion-quique-fuenlabrada",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-28T15:30:09Z",
-      "kind": "article",
-      "summary": "Díaz de Mera será el encargado de arbitrar el Deportivo - Barcelona de este domingo (16:15 horas). Recordamos los seis encuentros entre el…",
-      "thumbnailUrl": null,
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "52cdecd101db668f",
-      "title": "Hansi Flick, sobre Marc Casadó: «Va a ayudar mucho al Dépor; solo puedo decir cosas positivas de él»",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/28/hansi-flick-sobre-marc-casadova-ayudar-depor-solo-puedo-decir-positivas-/00031795878349847512640.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-11-28T15:18:00Z",
-      "kind": "article",
-      "summary": "En la previa de su visita a Abanca Riazor, el técnico del Barça alaba al mediocentro blanquiazul y apunta que, para su estilo de juego…",
-      "thumbnailUrl": "img/news/4cb9cb404679d1ce.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "844b99af588d42eb",
-      "title": "El árbitro del Dépor-Barcelona: el mismo que expulsó a Quique González por una chilena",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-28/el-arbitro-del-depor-barcelona-el-mismo-que-expulso-a-quique-gonzalez-por-una-chilena-893707.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-28T13:55:23Z",
-      "kind": "article",
-      "summary": "También fue el colegiado que dirigió el partido aplazado ante el Fuenlabrada y que expulsó a Vinicius esta temporada por agarrar del pelo",
-      "thumbnailUrl": "img/news/39059c4aa53a8a06.webp",
       "tags": [
         "partido"
       ],
