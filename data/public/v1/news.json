@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T20:03:53Z",
+  "updatedAt": "2026-11-28T20:32:54Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "59ada13b29c4d549",
+      "title": "Resumen del Unionistas de Salamanca CF 2 - 1 Fabril",
+      "url": "https://youtube.com/watch?v=D36Ru9jXh04",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-11-28T19:54:52Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i1.ytimg.com/vi/D36Ru9jXh04/hqdefault.jpg",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "ea84f904674273b2",
       "title": "Voces vinculadas al Dépor analizan al Barça: «Es un equipo que te obliga a arriesgar»",
@@ -2144,21 +2159,6 @@
       "summary": "El técnico del Alavés analiza el encuentro ante el conjunto blanquiazul y admite que lleva \"imaginando ese partido bastante tiempo\"",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/19/6aff212f63924.r_d.636-466-0.png",
       "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "33f87130c0a88f1c",
-      "title": "Alberto Rodríguez pasa página tras la polémica en el Dépor ABANCA – Barça: «Es pasado, felicitar al equipo y a por el siguiente reto»",
-      "url": "https://riazor.org/alberto-rodriguez-polemica-depor-abanca-barca",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-19T16:00:58Z",
-      "kind": "article",
-      "summary": "Alberto Rodríguez dejó en el pasado el discutido tramo final de partido entre Dépor ABANCA y Barcelona. El arteixán puso el foco en el…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera",
         "partido"
       ],
       "alsoIn": []

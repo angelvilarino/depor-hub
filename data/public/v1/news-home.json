@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T20:03:53Z",
+  "updatedAt": "2026-11-28T20:32:54Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -36,6 +36,21 @@
   ],
   "stories": [
     {
+      "id": "59ada13b29c4d549",
+      "title": "Resumen del Unionistas de Salamanca CF 2 - 1 Fabril",
+      "url": "https://youtube.com/watch?v=D36Ru9jXh04",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-11-28T19:54:52Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/c5a6d32e94d03ba8.webp",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "ea84f904674273b2",
       "title": "Voces vinculadas al Dépor analizan al Barça: «Es un equipo que te obliga a arriesgar»",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/27/barca-rival-obliga-arriesgar/00031795792456847597933.htm",
@@ -58,21 +73,6 @@
       "thumbnailUrl": null,
       "tags": [
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "c44825d732dad34d",
-      "title": "Resumen del Unionistas de Salamanca CF 2 - 1 Fabril",
-      "url": "https://youtube.com/watch?v=MOIgGOnrALE",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-11-28T18:44:45Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/25b3d16dfeaed94d.webp",
-      "tags": [
-        "cantera",
-        "partido"
       ],
       "alsoIn": []
     },
