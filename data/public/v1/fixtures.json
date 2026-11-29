@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T15:25:41Z",
+  "updatedAt": "2026-11-29T15:45:51Z",
   "season": "2026-27",
   "matches": [
     {
@@ -426,8 +426,8 @@
         "crestUrl": "https://crests.football-data.org/81.png"
       },
       "score": {
-        "home": 0,
-        "away": 1,
+        "home": 1,
+        "away": 2,
         "halfTimeHome": null,
         "halfTimeAway": null,
         "winner": "AWAY_TEAM"
