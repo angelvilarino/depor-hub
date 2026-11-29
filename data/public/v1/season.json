@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:45:43Z",
+  "updatedAt": "2026-11-29T15:25:41Z",
   "season": "2026-27",
   "matchday": 14,
   "team": {
@@ -12,13 +12,13 @@
   "summary": {
     "position": 13,
     "points": 15,
-    "played": 13,
+    "played": 14,
     "won": 3,
     "drawn": 6,
-    "lost": 4,
+    "lost": 5,
     "goalsFor": 16,
-    "goalsAgainst": 17,
-    "goalDifference": -1
+    "goalsAgainst": 18,
+    "goalDifference": -2
   },
   "form": [
     {
@@ -173,17 +173,17 @@
     "summary": {
       "source": "football-data.org",
       "confidence": "verified",
-      "capturedAt": "2026-11-29T14:45:43Z"
+      "capturedAt": "2026-11-29T15:25:41Z"
     },
     "form": {
       "source": "football-data.org",
       "confidence": "verified",
-      "capturedAt": "2026-11-29T14:45:43Z"
+      "capturedAt": "2026-11-29T15:25:41Z"
     },
     "positionEvolution": {
       "source": "football-data.org (cálculo propio por jornada)",
       "confidence": "estimated",
-      "capturedAt": "2026-11-29T14:45:43Z"
+      "capturedAt": "2026-11-29T15:25:41Z"
     }
   }
 }
