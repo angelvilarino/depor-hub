@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T16:46:05Z",
+  "updatedAt": "2026-11-29T17:26:00Z",
   "season": "2026-27",
   "matches": [
     {
@@ -408,7 +408,7 @@
     {
       "id": 564766,
       "utcDate": "2026-11-29T15:15:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "home": {
@@ -427,7 +427,7 @@
       },
       "score": {
         "home": 1,
-        "away": 3,
+        "away": 5,
         "halfTimeHome": 1,
         "halfTimeAway": 2,
         "winner": "AWAY_TEAM"

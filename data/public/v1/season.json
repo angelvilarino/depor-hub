@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T16:46:05Z",
+  "updatedAt": "2026-11-29T17:26:00Z",
   "season": "2026-27",
   "matchday": 14,
   "team": {
@@ -17,10 +17,26 @@
     "drawn": 6,
     "lost": 5,
     "goalsFor": 17,
-    "goalsAgainst": 20,
-    "goalDifference": -3
+    "goalsAgainst": 22,
+    "goalDifference": -5
   },
   "form": [
+    {
+      "matchId": 564766,
+      "matchday": 14,
+      "date": "2026-11-29",
+      "opponent": {
+        "id": 81,
+        "name": "FC Barcelona",
+        "shortName": "Barça",
+        "tla": "FCB",
+        "crestUrl": "https://crests.football-data.org/81.png"
+      },
+      "home": true,
+      "scoreFor": 1,
+      "scoreAgainst": 5,
+      "result": "L"
+    },
     {
       "matchId": 564755,
       "matchday": 13,
@@ -84,22 +100,6 @@
       "scoreFor": 0,
       "scoreAgainst": 1,
       "result": "L"
-    },
-    {
-      "matchId": 564716,
-      "matchday": 9,
-      "date": "2026-10-16",
-      "opponent": {
-        "id": 88,
-        "name": "Levante UD",
-        "shortName": "Levante",
-        "tla": "LEV",
-        "crestUrl": "https://crests.football-data.org/88.png"
-      },
-      "home": true,
-      "scoreFor": 1,
-      "scoreAgainst": 1,
-      "result": "D"
     }
   ],
   "positionEvolution": [
@@ -167,23 +167,28 @@
       "matchday": 13,
       "position": 12,
       "points": 15
+    },
+    {
+      "matchday": 14,
+      "position": 13,
+      "points": 15
     }
   ],
   "provenance": {
     "summary": {
       "source": "football-data.org",
       "confidence": "verified",
-      "capturedAt": "2026-11-29T16:46:05Z"
+      "capturedAt": "2026-11-29T17:26:00Z"
     },
     "form": {
       "source": "football-data.org",
       "confidence": "verified",
-      "capturedAt": "2026-11-29T16:46:05Z"
+      "capturedAt": "2026-11-29T17:26:00Z"
     },
     "positionEvolution": {
       "source": "football-data.org (cálculo propio por jornada)",
       "confidence": "estimated",
-      "capturedAt": "2026-11-29T16:46:05Z"
+      "capturedAt": "2026-11-29T17:26:00Z"
     }
   }
 }
