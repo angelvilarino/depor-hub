@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T06:06:41Z",
+  "updatedAt": "2026-11-29T06:38:35Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "ac41cd0044b3b7d6",
+      "title": "El partido más 'difícil' de Casadó",
+      "url": "https://marca.com/futbol/barcelona/2026/11/29/partido-dificil-casado.html",
+      "sourceId": "marca",
+      "publishedAt": "2026-11-29T06:32:05Z",
+      "kind": "article",
+      "summary": "El medio, cedido al Dépor, no tiene cláusula del miedo y podrá jugar contra 'su' equipo",
+      "thumbnailUrl": "img/news/ab204061212b5f4c.webp",
+      "tags": [
+        "partido",
+        "fichajes"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "3b339739bcc9fd62",
       "title": "Los lectores de Riazor.org apuestan por agitar el once inicial para intentar dar la sorpresa ante el Barcelona",
@@ -90,20 +105,6 @@
       "summary": "Los azulgranas se enfrentan al Dépor con el objetivo de afianzar el liderato",
       "thumbnailUrl": "img/news/926294b0ac11f518.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "3a30badd101d2462",
-      "title": "El Dépor es el quinto equipo de Primera que peor se le da al Barça a domicilio",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-28/el-depor-es-el-quinto-equipo-de-primera-que-peor-se-le-da-al-barca-a-domicilio-893736.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-28T21:05:32Z",
-      "kind": "article",
-      "summary": "El conjunto azulgrana ha perdido el 39,1% de sus partidos ligueros en A Coruña, un porcentaje que solo empeoran Real Madrid, Athletic…",
-      "thumbnailUrl": "img/news/d90650f16bef7682.webp",
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
