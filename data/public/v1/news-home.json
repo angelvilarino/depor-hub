@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T19:32:47Z",
+  "updatedAt": "2026-11-29T20:04:22Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -27,6 +27,34 @@
     }
   ],
   "stories": [
+    {
+      "id": "184e37f2239fadc5",
+      "title": "La goleada no apagó la fiesta en el Abanca Riazor",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/29/goleada-apago-fiesta-abanca-riazor/00031795981185074352885.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-11-29T19:49:00Z",
+      "kind": "article",
+      "summary": "La afición respondió como se esperaba y protagonizó la mejor entrada de la temporada, animando al Dépor incluso cuando todo estaba decidido",
+      "thumbnailUrl": "img/news/8820dd86546eec75.webp",
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "4906a9cdfaa400de",
+      "title": "Galería | Búscate en la grada de Riazor durante el Dépor-Barcelona",
+      "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-11-29/galeria-buscate-en-la-grada-de-riazor-durante-el-depor-barcelona-893980.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T19:36:52Z",
+      "kind": "article",
+      "summary": "Imágenes de todos los aficionados presentes en Riazor durante el Dépor-Barcelona",
+      "thumbnailUrl": "img/news/a087e582412e86bd.webp",
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "a2421ee6748f408d",
       "title": "Loureiro: \"Estuvimos dentro del partido más de cincuenta minutos\"",
@@ -79,32 +107,6 @@
       "summary": "Ni la buena actuación de Leo Román y Loureiro pudieron frenar a un líder de Primera que no paró de generar ocasiones y que apenas concedió…",
       "thumbnailUrl": "img/news/926f65ddbdcfeebb.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "8be6aa0ba6297173",
-      "title": "Las claves del Deportivo-Barcelona: la lógica se impuso en Abanca-Riazor",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/29/claves-deportivo-barcelona-logica-impuso-abanca-riazor/00031795974977690199592.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-11-29T17:58:00Z",
-      "kind": "article",
-      "summary": "El equipo coruñés saca algunas conclusiones positivas, pero se retrata muy lejos del nivel de un grande europeo como el conjunto culé",
-      "thumbnailUrl": "img/news/20f86a747363ce1c.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "10f30784d9b4cb2c",
-      "title": "El «1x1» del Deportivo en la derrota ante el Barcelona",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/29/1x1-deportivo-derrota-ante-barcelona/00031795973778158677466.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-11-29T17:49:00Z",
-      "kind": "article",
-      "summary": "Aubameyang y Leo Román destacaron en un conjunto blanquiazul con varios suspensos",
-      "thumbnailUrl": "img/news/b114c745c8bdd318.webp",
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
