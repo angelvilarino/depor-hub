@@ -150,6 +150,7 @@ def test_two_passes_with_new_timestamps_do_not_write_again(tmp_path):
         *m.EXTRA_FILES,
         *m.SNAPSHOT_FILES,
         *m.MATCH_DETAIL_FILES,
+        *m.TITLE_DETAIL_FILES,
         *m.PLAYER_FILES,
     ],
 )
@@ -160,6 +161,7 @@ def test_examples_validate(name):
         **m.EXTRA_FILES,
         **m.SNAPSHOT_FILES,
         **m.MATCH_DETAIL_FILES,
+        **m.TITLE_DETAIL_FILES,
         **m.PLAYER_FILES,
     }[name]
     model.model_validate_json((EXAMPLES / name).read_text(encoding="utf-8"))

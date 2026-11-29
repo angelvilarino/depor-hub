@@ -1,0 +1,20 @@
+# Fichas ricas de títulos (H8).
+#
+# Una entrada por edición. `slug` es estable y se usa como nombre del fichero
+# publicado en `data/public/v1/title-details/<slug>.json`; no lo cambies si ya
+# está enlazado desde la app.
+#
+# Reglas:
+# - Solo se rellena lo que tenga fuente. Lo desconocido queda en null o en [].
+# - `status: verified` exige dos fuentes o una oficial; si solo hay una, usa
+#   `pending_verification` y rellena `provenance.confidence`.
+# - `matches` admite uno o dos partidos (ida y vuelta). Para una liga sin final,
+#   el partido es el que cerró el título y se explica en `headline`.
+# - Las imágenes no se copian: `photos`/`hero` guardan URL, crédito y licencia.
+# - La hemeroteca se enlaza; `excerpt` es una cita breve, nunca la página entera.
+# - `updatedAt` lo escribe el publicador solo cuando cambia el contenido.
+#
+# Publicación:
+#   python -m depor_hub.cli club title-details
+
+details: []

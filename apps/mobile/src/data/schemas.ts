@@ -895,6 +895,108 @@ export const Titles = z.object({
   editions: z.array(TitleEdition).default([]),
 });
 
+// Ficha rica de una edición: `title-details/<slug>.json`. Aditiva y opcional;
+// todo lo que no esté documentado llega como null o lista vacía.
+export const TitleLineup = z.object({
+  team: z.string(),
+  coach: optionalNull(),
+  starters: z.array(MatchDetailPlayer).default([]),
+  substitutes: z.array(MatchDetailPlayer).default([]),
+  sourceUrl: optionalNull(),
+});
+
+export const TitleMatch = FinalMatch.extend({
+  lineups: z.array(TitleLineup).default([]),
+});
+
+export const TitleSeasonSummary = z.object({
+  season: optionalNull(),
+  competition: optionalNull(),
+  position: z.number().int().positive().nullable().default(null),
+  points: z.number().int().nonnegative().nullable().default(null),
+  played: z.number().int().nonnegative().nullable().default(null),
+  won: z.number().int().nonnegative().nullable().default(null),
+  drawn: z.number().int().nonnegative().nullable().default(null),
+  lost: z.number().int().nonnegative().nullable().default(null),
+  goalsFor: z.number().int().nonnegative().nullable().default(null),
+  goalsAgainst: z.number().int().nonnegative().nullable().default(null),
+  topScorer: optionalNull(),
+  topScorerGoals: z.number().int().nonnegative().nullable().default(null),
+  coach: optionalNull(),
+  squad: z.array(TitleSquadMember).default([]),
+  sourceUrl: optionalNull(),
+  provenance: Provenance.nullable().default(null),
+});
+
+export const TitleVideo = z.object({
+  provider: z.literal('youtube').default('youtube'),
+  videoId: z.string().regex(/^[A-Za-z0-9_-]{11}$/),
+  title: z.string(),
+  channel: optionalNull(),
+  durationSeconds: z.number().int().nonnegative().nullable().default(null),
+  thumbnailUrl: optionalNull(),
+  publishedAt: optionalNull(),
+  official: z.boolean().default(false),
+  sourceUrl: optionalNull(),
+  status: DataStatus.default('pending_verification'),
+  capturedAt: optionalNull(),
+});
+
+export const TitlePressItem = z.object({
+  outlet: z.string(),
+  headline: z.string(),
+  date: optionalNull(),
+  url: z.string(),
+  page: optionalNull(),
+  excerpt: optionalNull(),
+  credit: optionalNull(),
+  license: optionalNull(),
+  licenseUrl: optionalNull(),
+  status: DataStatus.default('pending_verification'),
+});
+
+export const TitleCuriosity = z.object({
+  title: z.string(),
+  body: z.string(),
+  sourceUrl: optionalNull(),
+});
+
+export const TitleQuote = z.object({
+  text: z.string(),
+  author: optionalNull(),
+  role: optionalNull(),
+  date: optionalNull(),
+  sourceUrl: optionalNull(),
+});
+
+export const TitleRecord = z.object({
+  label: z.string(),
+  value: z.string(),
+  detail: optionalNull(),
+  sourceUrl: optionalNull(),
+});
+
+export const TitleDetail = z.object({
+  slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
+  competition: z.string(),
+  year: z.number().int().min(1800).max(2100),
+  season: optionalNull(),
+  status: DataStatus.default('pending_verification'),
+  headline: optionalNull(),
+  summary: optionalNull(),
+  hero: MediaRef.nullable().default(null),
+  records: z.array(TitleRecord).default([]),
+  matches: z.array(TitleMatch).default([]),
+  seasonSummary: TitleSeasonSummary.nullable().default(null),
+  videos: z.array(TitleVideo).default([]),
+  photos: z.array(MediaRef).default([]),
+  press: z.array(TitlePressItem).default([]),
+  curiosities: z.array(TitleCuriosity).default([]),
+  quotes: z.array(TitleQuote).default([]),
+  provenance: Provenance,
+  updatedAt: iso.nullable().default(null),
+});
+
 export const Rivalry = z.object({
   rival: z.string(),
   description: optionalNull(),
@@ -1174,6 +1276,15 @@ export type SponsorRoleT = z.infer<typeof SponsorRole>;
 export type TitleT = z.infer<typeof Title>;
 export type TitleEditionT = z.infer<typeof TitleEdition>;
 export type TitlesT = z.infer<typeof Titles>;
+export type TitleDetailT = z.infer<typeof TitleDetail>;
+export type TitleMatchT = z.infer<typeof TitleMatch>;
+export type TitleLineupT = z.infer<typeof TitleLineup>;
+export type TitleSeasonSummaryT = z.infer<typeof TitleSeasonSummary>;
+export type TitleVideoT = z.infer<typeof TitleVideo>;
+export type TitlePressItemT = z.infer<typeof TitlePressItem>;
+export type TitleCuriosityT = z.infer<typeof TitleCuriosity>;
+export type TitleQuoteT = z.infer<typeof TitleQuote>;
+export type TitleRecordT = z.infer<typeof TitleRecord>;
 export type FinalMatchT = z.infer<typeof FinalMatch>;
 export type GoalScorerT = z.infer<typeof GoalScorer>;
 export type TitleSquadMemberT = z.infer<typeof TitleSquadMember>;

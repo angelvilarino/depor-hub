@@ -1257,6 +1257,159 @@ class Titles(Public):
     editions: list[TitleEdition] = Field(default_factory=list)
 
 
+# --- Ficha rica de un título (H8) ---------------------------------------------
+# Documento por edición en `data/public/v1/title-details/<slug>.json`. Es
+# aditivo: `titles.json` sigue siendo la lista canónica y la app puede vivir sin
+# estas fichas. Todo lo que no esté documentado se queda en null o en lista vacía.
+
+
+class TitleLineup(Public):
+    team: str
+    coach: Optional[str] = None
+    starters: list[MatchDetailPlayer] = Field(default_factory=list)
+    substitutes: list[MatchDetailPlayer] = Field(default_factory=list)
+    source_url: Optional[str] = None
+
+
+class TitleMatch(FinalMatch):
+    """Partido de la ficha: marcador y goleadores de `FinalMatch` + alineaciones."""
+
+    lineups: list[TitleLineup] = Field(default_factory=list)
+
+
+class TitleSeasonSummary(Public):
+    season: Optional[str] = None
+    competition: Optional[str] = None
+    position: Optional[int] = Field(default=None, ge=1)
+    points: Optional[int] = Field(default=None, ge=0)
+    played: Optional[int] = Field(default=None, ge=0)
+    won: Optional[int] = Field(default=None, ge=0)
+    drawn: Optional[int] = Field(default=None, ge=0)
+    lost: Optional[int] = Field(default=None, ge=0)
+    goals_for: Optional[int] = Field(default=None, ge=0)
+    goals_against: Optional[int] = Field(default=None, ge=0)
+    top_scorer: Optional[str] = None
+    top_scorer_goals: Optional[int] = Field(default=None, ge=0)
+    coach: Optional[str] = None
+    squad: list[TitleSquadMember] = Field(default_factory=list)
+    source_url: Optional[str] = None
+    provenance: Optional[Provenance] = None
+
+
+class TitleVideo(Public):
+    """Vídeo de YouTube con metadatos mínimos; nunca se descarga el binario."""
+
+    provider: Literal["youtube"] = "youtube"
+    video_id: str
+    title: str
+    channel: Optional[str] = None
+    duration_seconds: Optional[int] = Field(default=None, ge=0)
+    thumbnail_url: Optional[str] = None
+    published_at: Optional[str] = None
+    official: bool = False
+    source_url: Optional[str] = None
+    status: DataStatus = "pending_verification"
+    captured_at: Optional[str] = None
+
+    @field_validator("video_id")
+    @classmethod
+    def _video_id(cls, v: str) -> str:
+        if not re.fullmatch(r"[A-Za-z0-9_-]{11}", v):
+            raise ValueError("videoId de YouTube inválido")
+        return v
+
+
+class TitlePressItem(Public):
+    """Recorte de hemeroteca: enlace y cita breve, nunca la página completa."""
+
+    outlet: str
+    headline: str
+    date: Optional[str] = None
+    url: str
+    page: Optional[str] = None
+    excerpt: Optional[str] = None
+    credit: Optional[str] = None
+    license: Optional[str] = None
+    license_url: Optional[str] = None
+    status: DataStatus = "pending_verification"
+
+    @field_validator("date")
+    @classmethod
+    def _date(cls, v: Optional[str]) -> Optional[str]:
+        if v is not None and not _PARTIAL_DATE.match(v):
+            raise ValueError("fecha de hemeroteca inválida")
+        return v
+
+
+class TitleCuriosity(Public):
+    title: str
+    body: str
+    source_url: Optional[str] = None
+
+
+class TitleQuote(Public):
+    text: str
+    author: Optional[str] = None
+    role: Optional[str] = None
+    date: Optional[str] = None
+    source_url: Optional[str] = None
+
+    @field_validator("date")
+    @classmethod
+    def _date(cls, v: Optional[str]) -> Optional[str]:
+        if v is not None and not _PARTIAL_DATE.match(v):
+            raise ValueError("fecha de la cita inválida")
+        return v
+
+
+class TitleRecord(Public):
+    label: str
+    value: str
+    detail: Optional[str] = None
+    source_url: Optional[str] = None
+
+
+class TitleDetail(Public):
+    """Ficha rica de una edición concreta.
+
+    `matches` admite uno o dos partidos (ida y vuelta). `updatedAt` lo rellena el
+    publicador solo cuando cambia el contenido; el YAML puede omitirlo.
+    """
+
+    slug: str
+    competition: str
+    year: int = Field(ge=1800, le=2100)
+    season: Optional[str] = None
+    status: DataStatus = "pending_verification"
+    headline: Optional[str] = None
+    summary: Optional[str] = None
+    hero: Optional[MediaRef] = None
+    records: list[TitleRecord] = Field(default_factory=list)
+    matches: list[TitleMatch] = Field(default_factory=list)
+    season_summary: Optional[TitleSeasonSummary] = None
+    videos: list[TitleVideo] = Field(default_factory=list)
+    photos: list[MediaRef] = Field(default_factory=list)
+    press: list[TitlePressItem] = Field(default_factory=list)
+    curiosities: list[TitleCuriosity] = Field(default_factory=list)
+    quotes: list[TitleQuote] = Field(default_factory=list)
+    provenance: Provenance
+    updated_at: Optional[IsoDateTime] = None
+
+    @field_validator("slug")
+    @classmethod
+    def _slug(cls, v: str) -> str:
+        if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", v):
+            raise ValueError("slug inválido: usa minúsculas, números y guiones")
+        return v
+
+    @model_validator(mode="after")
+    def _at_most_two_matches(self) -> TitleDetail:
+        if len(self.matches) > 2:
+            raise ValueError("una ficha admite como máximo ida y vuelta")
+        return self
+
+
+
 class Rivalry(Public):
     rival: str
     description: Optional[str] = None
@@ -1444,4 +1597,10 @@ SNAPSHOT_FILES: dict[str, type[Public]] = {
 # data/public/v1/match-details/<season>/<matchId>.json.
 MATCH_DETAIL_FILES: dict[str, type[Public]] = {
     "match-detail.json": MatchDetail,
+}
+
+# Ficha rica de un título (H8). El fichero real vive en
+# data/public/v1/title-details/<slug>.json.
+TITLE_DETAIL_FILES: dict[str, type[Public]] = {
+    "title-detail.json": TitleDetail,
 }

@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 
 import httpx
+import pytest
 from PIL import Image
 
 from depor_hub import models as m
@@ -11,6 +12,7 @@ from depor_hub.club_extra import (
     build_rivalries,
     build_title_details,
     load_rivalries,
+    load_title_details,
     load_titles,
     parse_bdfutbol_titles,
     parse_final_rows,
@@ -19,6 +21,7 @@ from depor_hub.club_extra import (
     parse_wikipedia_final,
     probe_media,
     publish_rivalries,
+    publish_title_details,
     publish_titles,
     titles_proposal,
     top_scorers_from_squad,
@@ -758,3 +761,58 @@ def test_rivalries_racing_santander_not_in_rivalries() -> None:
     assert not any("Santander" in n for n in names), (
         "Racing de Santander apareció en rivalries.yml sin fuente documentada"
     )
+
+
+def _title_detail_yaml(headline: str | None = None) -> str:
+    lines = [
+        "details:",
+        "- slug: copa-del-rey-1995",
+        "  competition: Copa del Rey",
+        "  year: 1995",
+        "  status: verified",
+    ]
+    if headline:
+        lines.append(f"  headline: {headline}")
+    lines.extend(
+        [
+            "  provenance:",
+            "    source: Wikipedia",
+            "    confidence: verified",
+        ]
+    )
+    return "\n".join(lines) + "\n"
+
+
+def test_title_details_publish_is_idempotent(tmp_path: Path) -> None:
+    source = tmp_path / "title-details.yml"
+    source.write_text(_title_detail_yaml(), encoding="utf-8")
+
+    changed, count = publish_title_details(source, tmp_path / "out")
+    assert (changed, count) == (True, 1)
+    target = tmp_path / "out" / "title-details" / "copa-del-rey-1995.json"
+    first = json.loads(target.read_text(encoding="utf-8"))
+    assert first["updatedAt"]
+
+    changed, _ = publish_title_details(source, tmp_path / "out")
+    assert changed is False
+    assert json.loads(target.read_text(encoding="utf-8"))["updatedAt"] == first["updatedAt"]
+
+    source.write_text(_title_detail_yaml("La primera Copa"), encoding="utf-8")
+    changed, _ = publish_title_details(source, tmp_path / "out")
+    assert changed is True
+    assert json.loads(target.read_text(encoding="utf-8"))["headline"] == "La primera Copa"
+
+
+def test_title_details_rejects_duplicate_slugs(tmp_path: Path) -> None:
+    source = tmp_path / "title-details.yml"
+    source.write_text(
+        _title_detail_yaml() + _title_detail_yaml().replace("details:\n", ""),
+        encoding="utf-8",
+    )
+    with pytest.raises(ValueError, match="duplicados"):
+        load_title_details(source)
+
+
+def test_real_title_details_file_loads() -> None:
+    details = load_title_details(MANUAL / "title-details.yml")
+    assert details == []

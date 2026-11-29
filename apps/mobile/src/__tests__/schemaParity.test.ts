@@ -23,6 +23,7 @@ const ROOTS = [
   ['squad', schemas.Squad],
   ['standings', schemas.Standings],
   ['status', schemas.Status],
+  ['title-detail', schemas.TitleDetail],
   ['titles', schemas.Titles],
 ] as const;
 

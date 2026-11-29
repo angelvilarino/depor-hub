@@ -885,6 +885,16 @@ def cmd_club_titles(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_club_title_details(args: argparse.Namespace) -> int:
+    """Publica las fichas ricas de títulos desde el YAML curado."""
+    changed, count = club_extra.publish_title_details(
+        Path(args.source), Path(args.out), force=args.force
+    )
+    print(f"changed={'true' if changed else 'false'} details={count}")
+    _gh_output(changed="true" if changed else "false")
+    return 0
+
+
 def cmd_club_rivalries(args: argparse.Namespace) -> int:
     """Publica rivalries.json rellenando el balance histórico desde BDFutbol."""
     http = PoliteClient(
@@ -1003,6 +1013,7 @@ def cmd_schemas(args: argparse.Namespace) -> int:
         **m.STATUS_FILES,
         **m.SNAPSHOT_FILES,
         **m.MATCH_DETAIL_FILES,
+        **m.TITLE_DETAIL_FILES,
         **m.PLAYER_FILES,
     }
     for name, model in models.items():
@@ -1032,15 +1043,16 @@ def cmd_validate(args: argparse.Namespace) -> int:
         validated += 1
     print(f"Validación Pydantic correcta: {validated} JSON en {directory}")
     extras = 0
-    for folder, model in (
-        ("snapshots", m.MatchSnapshot),
-        ("match-details", m.MatchDetail),
+    for folder, model, pattern in (
+        ("snapshots", m.MatchSnapshot, "*/*.json"),
+        ("match-details", m.MatchDetail, "*/*.json"),
+        ("title-details", m.TitleDetail, "*.json"),
     ):
-        for target in sorted((directory / folder).glob("*/*.json")):
+        for target in sorted((directory / folder).glob(pattern)):
             model.model_validate_json(target.read_text(encoding="utf-8"))
             extras += 1
     if extras:
-        print(f"Además, {extras} snapshots/detalles de partido válidos")
+        print(f"Además, {extras} snapshots/detalles/fichas válidos")
 
     # D1-03: cada fila de `squad.json` debe tener su detalle, y viceversa.
     squad_path = directory / "squad.json"
@@ -1848,6 +1860,14 @@ def main(argv: list[str] | None = None) -> int:
         help="No contrasta la final con Wikipedia",
     )
     titles.set_defaults(fn=cmd_club_titles)
+
+    title_details = club_sub.add_parser(
+        "title-details", help="Publica las fichas ricas de títulos (una por edición)"
+    )
+    title_details.add_argument("--source", default="data/manual/title-details.yml")
+    title_details.add_argument("--out", default="data/public/v1")
+    title_details.add_argument("--force", action="store_true")
+    title_details.set_defaults(fn=cmd_club_title_details)
 
     rivalries = club_sub.add_parser(
         "rivalries", help="Publica rivalries.json con el balance de BDFutbol"

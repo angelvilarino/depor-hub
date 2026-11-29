@@ -1,0 +1,62 @@
+{
+  "slug": "copa-del-rey-1995",
+  "competition": "Copa del Rey",
+  "year": 1995,
+  "season": "1994-95",
+  "status": "verified",
+  "headline": "La primera Copa del Rey",
+  "summary": null,
+  "hero": null,
+  "records": [],
+  "matches": [
+    {
+      "date": "1995-06-24",
+      "competition": "Copa del Rey 1994-95",
+      "round": "Final",
+      "home": "RC Deportivo de La Coruña",
+      "away": "Valencia CF",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "venue": "Estadio Santiago Bernabéu, Madrid",
+      "referee": "José María García-Aranda",
+      "goalScorers": [
+        {
+          "player": "Javier Manjarín",
+          "goals": 1,
+          "minute": null,
+          "team": "RC Deportivo de La Coruña",
+          "note": null
+        },
+        {
+          "player": "Predrag Mijatović",
+          "goals": 1,
+          "minute": null,
+          "team": "Valencia CF",
+          "note": null
+        },
+        {
+          "player": "Alfredo Santaelena",
+          "goals": 1,
+          "minute": null,
+          "team": "RC Deportivo de La Coruña",
+          "note": null
+        }
+      ],
+      "note": "Final suspendida por la lluvia el 24 de junio y reanudada el 27 de junio.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/1995_Copa_del_Rey_final",
+      "lineups": []
+    }
+  ],
+  "seasonSummary": null,
+  "videos": [],
+  "photos": [],
+  "press": [],
+  "curiosities": [],
+  "quotes": [],
+  "provenance": {
+    "source": "Wikipedia (final de la Copa del Rey), contrastado con BDFutbol",
+    "confidence": "verified",
+    "capturedAt": "2026-11-06"
+  },
+  "updatedAt": "2026-11-28T00:00:00Z"
+}

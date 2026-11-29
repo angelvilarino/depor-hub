@@ -177,6 +177,52 @@ def publish_titles(
     return _publish(titles, out_dir / "titles.json", force)
 
 
+# --- Fichas ricas de títulos -------------------------------------------------
+
+
+def load_title_details(path: Path) -> list[m.TitleDetail]:
+    raw = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    if not isinstance(raw, dict):
+        raise ValueError(f"{path} debe contener un objeto YAML")
+    details = raw.get("details", [])
+    if not isinstance(details, list):
+        raise ValueError(f"{path}: 'details' debe ser una lista")
+    loaded = [m.TitleDetail.model_validate(item) for item in details]
+    slugs = [detail.slug for detail in loaded]
+    if len(slugs) != len(set(slugs)):
+        raise ValueError(f"{path}: hay slugs duplicados")
+    return loaded
+
+
+def publish_title_details(
+    source: Path,
+    out_dir: Path,
+    force: bool = False,
+) -> tuple[bool, int]:
+    """Publica `title-details/<slug>.json` sin tocar `updatedAt` si no hay cambios."""
+    details = load_title_details(source)
+    target_dir = out_dir / "title-details"
+    changed = False
+    for detail in details:
+        body = detail.model_dump(by_alias=True, mode="json")
+        target = target_dir / f"{detail.slug}.json"
+        if target.exists() and not force:
+            try:
+                previous = json.loads(target.read_text(encoding="utf-8"))
+            except (ValueError, OSError):
+                previous = None
+            if isinstance(previous, dict) and _same_content(previous, body):
+                continue
+        body["updatedAt"] = detail.updated_at or _now()
+        m.TitleDetail.model_validate(body)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(
+            json.dumps(body, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
+        changed = True
+    return changed, len(details)
+
+
 @dataclass(frozen=True)
 class ProposedTitle:
     competition: str

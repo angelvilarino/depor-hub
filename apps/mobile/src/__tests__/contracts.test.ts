@@ -13,6 +13,7 @@ import {
   Season,
   Squad,
   Standings,
+  TitleDetail,
   Titles,
 } from '@/data/schemas';
 
@@ -40,6 +41,7 @@ describe('contratos públicos v1 (Zod espejo de Pydantic)', () => {
     ['titles.json', Titles],
     ['rivalries.json', Rivalries],
     ['snapshot.json', MatchSnapshot],
+    ['title-detail.json', TitleDetail],
   ] as const)('%s valida', (file, schema) => {
     expect(schema.safeParse(load(file)).success).toBe(true);
   });

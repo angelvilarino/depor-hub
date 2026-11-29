@@ -18,6 +18,7 @@ import {
   Season,
   Squad,
   Standings,
+  TitleDetail,
   Titles,
 } from './schemas';
 
@@ -153,5 +154,14 @@ export const useClub = () => useOptionalData('club.json', Club, NEWS_STALE_TIME)
 // Ampliaciones editoriales opcionales (H1). Un 404 significa "sin datos": la app
 // sigue usando el bloque breve de club.json y no pinta un error global.
 export const useTitles = () => useOptionalData('titles.json', Titles, NEWS_STALE_TIME);
+// Ficha rica de una edición (H8). Es opcional: si falta, la app usa la tarjeta
+// compacta de `titles.json` y no inventa secciones.
+export const useTitleDetail = (slug: string | null) =>
+  useOptionalData(
+    slug ? `title-details/${slug}.json` : '',
+    TitleDetail,
+    NEWS_STALE_TIME,
+    Boolean(slug),
+  );
 export const useRivalries = () =>
   useOptionalData('rivalries.json', Rivalries, NEWS_STALE_TIME);
