@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T17:03:33Z",
+  "updatedAt": "2026-11-29T17:32:43Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -44,6 +44,61 @@
   ],
   "stories": [
     {
+      "id": "fd6ed8cad8cd0bed",
+      "title": "El Barça impone la lógica y noquea al Deportivo en Riazor (1-5)",
+      "url": "https://riazor.org/barca-impone-logica-noquea-deportivo-riazor-1-5",
+      "sourceId": "riazor",
+      "publishedAt": "2026-11-29T17:15:24Z",
+      "kind": "article",
+      "summary": "Crónica y resultado del Deportivo - Barcelona de la jornada 14 de LaLiga EA Sports que finalizó con derrota de coruñesa ante el líder. La…",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c46943a494.r_d.1435-1085-0.jpeg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "dxt-campeon",
+          "title": "Así fue | El Barcelona atropella al Deportivo en Riazor (1-5)",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/deportivo-barcelona-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-riazor-893882.html",
+          "publishedAt": "2026-11-29T13:00:26Z"
+        },
+        {
+          "sourceId": "la-voz",
+          "title": "En directo, Deportivo - Barcelona: Mella, Bil y Giménez, titulares; Soriano, suplente",
+          "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/11/29/directo-deportivo-barcelona/01071795960329798479598.htm",
+          "publishedAt": "2026-11-29T14:46:00Z"
+        }
+      ]
+    },
+    {
+      "id": "f89e6e02f812f96e",
+      "title": "Lamine Yamal sofoca la rebeldía del Dépor ante el Barcelona: 1-5",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/29/lamine-yamal-sofoca-rebeldia-depor-ante-barcelona-1-5/00031795972404505103498.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-11-29T17:14:00Z",
+      "kind": "article",
+      "summary": "Los coruñeses soñaron en grande en un inicio de partido sensacional, pero los goles de Dani Olmo y de Raphinha le dieron la victoria a un…",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/cUFSaWf2g_BLSuhM3awRuC_c3qQ=/768x/2026/11/29/00121795970582747655205/Foto/i_20261129_173101001.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "153ba3447be97fa2",
+      "title": "Crónica | El Dépor claudica ante la suficiencia del Barça (1-5)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/cronica-el-depor-claudica-ante-la-suficiencia-del-barca-1-893907.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T17:13:05Z",
+      "kind": "article",
+      "summary": "Crónica y resultado del Dépor-Barça de LaLiga EA Sports que se disputó en Riazor",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c47a11d547.r_d.1502-1148-0.jpeg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "9d55d0bffa1e3f22",
       "title": "Una incidencia en los servidores de LaLiga provoca y fallo en los tornos y enormes colas en Riazor antes del Dépor-Barça",
       "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/una-incidencia-en-los-servidores-de-laliga-provoca-y-fallo-en-los-tornos-y-enormes-colas-en-riazor-antes-del-depor-barca-893912.html",
@@ -56,31 +111,6 @@
         "club"
       ],
       "alsoIn": []
-    },
-    {
-      "id": "fd6ed8cad8cd0bed",
-      "title": "Deportivo-Barcelona en directo | Llega el cuarto del Barça, marca Raphinha (1-4)",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/deportivo-barcelona-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-riazor-893882.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-29T13:00:26Z",
-      "kind": "article",
-      "summary": "El Dépor busca dar la sorpresa ante el líder de la categoría",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c46943a494.r_d.1435-1085-0.jpeg",
-      "tags": [],
-      "alsoIn": [
-        {
-          "sourceId": "riazor",
-          "title": "Deportivo 1–1 Barcelona, en directo | Gol de Aubameyang",
-          "url": "https://riazor.org/deportivo-barcelona-en-directo",
-          "publishedAt": "2026-11-29T14:00:26Z"
-        },
-        {
-          "sourceId": "la-voz",
-          "title": "En directo, Deportivo - Barcelona: Mella, Bil y Giménez, titulares; Soriano, suplente",
-          "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/11/29/directo-deportivo-barcelona/01071795960329798479598.htm",
-          "publishedAt": "2026-11-29T14:46:00Z"
-        }
-      ]
     },
     {
       "id": "0b535b86d00dbe2a",
@@ -2134,34 +2164,6 @@
       "thumbnailUrl": null,
       "tags": [
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "1864796d17122b17",
-      "title": "Previa | Aterrizaje incómodo en Palamós",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor-femenino/2026-11-20/previa-aterrizaje-incomodo-en-palamos-892221.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-20T18:40:07Z",
-      "kind": "article",
-      "summary": "El Dépor busca trasladar la buena energía a Badalona para superar a un rival que acumula ocho jornadas sin ganar",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/15/6af9e9c43351a.jpeg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "7cac452612ff6a94",
-      "title": "Josema Giménez se hace de hierro en el Dépor",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/20/josemagimenez-hierro-depor/00031795188276124276940.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-11-20T18:25:01Z",
-      "kind": "article",
-      "summary": "Tras catorce partes de lesiones y 498 días de baja en el Atlético desde el 2022, enlaza nueve titularidades seguidas por primera vez en 42…",
-      "thumbnailUrl": "https://cflvdg.avoz.es/sc/nj-60VMx6Ov2IPub4pLg7gHI1gc=/768x/2026/11/20/00121795188542850798594/Foto/h_20261103_145510000.jpg",
-      "tags": [
-        "lesiones"
       ],
       "alsoIn": []
     }
