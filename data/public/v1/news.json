@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T08:05:46Z",
+  "updatedAt": "2026-11-29T10:04:10Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "ffe7ca021cc74ed3",
+      "title": "El Dépor, más de moda que nunca: así son sus primeras prendas con ZARA",
+      "url": "https://riazor.org/depor-mas-moda-nunca-asi-son-primeras-prendas-zara",
+      "sourceId": "riazor",
+      "publishedAt": "2026-11-29T09:43:49Z",
+      "kind": "article",
+      "summary": "El club coruñés y la firma textil han dado a conocer algunas de las primeras prenda de su colaboración. De momento sin fecha de venta. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "ac41cd0044b3b7d6",
       "title": "El partido más 'difícil' de Casadó",
@@ -2128,18 +2142,6 @@
         "partido",
         "cantera"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "f59c074d96ba6b7e",
-      "title": "Hidalgo no rebaja la exigencia pese al buen inicio del Dépor: \"Tenemos que ir a nuestro límite siempre y estar alerta\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-20/hidalgo-no-rebaja-la-exigencia-pese-al-buen-inicio-del-depor-tenemos-que-ir-a-nuestro-limite-siempre-y-estar-alerta-892125.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-20T12:11:24Z",
-      "kind": "article",
-      "summary": "El técnico habló sobre el Alavés-Deportivo y reconoció que Casadó está disponible para jugar \"los 90 minutos\"",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/10/11/6acbbd2cb7e45.r_d.1462-1071-0.JPG",
-      "tags": [],
       "alsoIn": []
     }
   ]

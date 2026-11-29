@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T08:05:46Z",
+  "updatedAt": "2026-11-29T10:04:10Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "ffe7ca021cc74ed3",
+      "title": "El Dépor, más de moda que nunca: así son sus primeras prendas con ZARA",
+      "url": "https://riazor.org/depor-mas-moda-nunca-asi-son-primeras-prendas-zara",
+      "sourceId": "riazor",
+      "publishedAt": "2026-11-29T09:43:49Z",
+      "kind": "article",
+      "summary": "El club coruñés y la firma textil han dado a conocer algunas de las primeras prenda de su colaboración. De momento sin fecha de venta. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "ac41cd0044b3b7d6",
       "title": "El partido más 'difícil' de Casadó",
@@ -92,18 +106,6 @@
       "kind": "article",
       "summary": "Los dos defensas son los únicos blanquiazules que saben lo que es ganar al cuadro azulgrana",
       "thumbnailUrl": "img/news/604d45f530223ec9.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "10fe6c4705691cd1",
-      "title": "Deportivo - Barcelona: El Barça se rearma",
-      "url": "https://marca.com/futbol/barcelona/2026/11/29/deportivo-barcelona-barca-rearma.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-11-28T23:40:22Z",
-      "kind": "article",
-      "summary": "Los azulgranas se enfrentan al Dépor con el objetivo de afianzar el liderato",
-      "thumbnailUrl": "img/news/926294b0ac11f518.webp",
       "tags": [],
       "alsoIn": []
     }
