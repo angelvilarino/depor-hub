@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T15:32:39Z",
+  "updatedAt": "2026-11-29T16:04:19Z",
   "sources": [
     {
       "id": "riazor",
@@ -50,25 +50,6 @@
       "alsoIn": []
     },
     {
-      "id": "0b535b86d00dbe2a",
-      "title": "En directo, Deportivo - Barcelona: Mella, Bil y Giménez, titulares; Soriano, suplente",
-      "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/11/29/directo-deportivo-barcelona/01071795960329798479598.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-11-29T14:46:00Z",
-      "kind": "article",
-      "summary": "El conjunto azulgrana, que sale con Lamine Yamal, Gordon y Raphinha en ataque, regresa a Abanca Riazor casi nueve años después del último…",
-      "thumbnailUrl": "img/news/bb2632bb9680b28b.webp",
-      "tags": [],
-      "alsoIn": [
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Deportivo-Barcelona en directo | Mario Soriano, suplente",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/deportivo-barcelona-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-riazor-893882.html",
-          "publishedAt": "2026-11-29T13:00:26Z"
-        }
-      ]
-    },
-    {
       "id": "fd6ed8cad8cd0bed",
       "title": "Deportivo 1–1 Barcelona, en directo | Gol de Aubameyang",
       "url": "https://riazor.org/deportivo-barcelona-en-directo",
@@ -87,6 +68,27 @@
           "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/deportivo-barcelona-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-riazor-893882.html",
           "publishedAt": "2026-11-29T13:00:26Z"
         },
+        {
+          "sourceId": "la-voz",
+          "title": "En directo, Deportivo - Barcelona: Mella, Bil y Giménez, titulares; Soriano, suplente",
+          "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/11/29/directo-deportivo-barcelona/01071795960329798479598.htm",
+          "publishedAt": "2026-11-29T14:46:00Z"
+        }
+      ]
+    },
+    {
+      "id": "0b535b86d00dbe2a",
+      "title": "Deportivo-Barcelona en directo | Gol de Dani Olmo (1-2)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/deportivo-barcelona-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-riazor-893882.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T13:00:26Z",
+      "kind": "article",
+      "summary": "El Dépor busca dar la sorpresa ante el líder de la categoría",
+      "thumbnailUrl": "img/news/7665184452f07717.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": [
         {
           "sourceId": "la-voz",
           "title": "En directo, Deportivo - Barcelona: Mella, Bil y Giménez, titulares; Soriano, suplente",
