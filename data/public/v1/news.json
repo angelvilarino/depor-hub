@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T10:04:10Z",
+  "updatedAt": "2026-11-29T13:32:48Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "fd6ed8cad8cd0bed",
+      "title": "Deportivo-Barcelona en directo | Previa y minuto a minuto de todo lo que ocurra en Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/deportivo-barcelona-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-riazor-893882.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T13:00:26Z",
+      "kind": "article",
+      "summary": "El Dépor busca dar la sorpresa ante el líder de la categoría",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/29/6b0c10169e96f.png",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "ffe7ca021cc74ed3",
       "title": "El Dépor, más de moda que nunca: así son sus primeras prendas con ZARA",
@@ -2127,21 +2141,6 @@
       "summary": "El delantero gabonés ha viajado junto al resto del equipo, aunque sus sensaciones dictaminarán de cuántos minutos dispone",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/20/6b00786ea4d3a.jfif",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "18a0923b8abbd913",
-      "title": "Manuel Pablo: \"Nuestra línea debe ser la de estos últimos partidos\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-11-20/manuel-pablo-nuestra-linea-debe-ser-la-de-estos-ultimos-partidos-892101.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-20T12:16:30Z",
-      "kind": "article",
-      "summary": "El técnico destaca la mejoría competitiva del Fabril, aunque insiste en la necesidad de corregir los errores, en especial a balón parado",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/12/6af5dd331dad5.r_d.1699-868-0.jpg",
-      "tags": [
-        "partido",
-        "cantera"
-      ],
       "alsoIn": []
     }
   ]

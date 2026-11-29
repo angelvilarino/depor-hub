@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T10:04:10Z",
+  "updatedAt": "2026-11-29T13:32:48Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "fd6ed8cad8cd0bed",
+      "title": "Deportivo-Barcelona en directo | Previa y minuto a minuto de todo lo que ocurra en Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/deportivo-barcelona-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-riazor-893882.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T13:00:26Z",
+      "kind": "article",
+      "summary": "El Dépor busca dar la sorpresa ante el líder de la categoría",
+      "thumbnailUrl": "img/news/1bef12dc7c56c007.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "ffe7ca021cc74ed3",
       "title": "El Dépor, más de moda que nunca: así son sus primeras prendas con ZARA",
@@ -95,18 +109,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "143c1392e6c8e3b8",
-      "title": "Giménez y Altimira, las dos excepciones de la plantilla del Dépor ante el Barcelona",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/gimenez-y-altimira-las-dos-excepciones-de-la-plantilla-del-depor-ante-el-barcelona-893771.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-29T04:00:00Z",
-      "kind": "article",
-      "summary": "Los dos defensas son los únicos blanquiazules que saben lo que es ganar al cuadro azulgrana",
-      "thumbnailUrl": "img/news/604d45f530223ec9.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
