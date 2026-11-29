@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T00:11:14Z",
+  "updatedAt": "2026-11-29T04:32:39Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,47 @@
     }
   ],
   "stories": [
+    {
+      "id": "d3dfe212532fac8a",
+      "title": "Óscar Hernández, de recomendar el fichaje de Lamine por el Barça a intentar frenarle en Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/oscar-hernandez-de-recomendar-el-fichaje-de-lamine-por-el-barca-a-intentar-frenarle-en-riazor-893719.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T04:00:00Z",
+      "kind": "article",
+      "summary": "Óscar Hernández, asistente técnico del Dépor, fue clave en la llegada de Lamine Yamal al club azulgrana hace doce años",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0aec1530aac.r_d.1434-865-0.jpg",
+      "tags": [
+        "fichajes",
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "2ca38af80a45078a",
+      "title": "El Dépor lidera los errores que acaban en gol justo antes de recibir a un Barça feroz",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/el-depor-lidera-los-errores-que-acaban-en-gol-justo-antes-de-recibir-a-un-barca-feroz-893728.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T04:00:00Z",
+      "kind": "article",
+      "summary": "Los blanquiazules acumulan seis fallos que costaron tantos y se miden a un equipo que destaca por su presión",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0afeba2a121.r_d.1371-1170-0.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "143c1392e6c8e3b8",
+      "title": "Giménez y Altimira, las dos excepciones de la plantilla del Dépor ante el Barcelona",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/gimenez-y-altimira-las-dos-excepciones-de-la-plantilla-del-depor-ante-el-barcelona-893771.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T04:00:00Z",
+      "kind": "article",
+      "summary": "Los dos defensas son los únicos blanquiazules que saben lo que es ganar al cuadro azulgrana",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/28/6b0b22c413616.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "10fe6c4705691cd1",
       "title": "Deportivo - Barcelona: El Barça se rearma",
@@ -106,6 +147,20 @@
       "summary": "«El problema es el ecosistema, el entramado que construyen y la forma en que aparecen en los espacios», apuntan sobre el juego del cuadro…",
       "thumbnailUrl": "https://cflvdg.avoz.es/sc/Aj_VlPI5fRTGHBDIGyo9msjrnek=/768x/2026/11/27/00121795792681629428482/Foto/reu_20261031_205527835.jpg",
       "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "20365c1491f1a007",
+      "title": "Manuel Pablo: \"Son errores que pagamos nosotros y son nuestra culpa\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-11-28/manuel-pablo-son-errores-que-pagamos-nosotros-y-son-nuestra-culpa-893772.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-28T19:23:50Z",
+      "kind": "article",
+      "summary": "El técnico del Fabril reconoce que no han estado a la altura de las circunstancias en el Reina Sofía",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/12/6af5dd331dad5.r_d.1699-868-0.jpg",
+      "tags": [
+        "cantera"
+      ],
       "alsoIn": []
     },
     {
@@ -2099,63 +2154,6 @@
       "tags": [
         "lesiones",
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "fc7fbaa691f4adbf",
-      "title": "Rueda de prensa de Antonio Hidalgo previa al Deportivo Alavés - RC Deportivo",
-      "url": "https://youtube.com/watch?v=5SxxebemncQ",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-11-20T10:50:08Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i2.ytimg.com/vi/5SxxebemncQ/hqdefault.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "716b9ff9c51f6a7b",
-      "title": "Rueda de prensa de Manuel Pablo previa al Fabril - CD Coria",
-      "url": "https://youtube.com/watch?v=hCV6oMHG_oM",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-11-20T10:38:00Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i1.ytimg.com/vi/hCV6oMHG_oM/hqdefault.jpg",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "de2f676935d4600e",
-      "title": "El giro de la cantera del Deportivo: Abegondo quiere ser más vertical",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/10/15/abegondo-quiere-vertical/00031792058128244164695.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-11-20T04:00:00Z",
-      "kind": "article",
-      "summary": "Busca este curso ser más directo hacia la meta rival y se abre a los dos delanteros, siguiendo los pasos del primer equipo",
-      "thumbnailUrl": "https://cflvdg.avoz.es/sc/XNkeQT9TKCDyR0ZPB3U4NKbiwTI=/768x/2026/10/15/00121792058042211718634/Foto/h_20260905_160516014.jpg",
-      "tags": [
-        "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "0e0ce0839b9defd3",
-      "title": "Leo Román, portero del Deportivo: «Se me ha castigado mucho»",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/19/leo-roman-me-castigado-/00031795110315508757398.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-11-20T04:00:00Z",
-      "kind": "article",
-      "summary": "«El partido contra el Espanyol fue una liberación, sentí que el fútbol me devolvía todo el trabajo que estoy haciendo en silencio»…",
-      "thumbnailUrl": "https://cflvdg.avoz.es/sc/l1h_0TdRo09QUT0tijoIZ-B6H5c=/768x/2026/11/19/00121795106522802988580/Foto/h_20261119_141521001.jpg",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }

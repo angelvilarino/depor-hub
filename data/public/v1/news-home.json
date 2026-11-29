@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-11-29T00:11:14Z",
+  "updatedAt": "2026-11-29T04:32:39Z",
   "sources": [
-    {
-      "id": "youtube-club",
-      "name": "RC Deportivo (YouTube)",
-      "group": "club",
-      "kind": "video",
-      "homepage": "https://www.youtube.com/@rcdeportivo",
-      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "id": "riazor",
-      "name": "Riazor.org",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.riazor.org/",
-      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
-    },
     {
       "id": "dxt-campeon",
       "name": "DXT Campeón",
@@ -24,14 +8,6 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
-    },
-    {
-      "id": "la-voz",
-      "name": "La Voz de Galicia",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
-      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     },
     {
       "id": "marca",
@@ -43,6 +19,47 @@
     }
   ],
   "stories": [
+    {
+      "id": "d3dfe212532fac8a",
+      "title": "Óscar Hernández, de recomendar el fichaje de Lamine por el Barça a intentar frenarle en Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/oscar-hernandez-de-recomendar-el-fichaje-de-lamine-por-el-barca-a-intentar-frenarle-en-riazor-893719.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T04:00:00Z",
+      "kind": "article",
+      "summary": "Óscar Hernández, asistente técnico del Dépor, fue clave en la llegada de Lamine Yamal al club azulgrana hace doce años",
+      "thumbnailUrl": "img/news/303d80741bafc261.webp",
+      "tags": [
+        "fichajes",
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "2ca38af80a45078a",
+      "title": "El Dépor lidera los errores que acaban en gol justo antes de recibir a un Barça feroz",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/el-depor-lidera-los-errores-que-acaban-en-gol-justo-antes-de-recibir-a-un-barca-feroz-893728.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T04:00:00Z",
+      "kind": "article",
+      "summary": "Los blanquiazules acumulan seis fallos que costaron tantos y se miden a un equipo que destaca por su presión",
+      "thumbnailUrl": "img/news/3ff81a5f9725064f.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "143c1392e6c8e3b8",
+      "title": "Giménez y Altimira, las dos excepciones de la plantilla del Dépor ante el Barcelona",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/gimenez-y-altimira-las-dos-excepciones-de-la-plantilla-del-depor-ante-el-barcelona-893771.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T04:00:00Z",
+      "kind": "article",
+      "summary": "Los dos defensas son los únicos blanquiazules que saben lo que es ganar al cuadro azulgrana",
+      "thumbnailUrl": "img/news/604d45f530223ec9.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "10fe6c4705691cd1",
       "title": "Deportivo - Barcelona: El Barça se rearma",
@@ -79,47 +96,6 @@
       "summary": "Ximo, Quagliata, Leo Román, Yeremay y Altimira, entre otros, protagonizan las primeras imágenes de la línea especial por el 120…",
       "thumbnailUrl": "img/news/c1582698fa8b0c05.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "59ada13b29c4d549",
-      "title": "Resumen del Unionistas de Salamanca CF 2 - 1 Fabril",
-      "url": "https://youtube.com/watch?v=D36Ru9jXh04",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-11-28T19:54:52Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/c5a6d32e94d03ba8.webp",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "ea84f904674273b2",
-      "title": "Voces vinculadas al Dépor analizan al Barça: «Es un equipo que te obliga a arriesgar»",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/27/barca-rival-obliga-arriesgar/00031795792456847597933.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-11-28T19:24:00Z",
-      "kind": "article",
-      "summary": "«El problema es el ecosistema, el entramado que construyen y la forma en que aparecen en los espacios», apuntan sobre el juego del cuadro…",
-      "thumbnailUrl": "img/news/852749de106e1eb1.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "255c84336545123a",
-      "title": "Una semana lejos de Abegondo para el Deportivo: Portugalete y Santander con Bilbao como base",
-      "url": "https://riazor.org/semana-deportivo-portugalete-santander-bilbao-base",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-28T19:00:41Z",
-      "kind": "article",
-      "summary": "El Deportivo se concentrará esta semana en Bilbao. No volverá a A Coruña tras la eliminatoria copera en Portugalete y viajará el viernes a…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera"
-      ],
       "alsoIn": []
     }
   ]
