@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T04:32:39Z",
+  "updatedAt": "2026-11-29T06:06:41Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "3b339739bcc9fd62",
+      "title": "Los lectores de Riazor.org apuestan por agitar el once inicial para intentar dar la sorpresa ante el Barcelona",
+      "url": "https://riazor.org/los-lectores-de-riazor-org-apuestan-por-agitar-el-once-inicial-para-intentar-dar-la-sorpresa-ante-el-barcelona",
+      "sourceId": "riazor",
+      "publishedAt": "2026-11-29T06:00:05Z",
+      "kind": "article",
+      "summary": "El Deportivo recibe este domingo en Riazor a todo un Barcelona que llega como líder y con todas sus estrellas al frente de la expedición…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "d3dfe212532fac8a",
       "title": "Óscar Hernández, de recomendar el fichaje de Lamine por el Barça a intentar frenarle en Riazor",
@@ -2141,21 +2153,6 @@
           "publishedAt": "2026-11-20T10:28:39Z"
         }
       ]
-    },
-    {
-      "id": "c1bf946989a195a5",
-      "title": "Manuel Pablo confirma que Manu Ferreiro sufre una rotura",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-11-20/manuel-pablo-confirma-que-manu-ferreiro-sufre-una-rotura-892119.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-20T11:31:21Z",
-      "kind": "article",
-      "summary": "El mediapunta lucense sigue pendiente de pruebas, pero el técnico del Fabril descarta un regreso a corto plazo",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/20/6b002ed6e86e5.r_d.706-650-0.jpg",
-      "tags": [
-        "lesiones",
-        "cantera"
-      ],
-      "alsoIn": []
     }
   ]
 }

@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-11-29T04:32:39Z",
+  "updatedAt": "2026-11-29T06:06:41Z",
   "sources": [
+    {
+      "id": "riazor",
+      "name": "Riazor.org",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.riazor.org/",
+      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
+    },
     {
       "id": "dxt-campeon",
       "name": "DXT Campeón",
@@ -19,6 +27,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "3b339739bcc9fd62",
+      "title": "Los lectores de Riazor.org apuestan por agitar el once inicial para intentar dar la sorpresa ante el Barcelona",
+      "url": "https://riazor.org/los-lectores-de-riazor-org-apuestan-por-agitar-el-once-inicial-para-intentar-dar-la-sorpresa-ante-el-barcelona",
+      "sourceId": "riazor",
+      "publishedAt": "2026-11-29T06:00:05Z",
+      "kind": "article",
+      "summary": "El Deportivo recibe este domingo en Riazor a todo un Barcelona que llega como líder y con todas sus estrellas al frente de la expedición…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "d3dfe212532fac8a",
       "title": "Óscar Hernández, de recomendar el fichaje de Lamine por el Barça a intentar frenarle en Riazor",
@@ -84,18 +104,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "179ed011321819f4",
-      "title": "El Dépor enseña las primeras prendas de su colección con Zara",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-28/el-depor-ensena-las-primeras-prendas-de-su-coleccion-con-zara-893808.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-28T20:36:36Z",
-      "kind": "article",
-      "summary": "Ximo, Quagliata, Leo Román, Yeremay y Altimira, entre otros, protagonizan las primeras imágenes de la línea especial por el 120…",
-      "thumbnailUrl": "img/news/c1582698fa8b0c05.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
