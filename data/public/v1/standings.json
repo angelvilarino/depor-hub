@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T16:25:51Z",
+  "updatedAt": "2026-11-29T16:46:05Z",
   "season": "2026-27",
   "matchday": 14,
   "table": [
@@ -17,9 +17,9 @@
       "draw": 0,
       "lost": 1,
       "points": 39,
-      "goalsFor": 53,
+      "goalsFor": 54,
       "goalsAgainst": 16,
-      "goalDifference": 37,
+      "goalDifference": 38,
       "form": null
     },
     {
@@ -246,8 +246,8 @@
       "lost": 5,
       "points": 15,
       "goalsFor": 17,
-      "goalsAgainst": 19,
-      "goalDifference": -2,
+      "goalsAgainst": 20,
+      "goalDifference": -3,
       "form": null
     },
     {
