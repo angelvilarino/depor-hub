@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T18:32:34Z",
+  "updatedAt": "2026-11-29T19:03:56Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -44,6 +44,34 @@
   ],
   "stories": [
     {
+      "id": "bd8b1f15a0c33442",
+      "title": "Rueda de prensa de Antonio Hidalgo tras el RC Deportivo 1 - 5 FC Barcelona",
+      "url": "https://youtube.com/watch?v=LzaG_5YFtWQ",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-11-29T18:40:53Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i1.ytimg.com/vi/LzaG_5YFtWQ/hqdefault.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "b9b417daadafdb30",
+      "title": "Casadó: \"Con 1-4 en contra, la afición estaba cantando. Yo esto aún no lo había vivido\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/casado-con-1-4-en-contra-la-aficion-estaba-cantando-yo-esto-aun-no-lo-habia-vivido-893951.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T18:34:31Z",
+      "kind": "article",
+      "summary": "El mediocentro admitió que fue \"especial\" jugar contra el Barça: \"Son mis amigos\"",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/29/6b0c6f7283400.jpg",
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "1c0cc17bfb700778",
       "title": "Comparecencia de Marc Casadó tras el RC Deportivo 1 - 5 FC Barcelona",
       "url": "https://youtube.com/watch?v=53bXsmap0G4",
@@ -52,6 +80,44 @@
       "kind": "video",
       "summary": null,
       "thumbnailUrl": "https://i2.ytimg.com/vi/53bXsmap0G4/hqdefault.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "e7e2689aaddfa869",
+      "title": "Demasiado arsenal del Barcelona para este Dépor",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/29/arsenal-barcelona-depor/00031795976077072598461.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-11-29T18:16:00Z",
+      "kind": "article",
+      "summary": "Ni la buena actuación de Leo Román y Loureiro pudieron frenar a un líder de Primera que no paró de generar ocasiones y que apenas concedió…",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/Is2n5ZIHKhb2IrVcXiq94i5dj9M=/768x/2026/11/29/00121795976163208913300/Foto/i_20261129_184805004.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "8be6aa0ba6297173",
+      "title": "Las claves del Deportivo-Barcelona: la lógica se impuso en Abanca-Riazor",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/29/claves-deportivo-barcelona-logica-impuso-abanca-riazor/00031795974977690199592.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-11-29T17:58:00Z",
+      "kind": "article",
+      "summary": "El equipo coruñés saca algunas conclusiones positivas, pero se retrata muy lejos del nivel de un grande europeo como el conjunto culé",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/ljYZicikIiDoR2XNpte-FRL_y40=/768x/2026/11/29/00121795975021836285686/Foto/i_20261129_184710001.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "10f30784d9b4cb2c",
+      "title": "El «1x1» del Deportivo en la derrota ante el Barcelona",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/29/1x1-deportivo-derrota-ante-barcelona/00031795973778158677466.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-11-29T17:49:00Z",
+      "kind": "article",
+      "summary": "Aubameyang y Leo Román destacaron en un conjunto blanquiazul con varios suspensos",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/JHhoBvgDcCJYsYF8aSjleYIhizg=/768x/2026/11/29/00121795970643151290684/Foto/i_20261129_172513001.jpg",
       "tags": [
         "partido"
       ],
@@ -140,6 +206,31 @@
         "club"
       ],
       "alsoIn": []
+    },
+    {
+      "id": "eeb2c8415f2f6330",
+      "title": "Así fue | El Deportivo cae goleado ante el Barcelona Riazor (1-5)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/deportivo-barcelona-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-riazor-893882.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T13:00:26Z",
+      "kind": "article",
+      "summary": "El Dépor busca dar la sorpresa ante el líder de la categoría",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c46943a494.r_d.1435-1085-0.jpeg",
+      "tags": [],
+      "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "El Barça impone la lógica y noquea al Deportivo en Riazor (1-5)",
+          "url": "https://riazor.org/barca-impone-logica-noquea-deportivo-riazor-1-5",
+          "publishedAt": "2026-11-29T17:15:24Z"
+        },
+        {
+          "sourceId": "la-voz",
+          "title": "En directo, Deportivo - Barcelona: Mella, Bil y Giménez, titulares; Soriano, suplente",
+          "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/11/29/directo-deportivo-barcelona/01071795960329798479598.htm",
+          "publishedAt": "2026-11-29T14:46:00Z"
+        }
+      ]
     },
     {
       "id": "eeb2c8415f2f6330",
@@ -2104,89 +2195,6 @@
       "thumbnailUrl": "https://i1.ytimg.com/vi/pHYNWWBGV6E/hqdefault.jpg",
       "tags": [
         "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "c9eb11c6e0d9f3d4",
-      "title": "Resumen del FC Badalona Women 2 - 1 Dépor ABANCA",
-      "url": "https://youtube.com/watch?v=sBLRvldTdQg",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-11-21T13:40:12Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i4.ytimg.com/vi/sBLRvldTdQg/hqdefault.jpg",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "586b64ff0c8c3721",
-      "title": "Crónica | El Dépor prolonga la resaca y cae ante el Badalona (2-1)",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor-femenino/2026-11-21/cronica-el-depor-prolonga-la-resaca-y-cae-ante-el-badalona-2-892331.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-21T13:00:08Z",
-      "kind": "article",
-      "summary": "El equipo coruñés, sin ideas, no fue capaz de puntuar ante un rival que acumulaba ocho jornadas sin ganar",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/21/6b0186a9798f4.r_d.802-561-0.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "92819d52946f9597",
-      "title": "En directo: Alavés - Deportivo; Aubameyang, principal novedad en un once sin Bil Nsongo",
-      "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/11/21/directo-alaves-deportivo/01071795260778247774595.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-11-21T12:29:00Z",
-      "kind": "article",
-      "summary": "El conjunto coruñés visita Mendizorroza en busca de su segundo triunfo liguero a domicilio",
-      "thumbnailUrl": "https://cflvdg.avoz.es/sc/iwXx9gHe8_ErFdUUparlpBNyoiQ=/768x/2026/11/21/00121795260842062843773/Foto/j_20261107_171916000.jpg",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "15dd583d9af8d9e7",
-      "title": "Así te contamos el Alavés 3–1 Deportivo: Ángel Pérez, Boyé y Denis Suárez condenan al Dépor",
-      "url": "https://riazor.org/alaves-deportivo-en-directo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-21T12:00:30Z",
-      "kind": "article",
-      "summary": "Sigue en directo el Alavés – Deportivo de LaLiga (21 de noviembre, 14:00 horas, Mendizorrotza): alineaciones, goles, resultado y minuto a…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "9d6cc8cb0250bca2",
-      "title": "Alavés-Dépor, en directo: alineaciones, previa y minuto a minuto de la jornada 13 de Primera",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-21/alaves-depor-en-directo-alineaciones-previa-y-minuto-a-minuto-de-la-jornada-13-de-primera-892336.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-21T11:38:24Z",
-      "kind": "article",
-      "summary": "Sigue con nosotros todo lo que ocurra en Mendizorroza en el regreso de LaLiga",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/21/6b019c3ea3108.JPG",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "5c52218dce02b204",
-      "title": "De la visita a un vecino en Vilagarcía a la carambola para volver a Zaragoza: los 17 posibles rivales del Dépor en la segunda ronda de la Copa",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-21/de-la-visita-a-un-vecino-en-vilagarcia-a-la-carambola-para-volver-a-zaragoza-los-17-posibles-rivales-del-depor-en-la-segunda-ronda-de-la-copa-892333.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-21T11:24:50Z",
-      "kind": "article",
-      "summary": "El equipo blanquiazul conocerá este lunes el destino para la nueva eliminatoria del torneo del KO de principios de diciembre",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/19/6aff37ef935d4.r_d.1500-1000-0.jpg",
-      "tags": [
         "partido"
       ],
       "alsoIn": []
