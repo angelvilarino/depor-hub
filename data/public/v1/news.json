@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T16:04:19Z",
+  "updatedAt": "2026-11-29T16:32:40Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -59,22 +59,20 @@
     },
     {
       "id": "fd6ed8cad8cd0bed",
-      "title": "Deportivo 1–1 Barcelona, en directo | Gol de Aubameyang",
-      "url": "https://riazor.org/deportivo-barcelona-en-directo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-29T14:00:26Z",
+      "title": "Deportivo-Barcelona en directo | Marca Raphinha el tercero (1-3)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/deportivo-barcelona-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-riazor-893882.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T13:00:26Z",
       "kind": "article",
-      "summary": "Sigue en directo el Deportivo – Barcelona de LaLiga (29 de noviembre, 16:15 horas, Riazor): alineaciones, goles, resultado y minuto a…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/29/6b0c10169e96f.png",
-      "tags": [
-        "partido"
-      ],
+      "summary": "El Dépor busca dar la sorpresa ante el líder de la categoría",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c46943a494.r_d.1435-1085-0.jpeg",
+      "tags": [],
       "alsoIn": [
         {
-          "sourceId": "dxt-campeon",
-          "title": "Deportivo-Barcelona en directo | ¡Empata Aubameyang! (1-1)",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/deportivo-barcelona-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-riazor-893882.html",
-          "publishedAt": "2026-11-29T13:00:26Z"
+          "sourceId": "riazor",
+          "title": "Deportivo 1–1 Barcelona, en directo | Gol de Aubameyang",
+          "url": "https://riazor.org/deportivo-barcelona-en-directo",
+          "publishedAt": "2026-11-29T14:00:26Z"
         },
         {
           "sourceId": "la-voz",

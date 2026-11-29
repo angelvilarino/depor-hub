@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T16:04:19Z",
+  "updatedAt": "2026-11-29T16:32:40Z",
   "sources": [
     {
       "id": "riazor",
@@ -51,44 +51,21 @@
     },
     {
       "id": "fd6ed8cad8cd0bed",
-      "title": "Deportivo 1–1 Barcelona, en directo | Gol de Aubameyang",
-      "url": "https://riazor.org/deportivo-barcelona-en-directo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-29T14:00:26Z",
-      "kind": "article",
-      "summary": "Sigue en directo el Deportivo – Barcelona de LaLiga (29 de noviembre, 16:15 horas, Riazor): alineaciones, goles, resultado y minuto a…",
-      "thumbnailUrl": "img/news/1bef12dc7c56c007.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Deportivo-Barcelona en directo | ¡Empata Aubameyang! (1-1)",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/deportivo-barcelona-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-riazor-893882.html",
-          "publishedAt": "2026-11-29T13:00:26Z"
-        },
-        {
-          "sourceId": "la-voz",
-          "title": "En directo, Deportivo - Barcelona: Mella, Bil y Giménez, titulares; Soriano, suplente",
-          "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/11/29/directo-deportivo-barcelona/01071795960329798479598.htm",
-          "publishedAt": "2026-11-29T14:46:00Z"
-        }
-      ]
-    },
-    {
-      "id": "0b535b86d00dbe2a",
-      "title": "Deportivo-Barcelona en directo | Gol de Dani Olmo (1-2)",
+      "title": "Deportivo-Barcelona en directo | Marca Raphinha el tercero (1-3)",
       "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/deportivo-barcelona-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-riazor-893882.html",
       "sourceId": "dxt-campeon",
       "publishedAt": "2026-11-29T13:00:26Z",
       "kind": "article",
       "summary": "El Dépor busca dar la sorpresa ante el líder de la categoría",
       "thumbnailUrl": "img/news/7665184452f07717.webp",
-      "tags": [
-        "partido"
-      ],
+      "tags": [],
       "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "Deportivo 1–1 Barcelona, en directo | Gol de Aubameyang",
+          "url": "https://riazor.org/deportivo-barcelona-en-directo",
+          "publishedAt": "2026-11-29T14:00:26Z"
+        },
         {
           "sourceId": "la-voz",
           "title": "En directo, Deportivo - Barcelona: Mella, Bil y Giménez, titulares; Soriano, suplente",
@@ -136,6 +113,21 @@
       "summary": "El Deportivo recibe este domingo en Riazor a todo un Barcelona que llega como líder y con todas sus estrellas al frente de la expedición…",
       "thumbnailUrl": null,
       "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "d3dfe212532fac8a",
+      "title": "Óscar Hernández, de recomendar el fichaje de Lamine por el Barça a intentar frenarle en Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/oscar-hernandez-de-recomendar-el-fichaje-de-lamine-por-el-barca-a-intentar-frenarle-en-riazor-893719.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T04:00:00Z",
+      "kind": "article",
+      "summary": "Óscar Hernández, asistente técnico del Dépor, fue clave en la llegada de Lamine Yamal al club azulgrana hace doce años",
+      "thumbnailUrl": "img/news/303d80741bafc261.webp",
+      "tags": [
+        "fichajes",
+        "club"
+      ],
       "alsoIn": []
     }
   ]
