@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T18:05:24Z",
+  "updatedAt": "2026-11-29T18:32:34Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "1c0cc17bfb700778",
+      "title": "Comparecencia de Marc Casadó tras el RC Deportivo 1 - 5 FC Barcelona",
+      "url": "https://youtube.com/watch?v=53bXsmap0G4",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-11-29T18:25:37Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i2.ytimg.com/vi/53bXsmap0G4/hqdefault.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "b4c719074994c935",
       "title": "El 1x1 del Dépor ante el Barça: Aubameyang y poco más",
@@ -126,6 +140,31 @@
         "club"
       ],
       "alsoIn": []
+    },
+    {
+      "id": "eeb2c8415f2f6330",
+      "title": "Así fue | El Deportivo cae goleado ante el Barcelona Riazor (1-5)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/deportivo-barcelona-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-riazor-893882.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T13:00:26Z",
+      "kind": "article",
+      "summary": "El Dépor busca dar la sorpresa ante el líder de la categoría",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c46943a494.r_d.1435-1085-0.jpeg",
+      "tags": [],
+      "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "El Barça impone la lógica y noquea al Deportivo en Riazor (1-5)",
+          "url": "https://riazor.org/barca-impone-logica-noquea-deportivo-riazor-1-5",
+          "publishedAt": "2026-11-29T17:15:24Z"
+        },
+        {
+          "sourceId": "la-voz",
+          "title": "En directo, Deportivo - Barcelona: Mella, Bil y Giménez, titulares; Soriano, suplente",
+          "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/11/29/directo-deportivo-barcelona/01071795960329798479598.htm",
+          "publishedAt": "2026-11-29T14:46:00Z"
+        }
+      ]
     },
     {
       "id": "eeb2c8415f2f6330",
@@ -2147,35 +2186,6 @@
       "kind": "article",
       "summary": "El equipo blanquiazul conocerá este lunes el destino para la nueva eliminatoria del torneo del KO de principios de diciembre",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/19/6aff37ef935d4.r_d.1500-1000-0.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "5d4436dfe30a352e",
-      "title": "Alavés - Deportivo de A Coruña: horario, dónde ver hoy en TV y canal del partido de LaLiga EA Sports",
-      "url": "https://marca.com/futbol/primera-division/2026/11/21/alaves-deportivo-coruna-horario-ver-hoy-tv-canal-partido-laliga-ea-sports.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-11-21T10:18:34Z",
-      "kind": "article",
-      "summary": "Supone el regreso de este histórico enfrentamiento a la máxima categoría del fútbol español más de ocho años después",
-      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/11/20/6b00ca4e311fb.jpeg",
-      "tags": [
-        "partido",
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "8ac95d0efa0d1e33",
-      "title": "Previa | Las ‘cebras’ reciben al Oviedo tras sumar en el derbi",
-      "url": "https://dxtcampeon.elidealgallego.com/o-noso-futbol/2026-11-21/previa-las-cebras-reciben-al-oviedo-tras-sumar-en-el-derbi-892247.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-21T04:00:00Z",
-      "kind": "article",
-      "summary": "Nuevo partido de máxima dificultad para el conjunto coruñés, que recibe al equipo que sigue más de cerca al Dépor B",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/20/6b00973e7d0ef.r_d.1353-900-0.jpg",
       "tags": [
         "partido"
       ],
