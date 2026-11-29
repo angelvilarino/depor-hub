@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T21:04:01Z",
+  "updatedAt": "2026-11-29T21:32:58Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -255,6 +255,31 @@
         "club"
       ],
       "alsoIn": []
+    },
+    {
+      "id": "eeb2c8415f2f6330",
+      "title": "Así fue | El Deportivo cae goleado ante el Barcelona Riazor (1-5)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/deportivo-barcelona-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-riazor-893882.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T13:00:26Z",
+      "kind": "article",
+      "summary": "El Dépor busca dar la sorpresa ante el líder de la categoría",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c46943a494.r_d.1435-1085-0.jpeg",
+      "tags": [],
+      "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "El Barça impone la lógica y noquea al Deportivo en Riazor (1-5)",
+          "url": "https://riazor.org/barca-impone-logica-noquea-deportivo-riazor-1-5",
+          "publishedAt": "2026-11-29T17:15:24Z"
+        },
+        {
+          "sourceId": "la-voz",
+          "title": "En directo, Deportivo - Barcelona: Mella, Bil y Giménez, titulares; Soriano, suplente",
+          "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/11/29/directo-deportivo-barcelona/01071795960329798479598.htm",
+          "publishedAt": "2026-11-29T14:46:00Z"
+        }
+      ]
     },
     {
       "id": "eeb2c8415f2f6330",
@@ -2229,20 +2254,6 @@
       "kind": "video",
       "summary": "Vive en directo el partido de la jornada 13 entre el Alavés y el Dépor perteneciente a la primera eliminatoria de la competición",
       "thumbnailUrl": "https://i3.ytimg.com/vi/BOhsSg1E-38/hqdefault.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "94b02bae84ef4d81",
-      "title": "Marc Casadó: \"Nos hemos encontrado un gol temprano y nos ha costado\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-21/marc-casado-nos-hemos-encontrado-un-gol-temprano-y-nos-ha-costado-892362.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-21T15:54:03Z",
-      "kind": "article",
-      "summary": "El centrocampista catalán fue titular y jugó los 90 minutos en Mendizorroza",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/21/6b01b37c2d5b5.r_d.1458-945-0.JPG",
       "tags": [
         "partido"
       ],
