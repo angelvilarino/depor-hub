@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T23:03:56Z",
+  "updatedAt": "2026-11-29T23:32:54Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -269,6 +269,31 @@
         "club"
       ],
       "alsoIn": []
+    },
+    {
+      "id": "eeb2c8415f2f6330",
+      "title": "Así fue | El Deportivo cae goleado ante el Barcelona Riazor (1-5)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/deportivo-barcelona-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-riazor-893882.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T13:00:26Z",
+      "kind": "article",
+      "summary": "El Dépor busca dar la sorpresa ante el líder de la categoría",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c46943a494.r_d.1435-1085-0.jpeg",
+      "tags": [],
+      "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "El Barça impone la lógica y noquea al Deportivo en Riazor (1-5)",
+          "url": "https://riazor.org/barca-impone-logica-noquea-deportivo-riazor-1-5",
+          "publishedAt": "2026-11-29T17:15:24Z"
+        },
+        {
+          "sourceId": "la-voz",
+          "title": "En directo, Deportivo - Barcelona: Mella, Bil y Giménez, titulares; Soriano, suplente",
+          "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/11/29/directo-deportivo-barcelona/01071795960329798479598.htm",
+          "publishedAt": "2026-11-29T14:46:00Z"
+        }
+      ]
     },
     {
       "id": "eeb2c8415f2f6330",
@@ -2280,18 +2305,6 @@
         "aficion",
         "club"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "3f7b71e9922dc61a",
-      "title": "Miguel Loureiro, Lucas Boyé y un polémico duelo que lo desequilibró todo",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-21/miguel-loureiro-lucas-boye-y-un-polemico-duelo-que-lo-desequilibro-todo-892381.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-21T17:29:16Z",
-      "kind": "article",
-      "summary": "El defensa del Deportivo reclamó falta del delantero alavesista en el 2-1: “Me desequilibra por completo”",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/21/6b01caf469db2.jpg",
-      "tags": [],
       "alsoIn": []
     }
   ]
