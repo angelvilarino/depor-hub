@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:32:45Z",
+  "updatedAt": "2026-11-29T00:11:14Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -32,9 +32,29 @@
       "kind": "article",
       "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
       "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
+    },
+    {
+      "id": "marca",
+      "name": "Marca",
+      "group": "nacional",
+      "kind": "article",
+      "homepage": "https://www.marca.com/futbol/deportivo.html",
+      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
     }
   ],
   "stories": [
+    {
+      "id": "10fe6c4705691cd1",
+      "title": "Deportivo - Barcelona: El Barça se rearma",
+      "url": "https://marca.com/futbol/barcelona/2026/11/29/deportivo-barcelona-barca-rearma.html",
+      "sourceId": "marca",
+      "publishedAt": "2026-11-28T23:40:22Z",
+      "kind": "article",
+      "summary": "Los azulgranas se enfrentan al Dépor con el objetivo de afianzar el liderato",
+      "thumbnailUrl": "img/news/926294b0ac11f518.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "3a30badd101d2462",
       "title": "El Dépor es el quinto equipo de Primera que peor se le da al Barça a domicilio",
@@ -99,21 +119,6 @@
       "thumbnailUrl": null,
       "tags": [
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "042497eae34b98bf",
-      "title": "El 1x1 del Unionistas-Fabril: Quique Teijo saca el orgullo",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-11-28/el-1x1-del-unionistas-fabril-quique-teijo-saca-el-orgullo-893724.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-28T18:44:21Z",
-      "kind": "article",
-      "summary": "Las notas de los jugadores del filial blanquiazul",
-      "thumbnailUrl": "img/news/1292c3e31ccfa86a.webp",
-      "tags": [
-        "cantera",
-        "opinion"
       ],
       "alsoIn": []
     }
