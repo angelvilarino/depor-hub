@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T21:32:58Z",
+  "updatedAt": "2026-11-29T22:04:23Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "f5f9f4131479799e",
+      "title": "Resumen del RC Deportivo 1 - 5 FC Barcelona",
+      "url": "https://youtube.com/watch?v=t9VCyZCVupU",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-11-29T22:00:12Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i1.ytimg.com/vi/t9VCyZCVupU/hqdefault.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "b9b417daadafdb30",
       "title": "Casadó destaca el apoyo de Riazor: “Con el 1-4 la afición estaba cantando; es algo que no había visto aún“",
@@ -255,6 +269,31 @@
         "club"
       ],
       "alsoIn": []
+    },
+    {
+      "id": "eeb2c8415f2f6330",
+      "title": "Así fue | El Deportivo cae goleado ante el Barcelona Riazor (1-5)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/deportivo-barcelona-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-riazor-893882.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T13:00:26Z",
+      "kind": "article",
+      "summary": "El Dépor busca dar la sorpresa ante el líder de la categoría",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c46943a494.r_d.1435-1085-0.jpeg",
+      "tags": [],
+      "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "El Barça impone la lógica y noquea al Deportivo en Riazor (1-5)",
+          "url": "https://riazor.org/barca-impone-logica-noquea-deportivo-riazor-1-5",
+          "publishedAt": "2026-11-29T17:15:24Z"
+        },
+        {
+          "sourceId": "la-voz",
+          "title": "En directo, Deportivo - Barcelona: Mella, Bil y Giménez, titulares; Soriano, suplente",
+          "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/11/29/directo-deportivo-barcelona/01071795960329798479598.htm",
+          "publishedAt": "2026-11-29T14:46:00Z"
+        }
+      ]
     },
     {
       "id": "eeb2c8415f2f6330",
@@ -2228,32 +2267,6 @@
       "kind": "video",
       "summary": null,
       "thumbnailUrl": "https://i1.ytimg.com/vi/XLWkwbKlfCI/hqdefault.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "59787ad5c4cf1f38",
-      "title": "Hidalgo, harto de etiquetas: \"Aquí parece que solo gasta el Dépor\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-21/hidalgo-harto-de-etiquetas-aqui-parece-que-solo-gasta-el-depor-892367.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-21T15:56:01Z",
-      "kind": "article",
-      "summary": "El técnico blanquiazul reconoce la superioridad del Alavés y exige más intensidad",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/21/6b01bd789e47a.JPG",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "6b3c53020863a706",
-      "title": "Deportivo Alavés vs DÉPOR en DIRECTO | Dépor Live by Sotelo",
-      "url": "https://youtube.com/watch?v=BOhsSg1E-38",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-11-21T15:55:02Z",
-      "kind": "video",
-      "summary": "Vive en directo el partido de la jornada 13 entre el Alavés y el Dépor perteneciente a la primera eliminatoria de la competición",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/BOhsSg1E-38/hqdefault.jpg",
       "tags": [
         "partido"
       ],
