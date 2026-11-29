@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T17:32:43Z",
+  "updatedAt": "2026-11-29T18:05:24Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -44,6 +44,21 @@
   ],
   "stories": [
     {
+      "id": "b4c719074994c935",
+      "title": "El 1x1 del Dépor ante el Barça: Aubameyang y poco más",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/el-1x1-del-depor-ante-el-barca-aubameyang-y-poco-mas-893908.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T17:40:08Z",
+      "kind": "article",
+      "summary": "Valoración uno por uno y notas de los jugadores del Dépor ante el Barcelona en la jornada 14 de LaLiga EA Sports",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/29/6b0c4799ef95f.jpeg",
+      "tags": [
+        "opinion",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "fd6ed8cad8cd0bed",
       "title": "El Barça impone la lógica y noquea al Deportivo en Riazor (1-5)",
       "url": "https://riazor.org/barca-impone-logica-noquea-deportivo-riazor-1-5",
@@ -51,7 +66,7 @@
       "publishedAt": "2026-11-29T17:15:24Z",
       "kind": "article",
       "summary": "Crónica y resultado del Deportivo - Barcelona de la jornada 14 de LaLiga EA Sports que finalizó con derrota de coruñesa ante el líder. La…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c46943a494.r_d.1435-1085-0.jpeg",
+      "thumbnailUrl": null,
       "tags": [
         "partido"
       ],
@@ -100,7 +115,7 @@
     },
     {
       "id": "9d55d0bffa1e3f22",
-      "title": "Una incidencia en los servidores de LaLiga provoca y fallo en los tornos y enormes colas en Riazor antes del Dépor-Barça",
+      "title": "Una incidencia en los servidores de LaLiga provoca un fallo en los tornos y enormes colas en Riazor antes del Dépor-Barça",
       "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/una-incidencia-en-los-servidores-de-laliga-provoca-y-fallo-en-los-tornos-y-enormes-colas-en-riazor-antes-del-depor-barca-893912.html",
       "sourceId": "dxt-campeon",
       "publishedAt": "2026-11-29T15:14:58Z",
@@ -111,6 +126,31 @@
         "club"
       ],
       "alsoIn": []
+    },
+    {
+      "id": "eeb2c8415f2f6330",
+      "title": "Así fue | El Deportivo cae goleado ante el Barcelona Riazor (1-5)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/deportivo-barcelona-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-riazor-893882.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T13:00:26Z",
+      "kind": "article",
+      "summary": "El Dépor busca dar la sorpresa ante el líder de la categoría",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c46943a494.r_d.1435-1085-0.jpeg",
+      "tags": [],
+      "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "El Barça impone la lógica y noquea al Deportivo en Riazor (1-5)",
+          "url": "https://riazor.org/barca-impone-logica-noquea-deportivo-riazor-1-5",
+          "publishedAt": "2026-11-29T17:15:24Z"
+        },
+        {
+          "sourceId": "la-voz",
+          "title": "En directo, Deportivo - Barcelona: Mella, Bil y Giménez, titulares; Soriano, suplente",
+          "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/11/29/directo-deportivo-barcelona/01071795960329798479598.htm",
+          "publishedAt": "2026-11-29T14:46:00Z"
+        }
+      ]
     },
     {
       "id": "0b535b86d00dbe2a",
@@ -2138,32 +2178,6 @@
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/20/6b00973e7d0ef.r_d.1353-900-0.jpg",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "1d61cd95559c8996",
-      "title": "Mendizorroza y el peligro para el Deportivo: no poder salir de la cueva",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-21/mendizorroza-y-el-peligro-para-el-deportivo-no-poder-salir-de-la-cueva-892201.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-21T04:00:00Z",
-      "kind": "article",
-      "summary": "El Dépor, que viene de firmar su encuentro a domicilio con mayor número de pérdidas en campo propio, busca soluciones para ganar fluidez…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/20/6b007cb0c7e0b.r_d.1472-923-0.jpg",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "f9396e77bd775f16",
-      "title": "El Dépor ABANCA empató con el Barça, el Badalona con el Madrid: ambos se cruzan en Palamós",
-      "url": "https://riazor.org/el-depor-abanca-empato-con-el-barca-el-badalona-con-el-madrid-ambos-se-cruzan-en-palamos",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-20T19:00:45Z",
-      "kind": "article",
-      "summary": "El Dépor ABANCA visita al Badalona el sábado 21 (12:00, DAZN y RTVE Play) tras el 1-1 ante el Barça. Clasificación, rival y declaraciones…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera"
       ],
       "alsoIn": []
     }
