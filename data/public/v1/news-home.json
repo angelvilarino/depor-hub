@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:32:46Z",
+  "updatedAt": "2026-11-29T15:03:55Z",
   "sources": [
     {
       "id": "riazor",
@@ -16,6 +16,14 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+    },
+    {
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     },
     {
       "id": "marca",
@@ -37,7 +45,14 @@
       "summary": "El Dépor busca dar la sorpresa ante el líder de la categoría",
       "thumbnailUrl": "img/news/1bef12dc7c56c007.webp",
       "tags": [],
-      "alsoIn": []
+      "alsoIn": [
+        {
+          "sourceId": "la-voz",
+          "title": "En directo, Deportivo - Barcelona: Mella, Bil y Giménez, titulares; Soriano, suplente",
+          "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/11/29/directo-deportivo-barcelona/01071795960329798479598.htm",
+          "publishedAt": "2026-11-29T14:46:00Z"
+        }
+      ]
     },
     {
       "id": "ffe7ca021cc74ed3",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:32:46Z",
+  "updatedAt": "2026-11-29T15:03:55Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -53,7 +53,14 @@
       "summary": "El Dépor busca dar la sorpresa ante el líder de la categoría",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/29/6b0c10169e96f.png",
       "tags": [],
-      "alsoIn": []
+      "alsoIn": [
+        {
+          "sourceId": "la-voz",
+          "title": "En directo, Deportivo - Barcelona: Mella, Bil y Giménez, titulares; Soriano, suplente",
+          "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/11/29/directo-deportivo-barcelona/01071795960329798479598.htm",
+          "publishedAt": "2026-11-29T14:46:00Z"
+        }
+      ]
     },
     {
       "id": "ffe7ca021cc74ed3",
