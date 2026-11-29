@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T19:03:56Z",
+  "updatedAt": "2026-11-29T19:32:47Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "a2421ee6748f408d",
+      "title": "Loureiro: \"Estuvimos dentro del partido más de cincuenta minutos\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/loureiro-estuvimos-dentro-del-partido-mas-de-cincuenta-minutos-893960.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T18:58:40Z",
+      "kind": "article",
+      "summary": "El cercedense valoró el trabajo del equipo a pesar de la abultada derrota",
+      "thumbnailUrl": "img/news/4119cdde23888f07.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "bd8b1f15a0c33442",
       "title": "Rueda de prensa de Antonio Hidalgo tras el RC Deportivo 1 - 5 FC Barcelona",
@@ -89,21 +103,6 @@
       "summary": "Aubameyang y Leo Román destacaron en un conjunto blanquiazul con varios suspensos",
       "thumbnailUrl": "img/news/b114c745c8bdd318.webp",
       "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "b4c719074994c935",
-      "title": "El 1x1 del Dépor ante el Barça: Aubameyang y poco más",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/el-1x1-del-depor-ante-el-barca-aubameyang-y-poco-mas-893908.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-29T17:40:08Z",
-      "kind": "article",
-      "summary": "Valoración uno por uno y notas de los jugadores del Dépor ante el Barcelona en la jornada 14 de LaLiga EA Sports",
-      "thumbnailUrl": "img/news/adfa870d304e7884.webp",
-      "tags": [
-        "opinion",
         "partido"
       ],
       "alsoIn": []
