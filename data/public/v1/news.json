@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T16:05:17Z",
+  "updatedAt": "2026-11-30T17:04:03Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "5e55d77532521357",
+      "title": "Yeremay cumple los 150 con el Dépor en busca de la magia perdida",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-30/yeremay-cumple-los-150-con-el-depor-en-busca-de-la-magia-perdida-894129.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-30T16:42:48Z",
+      "kind": "article",
+      "summary": "El canario alcanzó otro hito con el Dépor en un momento irregular tras su pubalgia",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/30/6b0da660d4735.r_d.1398-1114-0.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "c9a9943a7a10c0a7",
       "title": "Sorteo entradas Real Racing Club - RC Deportivo | Jornada 15 | Temporada 26/27",
@@ -2472,20 +2484,6 @@
       "summary": "Lucía Dávila, Bea Arrizado, Xurxo Gómez y",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/23/6b042d0624251.jpg",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "88903660ee2c96bf",
-      "title": "Del ascenso a Aubameyang: «Dépor, voa» llega a los cines el 26 de diciembre",
-      "url": "https://riazor.org/del-ascenso-a-aubameyang-depor-voa-llega-a-los-cines-el-26-de-diciembre",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-23T11:31:48Z",
-      "kind": "article",
-      "summary": "El documental del Dépor se estrena el 26 de diciembre en Los Cantones Cines, con preventa desde este martes 24 a las 12:00 horas en…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
