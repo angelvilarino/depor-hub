@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T10:32:44Z",
+  "updatedAt": "2026-11-30T12:06:13Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -24,17 +24,37 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
-    },
-    {
-      "id": "la-voz",
-      "name": "La Voz de Galicia",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
-      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "768c637c59acb05d",
+      "title": "El Deportivo ya conoce el horario de la visita del Real Madrid a Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-30/deportivo-conoce-horario-visita-real-madrid-riazor-894076.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-30T11:57:03Z",
+      "kind": "article",
+      "summary": "El conjunto blanquiazul cerrará el año sin haber disputado ningún partido en casa un sábado esta temporada",
+      "thumbnailUrl": "img/news/b20fa6b4cbce45d3.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "4c77edc7cb0a4748",
+      "title": "El Deportivo – Real Madrid cerrará el 2026 el domingo 20 de diciembre",
+      "url": "https://riazor.org/deportivo-2026-real-madrid-domingo-20-diciembre",
+      "sourceId": "riazor",
+      "publishedAt": "2026-11-30T11:48:53Z",
+      "kind": "article",
+      "summary": "El conjunto blanco visitará el estadio de Riazor después de haber ganado hace unos meses el Trofeo Teresa Herrera ante el propio Dépor. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "07ed7a38465348f0",
       "title": "La nueva obra de arte de Aubameyang: vuelta al ruedo del gol ante el Barça",
@@ -87,41 +107,6 @@
       "thumbnailUrl": "img/news/44025537ff1b4111.webp",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "b9b417daadafdb30",
-      "title": "Casadó destaca el apoyo de Riazor: “Con el 1-4 la afición estaba cantando; es algo que no había visto aún“",
-      "url": "https://riazor.org/casado-destaca-riazor-1-4-aficion-cantando-no-visto",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-29T20:00:13Z",
-      "kind": "article",
-      "summary": "Marc Casadó, en la zona mixta postpartido, agradeció el apoyo de la afición a pesar del resultado del Deportivo - Barcelona. La entrada…",
-      "thumbnailUrl": "img/news/23c34ab5ce5a4ae1.webp",
-      "tags": [
-        "aficion"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Casadó: \"Con 1-4 en contra, la afición estaba cantando. Yo esto aún no lo había vivido\"",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/casado-con-1-4-en-contra-la-aficion-estaba-cantando-yo-esto-aun-no-lo-habia-vivido-893951.html",
-          "publishedAt": "2026-11-29T18:34:31Z"
-        }
-      ]
-    },
-    {
-      "id": "184e37f2239fadc5",
-      "title": "La goleada no apagó la fiesta en el Abanca Riazor",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/29/goleada-apago-fiesta-abanca-riazor/00031795981185074352885.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-11-29T19:49:00Z",
-      "kind": "article",
-      "summary": "La afición respondió como se esperaba y protagonizó la mejor entrada de la temporada, animando al Dépor incluso cuando todo estaba decidido",
-      "thumbnailUrl": "img/news/8820dd86546eec75.webp",
-      "tags": [
-        "aficion"
       ],
       "alsoIn": []
     }
