@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:06:54Z",
+  "updatedAt": "2026-11-30T08:36:40Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "46f4bd92f8aefc2d",
+      "title": "La manta corta de Hidalgo y las dos caras de Dani Olmo",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-30/la-manta-corta-de-hidalgo-y-las-dos-caras-de-dani-olmo-893955.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-30T08:01:18Z",
+      "kind": "article",
+      "summary": "El técnico priorizó las armas ofensivas y dejó al Dépor en inferioridad por dentro, un escenario que castigó el mediapunta con sutileza y…",
+      "thumbnailUrl": "img/news/d8bc4bb1e1a73fb4.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "0811775022f78355",
       "title": "DÉPOR vs FC Barcelona en DIRECTO | Dépor Live by Sotelo",
@@ -110,18 +122,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "e7e2689aaddfa869",
-      "title": "Demasiado arsenal del Barcelona para este Dépor",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/29/arsenal-barcelona-depor/00031795976077072598461.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-11-29T18:16:00Z",
-      "kind": "article",
-      "summary": "Ni la buena actuación de Leo Román y Loureiro pudieron frenar a un líder de Primera que no paró de generar ocasiones y que apenas concedió…",
-      "thumbnailUrl": "img/news/926f65ddbdcfeebb.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
