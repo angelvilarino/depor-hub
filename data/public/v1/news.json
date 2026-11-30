@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T06:10:37Z",
+  "updatedAt": "2026-11-30T06:51:03Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "0811775022f78355",
+      "title": "DÉPOR vs FC Barcelona en DIRECTO | Dépor Live by Sotelo",
+      "url": "https://youtube.com/watch?v=oEphw_3sj7s",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-11-30T06:19:25Z",
+      "kind": "video",
+      "summary": "Vive en directo el partido entre el Dépor y el Barça perteneciente a la jornada 14 de LaLiga.",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/oEphw_3sj7s/hqdefault.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "f5f9f4131479799e",
       "title": "Resumen del RC Deportivo 1 - 5 FC Barcelona",
@@ -269,6 +283,31 @@
         "club"
       ],
       "alsoIn": []
+    },
+    {
+      "id": "eeb2c8415f2f6330",
+      "title": "Así fue | El Deportivo cae goleado ante el Barcelona Riazor (1-5)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/deportivo-barcelona-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-riazor-893882.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T13:00:26Z",
+      "kind": "article",
+      "summary": "El Dépor busca dar la sorpresa ante el líder de la categoría",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c46943a494.r_d.1435-1085-0.jpeg",
+      "tags": [],
+      "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "El Barça impone la lógica y noquea al Deportivo en Riazor (1-5)",
+          "url": "https://riazor.org/barca-impone-logica-noquea-deportivo-riazor-1-5",
+          "publishedAt": "2026-11-29T17:15:24Z"
+        },
+        {
+          "sourceId": "la-voz",
+          "title": "En directo, Deportivo - Barcelona: Mella, Bil y Giménez, titulares; Soriano, suplente",
+          "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/11/29/directo-deportivo-barcelona/01071795960329798479598.htm",
+          "publishedAt": "2026-11-29T14:46:00Z"
+        }
+      ]
     },
     {
       "id": "eeb2c8415f2f6330",
@@ -1671,20 +1710,6 @@
       "alsoIn": []
     },
     {
-      "id": "0811775022f78355",
-      "title": "DÉPOR vs FC Barcelona en DIRECTO | Dépor Live by Sotelo",
-      "url": "https://youtube.com/watch?v=oEphw_3sj7s",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-11-26T15:46:06Z",
-      "kind": "video",
-      "summary": "Vive en directo el partido entre el Dépor y el Barça perteneciente a la jornada 14 de LaLiga.",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/oEphw_3sj7s/hqdefault.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
       "id": "53e3ed6585859de0",
       "title": "La imagen del coche de Aubameyang tras el leve incidente en el trayecto hacia Abegondo",
       "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-26/la-imagen-del-coche-de-aubameyang-tras-el-leve-incidente-en-el-trayecto-hacia-abegondo-893324.html",
@@ -2430,21 +2455,6 @@
       "tags": [
         "cantera",
         "opinion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "cc49ad3c2dc6ab7a",
-      "title": "Rueda de prensa de Manuel Pablo tras el Fabril 3 - 3 CD Coria",
-      "url": "https://youtube.com/watch?v=DOSjcRQr3j8",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-11-22T17:53:50Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i1.ytimg.com/vi/DOSjcRQr3j8/hqdefault.jpg",
-      "tags": [
-        "cantera",
-        "partido"
       ],
       "alsoIn": []
     }

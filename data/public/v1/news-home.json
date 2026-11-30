@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T06:10:37Z",
+  "updatedAt": "2026-11-30T06:51:03Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -36,14 +36,14 @@
   ],
   "stories": [
     {
-      "id": "f5f9f4131479799e",
-      "title": "Resumen del RC Deportivo 1 - 5 FC Barcelona",
-      "url": "https://youtube.com/watch?v=t9VCyZCVupU",
+      "id": "0811775022f78355",
+      "title": "DÉPOR vs FC Barcelona en DIRECTO | Dépor Live by Sotelo",
+      "url": "https://youtube.com/watch?v=oEphw_3sj7s",
       "sourceId": "youtube-club",
-      "publishedAt": "2026-11-29T22:00:12Z",
+      "publishedAt": "2026-11-30T06:19:25Z",
       "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/9ad42e85f4ab0f1e.webp",
+      "summary": "Vive en directo el partido entre el Dépor y el Barça perteneciente a la jornada 14 de LaLiga.",
+      "thumbnailUrl": "img/news/44025537ff1b4111.webp",
       "tags": [
         "partido"
       ],
