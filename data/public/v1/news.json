@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:04:03Z",
+  "updatedAt": "2026-11-30T18:05:50Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "30ae12e47a378278",
+      "title": "Los problemas del Dépor no vienen de la derrota contra el Barcelona",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/30/problemas-depor-vienen-derrota-contra-barcelona/00031796061032025336968.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-11-30T17:54:00Z",
+      "kind": "article",
+      "summary": "Una victoria en diez jornadas da un peso mayúsculo a la visita a Santander",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/p_CzeDC3_q4UYZcUYtNdYHpMJCg=/768x/2026/11/30/00121796060942190361901/Foto/h_20261130_150350000.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "5e55d77532521357",
       "title": "Yeremay cumple los 150 con el Dépor en busca de la magia perdida",
@@ -1663,7 +1677,7 @@
       "publishedAt": "2026-11-27T17:30:37Z",
       "kind": "article",
       "summary": "Óscar Gilsanz se presenta en Unionistas y debuta el sábado 28 ante el Fabril. «Creo que tiene una calidad para estar mucho más arriba»…",
-      "thumbnailUrl": "https://cflvdg.avoz.es/sc/8p8cAxl23-nurSeLuaop7FDRFFs=/768x/2026/11/27/00121795780262269551487/Foto/j_20261127_124620000.jpg",
+      "thumbnailUrl": null,
       "tags": [
         "cantera"
       ],
@@ -2472,18 +2486,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "54851ad46efd589c",
-      "title": "Directo | Orden y Talento #56: Así vimos el Alavés 3-1 Dépor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-23/directo-orden-y-talento-56-asi-vimos-el-alaves-3-1-depor-892663.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-23T13:00:27Z",
-      "kind": "article",
-      "summary": "Lucía Dávila, Bea Arrizado, Xurxo Gómez y",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/23/6b042d0624251.jpg",
-      "tags": [],
       "alsoIn": []
     }
   ]
