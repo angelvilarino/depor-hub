@@ -64,7 +64,8 @@ export function TitleDetailScreen({ slug }: { slug: string | null }) {
   });
   const compactHeight = scrollY.interpolate({
     inputRange: [0, 56],
-    outputRange: [0, 32],
+    // Deja sitio al texto al 200 % de tamaño.
+    outputRange: [0, 48],
     extrapolate: 'clamp',
   });
 
@@ -134,6 +135,8 @@ export function TitleDetailScreen({ slug }: { slug: string | null }) {
           <View style={styles.heroTop}>
             <Text
               accessibilityLabel={String(detail.year)}
+              adjustsFontSizeToFit
+              numberOfLines={1}
               style={{
                 color: colors.poster.accent,
                 fontFamily: typography.numeric,
@@ -201,7 +204,7 @@ export function TitleDetailScreen({ slug }: { slug: string | null }) {
                 value: id,
                 label: t(`titleDetail.sections.${id}`),
               }))}
-              scroll={sections.length > 3}
+              scroll={sections.length > 2}
               value={current}
             />
           </View>

@@ -50,6 +50,7 @@ export function SegmentedControl<T extends string>({
         contentContainerStyle={styles.scrollContent}
         showsHorizontalScrollIndicator={false}
         style={[styles.row, { backgroundColor: colors.surface, borderColor: colors.border }]}
+        testID="segmented-scroll"
       >
         {items}
       </ScrollView>

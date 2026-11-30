@@ -181,14 +181,20 @@ describe('ficha rica de un título', () => {
     await render(<TitleScreen />);
     await fireEvent.press(screen.getByRole('button', { name: 'Multimedia' }));
 
-    expect(screen.queryByTestId('anthem-player-webview')).toBeNull();
+    expect(screen.queryByTestId('title-video-webview')).toBeNull();
     await fireEvent.press(screen.getByRole('button', { name: /^Reproducir vídeo:/ }));
     expect(screen.getByTestId('title-video-consent')).toBeTruthy();
-    expect(screen.queryByTestId('anthem-player-webview')).toBeNull();
+    expect(screen.queryByTestId('title-video-webview')).toBeNull();
 
     await fireEvent.press(screen.getByRole('button', { name: 'Aceptar y reproducir' }));
     expect(useSettings.getState().embedVideos).toBe(true);
-    expect(screen.getByTestId('anthem-player-webview')).toBeTruthy();
+    const webview = screen.getByTestId('title-video-webview');
+    expect(webview.props.source.uri).toContain(
+      'https://www.youtube-nocookie.com/embed/RLWE2_mZbY8?playsinline=1&rel=0&autoplay=1',
+    );
+    // Sin scripts inyectados: el reproductor es solo la URL embebida.
+    expect(webview.props.source.html).toBeUndefined();
+    expect(webview.props.injectedJavaScript).toBeUndefined();
   });
 
   it('reproduce directamente si el permiso ya está aceptado', async () => {
@@ -199,7 +205,7 @@ describe('ficha rica de un título', () => {
     await fireEvent.press(screen.getByRole('button', { name: /^Reproducir vídeo:/ }));
 
     expect(screen.queryByTestId('title-video-consent')).toBeNull();
-    expect(screen.getByTestId('anthem-player-webview')).toBeTruthy();
+    expect(screen.getByTestId('title-video-webview')).toBeTruthy();
   });
 
   it('oculta el control cuando la ficha solo tiene una sección', async () => {
@@ -226,10 +232,25 @@ describe('ficha rica de un título', () => {
     expect(screen.getByText('No se ha encontrado esta ficha.')).toBeTruthy();
   });
 
+  it('desplaza las pestañas con más de dos secciones para no truncar a 2×', async () => {
+    await render(<TitleScreen />);
+    expect(screen.getByTestId('segmented-scroll')).toBeTruthy();
+
+    // Con dos secciones caben sin desplazamiento.
+    const base = details['liga-1999-2000'] as Record<string, unknown>;
+    mockUseTitleDetail.mockReturnValue(
+      query({ ...base, seasonSummary: null, curiosities: [], quotes: [] }),
+    );
+    await render(<TitleScreen />);
+    expect(screen.queryByTestId('segmented-scroll')).toBeNull();
+  });
+
   it('respeta reducir movimiento sin barra compacta animada', async () => {
     mockReducedMotion = true;
     await render(<TitleScreen />);
     expect(screen.getByTestId('title-detail-tabs')).toBeTruthy();
     expect(screen.getByRole('button', { name: 'Partido' })).toBeTruthy();
+    // La cabecera compacta que aparece al hacer scroll no se monta.
+    expect(screen.queryByText('2000 · La Liga')).toBeNull();
   });
 });

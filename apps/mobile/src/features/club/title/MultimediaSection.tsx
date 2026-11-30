@@ -13,8 +13,8 @@ import { useSettings } from '@/store/settings';
 import { imageTokens, minTouch, radius, spacing, text } from '@/theme/tokens';
 import { useTheme } from '@/theme/useTheme';
 import { openExternal } from '@/utils/openExternal';
-import { YouTubePlayer } from '@/features/club/YouTubePlayer';
 import { ConsentSheet } from './ConsentSheet';
+import { TitleVideoPlayer } from './TitleVideoPlayer';
 
 /**
  * Multimedia y hemeroteca: vídeos (enlace externo), fotos con crédito y
@@ -97,14 +97,7 @@ function VideoRow({
     .join(' · ')}`;
 
   if (active) {
-    return (
-      <YouTubePlayer
-        autoStart
-        gradient={colors.poster.stops}
-        title={video.title}
-        videoId={video.videoId}
-      />
-    );
+    return <TitleVideoPlayer title={video.title} videoId={video.videoId} />;
   }
 
   const requestPlay = () => {
