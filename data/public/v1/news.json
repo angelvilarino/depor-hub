@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T04:36:06Z",
+  "updatedAt": "2026-11-30T05:05:36Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -269,6 +269,31 @@
         "club"
       ],
       "alsoIn": []
+    },
+    {
+      "id": "eeb2c8415f2f6330",
+      "title": "Así fue | El Deportivo cae goleado ante el Barcelona Riazor (1-5)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/deportivo-barcelona-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-riazor-893882.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T13:00:26Z",
+      "kind": "article",
+      "summary": "El Dépor busca dar la sorpresa ante el líder de la categoría",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c46943a494.r_d.1435-1085-0.jpeg",
+      "tags": [],
+      "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "El Barça impone la lógica y noquea al Deportivo en Riazor (1-5)",
+          "url": "https://riazor.org/barca-impone-logica-noquea-deportivo-riazor-1-5",
+          "publishedAt": "2026-11-29T17:15:24Z"
+        },
+        {
+          "sourceId": "la-voz",
+          "title": "En directo, Deportivo - Barcelona: Mella, Bil y Giménez, titulares; Soriano, suplente",
+          "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/11/29/directo-deportivo-barcelona/01071795960329798479598.htm",
+          "publishedAt": "2026-11-29T14:46:00Z"
+        }
+      ]
     },
     {
       "id": "eeb2c8415f2f6330",
@@ -2399,20 +2424,6 @@
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/22/6b0320dd25c99.r_d.1540-1232-0.jpg",
       "tags": [
         "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "f2c814a7a66c590e",
-      "title": "El Dépor rompe su resistencia: fin a ocho meses sin caer por dos goles",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-22/el-depor-rompe-su-resistencia-fin-a-ocho-meses-sin-caer-por-dos-goles-892544.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-22T17:06:06Z",
-      "kind": "article",
-      "summary": "En Vitoria se cortó una racha de 26 partidos oficiales sin perder por más de un tanto... y ahora viene el Barça",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/22/6b0318a13bf16.r_d.1891-927-0.JPG",
-      "tags": [
         "partido"
       ],
       "alsoIn": []
