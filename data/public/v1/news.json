@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T01:33:51Z",
+  "updatedAt": "2026-11-30T02:06:20Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -269,6 +269,31 @@
         "club"
       ],
       "alsoIn": []
+    },
+    {
+      "id": "eeb2c8415f2f6330",
+      "title": "Así fue | El Deportivo cae goleado ante el Barcelona Riazor (1-5)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/deportivo-barcelona-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-riazor-893882.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T13:00:26Z",
+      "kind": "article",
+      "summary": "El Dépor busca dar la sorpresa ante el líder de la categoría",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c46943a494.r_d.1435-1085-0.jpeg",
+      "tags": [],
+      "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "El Barça impone la lógica y noquea al Deportivo en Riazor (1-5)",
+          "url": "https://riazor.org/barca-impone-logica-noquea-deportivo-riazor-1-5",
+          "publishedAt": "2026-11-29T17:15:24Z"
+        },
+        {
+          "sourceId": "la-voz",
+          "title": "En directo, Deportivo - Barcelona: Mella, Bil y Giménez, titulares; Soriano, suplente",
+          "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/11/29/directo-deportivo-barcelona/01071795960329798479598.htm",
+          "publishedAt": "2026-11-29T14:46:00Z"
+        }
+      ]
     },
     {
       "id": "eeb2c8415f2f6330",
@@ -2333,21 +2358,6 @@
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/22/6b02c5a0789e1.jpg",
       "tags": [
         "opinion",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a833a52352d5a788",
-      "title": "Previa | Segundo intento en Abegondo para el Fabril",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-11-22/previa-segundo-intento-en-abegondo-para-el-fabril-892395.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-22T03:32:00Z",
-      "kind": "article",
-      "summary": "El filial repite en el Arsenio Iglesias ante el Coria con la urgencia de volver a la senda del triunfo",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/21/6b01dd6c89a12.r_d.1554-1155-0.jpg",
-      "tags": [
-        "cantera",
         "partido"
       ],
       "alsoIn": []
