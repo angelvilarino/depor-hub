@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T18:35:41Z",
+  "updatedAt": "2026-11-30T19:33:00Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "6f643bffed04a90b",
+      "title": "El difícil encaje del puzle de Hidalgo",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/30/dificil-encaje-puzle-hidalgo/00031796064123550501612.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-11-30T18:44:00Z",
+      "kind": "article",
+      "summary": "Tras recuperar lesionados, Amatucci y Nsongo fueron suplentes en Vitoria; Soriano y Luismi frente al Barça; y Yeremay, siempre sustituido",
+      "thumbnailUrl": "img/news/4f1f6fe6c41e6df1.webp",
+      "tags": [
+        "lesiones"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "2e7ca79179c27dcb",
       "title": "El Dépor estudia qué queja trasladar a LaLiga tras los problemas de acceso a Riazor en partido ante el Barcelona",
@@ -103,20 +117,6 @@
       "tags": [
         "partido",
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a9acfdb067868270",
-      "title": "¿Estuviste en la visita del Barça a Riazor? ¡Búscate en nuestra galería de afición del Deportivo – Barcelona!",
-      "url": "https://riazor.org/barca-riazor-galeria-aficion-deportivo-barcelona",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-30T15:00:39Z",
-      "kind": "article",
-      "summary": "Más de 30.000 aficionados llenaron las gradas de Riazor en la cita entre Dépor y Barça. Búscate en nuestra galería galería de público del…",
-      "thumbnailUrl": null,
-      "tags": [
-        "aficion"
       ],
       "alsoIn": []
     }
