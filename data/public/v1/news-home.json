@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:36:40Z",
+  "updatedAt": "2026-11-30T10:05:11Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "f6c369139d9c8a9d",
+      "title": "Cinco apuntes del Dépor-Barça: renunciar al balón a cambio de nada",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-30/cinco-apuntes-del-depor-barca-renunciar-al-balon-a-cambio-de-nada-894057.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-30T09:40:36Z",
+      "kind": "article",
+      "summary": "Estas son las cinco claves de la derrota del Deportivo ante el Barcelona en LaLiga EA Sports",
+      "thumbnailUrl": "img/news/6e6365e03d7c024a.webp",
+      "tags": [
+        "opinion",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "46f4bd92f8aefc2d",
       "title": "La manta corta de Hidalgo y las dos caras de Dani Olmo",
@@ -107,20 +122,6 @@
       "thumbnailUrl": "img/news/a087e582412e86bd.webp",
       "tags": [
         "aficion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a2421ee6748f408d",
-      "title": "Loureiro: \"Estuvimos dentro del partido más de cincuenta minutos\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/loureiro-estuvimos-dentro-del-partido-mas-de-cincuenta-minutos-893960.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-29T18:58:40Z",
-      "kind": "article",
-      "summary": "El cercedense valoró el trabajo del equipo a pesar de la abultada derrota",
-      "thumbnailUrl": "img/news/4119cdde23888f07.webp",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }

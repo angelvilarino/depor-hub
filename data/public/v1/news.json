@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:36:40Z",
+  "updatedAt": "2026-11-30T10:05:11Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "f6c369139d9c8a9d",
+      "title": "Cinco apuntes del Dépor-Barça: renunciar al balón a cambio de nada",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-30/cinco-apuntes-del-depor-barca-renunciar-al-balon-a-cambio-de-nada-894057.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-30T09:40:36Z",
+      "kind": "article",
+      "summary": "Estas son las cinco claves de la derrota del Deportivo ante el Barcelona en LaLiga EA Sports",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/30/6b0d438cd4787.jpg",
+      "tags": [
+        "opinion",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "46f4bd92f8aefc2d",
       "title": "La manta corta de Hidalgo y las dos caras de Dani Olmo",
@@ -2471,20 +2486,6 @@
       "thumbnailUrl": null,
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "aee4a620918fe9ee",
-      "title": "¿Viajaste a Vitoria para animar al Dépor? ¡Búscate en nuestra galería de la afición del Alavés – Deportivo!",
-      "url": "https://riazor.org/buscate-nuestra-galeria-aficion-alaves-deportivo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-23T06:00:22Z",
-      "kind": "article",
-      "summary": "Centenares de aficionados animaron al Dépor en las gradas de Mendizorrotza. Búscate en nuestra galería de público del Alavés - Deportivo…",
-      "thumbnailUrl": null,
-      "tags": [
-        "aficion"
       ],
       "alsoIn": []
     }
