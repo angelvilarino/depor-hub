@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T18:05:50Z",
+  "updatedAt": "2026-11-30T18:35:41Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,36 @@
     }
   ],
   "stories": [
+    {
+      "id": "2e7ca79179c27dcb",
+      "title": "El Dépor estudia qué queja trasladar a LaLiga tras los problemas de acceso a Riazor en partido ante el Barcelona",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-30/el-depor-estudia-que-queja-trasladar-a-laliga-tras-los-problemas-de-acceso-a-riazor-en-partido-ante-el-barcelona-894160.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-30T18:01:15Z",
+      "kind": "article",
+      "summary": "Una caída del servidor informático oficial de la competición ocasionó que los aficionados no pudieran entrar al estadio hasta 45 minutos…",
+      "thumbnailUrl": "img/news/4f87bf1a4ed07e56.webp",
+      "tags": [
+        "partido",
+        "aficion"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "f5380d82581287e7",
+      "title": "«Baja tú a jugar»: así fue la reacción de Mella tras los improperios de un aficionado en el Dépor – Barça",
+      "url": "https://riazor.org/baja-tu-jugar-reaccion-mella-improperios-aficionado",
+      "sourceId": "riazor",
+      "publishedAt": "2026-11-30T18:00:13Z",
+      "kind": "article",
+      "summary": "El futbolista del Deportivo respondió a los comentario de una persona que estuvo increpándole desde la grada durante el partido ante el…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido",
+        "aficion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "30ae12e47a378278",
       "title": "Los problemas del Dépor no vienen de la derrota contra el Barcelona",
@@ -87,34 +117,6 @@
       "thumbnailUrl": null,
       "tags": [
         "aficion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "0e98b51755354112",
-      "title": "Directo | Orden y Talento #57: Así vimos el Dépor 1-5 Barça",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-30/directo-orden-y-talento-57-asi-vimos-el-depor-1-5-barca-894079.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-30T12:17:39Z",
-      "kind": "article",
-      "summary": "Lucía Dávila, Bea Arrizado y Jorge Lema analizan desde las 14.00 horas la derrota blanquiazul ante el líder",
-      "thumbnailUrl": "img/news/3d6251b2fb53d752.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "5b41f75489348a76",
-      "title": "¿Qué día y a qué hora se jugará el Deportivo-Real Madrid en Abanca Riazor?",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/30/dia-hora-jugara-deportivo-real-madrid-abanca-riazor/00031796040081175508346.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-11-30T12:05:00Z",
-      "kind": "article",
-      "summary": "La Liga hizo públicos los horarios de la última jornada del año, antes de las vacaciones de Navidad",
-      "thumbnailUrl": "img/news/ffcd6c9bf6528294.webp",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
