@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T12:37:43Z",
+  "updatedAt": "2026-11-30T13:05:14Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "0e98b51755354112",
+      "title": "Directo | Orden y Talento #57: Así vimos el Dépor 1-5 Barça",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-30/directo-orden-y-talento-57-asi-vimos-el-depor-1-5-barca-894079.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-30T12:17:39Z",
+      "kind": "article",
+      "summary": "Lucía Dávila, Bea Arrizado y Jorge Lema analizan desde las 14.00 horas la derrota blanquiazul ante el líder",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/30/6b0d68a0dba05.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "5b41f75489348a76",
       "title": "¿Qué día y a qué hora se jugará el Deportivo-Real Madrid en Abanca Riazor?",
@@ -162,7 +176,7 @@
       "publishedAt": "2026-11-29T20:00:13Z",
       "kind": "article",
       "summary": "Marc Casadó, en la zona mixta postpartido, agradeció el apoyo de la afición a pesar del resultado del Deportivo - Barcelona. La entrada…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/29/6b0c6f7283400.jpg",
+      "thumbnailUrl": null,
       "tags": [
         "aficion"
       ],
@@ -2470,20 +2484,6 @@
       "thumbnailUrl": null,
       "tags": [
         "lesiones",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "39b9f5d7bedeb5cc",
-      "title": "El Dépor-Athletic de la jornada 16 ya tiene fecha y hora",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-23/el-depor-athletic-de-la-jornada-16-ya-tiene-fecha-y-hora-892646.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-23T10:10:20Z",
-      "kind": "article",
-      "summary": "El equipo blanquiazul recibirá al conjunto vasco en Riazor después de viajar a Santander",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/21/6b01b36c992ff.JPG",
-      "tags": [
         "partido"
       ],
       "alsoIn": []

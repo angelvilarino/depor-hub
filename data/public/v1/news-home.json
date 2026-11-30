@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T12:37:43Z",
+  "updatedAt": "2026-11-30T13:05:14Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "0e98b51755354112",
+      "title": "Directo | Orden y Talento #57: Así vimos el Dépor 1-5 Barça",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-30/directo-orden-y-talento-57-asi-vimos-el-depor-1-5-barca-894079.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-30T12:17:39Z",
+      "kind": "article",
+      "summary": "Lucía Dávila, Bea Arrizado y Jorge Lema analizan desde las 14.00 horas la derrota blanquiazul ante el líder",
+      "thumbnailUrl": "img/news/3d6251b2fb53d752.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "5b41f75489348a76",
       "title": "¿Qué día y a qué hora se jugará el Deportivo-Real Madrid en Abanca Riazor?",
@@ -96,18 +110,6 @@
         "opinion",
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "46f4bd92f8aefc2d",
-      "title": "La manta corta de Hidalgo y las dos caras de Dani Olmo",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-30/la-manta-corta-de-hidalgo-y-las-dos-caras-de-dani-olmo-893955.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-30T08:01:18Z",
-      "kind": "article",
-      "summary": "El técnico priorizó las armas ofensivas y dejó al Dépor en inferioridad por dentro, un escenario que castigó el mediapunta con sutileza y…",
-      "thumbnailUrl": "img/news/d8bc4bb1e1a73fb4.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
