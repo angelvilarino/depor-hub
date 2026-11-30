@@ -150,12 +150,22 @@ const basePlayer: PlayerT = {
     },
   ],
   provenance: {
-    shirtNumber: { source: 'Wikipedia', confidence: 'single_source', capturedAt: null },
-    heightCm: { source: 'BDFutbol + Wikidata', confidence: 'cross_checked', capturedAt: null },
-    career: { source: 'BDFutbol + Wikidata', confidence: 'cross_checked', capturedAt: null },
-    careerTotals: { source: 'BDFutbol', confidence: 'single_source', capturedAt: null },
-    deporMatches: { source: 'BDFutbol', confidence: 'single_source', capturedAt: null },
-    social: { source: 'Wikidata', confidence: 'single_source', capturedAt: null },
+    shirtNumber: { source: 'Wikipedia', confidence: 'single_source', capturedAt: null, url: null },
+    heightCm: {
+      source: 'BDFutbol + Wikidata',
+      confidence: 'cross_checked',
+      capturedAt: null,
+      url: null,
+    },
+    career: {
+      source: 'BDFutbol + Wikidata',
+      confidence: 'cross_checked',
+      capturedAt: null,
+      url: null,
+    },
+    careerTotals: { source: 'BDFutbol', confidence: 'single_source', capturedAt: null, url: null },
+    deporMatches: { source: 'BDFutbol', confidence: 'single_source', capturedAt: null, url: null },
+    social: { source: 'Wikidata', confidence: 'single_source', capturedAt: null, url: null },
   },
 };
 

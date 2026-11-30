@@ -19,6 +19,7 @@ export const Provenance = z.object({
   source: z.string(),
   confidence: Confidence.default('single_source'),
   capturedAt: optionalNull(),
+  url: optionalNull(),
 });
 
 export const Social = z.object({
@@ -184,6 +185,19 @@ export const HeadToHeadMeeting = z.object({
   homeGoals: z.number().int().nonnegative(),
   awayGoals: z.number().int().nonnegative(),
   deporResult: z.enum(['W', 'D', 'L']),
+  venue: optionalNull(),
+  deporGoals: optionalInt(),
+  rivalGoals: optionalInt(),
+});
+
+export const DecadeRecord = z.object({
+  decade: z.number().int().min(1800).max(2100),
+  played: z.number().int().nonnegative(),
+  won: z.number().int().nonnegative(),
+  drawn: z.number().int().nonnegative(),
+  lost: z.number().int().nonnegative(),
+  goalsFor: z.number().int().nonnegative(),
+  goalsAgainst: z.number().int().nonnegative(),
 });
 
 export const HeadToHead = z.object({
@@ -198,6 +212,10 @@ export const HeadToHead = z.object({
   goalsFor: z.number().int().nonnegative(),
   goalsAgainst: z.number().int().nonnegative(),
   meetings: z.array(HeadToHeadMeeting).default([]),
+  byDecade: z.array(DecadeRecord).default([]),
+  firstMeeting: HeadToHeadMeeting.nullable().default(null),
+  biggestWin: HeadToHeadMeeting.nullable().default(null),
+  biggestDefeat: HeadToHeadMeeting.nullable().default(null),
 });
 
 export const Rival = z.object({
@@ -431,6 +449,11 @@ export const MediaRef = z.object({
   origin: MediaOrigin.default('other'),
   verifiedAt: optionalNull(),
   status: DataStatus.default('pending_verification'),
+  youtubeId: z.string().regex(/^[A-Za-z0-9_-]{11}$/).nullable().default(null),
+  channel: optionalNull(),
+  title: optionalNull(),
+  durationSeconds: z.number().int().nonnegative().nullable().default(null),
+  thumbnailUrl: optionalNull(),
 });
 
 export const LyricsRightsStatus = z.enum([
@@ -1010,6 +1033,48 @@ export const Rivalry = z.object({
   sinceYear: z.number().int().min(1800).max(2100).nullable().default(null),
 });
 
+export const RivalryColor = z.object({
+  hex: z.string().regex(/^#[0-9A-Fa-f]{6}$/),
+  provenance: Provenance,
+});
+
+export const RivalryStadium = z.object({
+  name: z.string(),
+  city: optionalNull(),
+  sourceUrl: optionalNull(),
+});
+
+export const RivalryTeam = z.object({
+  name: optionalNull(),
+  shortName: optionalNull(),
+  crestUrl: optionalNull(),
+  colors: z.array(RivalryColor).default([]),
+  stadium: RivalryStadium.nullable().default(null),
+});
+
+export const TopScorer = z.object({
+  player: z.string(),
+  goals: z.number().int().nonnegative(),
+  note: optionalNull(),
+  status: DataStatus.default('pending_verification'),
+  provenance: Provenance,
+});
+
+export const ClubSpell = z.object({
+  from: z.number().int().min(1800).max(2100).nullable().default(null),
+  to: z.number().int().min(1800).max(2100).nullable().default(null),
+  note: optionalNull(),
+});
+
+export const SharedPerson = z.object({
+  name: z.string(),
+  role: z.enum(['player', 'coach', 'player_coach']),
+  depor: ClubSpell.default({ from: null, to: null, note: null }),
+  rival: ClubSpell.default({ from: null, to: null, note: null }),
+  status: DataStatus.default('pending_verification'),
+  provenance: Provenance,
+});
+
 export const RivalryMeeting = z.object({
   date: z.string(),
   competition: optionalNull(),
@@ -1020,10 +1085,17 @@ export const RivalryMeeting = z.object({
   awayGoals: z.number().int().nonnegative(),
   note: optionalNull(),
   sourceUrl: optionalNull(),
+  venue: optionalNull(),
+  deporGoals: optionalInt(),
+  rivalGoals: optionalInt(),
+  status: DataStatus.default('pending_verification'),
+  provenance: Provenance.nullable().default(null),
+  video: MediaRef.nullable().default(null),
 });
 
 export const RivalryFact = z.object({
   text: z.string(),
+  status: DataStatus.default('pending_verification'),
   provenance: Provenance,
 });
 
@@ -1034,8 +1106,11 @@ export const RivalryDetail = z.object({
   sinceYear: z.number().int().min(1800).max(2100).nullable().default(null),
   tier: z.enum(['derbi', 'historico']).nullable().default(null),
   status: DataStatus.default('pending_verification'),
+  team: RivalryTeam.nullable().default(null),
   headToHead: HeadToHead.nullable().default(null),
   iconicMatches: z.array(RivalryMeeting).default([]),
+  topScorers: z.array(TopScorer).default([]),
+  sharedPeople: z.array(SharedPerson).default([]),
   facts: z.array(RivalryFact).default([]),
   media: z.array(MediaRef).default([]),
   provenance: Provenance,

@@ -1095,7 +1095,12 @@ def build_rivalries(
             print(f"AVISO: sin balance para {rivalry.rival}: {exc}")
             enriched.append(rivalry)
             continue
-        enriched.append(rivalry.model_copy(update={"head_to_head": head}))
+        updates: dict[str, Any] = {"head_to_head": head}
+        # El primer cruce documentado por BDFutbol completa el año solo cuando el
+        # YAML curado no aporta uno anterior (p. ej. el campeonato gallego de 1923).
+        if rivalry.since_year is None and head.first_meeting is not None:
+            updates["since_year"] = int(head.first_meeting.date[:4])
+        enriched.append(rivalry.model_copy(update=updates))
     return m.Rivalries(
         updated_at=now or rivalries.updated_at,
         rivalries=enriched,

@@ -30,6 +30,10 @@ const head: HeadToHeadT = {
   goalsFor: 9,
   goalsAgainst: 4,
   meetings: [],
+  byDecade: [],
+  firstMeeting: null,
+  biggestWin: null,
+  biggestDefeat: null,
 };
 
 const { darkColors } = jest.requireActual('@/theme/tokens');

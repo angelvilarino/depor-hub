@@ -41,6 +41,51 @@ def head_to_head_url(rival_bdf_id: str | int, depor_bdf_id: str = DEPOR_BDF_ID) 
     return f"{BDFUTBOL_BASE}/es/p/vs.php?e1={depor_bdf_id}&e2={rival_bdf_id}"
 
 
+def _aggregates(
+    matches: list[m.HeadToHeadMeeting],
+    totals: dict[str, int],
+) -> tuple[list[m.DecadeRecord], m.HeadToHeadMeeting | None, m.HeadToHeadMeeting | None, m.HeadToHeadMeeting | None]:
+    """Agrega por década y elige mayor victoria/derrota de las filas de vs.php.
+
+    Solo se calcula cuando el HTML trae exactamente las filas que declara el
+    balance. Si falta una fila, no se publica un agregado incompleto. En caso de
+    empate a margen se conserva el partido más reciente, porque las filas de
+    BDFutbol vienen de más reciente a más antigua.
+    """
+    if not matches or len(matches) != totals["played"]:
+        return [], None, None, None
+
+    buckets: dict[int, dict[str, int]] = {}
+    for meeting in matches:
+        decade = (int(meeting.date[:4]) // 10) * 10
+        bucket = buckets.setdefault(
+            decade,
+            {"played": 0, "won": 0, "drawn": 0, "lost": 0, "goals_for": 0, "goals_against": 0},
+        )
+        bucket["played"] += 1
+        bucket[{"W": "won", "D": "drawn", "L": "lost"}[meeting.depor_result]] += 1
+        bucket["goals_for"] += meeting.depor_goals or 0
+        bucket["goals_against"] += meeting.rival_goals or 0
+
+    by_decade = [
+        m.DecadeRecord(decade=decade, **values)
+        for decade, values in sorted(buckets.items())
+    ]
+
+    first_meeting = min(matches, key=lambda meeting: meeting.date)
+    biggest_win: m.HeadToHeadMeeting | None = None
+    biggest_defeat: m.HeadToHeadMeeting | None = None
+    best_win_margin = 0
+    worst_defeat_margin = 0
+    for meeting in matches:
+        margin = (meeting.depor_goals or 0) - (meeting.rival_goals or 0)
+        if margin > best_win_margin:
+            best_win_margin, biggest_win = margin, meeting
+        if margin < worst_defeat_margin:
+            worst_defeat_margin, biggest_defeat = margin, meeting
+    return by_decade, first_meeting, biggest_win, biggest_defeat
+
+
 def parse_head_to_head(
     html: str,
     source_url: str,
@@ -54,7 +99,7 @@ def parse_head_to_head(
             raise SourceError("BDFutbol no publicó el balance histórico")
         totals[name] = int(found.group(1))
 
-    meetings: list[m.HeadToHeadMeeting] = []
+    all_meetings: list[m.HeadToHeadMeeting] = []
     for home_id, _away_id, body in _ROW.findall(html):
         cells = _TD.findall(body)
         if len(cells) < 8:
@@ -68,7 +113,7 @@ def parse_head_to_head(
         depor_home = home_id == depor_bdf_id
         mine = home_goals if depor_home else away_goals
         theirs = away_goals if depor_home else home_goals
-        meetings.append(
+        all_meetings.append(
             m.HeadToHeadMeeting(
                 date=f"{year}-{month}-{day}",
                 competition=normalize_space(strip_tags(cells[1])),
@@ -78,18 +123,21 @@ def parse_head_to_head(
                 home_goals=home_goals,
                 away_goals=away_goals,
                 depor_result="W" if mine > theirs else "L" if mine < theirs else "D",
+                depor_goals=mine,
+                rival_goals=theirs,
             )
         )
-        if len(meetings) >= limit:
-            break
 
-    if totals["played"] > 0 and not meetings:
+    if totals["played"] > 0 and not all_meetings:
         # PIPE-07: el balance dice que hubo partidos pero no se parseó ninguno.
         # Es un cambio de HTML, no un rival sin cruces.
         raise SourceError(
             "BDFutbol publicó un balance sin filas de partidos; HTML no reconocido"
         )
 
+    by_decade, first_meeting, biggest_win, biggest_defeat = _aggregates(
+        all_meetings, totals
+    )
     return m.HeadToHead(
         source_url=source_url,
         played=totals["played"],
@@ -98,7 +146,11 @@ def parse_head_to_head(
         lost=totals["lost"],
         goals_for=totals["goals_for"],
         goals_against=totals["goals_against"],
-        meetings=meetings,
+        meetings=all_meetings[:limit],
+        by_decade=by_decade,
+        first_meeting=first_meeting,
+        biggest_win=biggest_win,
+        biggest_defeat=biggest_defeat,
     )
 
 

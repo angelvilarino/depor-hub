@@ -234,6 +234,18 @@
           "default": null,
           "title": "Caption"
         },
+        "channel": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Channel"
+        },
         "credit": {
           "anyOf": [
             {
@@ -245,6 +257,19 @@
           ],
           "default": null,
           "title": "Credit"
+        },
+        "durationSeconds": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Durationseconds"
         },
         "height": {
           "anyOf": [
@@ -327,6 +352,30 @@
           "title": "Status",
           "type": "string"
         },
+        "thumbnailUrl": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Thumbnailurl"
+        },
+        "title": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Title"
+        },
         "url": {
           "title": "Url",
           "type": "string"
@@ -355,6 +404,19 @@
           ],
           "default": null,
           "title": "Width"
+        },
+        "youtubeId": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z0-9_-]{11}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Youtubeid"
         }
       },
       "required": [
@@ -393,6 +455,18 @@
         "source": {
           "title": "Source",
           "type": "string"
+        },
+        "url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Url"
         }
       },
       "required": [

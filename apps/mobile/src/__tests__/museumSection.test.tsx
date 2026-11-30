@@ -43,6 +43,11 @@ const verifiedPhoto = (id: string) => ({
   origin: 'commons' as const,
   verifiedAt: '2026-11-25',
   status: 'verified' as const,
+  youtubeId: null,
+  channel: null,
+  title: null,
+  durationSeconds: null,
+  thumbnailUrl: null,
 });
 
 beforeAll(async () => {

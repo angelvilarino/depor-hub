@@ -1,9 +1,91 @@
 {
   "$defs": {
+    "DecadeRecord": {
+      "additionalProperties": false,
+      "description": "Agregado G/E/P y goles de una d\u00e9cada completa (BDFutbol vs.php).",
+      "properties": {
+        "decade": {
+          "maximum": 2100,
+          "minimum": 1800,
+          "title": "Decade",
+          "type": "integer"
+        },
+        "drawn": {
+          "minimum": 0,
+          "title": "Drawn",
+          "type": "integer"
+        },
+        "goalsAgainst": {
+          "minimum": 0,
+          "title": "Goalsagainst",
+          "type": "integer"
+        },
+        "goalsFor": {
+          "minimum": 0,
+          "title": "Goalsfor",
+          "type": "integer"
+        },
+        "lost": {
+          "minimum": 0,
+          "title": "Lost",
+          "type": "integer"
+        },
+        "played": {
+          "minimum": 0,
+          "title": "Played",
+          "type": "integer"
+        },
+        "won": {
+          "minimum": 0,
+          "title": "Won",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "decade",
+        "played",
+        "won",
+        "drawn",
+        "lost",
+        "goalsFor",
+        "goalsAgainst"
+      ],
+      "title": "DecadeRecord",
+      "type": "object"
+    },
     "HeadToHead": {
       "additionalProperties": false,
-      "description": "Balance hist\u00f3rico completo y los \u00faltimos cinco cruces (BDFutbol).",
+      "description": "Balance hist\u00f3rico completo y los \u00faltimos cinco cruces (BDFutbol).\n\n`byDecade`, `firstMeeting`, `biggestWin` y `biggestDefeat` se calculan con\ntodas las filas de `vs.php`; si el HTML no trae todas las filas, quedan\nvac\u00edos/null y no se publica un agregado incompleto.",
       "properties": {
+        "biggestDefeat": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/HeadToHeadMeeting"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "biggestWin": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/HeadToHeadMeeting"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "byDecade": {
+          "items": {
+            "$ref": "#/$defs/DecadeRecord"
+          },
+          "title": "Bydecade",
+          "type": "array"
+        },
         "confidence": {
           "default": "single_source",
           "enum": [
@@ -19,6 +101,17 @@
           "minimum": 0,
           "title": "Drawn",
           "type": "integer"
+        },
+        "firstMeeting": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/HeadToHeadMeeting"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
         },
         "goalsAgainst": {
           "minimum": 0,
@@ -100,6 +193,19 @@
           "title": "Date",
           "type": "string"
         },
+        "deporGoals": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Deporgoals"
+        },
         "deporResult": {
           "enum": [
             "W",
@@ -118,6 +224,19 @@
           "title": "Homegoals",
           "type": "integer"
         },
+        "rivalGoals": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Rivalgoals"
+        },
         "round": {
           "anyOf": [
             {
@@ -129,6 +248,18 @@
           ],
           "default": null,
           "title": "Round"
+        },
+        "venue": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Venue"
         }
       },
       "required": [

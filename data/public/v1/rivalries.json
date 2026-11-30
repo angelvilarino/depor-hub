@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-08T10:31:04Z",
+  "updatedAt": "2026-11-30T16:49:15Z",
   "rivalries": [
     {
       "rival": "RC Celta de Vigo",
@@ -8,6 +8,7 @@
       "sinceYear": 1923,
       "tier": "derbi",
       "status": "verified",
+      "team": null,
       "headToHead": {
         "scope": "all_official_matches",
         "source": "BDFutbol",
@@ -28,7 +29,10 @@
             "away": "Deportivo de La Coruña",
             "homeGoals": 1,
             "awayGoals": 1,
-            "deporResult": "D"
+            "deporResult": "D",
+            "venue": null,
+            "deporGoals": 1,
+            "rivalGoals": 1
           },
           {
             "date": "2017-12-23",
@@ -38,7 +42,10 @@
             "away": "Celta de Vigo",
             "homeGoals": 1,
             "awayGoals": 3,
-            "deporResult": "L"
+            "deporResult": "L",
+            "venue": null,
+            "deporGoals": 1,
+            "rivalGoals": 3
           },
           {
             "date": "2017-03-19",
@@ -48,7 +55,10 @@
             "away": "Celta de Vigo",
             "homeGoals": 0,
             "awayGoals": 1,
-            "deporResult": "L"
+            "deporResult": "L",
+            "venue": null,
+            "deporGoals": 0,
+            "rivalGoals": 1
           },
           {
             "date": "2016-10-23",
@@ -58,7 +68,10 @@
             "away": "Deportivo de La Coruña",
             "homeGoals": 4,
             "awayGoals": 1,
-            "deporResult": "L"
+            "deporResult": "L",
+            "venue": null,
+            "deporGoals": 1,
+            "rivalGoals": 4
           },
           {
             "date": "2016-04-02",
@@ -68,26 +81,164 @@
             "away": "Deportivo de La Coruña",
             "homeGoals": 1,
             "awayGoals": 1,
-            "deporResult": "D"
+            "deporResult": "D",
+            "venue": null,
+            "deporGoals": 1,
+            "rivalGoals": 1
           }
-        ]
+        ],
+        "byDecade": [
+          {
+            "decade": 1920,
+            "played": 4,
+            "won": 1,
+            "drawn": 2,
+            "lost": 1,
+            "goalsFor": 9,
+            "goalsAgainst": 8
+          },
+          {
+            "decade": 1930,
+            "played": 10,
+            "won": 5,
+            "drawn": 0,
+            "lost": 5,
+            "goalsFor": 27,
+            "goalsAgainst": 25
+          },
+          {
+            "decade": 1940,
+            "played": 14,
+            "won": 4,
+            "drawn": 4,
+            "lost": 6,
+            "goalsFor": 22,
+            "goalsAgainst": 30
+          },
+          {
+            "decade": 1950,
+            "played": 18,
+            "won": 9,
+            "drawn": 2,
+            "lost": 7,
+            "goalsFor": 34,
+            "goalsAgainst": 33
+          },
+          {
+            "decade": 1960,
+            "played": 12,
+            "won": 3,
+            "drawn": 4,
+            "lost": 5,
+            "goalsFor": 10,
+            "goalsAgainst": 16
+          },
+          {
+            "decade": 1970,
+            "played": 12,
+            "won": 3,
+            "drawn": 2,
+            "lost": 7,
+            "goalsFor": 8,
+            "goalsAgainst": 12
+          },
+          {
+            "decade": 1980,
+            "played": 19,
+            "won": 7,
+            "drawn": 4,
+            "lost": 8,
+            "goalsFor": 27,
+            "goalsAgainst": 35
+          },
+          {
+            "decade": 1990,
+            "played": 19,
+            "won": 7,
+            "drawn": 10,
+            "lost": 2,
+            "goalsFor": 20,
+            "goalsAgainst": 11
+          },
+          {
+            "decade": 2000,
+            "played": 13,
+            "won": 6,
+            "drawn": 1,
+            "lost": 6,
+            "goalsFor": 21,
+            "goalsAgainst": 13
+          },
+          {
+            "decade": 2010,
+            "played": 12,
+            "won": 4,
+            "drawn": 3,
+            "lost": 5,
+            "goalsFor": 16,
+            "goalsAgainst": 19
+          }
+        ],
+        "firstMeeting": {
+          "date": "1928-02-19",
+          "competition": "Copa del Rey",
+          "round": "Fase de grupos partido 3",
+          "home": "Celta de Vigo",
+          "away": "Deportivo de La Coruña",
+          "homeGoals": 2,
+          "awayGoals": 1,
+          "deporResult": "L",
+          "venue": null,
+          "deporGoals": 1,
+          "rivalGoals": 2
+        },
+        "biggestWin": {
+          "date": "2004-01-03",
+          "competition": "Primera División",
+          "round": "Jornada 18",
+          "home": "Celta de Vigo",
+          "away": "Deportivo de La Coruña",
+          "homeGoals": 0,
+          "awayGoals": 5,
+          "deporResult": "W",
+          "venue": null,
+          "deporGoals": 5,
+          "rivalGoals": 0
+        },
+        "biggestDefeat": {
+          "date": "1941-04-27",
+          "competition": "Copa del Generalísimo",
+          "round": "Ronda Previa 3 (vuelta)",
+          "home": "Celta de Vigo",
+          "away": "Deportivo de La Coruña",
+          "homeGoals": 8,
+          "awayGoals": 0,
+          "deporResult": "L",
+          "venue": null,
+          "deporGoals": 0,
+          "rivalGoals": 8
+        }
       },
       "iconicMatches": [],
+      "topScorers": [],
+      "sharedPeople": [],
       "facts": [],
       "media": [],
       "provenance": {
         "source": "BDFutbol y hemeroteca del derbi gallego",
         "confidence": "cross_checked",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-11-06",
+        "url": null
       }
     },
     {
       "rival": "SD Compostela",
       "rivalBdfutbolId": "12",
       "description": "Rivalidad gallega de los años noventa; ambos clubes coincidieron en Primera División en la temporada 1994-95.",
-      "sinceYear": null,
+      "sinceYear": 1980,
       "tier": "historico",
       "status": "pending_verification",
+      "team": null,
       "headToHead": {
         "scope": "all_official_matches",
         "source": "BDFutbol",
@@ -108,7 +259,10 @@
             "away": "Deportivo de La Coruña",
             "homeGoals": 0,
             "awayGoals": 1,
-            "deporResult": "W"
+            "deporResult": "W",
+            "venue": null,
+            "deporGoals": 1,
+            "rivalGoals": 0
           },
           {
             "date": "1998-05-10",
@@ -118,7 +272,10 @@
             "away": "Compostela",
             "homeGoals": 2,
             "awayGoals": 6,
-            "deporResult": "L"
+            "deporResult": "L",
+            "venue": null,
+            "deporGoals": 2,
+            "rivalGoals": 6
           },
           {
             "date": "1997-12-21",
@@ -128,7 +285,10 @@
             "away": "Deportivo de La Coruña",
             "homeGoals": 0,
             "awayGoals": 0,
-            "deporResult": "D"
+            "deporResult": "D",
+            "venue": null,
+            "deporGoals": 0,
+            "rivalGoals": 0
           },
           {
             "date": "1997-04-16",
@@ -138,7 +298,10 @@
             "away": "Compostela",
             "homeGoals": 1,
             "awayGoals": 0,
-            "deporResult": "W"
+            "deporResult": "W",
+            "venue": null,
+            "deporGoals": 1,
+            "rivalGoals": 0
           },
           {
             "date": "1996-11-16",
@@ -148,26 +311,101 @@
             "away": "Deportivo de La Coruña",
             "homeGoals": 0,
             "awayGoals": 0,
-            "deporResult": "D"
+            "deporResult": "D",
+            "venue": null,
+            "deporGoals": 0,
+            "rivalGoals": 0
           }
-        ]
+        ],
+        "byDecade": [
+          {
+            "decade": 1980,
+            "played": 2,
+            "won": 1,
+            "drawn": 1,
+            "lost": 0,
+            "goalsFor": 3,
+            "goalsAgainst": 2
+          },
+          {
+            "decade": 1990,
+            "played": 8,
+            "won": 4,
+            "drawn": 2,
+            "lost": 2,
+            "goalsFor": 7,
+            "goalsAgainst": 10
+          },
+          {
+            "decade": 2000,
+            "played": 1,
+            "won": 1,
+            "drawn": 0,
+            "lost": 0,
+            "goalsFor": 1,
+            "goalsAgainst": 0
+          }
+        ],
+        "firstMeeting": {
+          "date": "1980-11-30",
+          "competition": "Segunda División B",
+          "round": "Jornada 13",
+          "home": "Deportivo de La Coruña",
+          "away": "Compostela",
+          "homeGoals": 1,
+          "awayGoals": 0,
+          "deporResult": "W",
+          "venue": null,
+          "deporGoals": 1,
+          "rivalGoals": 0
+        },
+        "biggestWin": {
+          "date": "1996-01-24",
+          "competition": "Primera División",
+          "round": "Jornada 23",
+          "home": "Deportivo de La Coruña",
+          "away": "Compostela",
+          "homeGoals": 2,
+          "awayGoals": 0,
+          "deporResult": "W",
+          "venue": null,
+          "deporGoals": 2,
+          "rivalGoals": 0
+        },
+        "biggestDefeat": {
+          "date": "1998-05-10",
+          "competition": "Primera División",
+          "round": "Jornada 37",
+          "home": "Deportivo de La Coruña",
+          "away": "Compostela",
+          "homeGoals": 2,
+          "awayGoals": 6,
+          "deporResult": "L",
+          "venue": null,
+          "deporGoals": 2,
+          "rivalGoals": 6
+        }
       },
       "iconicMatches": [],
+      "topScorers": [],
+      "sharedPeople": [],
       "facts": [],
       "media": [],
       "provenance": {
         "source": "BDFutbol",
         "confidence": "single_source",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-11-06",
+        "url": null
       }
     },
     {
       "rival": "Real Oviedo",
       "rivalBdfutbolId": "28",
       "description": "Enfrentamientos históricos en Primera y Segunda División.",
-      "sinceYear": null,
+      "sinceYear": 1928,
       "tier": "historico",
       "status": "pending_verification",
+      "team": null,
       "headToHead": {
         "scope": "all_official_matches",
         "source": "BDFutbol",
@@ -188,7 +426,10 @@
             "away": "Deportivo de La Coruña",
             "homeGoals": 1,
             "awayGoals": 2,
-            "deporResult": "W"
+            "deporResult": "W",
+            "venue": null,
+            "deporGoals": 2,
+            "rivalGoals": 1
           },
           {
             "date": "2024-08-17",
@@ -198,7 +439,10 @@
             "away": "Oviedo",
             "homeGoals": 0,
             "awayGoals": 1,
-            "deporResult": "L"
+            "deporResult": "L",
+            "venue": null,
+            "deporGoals": 0,
+            "rivalGoals": 1
           },
           {
             "date": "2020-06-17",
@@ -208,7 +452,10 @@
             "away": "Deportivo de La Coruña",
             "homeGoals": 2,
             "awayGoals": 2,
-            "deporResult": "D"
+            "deporResult": "D",
+            "venue": null,
+            "deporGoals": 2,
+            "rivalGoals": 2
           },
           {
             "date": "2019-08-18",
@@ -218,7 +465,10 @@
             "away": "Oviedo",
             "homeGoals": 3,
             "awayGoals": 2,
-            "deporResult": "W"
+            "deporResult": "W",
+            "venue": null,
+            "deporGoals": 3,
+            "rivalGoals": 2
           },
           {
             "date": "2019-03-31",
@@ -228,26 +478,173 @@
             "away": "Deportivo de La Coruña",
             "homeGoals": 1,
             "awayGoals": 1,
-            "deporResult": "D"
+            "deporResult": "D",
+            "venue": null,
+            "deporGoals": 1,
+            "rivalGoals": 1
           }
-        ]
+        ],
+        "byDecade": [
+          {
+            "decade": 1920,
+            "played": 5,
+            "won": 2,
+            "drawn": 1,
+            "lost": 2,
+            "goalsFor": 8,
+            "goalsAgainst": 9
+          },
+          {
+            "decade": 1930,
+            "played": 7,
+            "won": 2,
+            "drawn": 1,
+            "lost": 4,
+            "goalsFor": 12,
+            "goalsAgainst": 23
+          },
+          {
+            "decade": 1940,
+            "played": 16,
+            "won": 4,
+            "drawn": 6,
+            "lost": 6,
+            "goalsFor": 23,
+            "goalsAgainst": 29
+          },
+          {
+            "decade": 1950,
+            "played": 9,
+            "won": 5,
+            "drawn": 3,
+            "lost": 1,
+            "goalsFor": 16,
+            "goalsAgainst": 13
+          },
+          {
+            "decade": 1960,
+            "played": 8,
+            "won": 3,
+            "drawn": 4,
+            "lost": 1,
+            "goalsFor": 6,
+            "goalsAgainst": 4
+          },
+          {
+            "decade": 1970,
+            "played": 9,
+            "won": 3,
+            "drawn": 4,
+            "lost": 2,
+            "goalsFor": 10,
+            "goalsAgainst": 9
+          },
+          {
+            "decade": 1980,
+            "played": 17,
+            "won": 6,
+            "drawn": 7,
+            "lost": 4,
+            "goalsFor": 25,
+            "goalsAgainst": 20
+          },
+          {
+            "decade": 1990,
+            "played": 19,
+            "won": 11,
+            "drawn": 4,
+            "lost": 4,
+            "goalsFor": 35,
+            "goalsAgainst": 22
+          },
+          {
+            "decade": 2000,
+            "played": 3,
+            "won": 3,
+            "drawn": 0,
+            "lost": 0,
+            "goalsFor": 9,
+            "goalsAgainst": 3
+          },
+          {
+            "decade": 2010,
+            "played": 3,
+            "won": 2,
+            "drawn": 1,
+            "lost": 0,
+            "goalsFor": 8,
+            "goalsAgainst": 3
+          },
+          {
+            "decade": 2020,
+            "played": 3,
+            "won": 1,
+            "drawn": 1,
+            "lost": 1,
+            "goalsFor": 4,
+            "goalsAgainst": 4
+          }
+        ],
+        "firstMeeting": {
+          "date": "1928-02-05",
+          "competition": "Copa del Rey",
+          "round": "Fase de grupos partido 1",
+          "home": "Deportivo de La Coruña",
+          "away": "Oviedo",
+          "homeGoals": 2,
+          "awayGoals": 0,
+          "deporResult": "W",
+          "venue": null,
+          "deporGoals": 2,
+          "rivalGoals": 0
+        },
+        "biggestWin": {
+          "date": "2018-11-10",
+          "competition": "Segunda División",
+          "round": "Jornada 13",
+          "home": "Deportivo de La Coruña",
+          "away": "Oviedo",
+          "homeGoals": 4,
+          "awayGoals": 0,
+          "deporResult": "W",
+          "venue": null,
+          "deporGoals": 4,
+          "rivalGoals": 0
+        },
+        "biggestDefeat": {
+          "date": "1932-03-13",
+          "competition": "Segunda División",
+          "round": "Jornada 15",
+          "home": "Oviedo",
+          "away": "Deportivo de La Coruña",
+          "homeGoals": 6,
+          "awayGoals": 0,
+          "deporResult": "L",
+          "venue": null,
+          "deporGoals": 0,
+          "rivalGoals": 6
+        }
       },
       "iconicMatches": [],
+      "topScorers": [],
+      "sharedPeople": [],
       "facts": [],
       "media": [],
       "provenance": {
         "source": "BDFutbol",
         "confidence": "single_source",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-11-06",
+        "url": null
       }
     },
     {
       "rival": "Real Sporting de Gijón",
       "rivalBdfutbolId": "34",
       "description": "Rivalidad deportiva del norte; enfrentamientos históricos en Primera y Segunda División.",
-      "sinceYear": null,
+      "sinceYear": 1927,
       "tier": "historico",
       "status": "pending_verification",
+      "team": null,
       "headToHead": {
         "scope": "all_official_matches",
         "source": "BDFutbol",
@@ -268,7 +665,10 @@
             "away": "Deportivo de La Coruña",
             "homeGoals": 1,
             "awayGoals": 1,
-            "deporResult": "D"
+            "deporResult": "D",
+            "venue": null,
+            "deporGoals": 1,
+            "rivalGoals": 1
           },
           {
             "date": "2025-09-06",
@@ -278,7 +678,10 @@
             "away": "Sporting de Gijón",
             "homeGoals": 1,
             "awayGoals": 0,
-            "deporResult": "W"
+            "deporResult": "W",
+            "venue": null,
+            "deporGoals": 1,
+            "rivalGoals": 0
           },
           {
             "date": "2025-05-10",
@@ -288,7 +691,10 @@
             "away": "Deportivo de La Coruña",
             "homeGoals": 2,
             "awayGoals": 1,
-            "deporResult": "L"
+            "deporResult": "L",
+            "venue": null,
+            "deporGoals": 1,
+            "rivalGoals": 2
           },
           {
             "date": "2024-11-24",
@@ -298,7 +704,10 @@
             "away": "Sporting de Gijón",
             "homeGoals": 1,
             "awayGoals": 1,
-            "deporResult": "D"
+            "deporResult": "D",
+            "venue": null,
+            "deporGoals": 1,
+            "rivalGoals": 1
           },
           {
             "date": "2020-06-14",
@@ -308,26 +717,173 @@
             "away": "Sporting de Gijón",
             "homeGoals": 0,
             "awayGoals": 0,
-            "deporResult": "D"
+            "deporResult": "D",
+            "venue": null,
+            "deporGoals": 0,
+            "rivalGoals": 0
           }
-        ]
+        ],
+        "byDecade": [
+          {
+            "decade": 1920,
+            "played": 5,
+            "won": 1,
+            "drawn": 1,
+            "lost": 3,
+            "goalsFor": 4,
+            "goalsAgainst": 16
+          },
+          {
+            "decade": 1930,
+            "played": 16,
+            "won": 5,
+            "drawn": 3,
+            "lost": 8,
+            "goalsFor": 20,
+            "goalsAgainst": 34
+          },
+          {
+            "decade": 1940,
+            "played": 9,
+            "won": 4,
+            "drawn": 3,
+            "lost": 2,
+            "goalsFor": 17,
+            "goalsAgainst": 15
+          },
+          {
+            "decade": 1950,
+            "played": 7,
+            "won": 5,
+            "drawn": 1,
+            "lost": 1,
+            "goalsFor": 18,
+            "goalsAgainst": 9
+          },
+          {
+            "decade": 1960,
+            "played": 13,
+            "won": 7,
+            "drawn": 1,
+            "lost": 5,
+            "goalsFor": 28,
+            "goalsAgainst": 18
+          },
+          {
+            "decade": 1970,
+            "played": 6,
+            "won": 1,
+            "drawn": 4,
+            "lost": 1,
+            "goalsFor": 3,
+            "goalsAgainst": 4
+          },
+          {
+            "decade": 1980,
+            "played": 2,
+            "won": 0,
+            "drawn": 1,
+            "lost": 1,
+            "goalsFor": 1,
+            "goalsAgainst": 2
+          },
+          {
+            "decade": 1990,
+            "played": 18,
+            "won": 11,
+            "drawn": 4,
+            "lost": 3,
+            "goalsFor": 27,
+            "goalsAgainst": 14
+          },
+          {
+            "decade": 2000,
+            "played": 3,
+            "won": 0,
+            "drawn": 1,
+            "lost": 2,
+            "goalsFor": 3,
+            "goalsAgainst": 7
+          },
+          {
+            "decade": 2010,
+            "played": 12,
+            "won": 4,
+            "drawn": 5,
+            "lost": 3,
+            "goalsFor": 15,
+            "goalsAgainst": 15
+          },
+          {
+            "decade": 2020,
+            "played": 5,
+            "won": 1,
+            "drawn": 3,
+            "lost": 1,
+            "goalsFor": 4,
+            "goalsAgainst": 4
+          }
+        ],
+        "firstMeeting": {
+          "date": "1927-02-27",
+          "competition": "Copa del Rey",
+          "round": "Fase de grupos partido 1",
+          "home": "Sporting de Gijón",
+          "away": "Deportivo de La Coruña",
+          "homeGoals": 4,
+          "awayGoals": 1,
+          "deporResult": "L",
+          "venue": null,
+          "deporGoals": 1,
+          "rivalGoals": 4
+        },
+        "biggestWin": {
+          "date": "1952-12-14",
+          "competition": "Primera División",
+          "round": "Jornada 12",
+          "home": "Deportivo de La Coruña",
+          "away": "Gijón",
+          "homeGoals": 5,
+          "awayGoals": 0,
+          "deporResult": "W",
+          "venue": null,
+          "deporGoals": 5,
+          "rivalGoals": 0
+        },
+        "biggestDefeat": {
+          "date": "1929-04-28",
+          "competition": "Segunda División",
+          "round": "Jornada 9",
+          "home": "Sporting de Gijón",
+          "away": "Deportivo de La Coruña",
+          "homeGoals": 7,
+          "awayGoals": 0,
+          "deporResult": "L",
+          "venue": null,
+          "deporGoals": 0,
+          "rivalGoals": 7
+        }
       },
       "iconicMatches": [],
+      "topScorers": [],
+      "sharedPeople": [],
       "facts": [],
       "media": [],
       "provenance": {
         "source": "BDFutbol",
         "confidence": "single_source",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-11-06",
+        "url": null
       }
     },
     {
       "rival": "Racing Club de Ferrol",
       "rivalBdfutbolId": "48",
       "description": "Derbi gallego; enfrentamientos en Segunda y Segunda División B.",
-      "sinceYear": null,
+      "sinceYear": 1934,
       "tier": "derbi",
       "status": "pending_verification",
+      "team": null,
       "headToHead": {
         "scope": "all_official_matches",
         "source": "BDFutbol",
@@ -348,7 +904,10 @@
             "away": "Deportivo de La Coruña",
             "homeGoals": 0,
             "awayGoals": 1,
-            "deporResult": "W"
+            "deporResult": "W",
+            "venue": null,
+            "deporGoals": 1,
+            "rivalGoals": 0
           },
           {
             "date": "2024-09-01",
@@ -358,7 +917,10 @@
             "away": "Racing de Ferrol",
             "homeGoals": 1,
             "awayGoals": 0,
-            "deporResult": "W"
+            "deporResult": "W",
+            "venue": null,
+            "deporGoals": 1,
+            "rivalGoals": 0
           },
           {
             "date": "2023-04-16",
@@ -368,7 +930,10 @@
             "away": "Deportivo de La Coruña",
             "homeGoals": 0,
             "awayGoals": 0,
-            "deporResult": "D"
+            "deporResult": "D",
+            "venue": null,
+            "deporGoals": 0,
+            "rivalGoals": 0
           },
           {
             "date": "2022-12-11",
@@ -378,7 +943,10 @@
             "away": "Racing de Ferrol",
             "homeGoals": 2,
             "awayGoals": 0,
-            "deporResult": "W"
+            "deporResult": "W",
+            "venue": null,
+            "deporGoals": 2,
+            "rivalGoals": 0
           },
           {
             "date": "2022-03-05",
@@ -388,26 +956,146 @@
             "away": "Racing de Ferrol",
             "homeGoals": 0,
             "awayGoals": 0,
-            "deporResult": "D"
+            "deporResult": "D",
+            "venue": null,
+            "deporGoals": 0,
+            "rivalGoals": 0
           }
-        ]
+        ],
+        "byDecade": [
+          {
+            "decade": 1930,
+            "played": 3,
+            "won": 0,
+            "drawn": 3,
+            "lost": 0,
+            "goalsFor": 1,
+            "goalsAgainst": 1
+          },
+          {
+            "decade": 1940,
+            "played": 11,
+            "won": 8,
+            "drawn": 1,
+            "lost": 2,
+            "goalsFor": 16,
+            "goalsAgainst": 6
+          },
+          {
+            "decade": 1950,
+            "played": 5,
+            "won": 2,
+            "drawn": 0,
+            "lost": 3,
+            "goalsFor": 8,
+            "goalsAgainst": 7
+          },
+          {
+            "decade": 1960,
+            "played": 3,
+            "won": 1,
+            "drawn": 1,
+            "lost": 1,
+            "goalsFor": 5,
+            "goalsAgainst": 4
+          },
+          {
+            "decade": 1970,
+            "played": 6,
+            "won": 2,
+            "drawn": 2,
+            "lost": 2,
+            "goalsFor": 8,
+            "goalsAgainst": 9
+          },
+          {
+            "decade": 1980,
+            "played": 4,
+            "won": 2,
+            "drawn": 0,
+            "lost": 2,
+            "goalsFor": 6,
+            "goalsAgainst": 5
+          },
+          {
+            "decade": 2000,
+            "played": 1,
+            "won": 1,
+            "drawn": 0,
+            "lost": 0,
+            "goalsFor": 4,
+            "goalsAgainst": 3
+          },
+          {
+            "decade": 2020,
+            "played": 8,
+            "won": 4,
+            "drawn": 3,
+            "lost": 1,
+            "goalsFor": 5,
+            "goalsAgainst": 1
+          }
+        ],
+        "firstMeeting": {
+          "date": "1934-12-23",
+          "competition": "Segunda División",
+          "round": "Jornada 4",
+          "home": "Deportivo de La Coruña",
+          "away": "Racing Ferrol",
+          "homeGoals": 0,
+          "awayGoals": 0,
+          "deporResult": "D",
+          "venue": null,
+          "deporGoals": 0,
+          "rivalGoals": 0
+        },
+        "biggestWin": {
+          "date": "1985-10-02",
+          "competition": "Copa del Rey",
+          "round": "Ronda 1 (vuelta)",
+          "home": "Deportivo de La Coruña",
+          "away": "Racing de Ferrol",
+          "homeGoals": 4,
+          "awayGoals": 0,
+          "deporResult": "W",
+          "venue": null,
+          "deporGoals": 4,
+          "rivalGoals": 0
+        },
+        "biggestDefeat": {
+          "date": "1985-09-18",
+          "competition": "Copa del Rey",
+          "round": "Ronda 1 (ida)",
+          "home": "Racing de Ferrol",
+          "away": "Deportivo de La Coruña",
+          "homeGoals": 2,
+          "awayGoals": 0,
+          "deporResult": "L",
+          "venue": null,
+          "deporGoals": 0,
+          "rivalGoals": 2
+        }
       },
       "iconicMatches": [],
+      "topScorers": [],
+      "sharedPeople": [],
       "facts": [],
       "media": [],
       "provenance": {
         "source": "BDFutbol",
         "confidence": "single_source",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-11-06",
+        "url": null
       }
     },
     {
       "rival": "CD Lugo",
       "rivalBdfutbolId": "76",
       "description": "Rival gallego; enfrentamientos en Segunda y Segunda División B.",
-      "sinceYear": null,
+      "sinceYear": 1976,
       "tier": "historico",
       "status": "pending_verification",
+      "team": null,
       "headToHead": {
         "scope": "all_official_matches",
         "source": "BDFutbol",
@@ -428,7 +1116,10 @@
             "away": "Lugo",
             "homeGoals": 4,
             "awayGoals": 1,
-            "deporResult": "W"
+            "deporResult": "W",
+            "venue": null,
+            "deporGoals": 4,
+            "rivalGoals": 1
           },
           {
             "date": "2023-09-02",
@@ -438,7 +1129,10 @@
             "away": "Deportivo de La Coruña",
             "homeGoals": 0,
             "awayGoals": 3,
-            "deporResult": "W"
+            "deporResult": "W",
+            "venue": null,
+            "deporGoals": 3,
+            "rivalGoals": 0
           },
           {
             "date": "2020-03-01",
@@ -448,7 +1142,10 @@
             "away": "Lugo",
             "homeGoals": 0,
             "awayGoals": 0,
-            "deporResult": "D"
+            "deporResult": "D",
+            "venue": null,
+            "deporGoals": 0,
+            "rivalGoals": 0
           },
           {
             "date": "2019-12-01",
@@ -458,7 +1155,10 @@
             "away": "Deportivo de La Coruña",
             "homeGoals": 0,
             "awayGoals": 0,
-            "deporResult": "D"
+            "deporResult": "D",
+            "venue": null,
+            "deporGoals": 0,
+            "rivalGoals": 0
           },
           {
             "date": "2019-05-19",
@@ -468,17 +1168,100 @@
             "away": "Deportivo de La Coruña",
             "homeGoals": 1,
             "awayGoals": 0,
-            "deporResult": "L"
+            "deporResult": "L",
+            "venue": null,
+            "deporGoals": 0,
+            "rivalGoals": 1
           }
-        ]
+        ],
+        "byDecade": [
+          {
+            "decade": 1970,
+            "played": 4,
+            "won": 2,
+            "drawn": 1,
+            "lost": 1,
+            "goalsFor": 3,
+            "goalsAgainst": 2
+          },
+          {
+            "decade": 1980,
+            "played": 6,
+            "won": 4,
+            "drawn": 1,
+            "lost": 1,
+            "goalsFor": 19,
+            "goalsAgainst": 4
+          },
+          {
+            "decade": 2010,
+            "played": 5,
+            "won": 0,
+            "drawn": 4,
+            "lost": 1,
+            "goalsFor": 2,
+            "goalsAgainst": 3
+          },
+          {
+            "decade": 2020,
+            "played": 3,
+            "won": 2,
+            "drawn": 1,
+            "lost": 0,
+            "goalsFor": 7,
+            "goalsAgainst": 1
+          }
+        ],
+        "firstMeeting": {
+          "date": "1976-11-10",
+          "competition": "Copa del Rey",
+          "round": "Ronda 2 (ida)",
+          "home": "Lugo",
+          "away": "Deportivo de La Coruña",
+          "homeGoals": 0,
+          "awayGoals": 1,
+          "deporResult": "W",
+          "venue": null,
+          "deporGoals": 1,
+          "rivalGoals": 0
+        },
+        "biggestWin": {
+          "date": "1981-09-16",
+          "competition": "Copa del Rey",
+          "round": "Ronda 1 (vuelta)",
+          "home": "Deportivo de La Coruña",
+          "away": "Lugo",
+          "homeGoals": 8,
+          "awayGoals": 1,
+          "deporResult": "W",
+          "venue": null,
+          "deporGoals": 8,
+          "rivalGoals": 1
+        },
+        "biggestDefeat": {
+          "date": "2019-05-19",
+          "competition": "Segunda División",
+          "round": "Jornada 39",
+          "home": "Lugo",
+          "away": "Deportivo de La Coruña",
+          "homeGoals": 1,
+          "awayGoals": 0,
+          "deporResult": "L",
+          "venue": null,
+          "deporGoals": 0,
+          "rivalGoals": 1
+        }
       },
       "iconicMatches": [],
+      "topScorers": [],
+      "sharedPeople": [],
       "facts": [],
       "media": [],
       "provenance": {
         "source": "BDFutbol",
         "confidence": "single_source",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-11-06",
+        "url": null
       }
     }
   ]

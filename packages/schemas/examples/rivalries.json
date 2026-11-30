@@ -8,6 +8,27 @@
       "sinceYear": 1920,
       "tier": "derbi",
       "status": "verified",
+      "team": {
+        "name": "Rival de ejemplo",
+        "shortName": "Rival",
+        "crestUrl": "https://example.org/crest.svg",
+        "colors": [
+          {
+            "hex": "#1A73E8",
+            "provenance": {
+              "source": "Fuente de ejemplo",
+              "confidence": "cross_checked",
+              "capturedAt": "2026-11-06",
+              "url": "https://example.org/colors"
+            }
+          }
+        ],
+        "stadium": {
+          "name": "Estadio de ejemplo",
+          "city": "Ciudad de ejemplo",
+          "sourceUrl": "https://example.org/stadium"
+        }
+      },
       "headToHead": {
         "scope": "all_official_matches",
         "source": "BDFutbol",
@@ -28,9 +49,71 @@
             "away": "Rival de ejemplo",
             "homeGoals": 1,
             "awayGoals": 0,
-            "deporResult": "W"
+            "deporResult": "W",
+            "venue": "Estadio de ejemplo",
+            "deporGoals": 1,
+            "rivalGoals": 0
           }
-        ]
+        ],
+        "byDecade": [
+          {
+            "decade": 1990,
+            "played": 4,
+            "won": 2,
+            "drawn": 1,
+            "lost": 1,
+            "goalsFor": 6,
+            "goalsAgainst": 4
+          },
+          {
+            "decade": 2020,
+            "played": 6,
+            "won": 3,
+            "drawn": 2,
+            "lost": 1,
+            "goalsFor": 9,
+            "goalsAgainst": 6
+          }
+        ],
+        "firstMeeting": {
+          "date": "1995-06-27",
+          "competition": "Competición de ejemplo",
+          "round": "Final",
+          "home": "Club de ejemplo",
+          "away": "Rival de ejemplo",
+          "homeGoals": 2,
+          "awayGoals": 1,
+          "deporResult": "W",
+          "venue": "Estadio de ejemplo",
+          "deporGoals": 2,
+          "rivalGoals": 1
+        },
+        "biggestWin": {
+          "date": "2020-01-01",
+          "competition": "Competición de ejemplo",
+          "round": "Jornada 1",
+          "home": "Club de ejemplo",
+          "away": "Rival de ejemplo",
+          "homeGoals": 3,
+          "awayGoals": 0,
+          "deporResult": "W",
+          "venue": "Estadio de ejemplo",
+          "deporGoals": 3,
+          "rivalGoals": 0
+        },
+        "biggestDefeat": {
+          "date": "2019-01-01",
+          "competition": "Competición de ejemplo",
+          "round": "Jornada 2",
+          "home": "Rival de ejemplo",
+          "away": "Club de ejemplo",
+          "homeGoals": 2,
+          "awayGoals": 0,
+          "deporResult": "L",
+          "venue": "Estadio de ejemplo",
+          "deporGoals": 0,
+          "rivalGoals": 2
+        }
       },
       "iconicMatches": [
         {
@@ -42,16 +125,70 @@
           "homeGoals": 2,
           "awayGoals": 1,
           "note": "Partido sintético.",
-          "sourceUrl": "https://example.org/final"
+          "sourceUrl": "https://example.org/final",
+          "venue": "Estadio de ejemplo",
+          "deporGoals": 2,
+          "rivalGoals": 1,
+          "status": "verified",
+          "provenance": {
+            "source": "Fuente de ejemplo",
+            "confidence": "cross_checked",
+            "capturedAt": "2026-11-06",
+            "url": "https://example.org/final"
+          },
+          "video": {
+            "url": "https://www.youtube.com/watch?v=aaaaaaaaaaa",
+            "kind": "video",
+            "youtubeId": "aaaaaaaaaaa",
+            "channel": "Canal oficial de ejemplo",
+            "title": "Resumen sintético",
+            "durationSeconds": 180,
+            "thumbnailUrl": "https://i.ytimg.com/vi/aaaaaaaaaaa/hqdefault.jpg",
+            "sourceUrl": "https://www.youtube.com/watch?v=aaaaaaaaaaa",
+            "origin": "club_official",
+            "verifiedAt": "2026-11-06",
+            "status": "verified"
+          }
+        }
+      ],
+      "topScorers": [
+        {
+          "player": "Jugador de ejemplo",
+          "goals": 4,
+          "note": "Dato sintético.",
+          "status": "verified",
+          "provenance": {
+            "source": "Fuente de ejemplo",
+            "confidence": "cross_checked",
+            "capturedAt": "2026-11-06",
+            "url": "https://example.org/scorers"
+          }
+        }
+      ],
+      "sharedPeople": [
+        {
+          "name": "Persona de ejemplo",
+          "role": "player",
+          "depor": { "from": 2010, "to": 2012, "note": "Etapa sintética." },
+          "rival": { "from": 2012, "to": 2014, "note": "Etapa sintética." },
+          "status": "verified",
+          "provenance": {
+            "source": "Wikidata y Wikipedia",
+            "confidence": "cross_checked",
+            "capturedAt": "2026-11-06",
+            "url": "https://www.wikidata.org/wiki/Q1"
+          }
         }
       ],
       "facts": [
         {
           "text": "Dato histórico sintético.",
+          "status": "verified",
           "provenance": {
             "source": "Fuente de ejemplo",
             "confidence": "cross_checked",
-            "capturedAt": "2026-11-06"
+            "capturedAt": "2026-11-06",
+            "url": "https://example.org/fact"
           }
         }
       ],
@@ -59,7 +196,8 @@
       "provenance": {
         "source": "Fuente de ejemplo",
         "confidence": "cross_checked",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-11-06",
+        "url": "https://example.org/rivalry"
       }
     }
   ]

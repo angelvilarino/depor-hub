@@ -28,6 +28,11 @@ const photo = (id: string, caption?: string): MediaRefT => ({
   origin: 'commons',
   verifiedAt: '2026-11-25',
   status: 'verified',
+  youtubeId: null,
+  channel: null,
+  title: null,
+  durationSeconds: null,
+  thumbnailUrl: null,
   caption: caption ?? null,
 });
 

@@ -80,6 +80,85 @@ def test_parse_head_to_head_reads_totals_and_last_five():
     assert parsed.meetings[0].round_ == "Ronda 2"
 
 
+def test_parse_head_to_head_aggregates_all_rows_by_decade_and_extremes():
+    """Las filas completas de vs.php permiten década, primer cruce y extremos."""
+    html = """
+    <div id='valorpj'>6</div><div id='valorpg'>3</div><div id='valorpp'>2</div>
+    <div id='valorpe'>1</div><div id='valorgf'>10</div><div id='valorgc'>7</div>
+    <tr data-codi1="13" data-codi2="99">
+      <td>01/05/2021</td><td>Primera División</td><td>Jornada 34</td>
+      <td>Deportivo de La Coruña</td><td></td>
+      <td><div class='resultat-gols '>3</div><div class='resultat-gols'>0</div></td>
+      <td></td><td>Rival</td>
+    </tr>
+    <tr data-codi1="99" data-codi2="13">
+      <td>01/05/2019</td><td>Primera División</td><td>Jornada 34</td>
+      <td>Rival</td><td></td>
+      <td><div class='resultat-gols '>2</div><div class='resultat-gols'>1</div></td>
+      <td></td><td>Deportivo de La Coruña</td>
+    </tr>
+    <tr data-codi1="13" data-codi2="99">
+      <td>01/05/2015</td><td>Segunda División</td><td>Jornada 34</td>
+      <td>Deportivo de La Coruña</td><td></td>
+      <td><div class='resultat-gols '>1</div><div class='resultat-gols'>1</div></td>
+      <td></td><td>Rival</td>
+    </tr>
+    <tr data-codi1="99" data-codi2="13">
+      <td>01/05/2005</td><td>Primera División</td><td>Jornada 34</td>
+      <td>Rival</td><td></td>
+      <td><div class='resultat-gols '>4</div><div class='resultat-gols'>0</div></td>
+      <td></td><td>Deportivo de La Coruña</td>
+    </tr>
+    <tr data-codi1="13" data-codi2="99">
+      <td>01/05/1999</td><td>Primera División</td><td>Jornada 34</td>
+      <td>Deportivo de La Coruña</td><td></td>
+      <td><div class='resultat-gols '>2</div><div class='resultat-gols'>0</div></td>
+      <td></td><td>Rival</td>
+    </tr>
+    <tr data-codi1="13" data-codi2="99">
+      <td>01/05/1995</td><td>Copa del Rey</td><td>Final</td>
+      <td>Deportivo de La Coruña</td><td></td>
+      <td><div class='resultat-gols '>3</div><div class='resultat-gols'>0</div></td>
+      <td></td><td>Rival</td>
+    </tr>
+    """
+    parsed = r.parse_head_to_head(html, "https://example.test/vs", limit=2)
+    assert len(parsed.meetings) == 2
+    assert [(d.decade, d.played, d.won, d.drawn, d.lost, d.goals_for, d.goals_against) for d in parsed.by_decade] == [
+        (1990, 2, 2, 0, 0, 5, 0),
+        (2000, 1, 0, 0, 1, 0, 4),
+        (2010, 2, 0, 1, 1, 2, 3),
+        (2020, 1, 1, 0, 0, 3, 0),
+    ]
+    assert parsed.first_meeting is not None
+    assert parsed.first_meeting.date == "1995-05-01"
+    assert parsed.biggest_win is not None
+    assert parsed.biggest_win.date == "2021-05-01"  # empate a 3-0: la más reciente
+    assert parsed.biggest_defeat is not None
+    assert parsed.biggest_defeat.date == "2005-05-01"
+    assert parsed.meetings[0].depor_goals == 3
+    assert parsed.meetings[0].rival_goals == 0
+
+
+def test_parse_head_to_head_without_all_rows_does_not_publish_aggregates():
+    """Si el HTML no contiene todas las filas, no se inventa el agregado."""
+    html = """
+    <div id='valorpj'>80</div><div id='valorpg'>38</div><div id='valorpp'>28</div>
+    <div id='valorpe'>14</div><div id='valorgf'>133</div><div id='valorgc'>105</div>
+    <tr data-codi1="13" data-codi2="99">
+      <td>01/05/2021</td><td>Primera División</td><td>Jornada 34</td>
+      <td>Deportivo de La Coruña</td><td></td>
+      <td><div class='resultat-gols '>3</div><div class='resultat-gols'>0</div></td>
+      <td></td><td>Rival</td>
+    </tr>
+    """
+    parsed = r.parse_head_to_head(html, "https://example.test/vs")
+    assert parsed.by_decade == []
+    assert parsed.first_meeting is None
+    assert parsed.biggest_win is None
+    assert parsed.biggest_defeat is None
+
+
 def test_parse_head_to_head_without_totals_raises():
     with pytest.raises(SourceError):
         r.parse_head_to_head("<html></html>", "https://example.test/vs")

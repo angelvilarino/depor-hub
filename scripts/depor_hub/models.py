@@ -153,6 +153,10 @@ class HeadToHeadMeeting(Public):
     home_goals: int = Field(ge=0)
     away_goals: int = Field(ge=0)
     depor_result: Literal["W", "D", "L"]
+    # Calculados desde el mismo HTML de vs.php; null en JSON anteriores.
+    venue: Optional[str] = None
+    depor_goals: Optional[int] = Field(default=None, ge=0)
+    rival_goals: Optional[int] = Field(default=None, ge=0)
 
     @field_validator("date")
     @classmethod
@@ -161,8 +165,38 @@ class HeadToHeadMeeting(Public):
         return v
 
 
+class DecadeRecord(Public):
+    """Agregado G/E/P y goles de una década completa (BDFutbol vs.php)."""
+
+    decade: int = Field(ge=1800, le=2100)
+    played: int = Field(ge=0)
+    won: int = Field(ge=0)
+    drawn: int = Field(ge=0)
+    lost: int = Field(ge=0)
+    goals_for: int = Field(ge=0)
+    goals_against: int = Field(ge=0)
+
+    @field_validator("decade")
+    @classmethod
+    def _decade_start(cls, v: int) -> int:
+        if v % 10 != 0:
+            raise ValueError("decade debe ser el primer año de la década")
+        return v
+
+    @model_validator(mode="after")
+    def _results_add_up(self) -> DecadeRecord:
+        if self.won + self.drawn + self.lost != self.played:
+            raise ValueError("won + drawn + lost debe ser igual a played")
+        return self
+
+
 class HeadToHead(Public):
-    """Balance histórico completo y los últimos cinco cruces (BDFutbol)."""
+    """Balance histórico completo y los últimos cinco cruces (BDFutbol).
+
+    `byDecade`, `firstMeeting`, `biggestWin` y `biggestDefeat` se calculan con
+    todas las filas de `vs.php`; si el HTML no trae todas las filas, quedan
+    vacíos/null y no se publica un agregado incompleto.
+    """
 
     scope: Literal["all_official_matches"] = "all_official_matches"
     source: str = "BDFutbol"
@@ -175,6 +209,28 @@ class HeadToHead(Public):
     goals_for: int = Field(ge=0)
     goals_against: int = Field(ge=0)
     meetings: list[HeadToHeadMeeting] = Field(default_factory=list)
+    by_decade: list[DecadeRecord] = Field(default_factory=list)
+    first_meeting: Optional[HeadToHeadMeeting] = None
+    biggest_win: Optional[HeadToHeadMeeting] = None
+    biggest_defeat: Optional[HeadToHeadMeeting] = None
+
+    @model_validator(mode="after")
+    def _aggregates_match_totals(self) -> HeadToHead:
+        if not self.by_decade:
+            return self
+        if sum(item.played for item in self.by_decade) != self.played:
+            raise ValueError("byDecade.played no suma el total histórico")
+        if sum(item.won for item in self.by_decade) != self.won:
+            raise ValueError("byDecade.won no suma el total histórico")
+        if sum(item.drawn for item in self.by_decade) != self.drawn:
+            raise ValueError("byDecade.drawn no suma el total histórico")
+        if sum(item.lost for item in self.by_decade) != self.lost:
+            raise ValueError("byDecade.lost no suma el total histórico")
+        if sum(item.goals_for for item in self.by_decade) != self.goals_for:
+            raise ValueError("byDecade.goalsFor no suma el total histórico")
+        if sum(item.goals_against for item in self.by_decade) != self.goals_against:
+            raise ValueError("byDecade.goalsAgainst no suma el total histórico")
+        return self
 
 
 class Rival(Public):
@@ -420,6 +476,8 @@ class Provenance(Public):
     source: str
     confidence: Confidence = "single_source"
     captured_at: Optional[str] = None
+    # Enlace comprobable a la fuente. Null si la fuente no tiene URL pública.
+    url: Optional[str] = None
 
 
 class Social(Public):
@@ -669,6 +727,12 @@ class MediaRef(Public):
     origin: MediaOrigin = "other"
     verified_at: Optional[str] = None
     status: DataStatus = "pending_verification"
+    # Metadatos de YouTube (ADR 0044). `url` sigue siendo el enlace público.
+    youtube_id: Optional[str] = Field(default=None, pattern=r"^[A-Za-z0-9_-]{11}$")
+    channel: Optional[str] = None
+    title: Optional[str] = None
+    duration_seconds: Optional[int] = Field(default=None, ge=0)
+    thumbnail_url: Optional[str] = None
 
 
 def _validate_club_media(value: Optional[MediaRef], field: str) -> Optional[MediaRef]:
@@ -1424,6 +1488,58 @@ class Rivalry(Public):
     since_year: Optional[int] = Field(default=None, ge=1800, le=2100)
 
 
+class RivalryColor(Public):
+    """Color de identidad del rival con su fuente; nunca se deduce del escudo."""
+
+    hex: str = Field(pattern=r"^#[0-9A-Fa-f]{6}$")
+    provenance: Provenance
+
+
+class RivalryStadium(Public):
+    name: str
+    city: Optional[str] = None
+    source_url: Optional[str] = None
+
+
+class RivalryTeam(Public):
+    """Identidad visual del rival para la cabecera y el carrusel de escudos."""
+
+    name: Optional[str] = None
+    short_name: Optional[str] = None
+    crest_url: Optional[str] = None
+    colors: list[RivalryColor] = Field(default_factory=list)
+    stadium: Optional[RivalryStadium] = None
+
+
+class TopScorer(Public):
+    player: str
+    goals: int = Field(ge=0)
+    note: Optional[str] = None
+    status: DataStatus = "pending_verification"
+    provenance: Provenance
+
+
+class ClubSpell(Public):
+    from_: Optional[int] = Field(default=None, alias="from", ge=1800, le=2100)
+    to: Optional[int] = Field(default=None, ge=1800, le=2100)
+    note: Optional[str] = None
+
+    @model_validator(mode="after")
+    def _years_in_order(self) -> ClubSpell:
+        if self.from_ is not None and self.to is not None and self.from_ > self.to:
+            raise ValueError("from no puede ser posterior a to")
+        return self
+
+
+class SharedPerson(Public):
+    name: str
+    role: Literal["player", "coach", "player_coach"]
+    depor: ClubSpell = Field(default_factory=ClubSpell)
+    rival: ClubSpell = Field(default_factory=ClubSpell)
+    status: DataStatus = "pending_verification"
+    provenance: Provenance
+
+
 class RivalryMeeting(Public):
     date: str  # AAAA-MM-DD
     competition: Optional[str] = None
@@ -1434,6 +1550,12 @@ class RivalryMeeting(Public):
     away_goals: int = Field(ge=0)
     note: Optional[str] = None
     source_url: Optional[str] = None
+    venue: Optional[str] = None
+    depor_goals: Optional[int] = Field(default=None, ge=0)
+    rival_goals: Optional[int] = Field(default=None, ge=0)
+    status: DataStatus = "pending_verification"
+    provenance: Optional[Provenance] = None
+    video: Optional[MediaRef] = None
 
     @field_validator("date")
     @classmethod
@@ -1444,6 +1566,7 @@ class RivalryMeeting(Public):
 
 class RivalryFact(Public):
     text: str
+    status: DataStatus = "pending_verification"
     provenance: Provenance
 
 
@@ -1460,8 +1583,11 @@ class RivalryDetail(Public):
     since_year: Optional[int] = Field(default=None, ge=1800, le=2100)
     tier: Optional[Literal["derbi", "historico"]] = None
     status: DataStatus = "pending_verification"
+    team: Optional[RivalryTeam] = None
     head_to_head: Optional[HeadToHead] = None
     iconic_matches: list[RivalryMeeting] = Field(default_factory=list)
+    top_scorers: list[TopScorer] = Field(default_factory=list)
+    shared_people: list[SharedPerson] = Field(default_factory=list)
     facts: list[RivalryFact] = Field(default_factory=list)
     media: list[MediaRef] = Field(default_factory=list)
     provenance: Provenance

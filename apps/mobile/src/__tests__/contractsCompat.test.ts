@@ -344,6 +344,37 @@ describe('compatibilidad con JSON anterior a ADR 0032 (Titles / Rivalries)', () 
     expect(rv.media).toEqual([]);
     expect(rv.rivalBdfutbolId).toBeNull();
     expect(rv.tier).toBeNull();
+    expect(rv.team).toBeNull();
+    expect(rv.topScorers).toEqual([]);
+    expect(rv.sharedPeople).toEqual([]);
+  });
+
+  it('un HeadToHead anterior no tiene agregados y los rellena vacíos', () => {
+    const r = Rivalries.safeParse({
+      updatedAt: '2026-11-06T00:00:00Z',
+      rivalries: [
+        {
+          rival: 'RC Celta de Vigo',
+          headToHead: {
+            sourceUrl: 'https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=11',
+            played: 1,
+            won: 1,
+            drawn: 0,
+            lost: 0,
+            goalsFor: 2,
+            goalsAgainst: 0,
+          },
+          provenance: { source: 'BDFutbol' },
+        },
+      ],
+    });
+    expect(r.success).toBe(true);
+    if (!r.success) return;
+    const head = r.data.rivalries[0]!.headToHead!;
+    expect(head.byDecade).toEqual([]);
+    expect(head.firstMeeting).toBeNull();
+    expect(head.biggestWin).toBeNull();
+    expect(head.biggestDefeat).toBeNull();
   });
 
   it('un Rivalries sin rivalidades rellena con []', () => {
