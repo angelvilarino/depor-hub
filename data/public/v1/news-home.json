@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-11-30T13:05:14Z",
+  "updatedAt": "2026-11-30T15:33:05Z",
   "sources": [
+    {
+      "id": "youtube-club",
+      "name": "RC Deportivo (YouTube)",
+      "group": "club",
+      "kind": "video",
+      "homepage": "https://www.youtube.com/@rcdeportivo",
+      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -27,6 +35,35 @@
     }
   ],
   "stories": [
+    {
+      "id": "a9acfdb067868270",
+      "title": "¿Estuviste en la visita del Barça a Riazor? ¡Búscate en nuestra galería de afición del Deportivo – Barcelona!",
+      "url": "https://riazor.org/barca-riazor-galeria-aficion-deportivo-barcelona",
+      "sourceId": "riazor",
+      "publishedAt": "2026-11-30T15:00:39Z",
+      "kind": "article",
+      "summary": "Más de 30.000 aficionados llenaron las gradas de Riazor en la cita entre Dépor y Barça. Búscate en nuestra galería galería de público del…",
+      "thumbnailUrl": null,
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "c9a9943a7a10c0a7",
+      "title": "Sorteo entradas Real Racing Club - RC Deportivo | Jornada 15 | Temporada 26/27",
+      "url": "https://youtube.com/watch?v=Qr93fJRbP94",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-11-30T14:57:36Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/caebd4fd3f837f01.webp",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "0e98b51755354112",
       "title": "Directo | Orden y Talento #57: Así vimos el Dépor 1-5 Barça",
@@ -80,35 +117,6 @@
       "thumbnailUrl": null,
       "tags": [
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "07ed7a38465348f0",
-      "title": "La nueva obra de arte de Aubameyang: vuelta al ruedo del gol ante el Barça",
-      "url": "https://riazor.org/nueva-obra-arte-aubameyang-vuelta-ruedo-gol-barca",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-30T10:15:10Z",
-      "kind": "article",
-      "summary": "Aubameyang volvió a marcar con el Deportivo más de dos meses después. El gabonés anotó el 1-1 ante el Barcelona, superando a Cubarsí y…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "f6c369139d9c8a9d",
-      "title": "Cinco apuntes del Dépor-Barça: renunciar al balón a cambio de nada",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-30/cinco-apuntes-del-depor-barca-renunciar-al-balon-a-cambio-de-nada-894057.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-30T09:40:36Z",
-      "kind": "article",
-      "summary": "Estas son las cinco claves de la derrota del Deportivo ante el Barcelona en LaLiga EA Sports",
-      "thumbnailUrl": "img/news/6e6365e03d7c024a.webp",
-      "tags": [
-        "opinion",
-        "partido"
       ],
       "alsoIn": []
     }

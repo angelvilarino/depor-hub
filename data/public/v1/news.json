@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T13:05:14Z",
+  "updatedAt": "2026-11-30T15:33:05Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,35 @@
     }
   ],
   "stories": [
+    {
+      "id": "a9acfdb067868270",
+      "title": "¿Estuviste en la visita del Barça a Riazor? ¡Búscate en nuestra galería de afición del Deportivo – Barcelona!",
+      "url": "https://riazor.org/barca-riazor-galeria-aficion-deportivo-barcelona",
+      "sourceId": "riazor",
+      "publishedAt": "2026-11-30T15:00:39Z",
+      "kind": "article",
+      "summary": "Más de 30.000 aficionados llenaron las gradas de Riazor en la cita entre Dépor y Barça. Búscate en nuestra galería galería de público del…",
+      "thumbnailUrl": null,
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "c9a9943a7a10c0a7",
+      "title": "Sorteo entradas Real Racing Club - RC Deportivo | Jornada 15 | Temporada 26/27",
+      "url": "https://youtube.com/watch?v=Qr93fJRbP94",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-11-30T14:57:36Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i2.ytimg.com/vi/Qr93fJRbP94/hqdefault.jpg",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "0e98b51755354112",
       "title": "Directo | Orden y Talento #57: Así vimos el Dépor 1-5 Barça",
@@ -2455,35 +2484,6 @@
       "summary": "El documental del Dépor se estrena el 26 de diciembre en Los Cantones Cines, con preventa desde este martes 24 a las 12:00 horas en…",
       "thumbnailUrl": null,
       "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "d8cf56efe5d42ac0",
-      "title": "El Dépor conoce a su rival en la Copa: sigue en directo el sorteo de la segunda ronda",
-      "url": "https://riazor.org/depor-conoce-rival-copa-directo-sorteo-segunda-ronda",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-23T11:20:40Z",
-      "kind": "article",
-      "summary": "Sigue en directo el sorteo de la segunda ronda de la Copa del Rey. El Deportivo conoce a su rival entre 17 candidatos. Vídeo, criterios y…",
-      "thumbnailUrl": "https://www.riazor.org/wp-content/uploads/2026/10/auriense-deportivo-antonio-hidalgo.jpeg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "7a0800064dc19da8",
-      "title": "Lamine Yamal se reserva para Riazor: no jugará en Champions pero sí ante el Dépor",
-      "url": "https://riazor.org/lamine-yamal-se-reserva-para-riazor-no-jugara-en-champions-pero-si-ante-el-depor",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-23T10:27:34Z",
-      "kind": "article",
-      "summary": "El Barcelona comunica que Lamine Yamal sufre unas leves molestias en su tobillo derecho. No jugará en Champions pero sí llegará al partido…",
-      "thumbnailUrl": null,
-      "tags": [
-        "lesiones",
         "partido"
       ],
       "alsoIn": []
