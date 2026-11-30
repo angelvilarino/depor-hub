@@ -42,7 +42,11 @@
     "clearCacheConfirmAction": "Borrar caché",
     "clearCacheError": "No se ha podido borrar la caché de datos.",
     "about": "Acerca de",
-    "aboutHint": "Versión, licencias y contacto"
+    "aboutHint": "Versión, licencias y contacto",
+    "videos": "Vídeos",
+    "videosOn": "Permitir",
+    "videosOff": "Bloquear",
+    "videosHint": "Solo al permitirlo se carga el reproductor de YouTube, y solo cuando pulsas reproducir. Puedes revocarlo cuando quieras."
   },
   "data": {
     "loading": "Cargando datos…",
@@ -1103,7 +1107,12 @@
     "empty": "No hay contenido documentado en esta sección.",
     "photos": "Imágenes",
     "matchNumber": "Partido {{index}}",
-    "season": "Temporada"
+    "season": "Temporada",
+    "playVideo": "Reproducir vídeo:",
+    "consentTitle": "Vídeo de YouTube",
+    "consentBody": "Al reproducir se carga el reproductor de YouTube sin cookies (youtube-nocookie.com). YouTube puede registrar datos técnicos y usar sus propias cookies conforme a sus condiciones. El vídeo no se carga hasta que aceptas.",
+    "consentSettings": "Puedes revocar este permiso cuando quieras en Ajustes › Vídeos.",
+    "consentAccept": "Aceptar y reproducir"
   },
   "about": {
     "title": "Acerca de",

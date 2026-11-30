@@ -26,6 +26,8 @@ type SettingsState = {
   remindersEnabled: boolean; // interruptor global
   remindMatches: ReminderMap; // partido -> offsets elegidos
   defaultReminderOffsets: ReminderOffset[]; // preselección de la hoja
+  /** Consentimiento para cargar el reproductor de YouTube. Revocable. */
+  embedVideos: boolean;
   setTheme: (t: ThemePreference) => void;
   setLanguage: (l: LanguagePreference) => void;
   setSquadView: (view: SquadView) => void;
@@ -33,6 +35,7 @@ type SettingsState = {
   setReminderOffsets: (matchId: number, offsets: number[]) => void;
   removeReminder: (matchId: number) => void;
   setDefaultReminderOffsets: (offsets: number[]) => void;
+  setEmbedVideos: (on: boolean) => void;
 };
 
 /**
@@ -70,6 +73,7 @@ export const useSettings = create<SettingsState>()(
       remindersEnabled: true,
       remindMatches: {},
       defaultReminderOffsets: DEFAULT_REMINDER_OFFSETS,
+      embedVideos: false,
       setTheme: (theme) => set({ theme }),
       setLanguage: (language) => set({ language }),
       setSquadView: (squadView) => set({ squadView }),
@@ -90,6 +94,7 @@ export const useSettings = create<SettingsState>()(
         }),
       setDefaultReminderOffsets: (offsets) =>
         set({ defaultReminderOffsets: cleanOffsets(offsets) }),
+      setEmbedVideos: (embedVideos) => set({ embedVideos }),
     }),
     {
       name: 'deporhub-settings',

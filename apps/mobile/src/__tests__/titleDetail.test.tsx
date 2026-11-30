@@ -4,6 +4,7 @@ import { fireEvent, render, screen } from '@testing-library/react-native';
 import TitleScreen from '../../app/club/titulo/[slug]';
 import { TitleDetail } from '@/data/schemas';
 import i18n from '@/i18n';
+import { useSettings } from '@/store/settings';
 
 const dataDir = path.resolve(__dirname, '../../../../data/public/v1/title-details');
 const load = (slug: string): unknown =>
@@ -51,6 +52,7 @@ beforeAll(async () => {
 beforeEach(() => {
   mockParams = { slug: 'liga-1999-2000' };
   mockReducedMotion = false;
+  useSettings.setState({ embedVideos: false });
   mockUseTitleDetail.mockReset();
   mockUseTitleDetail.mockImplementation((slug: string | null) =>
     query(slug ? (details[slug] ?? null) : null),
@@ -111,9 +113,40 @@ describe('ficha rica de un título', () => {
     expect(
       screen.getByText('Final Copa del Rey 2001-02 R. Madrid 1-2 R.C. Deportivo 06.03.2002'),
     ).toBeTruthy();
+    expect(
+      screen.getByRole('button', {
+        name: 'Reproducir vídeo: Final Copa del Rey 2001-02 R. Madrid 1-2 R.C. Deportivo 06.03.2002 · RC Deportivo',
+      }),
+    ).toBeTruthy();
     expect(screen.getByText('Abrir en YouTube')).toBeTruthy();
     expect(screen.getByText('Una victoria para la eternidad')).toBeTruthy();
     expect(screen.getByText(/Solo enlace externo/)).toBeTruthy();
+  });
+
+  it('no carga el reproductor hasta aceptar el consentimiento', async () => {
+    mockParams = { slug: 'copa-del-rey-2002' };
+    await render(<TitleScreen />);
+    await fireEvent.press(screen.getByRole('button', { name: 'Multimedia' }));
+
+    expect(screen.queryByTestId('anthem-player-webview')).toBeNull();
+    await fireEvent.press(screen.getByRole('button', { name: /^Reproducir vídeo:/ }));
+    expect(screen.getByTestId('title-video-consent')).toBeTruthy();
+    expect(screen.queryByTestId('anthem-player-webview')).toBeNull();
+
+    await fireEvent.press(screen.getByRole('button', { name: 'Aceptar y reproducir' }));
+    expect(useSettings.getState().embedVideos).toBe(true);
+    expect(screen.getByTestId('anthem-player-webview')).toBeTruthy();
+  });
+
+  it('reproduce directamente si el permiso ya está aceptado', async () => {
+    useSettings.setState({ embedVideos: true });
+    mockParams = { slug: 'copa-del-rey-2002' };
+    await render(<TitleScreen />);
+    await fireEvent.press(screen.getByRole('button', { name: 'Multimedia' }));
+    await fireEvent.press(screen.getByRole('button', { name: /^Reproducir vídeo:/ }));
+
+    expect(screen.queryByTestId('title-video-consent')).toBeNull();
+    expect(screen.getByTestId('anthem-player-webview')).toBeTruthy();
   });
 
   it('oculta el control cuando la ficha solo tiene una sección', async () => {

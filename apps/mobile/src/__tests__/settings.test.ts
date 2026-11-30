@@ -1,4 +1,4 @@
-import { DEFAULT_REMINDER_OFFSETS, migrateSettings } from '@/store/settings';
+import { DEFAULT_REMINDER_OFFSETS, migrateSettings, useSettings } from '@/store/settings';
 
 describe('migrateSettings', () => {
   it('convierte remindMatchIds en remindMatches con los avisos por defecto', () => {
@@ -28,5 +28,16 @@ describe('migrateSettings', () => {
   it('rellena los avisos por defecto si faltan', () => {
     const migrated = migrateSettings({ theme: 'dark' }, 0);
     expect(migrated.defaultReminderOffsets).toEqual([...DEFAULT_REMINDER_OFFSETS]);
+  });
+});
+
+describe('consentimiento de vídeo', () => {
+  it('empieza bloqueado y se puede conceder y revocar', () => {
+    useSettings.setState({ embedVideos: false });
+    expect(useSettings.getState().embedVideos).toBe(false);
+    useSettings.getState().setEmbedVideos(true);
+    expect(useSettings.getState().embedVideos).toBe(true);
+    useSettings.getState().setEmbedVideos(false);
+    expect(useSettings.getState().embedVideos).toBe(false);
   });
 });

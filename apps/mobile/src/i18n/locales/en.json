@@ -42,7 +42,11 @@
     "clearCacheConfirmAction": "Clear cache",
     "clearCacheError": "The data cache could not be cleared.",
     "about": "About",
-    "aboutHint": "Version, licences and contact"
+    "aboutHint": "Version, licences and contact",
+    "videos": "Videos",
+    "videosOn": "Allow",
+    "videosOff": "Block",
+    "videosHint": "The YouTube player only loads after you allow it, and only when you press play. You can revoke it at any time."
   },
   "data": {
     "loading": "Loading data…",
@@ -1103,7 +1107,12 @@
     "empty": "No documented content in this section.",
     "photos": "Photos",
     "matchNumber": "Match {{index}}",
-    "season": "Season"
+    "season": "Season",
+    "playVideo": "Play video:",
+    "consentTitle": "YouTube video",
+    "consentBody": "Playing loads the YouTube player without cookies (youtube-nocookie.com). YouTube may record technical data and use its own cookies under its terms. The video is not loaded until you accept.",
+    "consentSettings": "You can revoke this permission at any time in Settings › Videos.",
+    "consentAccept": "Accept and play"
   },
   "about": {
     "title": "About",

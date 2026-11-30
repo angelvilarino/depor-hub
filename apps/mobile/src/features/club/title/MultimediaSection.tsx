@@ -1,5 +1,6 @@
 import { Ionicons } from '@expo/vector-icons';
 import { Image } from 'expo-image';
+import { useState } from 'react';
 import { Linking, StyleSheet, Text, View } from 'react-native';
 import { Pressable } from '@/components/Pressable';
 import { useTranslation } from 'react-i18next';
@@ -8,8 +9,12 @@ import { PaperCard, SectionHeader } from '@/components/design/DesignSystem';
 import { dataImageUrl } from '@/config';
 import type { MediaRefT, TitleDetailT, TitlePressItemT, TitleVideoT } from '@/data/schemas';
 import { formatDate } from '@/features/club/logic';
-import { minTouch, radius, spacing, text } from '@/theme/tokens';
+import { useSettings } from '@/store/settings';
+import { imageTokens, minTouch, radius, spacing, text } from '@/theme/tokens';
 import { useTheme } from '@/theme/useTheme';
+import { openExternal } from '@/utils/openExternal';
+import { YouTubePlayer } from '@/features/club/YouTubePlayer';
+import { ConsentSheet } from './ConsentSheet';
 
 /**
  * Multimedia y hemeroteca: vídeos (enlace externo), fotos con crédito y
@@ -18,6 +23,9 @@ import { useTheme } from '@/theme/useTheme';
 export function MultimediaSection({ detail, locale }: { detail: TitleDetailT; locale: string }) {
   const { t } = useTranslation();
   const { colors } = useTheme();
+  // Un único reproductor montado: al elegir otro vídeo (o cambiar de pestaña)
+  // el WebView anterior se desmonta.
+  const [activeVideo, setActiveVideo] = useState<string | null>(null);
   const photos = detail.photos.filter((photo) => photo.kind === 'photo');
 
   return (
@@ -26,7 +34,12 @@ export function MultimediaSection({ detail, locale }: { detail: TitleDetailT; lo
         <PaperCard>
           <SectionHeader icon="videocam-outline" title={t('titleDetail.videos')} />
           {detail.videos.map((video) => (
-            <VideoRow key={video.videoId} video={video} />
+            <VideoRow
+              key={video.videoId}
+              active={activeVideo === video.videoId}
+              onPlay={() => setActiveVideo(video.videoId)}
+              video={video}
+            />
           ))}
         </PaperCard>
       ) : null}
@@ -57,39 +70,80 @@ export function MultimediaSection({ detail, locale }: { detail: TitleDetailT; lo
   );
 }
 
-function VideoRow({ video }: { video: TitleVideoT }) {
+function VideoRow({
+  video,
+  active,
+  onPlay,
+}: {
+  video: TitleVideoT;
+  active: boolean;
+  onPlay: () => void;
+}) {
   const { t } = useTranslation();
   const { colors } = useTheme();
+  const consent = useSettings((state) => state.embedVideos);
+  const setConsent = useSettings((state) => state.setEmbedVideos);
+  const [asking, setAsking] = useState(false);
   const thumbnail = dataImageUrl(video.thumbnailUrl);
   const url = video.sourceUrl ?? `https://www.youtube.com/watch?v=${video.videoId}`;
   const duration =
     video.durationSeconds !== null
       ? `${Math.floor(video.durationSeconds / 60)}:${String(video.durationSeconds % 60).padStart(2, '0')}`
       : null;
+  const meta = [video.channel, duration].filter(Boolean).join(' · ');
+  // «Reproducir vídeo: título, canal, duración»; solo con lo que existe.
+  const playLabel = `${t('titleDetail.playVideo')} ${[video.title, video.channel, duration]
+    .filter(Boolean)
+    .join(' · ')}`;
+
+  if (active) {
+    return (
+      <YouTubePlayer
+        autoStart
+        gradient={colors.poster.stops}
+        title={video.title}
+        videoId={video.videoId}
+      />
+    );
+  }
+
+  const requestPlay = () => {
+    if (consent) onPlay();
+    else setAsking(true);
+  };
 
   return (
     <View style={styles.video}>
-      {thumbnail ? (
-        <Image
-          accessibilityLabel={[video.title, video.channel].filter(Boolean).join(' · ')}
-          cachePolicy="memory-disk"
-          contentFit="cover"
-          source={{ uri: thumbnail }}
-          style={styles.videoThumb}
-        />
-      ) : null}
-      <Text style={{ color: colors.paper.text, ...text.bodyLarge, fontWeight: '700' }}>
-        {video.title}
-      </Text>
-      {video.channel ? (
-        <Text style={{ color: colors.paper.muted, ...text.caption }}>
-          {[video.channel, duration].filter(Boolean).join(' · ')}
+      <Pressable
+        accessibilityLabel={playLabel}
+        accessibilityRole="button"
+        onPress={requestPlay}
+        style={styles.videoCover}
+      >
+        {thumbnail ? (
+          <Image
+            accessible={false}
+            cachePolicy="memory-disk"
+            contentFit="cover"
+            source={{ uri: thumbnail }}
+            style={StyleSheet.absoluteFill}
+          />
+        ) : (
+          <View style={[StyleSheet.absoluteFill, { backgroundColor: colors.paper.border }]} />
+        )}
+        <View style={styles.videoScrim} />
+        <View style={styles.playCircle}>
+          <Ionicons name="play" size={26} color={imageTokens.text} />
+        </View>
+        <Text numberOfLines={2} style={styles.videoTitle}>
+          {video.title}
         </Text>
-      ) : null}
+      </Pressable>
+      {meta ? <Text style={{ color: colors.paper.muted, ...text.caption }}>{meta}</Text> : null}
       <Pressable
         accessibilityRole="link"
         accessibilityLabel={t('titleDetail.openVideo')}
-        onPress={() => void Linking.openURL(url)}
+        onPress={() => void openExternal(url)}
         style={[styles.action, { borderColor: colors.paper.border }]}
       >
         <Ionicons name="logo-youtube" size={18} color={colors.paper.accent} />
@@ -97,6 +151,19 @@ function VideoRow({ video }: { video: TitleVideoT }) {
           {t('titleDetail.openVideo')}
         </Text>
       </Pressable>
+      <ConsentSheet
+        onAccept={() => {
+          setConsent(true);
+          setAsking(false);
+          onPlay();
+        }}
+        onClose={() => setAsking(false)}
+        onOpenExternal={() => {
+          setAsking(false);
+          void openExternal(url);
+        }}
+        visible={asking}
+      />
     </View>
   );
 }
@@ -173,11 +240,41 @@ const styles = StyleSheet.create({
   photoFallback: { flex: 1, alignItems: 'center', justifyContent: 'center' },
   photoCredit: { padding: spacing.xs },
   video: { gap: spacing.xs },
-  videoThumb: {
+  videoCover: {
     width: '100%',
     aspectRatio: 16 / 9,
     borderRadius: radius.sm,
-    backgroundColor: 'rgba(0,0,0,0.2)',
+    overflow: 'hidden',
+    justifyContent: 'center',
+    alignItems: 'center',
+    backgroundColor: imageTokens.videoBackground,
+  },
+  videoScrim: {
+    position: 'absolute',
+    top: 0,
+    right: 0,
+    bottom: 0,
+    left: 0,
+    backgroundColor: imageTokens.scrim,
+  },
+  videoTitle: {
+    position: 'absolute',
+    left: spacing.md,
+    right: spacing.md,
+    bottom: spacing.sm,
+    color: imageTokens.text,
+    ...text.bodyLarge,
+    fontWeight: '800',
+  },
+  playCircle: {
+    width: 56,
+    height: 56,
+    borderRadius: radius.pill,
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderWidth: 2,
+    borderColor: imageTokens.text,
+    backgroundColor: imageTokens.scrim,
   },
   action: {
     minHeight: minTouch,

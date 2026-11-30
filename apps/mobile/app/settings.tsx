@@ -59,8 +59,16 @@ function formatDateTime(value: string | null | undefined, locale: string): strin
 export default function SettingsScreen() {
   const { t, i18n } = useTranslation();
   const { colors } = useTheme();
-  const { theme, language, remindersEnabled, setTheme, setLanguage, setRemindersEnabled } =
-    useSettings();
+  const {
+    theme,
+    language,
+    remindersEnabled,
+    embedVideos,
+    setTheme,
+    setLanguage,
+    setRemindersEnabled,
+    setEmbedVideos,
+  } = useSettings();
   const meta = useMeta();
   const [clearing, setClearing] = useState(false);
 
@@ -126,6 +134,19 @@ export default function SettingsScreen() {
             { value: 'off', label: t('settings.remindersOff') },
           ]}
         />
+      </Card>
+
+      <Card>
+        <BodyText>{t('settings.videos')}</BodyText>
+        <Chips<'on' | 'off'>
+          value={embedVideos ? 'on' : 'off'}
+          onChange={(v) => setEmbedVideos(v === 'on')}
+          options={[
+            { value: 'on', label: t('settings.videosOn') },
+            { value: 'off', label: t('settings.videosOff') },
+          ]}
+        />
+        <BodyText muted>{t('settings.videosHint')}</BodyText>
       </Card>
 
       <Card>
