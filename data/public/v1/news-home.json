@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T10:05:11Z",
+  "updatedAt": "2026-11-30T10:32:44Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "07ed7a38465348f0",
+      "title": "La nueva obra de arte de Aubameyang: vuelta al ruedo del gol ante el Barça",
+      "url": "https://riazor.org/nueva-obra-arte-aubameyang-vuelta-ruedo-gol-barca",
+      "sourceId": "riazor",
+      "publishedAt": "2026-11-30T10:15:10Z",
+      "kind": "article",
+      "summary": "Aubameyang volvió a marcar con el Deportivo más de dos meses después. El gabonés anotó el 1-1 ante el Barcelona, superando a Cubarsí y…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "f6c369139d9c8a9d",
       "title": "Cinco apuntes del Dépor-Barça: renunciar al balón a cambio de nada",
@@ -106,20 +120,6 @@
       "kind": "article",
       "summary": "La afición respondió como se esperaba y protagonizó la mejor entrada de la temporada, animando al Dépor incluso cuando todo estaba decidido",
       "thumbnailUrl": "img/news/8820dd86546eec75.webp",
-      "tags": [
-        "aficion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "4906a9cdfaa400de",
-      "title": "Galería | Búscate en la grada de Riazor durante el Dépor-Barcelona",
-      "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-11-29/galeria-buscate-en-la-grada-de-riazor-durante-el-depor-barcelona-893980.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-29T19:36:52Z",
-      "kind": "article",
-      "summary": "Imágenes de todos los aficionados presentes en Riazor durante el Dépor-Barcelona",
-      "thumbnailUrl": "img/news/a087e582412e86bd.webp",
       "tags": [
         "aficion"
       ],

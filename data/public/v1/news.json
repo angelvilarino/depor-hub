@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T10:05:11Z",
+  "updatedAt": "2026-11-30T10:32:44Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "07ed7a38465348f0",
+      "title": "La nueva obra de arte de Aubameyang: vuelta al ruedo del gol ante el Barça",
+      "url": "https://riazor.org/nueva-obra-arte-aubameyang-vuelta-ruedo-gol-barca",
+      "sourceId": "riazor",
+      "publishedAt": "2026-11-30T10:15:10Z",
+      "kind": "article",
+      "summary": "Aubameyang volvió a marcar con el Deportivo más de dos meses después. El gabonés anotó el 1-1 ante el Barcelona, superando a Cubarsí y…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "f6c369139d9c8a9d",
       "title": "Cinco apuntes del Dépor-Barça: renunciar al balón a cambio de nada",
@@ -2473,20 +2487,6 @@
       "summary": "La pieza audiovisual sobre el regreso a primera",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/23/6b0401ce1b2bf.JPG",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "3144057d37ac32e1",
-      "title": "¿Quién puede tocarle al Dépor en la Copa? 17 rivales, pero ocho se llevan el 89% de las opciones",
-      "url": "https://riazor.org/quien-puede-tocarle-depor-copa-segunda-ronda",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-23T08:38:25Z",
-      "kind": "article",
-      "summary": "El Dépor conoce este lunes 23 de noviembre a su rival en la Copa del Rey. Los 17 candidatos, la probabilidad de cada uno y el encaje en el…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
