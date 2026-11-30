@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Ionicons } from '@expo/vector-icons';
-import { useLocalSearchParams } from 'expo-router';
-import { Linking, StyleSheet, Text, View } from 'react-native';
+import { router, useLocalSearchParams } from 'expo-router';
+import { StyleSheet, Text, View } from 'react-native';
 import { Pressable } from '@/components/Pressable';
 import { useTranslation } from 'react-i18next';
 import { Card } from '@/components/Screen';
@@ -139,8 +139,10 @@ export function TitulosSection({ club }: { club: ClubT }) {
             ? `${match.homeGoals}–${match.awayGoals}`
             : null;
         const locale = i18n.language;
-        return (
-          <Card key={`${edition.competition}-${edition.year}`}>
+        const slug = edition.detailSlug;
+        const date = match?.date ? formatDate(match.date, locale) : null;
+        const cardBody = (
+          <>
             <View style={styles.editionHeader} testID="title-edition-header">
               <Text
                 testID="title-edition-year"
@@ -171,71 +173,37 @@ export function TitulosSection({ club }: { club: ClubT }) {
                 {score}
               </Text>
             ) : null}
-            {match?.date ? (
-              <Text style={{ color: colors.textMuted }}>{formatDate(match.date, locale)}</Text>
-            ) : null}
-            {match?.venue ? <Text style={{ color: colors.textMuted }}>{match.venue}</Text> : null}
-            {edition.coach ? (
-              <View style={{ gap: spacing.xs }}>
-                <Text style={{ color: colors.text }}>
-                  {t('club.titulos.coach', { coach: edition.coach })}
+            {date ? <Text style={{ color: colors.textMuted }}>{date}</Text> : null}
+            {slug ? (
+              <View style={styles.openRow}>
+                <Text style={{ color: colors.primary, ...text.body, fontWeight: '700' }}>
+                  {t('club.titulos.openDetail')}
                 </Text>
-                {edition.coachProvenance ? (
-                  <FieldProvenance
-                    source={edition.coachProvenance.source}
-                    confidence={t(`common.confidenceLevel.${edition.coachProvenance.confidence}`)}
-                  />
-                ) : null}
+                <Ionicons name="chevron-forward" size={18} color={colors.primary} />
               </View>
             ) : null}
-            {match?.goalScorers.length ? (
-              <View style={{ gap: spacing.xs }}>
-                <Text style={{ color: colors.textMuted, fontWeight: '700' }}>
-                  {t('club.titulos.scorers')}
-                </Text>
-                {match.goalScorers.map((goal, index) => (
-                  <Text key={`${goal.player}-${index}`} style={{ color: colors.text }}>
-                    {goal.player}
-                    {goal.minute !== null ? ` · ${goal.minute}′` : ''}
-                  </Text>
-                ))}
-              </View>
-            ) : null}
-            {edition.squad.length ? (
-              <View style={{ gap: spacing.xs }}>
-                <Text style={{ color: colors.textMuted, fontWeight: '700' }}>
-                  {t('club.titulos.squad')}
-                </Text>
-                {edition.squadProvenance ? (
-                  <FieldProvenance
-                    source={edition.squadProvenance.source}
-                    confidence={t(`common.confidenceLevel.${edition.squadProvenance.confidence}`)}
-                  />
-                ) : null}
-                {edition.squad.map((player) => (
-                  <Text key={player.name} style={{ color: colors.text }}>
-                    {player.name}
-                    {player.role ? ` · ${player.role}` : ''}
-                  </Text>
-                ))}
-              </View>
-            ) : null}
-            {edition.note ? (
-              <Text style={{ color: colors.textMuted, ...text.body, lineHeight: 20 }}>
-                {edition.note}
-              </Text>
-            ) : null}
-            {match?.sourceUrl ? (
-              <Pressable
-                accessibilityRole="link"
-                onPress={() => void Linking.openURL(match.sourceUrl!)}
-                style={{ minHeight: minTouch, justifyContent: 'center' }}
-              >
-                <Text style={{ color: colors.primary, fontWeight: '700' }}>
-                  {t('club.titulos.source')}
-                </Text>
-              </Pressable>
-            ) : null}
+          </>
+        );
+
+        const key = `${edition.competition}-${edition.year}`;
+        return slug ? (
+          <Card key={key}>
+            <Pressable
+              accessibilityHint={t('club.titulos.openDetail')}
+              accessibilityLabel={`${edition.competition} ${edition.year}: ${t('club.titulos.openDetail')}`}
+              accessibilityRole="link"
+              onPress={() => router.push({ pathname: '/club/titulo/[slug]', params: { slug } })}
+              style={styles.editionPress}
+              testID="title-edition-link"
+            >
+              {cardBody}
+            </Pressable>
+          </Card>
+        ) : (
+          <Card key={key}>
+            <View testID="title-edition-pending" style={styles.editionPress}>
+              {cardBody}
+            </View>
           </Card>
         );
       })}
@@ -252,27 +220,6 @@ export function TitulosSection({ club }: { club: ClubT }) {
         />
       ) : null}
     </View>
-  );
-}
-
-function FieldProvenance({ source, confidence }: { source: string; confidence: string }) {
-  const { t } = useTranslation();
-  const { colors } = useTheme();
-  const url = source.match(/https?:\/\/[^\s)]+/)?.[0];
-  const label = t('club.titulos.fieldProvenance', { source, confidence });
-  const content = <Text style={{ color: colors.textMuted, ...text.caption }}>{label}</Text>;
-
-  return url ? (
-    <Pressable
-      accessibilityRole="link"
-      accessibilityLabel={label}
-      onPress={() => void Linking.openURL(url)}
-      style={{ minHeight: minTouch, justifyContent: 'center' }}
-    >
-      {content}
-    </Pressable>
-  ) : (
-    content
   );
 }
 
@@ -295,6 +242,16 @@ const styles = StyleSheet.create({
     ...text.body,
     fontWeight: '800',
     alignSelf: 'flex-start',
+  },
+  editionPress: {
+    minHeight: minTouch,
+    gap: spacing.xs,
+  },
+  openRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.xs,
+    minHeight: minTouch,
   },
   editionCompetition: {
     ...text.subtitle,

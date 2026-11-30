@@ -550,24 +550,26 @@ describe('secciones del Club', () => {
     expect(screen.queryByText(/^Logotipo: /)).toBeNull();
   });
 
-  it('muestra detalles de finales verificadas cuando están publicados', async () => {
+  it('enlaza las fichas verificadas y deja las pendientes como tarjeta compacta', async () => {
     mockParams = { section: 'titulos' };
-    const linking = jest.spyOn(Linking, 'openURL').mockResolvedValue(undefined);
     await render(<ClubSectionScreen />);
-    expect(screen.getByText('Final ante Valencia CF')).toBeTruthy();
-    expect(screen.getByText('2–1')).toBeTruthy();
-    expect(screen.getByText('Entrenador: Arsenio Iglesias')).toBeTruthy();
-    expect(screen.getAllByText('Entrenador: Javier Irureta')).toHaveLength(2);
-    expect(screen.getAllByText('Plantilla de la temporada campeona')).toHaveLength(2);
-    expect(screen.getByText('Liaño · Portero')).toBeTruthy();
-    expect(screen.getAllByText(/Fuente: BDFutbol/).length).toBeGreaterThan(0);
-    expect(screen.getAllByText(/Confianza: una fuente/).length).toBeGreaterThan(0);
-    expect(screen.queryByText('Diego Tristán · 37′')).toBeNull();
-    fireEvent.press(screen.getByRole('link', { name: /Fuente: BDFutbol \(1994-95\)/ }));
-    await waitFor(() => {
-      expect(linking).toHaveBeenCalledWith('https://www.bdfutbol.com/es/t/t1994-9513.html');
+
+    // Tres ediciones verificadas abren su ficha rica…
+    expect(screen.getAllByTestId('title-edition-link')).toHaveLength(3);
+    // …y las otras 18 solo muestran la tarjeta con su aviso.
+    expect(screen.getAllByTestId('title-edition-pending')).toHaveLength(18);
+    expect(screen.getAllByText('Pendiente de verificación')).toHaveLength(18);
+    // Los bloques ricos ya no se duplican en la lista.
+    expect(screen.queryByText('Entrenador: Arsenio Iglesias')).toBeNull();
+    expect(screen.queryByText('Plantilla de la temporada campeona')).toBeNull();
+
+    await fireEvent.press(
+      screen.getByRole('link', { name: 'Copa del Rey 1995: Ver la ficha completa' }),
+    );
+    expect(mockPush).toHaveBeenCalledWith({
+      pathname: '/club/titulo/[slug]',
+      params: { slug: 'copa-del-rey-1995' },
     });
-    linking.mockRestore();
   });
 
   it('mantiene la cabecera de cada título en columna, sin comprimir el nombre ni el año', async () => {
@@ -603,7 +605,7 @@ describe('secciones del Club', () => {
 
     expect(screen.getByText('Final ante Valencia CF')).toBeTruthy();
     expect(screen.queryByText('Temporada 1999-2000.')).toBeNull();
-    expect(screen.getAllByText('Entrenador: Javier Irureta')).toHaveLength(1);
+    expect(screen.getAllByTestId('title-edition-link')).toHaveLength(2);
   });
 
   it('presenta la ciudad deportiva con una cifra protagonista y sus notas', async () => {

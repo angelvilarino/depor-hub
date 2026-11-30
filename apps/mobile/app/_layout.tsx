@@ -80,6 +80,10 @@ export default function RootLayout() {
             name="club/himno/[id]"
             options={{ title: t('club.sections.himnos.title') }}
           />
+          <Stack.Screen
+            name="club/titulo/[slug]"
+            options={{ title: t('club.sections.titulos.title') }}
+          />
           <Stack.Screen name="about" options={{ presentation: 'modal', title: t('about.title') }} />
         </Stack>
       </DataProvider>

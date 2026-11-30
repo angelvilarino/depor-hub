@@ -879,6 +879,12 @@ export const TitleEdition = z.object({
   season: optionalNull(),
   scope: TitleScope.nullable().default(null),
   status: DataStatus.default('pending_verification'),
+  // Slug de `title-details/<slug>.json`; null = solo tarjeta compacta.
+  detailSlug: z
+    .string()
+    .regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/)
+    .nullable()
+    .default(null),
   coach: optionalNull(),
   coachProvenance: Provenance.nullable().default(null),
   finalMatch: FinalMatch.nullable().default(null),

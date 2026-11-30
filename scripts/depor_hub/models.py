@@ -1241,6 +1241,11 @@ class TitleEdition(Public):
     season: Optional[str] = None
     scope: Optional[TitleScope] = None
     status: DataStatus = "pending_verification"
+    # Enlace explícito a `title-details/<slug>.json` cuando la edición tiene
+    # ficha rica publicada. Null = la lista muestra la tarjeta compacta.
+    detail_slug: Optional[str] = Field(
+        default=None, pattern=r"^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    )
     coach: Optional[str] = None
     coach_provenance: Optional[Provenance] = None
     final_match: Optional[FinalMatch] = None
