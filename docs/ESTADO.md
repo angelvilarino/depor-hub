@@ -234,7 +234,7 @@ Probar en iPhone: pestaña Noticias con historias agrupadas por día, búsqueda 
 - **Aforo coherente:** `Capacity.total` se valida contra la suma de `breakdown` en Pydantic y en la app. Se publica **32.490 localidades sentadas**, según la web oficial y con contraste independiente; las cifras de palco/VIP/Área 1906/medios no se agregan sin confirmar que sean asientos adicionales. El valor alternativo 34.611 sigue fuera por falta de fuente identificada.
 - **Imágenes locales:** 58 originales + 13 miniaturas WebP en `data/public/v1/img/club/` (14 escudos + 44 equipaciones: 43 vectoriales SVG y la local 2026-27 en JPEG). El contrato guarda rutas relativas (`img/club/escudos/1906.png`, `img/club/escudos/1906-thumb.webp`, `img/club/equipaciones/1999-00-home.svg`); `clubImageUrl` las resuelve contra la base de datos y `ClubImage` encadena medio verificado → miniatura → original (o un marcador si todo falla). La línea de tiempo de Escudo usa la miniatura; el modal conserva el PNG de 512 px. `docs/kits_coverage.md` registra la cobertura real: 42 temporadas, 44 equipaciones, 44 con imagen.
 - **Himnos:** «Voa» (oficial, 2026, Xoel López y créditos), «Fillos de Breogán» (no oficial, 2020, Jesús Suárez / Mar de Fondo) y «El Rock del Deportivo» (popular/histórico, 1987, Gandy Cacahué). Las letras viven en `data/manual/himnos/<id>.txt` y se muestran completas por decisión editorial con `lyricsRights.status = unknown` (ADR 0037). Los tres vídeos se reproducen dentro de la app con un WebView perezoso; el de «Voa» es oficial y los otros dos se etiquetan «Vídeo no oficial». Véase H7.5.
-- **Pantallas:** pestaña Club con identidad, datos y accesos; ruta dinámica `/club/[section]` para himnos, escudo (carrusel de 14 versiones, eje temporal proporcional y visor modal), equipaciones (SectionList por década con selector rápido, imagen o marcador, tipo, fabricante y patrocinadores), estadio (cabecera, ficha en baldosas, plano esquemático de las 8 gradas, servicios oficiales, historia y galería filtrable), museo, ciudad deportiva, junta (entrenador desde `squad.json`, sin duplicarlo), patrocinadores, títulos, rivalidades y redes/contacto. Todas cubren carga, vacío, error con reintento y offline con `FreshnessBanner`.
+- **Pantallas:** pestaña Club con identidad, datos y accesos; ruta dinámica `/club/[section]` para himnos, escudo (carrusel de 14 versiones, eje temporal proporcional y visor modal), equipaciones (SectionList por década con selector rápido, imagen o marcador, tipo, fabricante y patrocinadores), estadio (cabecera, ficha en baldosas, plano esquemático de las 8 gradas, servicios oficiales, historia y galería filtrable), museo, ciudad deportiva, junta (entrenador desde `squad.json`, sin duplicarlo), patrocinadores, títulos (estantería y tarjetas compactas), rivalidades y redes/contacto; ruta propia `/club/titulo/[slug]` para las fichas ricas de las tres ediciones verificadas (ADR 0043). Todas cubren carga, vacío, error con reintento y offline con `FreshnessBanner`.
 - **Ajustes:** «Borrar caché de datos» elimina solo la caché persistida de TanStack Query (`persister.removeClient()`), con confirmación, sin tocar ajustes ni recordatorios. La caché vive en una clave por consulta (`deporhub-query:<hash>`), no en un único documento. Muestra versión de la app, `meta.dataHash`, `updatedAt` y enlace a Acerca de.
 - **Acerca de:** nombre y versión, aviso de proyecto no oficial, contacto (incidencias del proyecto) y licencias de terceros agrupadas. `npm run licenses` genera de forma determinista `apps/mobile/src/data/licenses.json` desde `package-lock.json`: **729 paquetes de producción en 15 grupos** (~68 KB, sin fecha). No se listan fuentes de datos.
 - **i18n:** ES/EN con paridad exacta; GL 212/713 sin claves extra y con caída a ES. Letras y nombres propios no se traducen. Las claves nuevas del Lote 6 se añaden a ES/EN y caen a ES en GL; las 501 claves restantes siguen pendientes de decisión.
@@ -426,6 +426,39 @@ Probar en iPhone: pestaña Noticias con historias agrupadas por día, búsqueda 
   soporte para piezas destacadas y galería general verificada.
 - **Ajustes en cabecera:** `SettingsHeaderAction` verificado como `Pressable`
   transparente de 44 × 44 pt con separación derecha, cubierto por test.
+
+### H7.9 — Ficha rica de títulos (hecho, ADR 0041, 0042 y 0043)
+
+- **Lista:** el palmarés deja de duplicar el detalle. Las tres ediciones
+  verificadas (Liga 2000, Copa 1995 y Copa 2002) enlazan con
+  `/club/titulo/[slug]` mediante `TitleEdition.detailSlug`; las 18 pendientes
+  conservan una tarjeta compacta con «Pendiente de verificación». Cabecera en
+  columna, estantería de trofeos y un único botón «Filtros» de 44 pt.
+- **Contrato:** `data/manual/title-details.yml` → `title-details/<slug>.json`,
+  con `slug` explícito. Modelos Pydantic, esquema JSON y espejo Zod aditivos
+  (`extra=forbid`, `default(null)`/`default([])`); `titles.json` gana
+  `detailSlug` y el buster sube a `data-v13`. `MediaRef` gana `caption`
+  opcional. `club title-details` es idempotente.
+- **Pantalla:** hero colapsable, `SegmentedControl` pegajoso (Resumen ·
+  Partido · Temporada · Multimedia), montaje perezoso, secciones vacías ocultas
+  y control oculto con una sola sección. Con más de dos secciones el control se
+  desplaza para no truncar a 2×. La barra compacta se desactiva con «Reducir
+  movimiento».
+- **Contenido:** partido con marcador, goleadores, alineaciones y nota (la final
+  de 1995, suspendida y reanudada); temporada con clasificación, totales y
+  plantilla; multimedia con vídeo, fotos y hemeroteca. Nada ausente se inventa:
+  los dorsales de 1995 quedan en `null` y las fotos sin verificar se ocultan.
+- **Vídeo:** sin `iframe` ni `WebView` hasta aceptar el consentimiento
+  revocable de Ajustes. `TitleVideoPlayer` usa `youtube-nocookie.com`,
+  `playsinline=1`, `rel=0`, `originWhitelist` y
+  `onShouldStartLoadWithRequest`, sin scripts inyectados; un único reproductor y
+  se desmonta al cambiar de pestaña o salir. Siempre queda «Abrir en YouTube».
+- **Imágenes y prensa:** `expo-image`, etiqueta = pie + crédito, `MediaCredit`
+  visible y marcador del mismo tamaño si la URL falla. `SHOW_PRESS_IMAGES =
+false`: la hemeroteca solo enlaza al medio (ADR 0042).
+- **Verificación:** 308 pytest, 519 tests / 57 suites, `ruff`, `tsc`,
+  Prettier, `club schemas` sin diff, `validate` (11 JSON + 27 fichas/detalles),
+  `licenses` sin cambios y `npm run audit` con el mismo resultado conocido.
 
 ### Verificación H7
 

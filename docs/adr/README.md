@@ -21,3 +21,7 @@ Las decisiones numeradas conservan el orden histórico de asignación. El númer
 | [0037](0037-himnos-reproductor-letra-sincronizada.md) | Himnos: reproductor, letra sincronizada y atribución           |
 | [0038](0038-patrocinadores-junta-web-oficial.md)      | Patrocinadores y junta desde la web oficial del club           |
 | [0039](0039-escudo-estadio-plano-galeria.md)          | Escudo y estadio: comparador fuera, plano y galería verificada |
+| [0040](0040-club-ciudad-deportiva-y-museo-visual.md)  | Ciudad deportiva y Museo visuales                              |
+| [0041](0041-video-ficha-consentimiento.md)            | Vídeo de una ficha de título con consentimiento previo         |
+| [0042](0042-hemeroteca-aprobacion-humana.md)          | Hemeroteca y multimedia: aprobación humana y derechos          |
+| [0043](0043-ficha-rica-titulos.md)                    | Ficha rica de título: ruta, navegación y accesibilidad         |

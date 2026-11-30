@@ -284,6 +284,33 @@ La salida de `enrich` cuenta solo lo generado: los overrides se suman al aplicar
   `lyricsRights.status = unknown`, titular, nota de uso editorial y fecha de
   comprobación. No se afirma permiso de reutilización.
 
+### Fichas ricas de títulos (ADR 0041, 0042 y 0043)
+
+- **Fuente editorial:** `data/manual/title-details.yml` (un bloque por edición
+  con `slug` estable) y su salida pública en
+  `data/public/v1/title-details/<slug>.json`. `titles.json` solo enlaza con
+  `detailSlug`; no duplica el contenido.
+- **Liga 1999-2000:** [temporada en Wikipedia EN](https://en.wikipedia.org/wiki/1999%E2%80%932000_Deportivo_de_La_Coru%C3%B1a_season),
+  [ficha del partido en BDFutbol](https://www.bdfutbol.com/en/p/p.php?id=21972)
+  y dorsales contrastados con la ficha de plantilla de BDFutbol. El partido del
+  título (Riazor, 2-0 al Espanyol) se verificó con dos fuentes.
+- **Copa 1995:** [final de 1995 en Wikipedia EN](https://en.wikipedia.org/wiki/1995_Copa_del_Rey_final)
+  y [crónica de El País del 25-jun-1995](https://elpais.com/diario/1995/06/25/deportes/804031219_850215.html).
+  Se publica un único `match` (24-jun, 2-1) con nota de la suspensión y
+  reanudación del 27-jun; los dorsales de esa final no se publican porque las
+  wikis discrepan. La alineación se apoya en Wikipedia EN/ES y no se inventan
+  minutos de cambio.
+- **Copa 2002:** [temporada 2001-02 en Wikipedia EN](https://en.wikipedia.org/wiki/2001%E2%80%9302_Deportivo_de_La_Coru%C3%B1a_season),
+  [crónica de El País del 7-mar-2002](https://elpais.com/diario/2002/03/07/deportes/1015455601_850215.html)
+  y [segunda crónica del mismo diario](https://elpais.com/diario/2002/03/07/deportes/1015455602_850215.html).
+  El vídeo `RLWE2_mZbY8` se comprobó en el canal de RC Deportivo; la miniatura
+  sigue en `i.ytimg.com`. La hemeroteca se enlaza, no se copia.
+- **Pendientes:** las otras 18 ediciones no tienen ficha publicada. Muestran
+  «Pendiente de verificación» y no abren una pantalla vacía.
+- **Reglas:** imágenes nuevas solo por URL con crédito y licencia (o permiso
+  explícito), sin binarios ni IA; prensa solo enlace externo y
+  `SHOW_PRESS_IMAGES = false`; vídeo solo tras consentimiento revocable.
+
 ### Estadio: gradas, servicios y galería (ADR 0039)
 
 - **Gradas**: la página oficial enumera Tribuna, Marathón, Pabellón y
@@ -359,6 +386,7 @@ python -m depor_hub.cli club-images                  # descarga y normaliza las 
 python -m depor_hub.cli club-images --offline        # comprueba las imágenes presentes sin red
 python -m depor_hub.cli club titles                  # publica titles.json y propone diferencias desde BDFutbol
 python -m depor_hub.cli club titles --offline        # compara con la caché de BDFutbol, sin red
+python -m depor_hub.cli club title-details           # publica las fichas ricas de data/manual/title-details.yml
 python -m depor_hub.cli club rivalries               # publica rivalries.json con el balance de BDFutbol
 python -m depor_hub.cli club probe-media             # sondea todos los medios y registra fallos en docs/sources.md
 python -m depor_hub.cli club gallery --propose --limit 20  # propone fotos libres del estadio (solo YAML de revisión)

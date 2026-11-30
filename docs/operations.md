@@ -161,6 +161,7 @@ respeta las dependencias para que `club.json` derive de los documentos canónico
 
 ```bash
 python -m depor_hub.cli club titles --proposal data/raw/titles.proposed.yml
+python -m depor_hub.cli club title-details
 python -m depor_hub.cli club rivalries
 python -m depor_hub.cli club
 python -m depor_hub.cli club-images
@@ -174,6 +175,12 @@ python -m depor_hub.cli club-images
   un cambio manual de `club.yml`.
 - Si se cambia `club.yml`, `titles.yml`, `rivalries.yml` o `club_images.yml`,
   ejecutar los cuatro comandos y commitear solo los JSON que cambien.
+- Para una ficha rica, editar `data/manual/title-details.yml`, ejecutar
+  `club title-details` y revisar el JSON de `data/public/v1/title-details/`.
+  El comando es idempotente (`updatedAt` solo cambia si cambia el contenido).
+  Un `slug` renombrado rompe enlaces: se trata como cambio de contrato.
+  El vídeo y la prensa se publican solo tras revisión humana (ADR 0041/0042);
+  `YOUTUBE_API_KEY`, si existe, vive en `.env` local y nunca en el bundle.
 
 ## Disparo manual
 
