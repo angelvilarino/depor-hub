@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T00:11:21Z",
+  "updatedAt": "2026-11-30T00:50:48Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -269,6 +269,31 @@
         "club"
       ],
       "alsoIn": []
+    },
+    {
+      "id": "eeb2c8415f2f6330",
+      "title": "Así fue | El Deportivo cae goleado ante el Barcelona Riazor (1-5)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/deportivo-barcelona-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-riazor-893882.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-29T13:00:26Z",
+      "kind": "article",
+      "summary": "El Dépor busca dar la sorpresa ante el líder de la categoría",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c46943a494.r_d.1435-1085-0.jpeg",
+      "tags": [],
+      "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "El Barça impone la lógica y noquea al Deportivo en Riazor (1-5)",
+          "url": "https://riazor.org/barca-impone-logica-noquea-deportivo-riazor-1-5",
+          "publishedAt": "2026-11-29T17:15:24Z"
+        },
+        {
+          "sourceId": "la-voz",
+          "title": "En directo, Deportivo - Barcelona: Mella, Bil y Giménez, titulares; Soriano, suplente",
+          "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/11/29/directo-deportivo-barcelona/01071795960329798479598.htm",
+          "publishedAt": "2026-11-29T14:46:00Z"
+        }
+      ]
     },
     {
       "id": "eeb2c8415f2f6330",
@@ -2298,20 +2323,6 @@
       "kind": "video",
       "summary": null,
       "thumbnailUrl": "https://i1.ytimg.com/vi/XXKRFRthTX0/hqdefault.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "98951ecf0aebe611",
-      "title": "Loureiro: «Sin ánimo de buscar excusas, el segundo gol es falta clarísima»",
-      "url": "https://riazor.org/loureiro-sin-excusas-segundo-gol-falta-clarisima",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-21T18:00:41Z",
-      "kind": "article",
-      "summary": "Miguel Loureiro, en zona mixta, hizo autocrítica y dio su punto de vista de la acción del segundo gol alavesista. \"Es falta clarísima\"…",
-      "thumbnailUrl": null,
       "tags": [
         "partido"
       ],
