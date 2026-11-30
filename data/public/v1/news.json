@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:33:00Z",
+  "updatedAt": "2026-11-30T21:04:13Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "78d6db171080eefc",
+      "title": "Aubameyang responde a la polémica por celebrar el gol ante el Barça: \"Cuando juegas contra tu exequipo, lo que quieres es marcar\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-30/aubameyang-responde-a-la-polemica-por-celebrar-el-gol-ante-el-barca-cuando-juegas-contra-tu-exequipo-lo-que-quieres-es-marcar-894217.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-11-30T20:42:04Z",
+      "kind": "article",
+      "summary": "Parte de la afición culé criticó al delantero blanquiazul por festejar el tanto en Riazor",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/30/6b0dde39cf31f.r_d.1938-773-0.jpg",
+      "tags": [
+        "partido",
+        "aficion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "6f643bffed04a90b",
       "title": "El difícil encaje del puzle de Hidalgo",
@@ -2469,21 +2484,6 @@
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/22/6b0320e5100a8.r_d.1652-1102-0.jpg",
       "tags": [
         "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "7ea71eef75d0ce46",
-      "title": "Eduardo Rivacoba, presidente del Portugalete: \"Le dirán al entrenador del Dépor: 'Cuidado, que en el Portu no son mancos'\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-23/eduardo-rivacoba-presidente-del-portugalete-le-diran-al-entrenador-del-depor-cuidado-que-en-el-portu-no-son-mancos-892704.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-23T15:28:22Z",
-      "kind": "article",
-      "summary": "El mandatario explica la ilusión por recibir al club blanquiazul en Copa, recuerda una anécdota con Bebeto, detalla el reparto de las más…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/23/6b0456c6acbdf.r_d.776-1050-0.jpg",
-      "tags": [
-        "club",
         "partido"
       ],
       "alsoIn": []
