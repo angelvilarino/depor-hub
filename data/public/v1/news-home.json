@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-11-30T12:06:13Z",
+  "updatedAt": "2026-11-30T12:37:43Z",
   "sources": [
-    {
-      "id": "youtube-club",
-      "name": "RC Deportivo (YouTube)",
-      "group": "club",
-      "kind": "video",
-      "homepage": "https://www.youtube.com/@rcdeportivo",
-      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -24,9 +16,31 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+    },
+    {
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "5b41f75489348a76",
+      "title": "¿Qué día y a qué hora se jugará el Deportivo-Real Madrid en Abanca Riazor?",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/30/dia-hora-jugara-deportivo-real-madrid-abanca-riazor/00031796040081175508346.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-11-30T12:05:00Z",
+      "kind": "article",
+      "summary": "La Liga hizo públicos los horarios de la última jornada del año, antes de las vacaciones de Navidad",
+      "thumbnailUrl": "img/news/ffcd6c9bf6528294.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "768c637c59acb05d",
       "title": "El Deportivo ya conoce el horario de la visita del Real Madrid a Riazor",
@@ -94,20 +108,6 @@
       "summary": "El técnico priorizó las armas ofensivas y dejó al Dépor en inferioridad por dentro, un escenario que castigó el mediapunta con sutileza y…",
       "thumbnailUrl": "img/news/d8bc4bb1e1a73fb4.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "0811775022f78355",
-      "title": "DÉPOR vs FC Barcelona en DIRECTO | Dépor Live by Sotelo",
-      "url": "https://youtube.com/watch?v=oEphw_3sj7s",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-11-30T06:19:25Z",
-      "kind": "video",
-      "summary": "Vive en directo el partido entre el Dépor y el Barça perteneciente a la jornada 14 de LaLiga.",
-      "thumbnailUrl": "img/news/44025537ff1b4111.webp",
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
