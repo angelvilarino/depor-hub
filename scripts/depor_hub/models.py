@@ -658,6 +658,9 @@ class MediaRef(Public):
     kind: MediaKind = "photo"
     width: Optional[int] = Field(default=None, ge=0)
     height: Optional[int] = Field(default=None, ge=0)
+    # Pie de foto editorial. Se usa como etiqueta accesible junto al crédito;
+    # no se inventa: si no está documentado, queda null.
+    caption: Optional[str] = None
     license: Optional[str] = None
     license_url: Optional[str] = None
     author: Optional[str] = None

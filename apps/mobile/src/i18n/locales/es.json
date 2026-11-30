@@ -1112,7 +1112,9 @@
     "consentTitle": "Vídeo de YouTube",
     "consentBody": "Al reproducir se carga el reproductor de YouTube sin cookies (youtube-nocookie.com). YouTube puede registrar datos técnicos y usar sus propias cookies conforme a sus condiciones. El vídeo no se carga hasta que aceptas.",
     "consentSettings": "Puedes revocar este permiso cuando quieras en Ajustes › Vídeos.",
-    "consentAccept": "Aceptar y reproducir"
+    "consentAccept": "Aceptar y reproducir",
+    "imageHidden": "Imagen no mostrada; consulta la fuente",
+    "photo": "Foto"
   },
   "about": {
     "title": "Acerca de",

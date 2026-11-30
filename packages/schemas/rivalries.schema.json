@@ -159,6 +159,18 @@
           "default": null,
           "title": "Author"
         },
+        "caption": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Caption"
+        },
         "credit": {
           "anyOf": [
             {

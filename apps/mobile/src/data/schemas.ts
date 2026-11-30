@@ -422,6 +422,7 @@ export const MediaRef = z.object({
   kind: MediaKind.default('photo'),
   width: z.number().int().nonnegative().nullable().default(null),
   height: z.number().int().nonnegative().nullable().default(null),
+  caption: optionalNull(),
   license: optionalNull(),
   licenseUrl: optionalNull(),
   author: optionalNull(),

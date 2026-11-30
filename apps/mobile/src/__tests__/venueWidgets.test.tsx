@@ -15,7 +15,7 @@ jest.mock('@/theme/useReducedMotion', () => ({
   useReducedMotion: () => mockReducedMotion,
 }));
 
-const photo = (id: string, caption?: string): MediaRefT & { caption?: string } => ({
+const photo = (id: string, caption?: string): MediaRefT => ({
   url: `https://example.test/${id}.jpg`,
   kind: 'photo',
   width: 800,
@@ -28,7 +28,7 @@ const photo = (id: string, caption?: string): MediaRefT & { caption?: string } =
   origin: 'commons',
   verifiedAt: '2026-11-25',
   status: 'verified',
-  caption,
+  caption: caption ?? null,
 });
 
 beforeAll(async () => {

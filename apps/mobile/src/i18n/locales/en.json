@@ -1112,7 +1112,9 @@
     "consentTitle": "YouTube video",
     "consentBody": "Playing loads the YouTube player without cookies (youtube-nocookie.com). YouTube may record technical data and use its own cookies under its terms. The video is not loaded until you accept.",
     "consentSettings": "You can revoke this permission at any time in Settings › Videos.",
-    "consentAccept": "Accept and play"
+    "consentAccept": "Accept and play",
+    "imageHidden": "Image not shown; see the source",
+    "photo": "Photo"
   },
   "about": {
     "title": "About",

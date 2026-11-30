@@ -123,6 +123,59 @@ describe('ficha rica de un título', () => {
     expect(screen.getByText(/Solo enlace externo/)).toBeTruthy();
   });
 
+  it('muestra las fotos con su pie y crédito y las oculta si fallan', async () => {
+    const base = details['copa-del-rey-2002'] as Record<string, unknown>;
+    mockUseTitleDetail.mockReturnValue(
+      query({
+        ...base,
+        photos: [
+          {
+            url: 'https://example.test/final.jpg',
+            kind: 'photo',
+            caption: 'La plantilla con la Copa',
+            credit: 'Foto: RC Deportivo',
+            origin: 'club_official',
+          },
+        ],
+      }),
+    );
+    mockParams = { slug: 'copa-del-rey-2002' };
+    await render(<TitleScreen />);
+    await fireEvent.press(screen.getByRole('button', { name: 'Multimedia' }));
+
+    const photo = screen.getByLabelText('La plantilla con la Copa · Foto: RC Deportivo');
+    expect(photo).toBeTruthy();
+
+    await fireEvent(photo, 'error', { nativeEvent: { error: 'boom' } });
+    expect(screen.getByTestId('title-photo')).toBeTruthy();
+    expect(screen.getByText('La plantilla con la Copa · Foto: RC Deportivo')).toBeTruthy();
+  });
+
+  it('no carga las imágenes de prensa sin permiso explícito', async () => {
+    const base = details['copa-del-rey-2002'] as Record<string, unknown>;
+    mockUseTitleDetail.mockReturnValue(
+      query({
+        ...base,
+        photos: [
+          {
+            url: 'https://example.test/press.jpg',
+            kind: 'photo',
+            caption: 'Portada del día siguiente',
+            credit: 'Foto: El País',
+            origin: 'press',
+          },
+        ],
+      }),
+    );
+    mockParams = { slug: 'copa-del-rey-2002' };
+    await render(<TitleScreen />);
+    await fireEvent.press(screen.getByRole('button', { name: 'Multimedia' }));
+
+    const photo = screen.getByTestId('title-photo');
+    expect(photo.props.accessibilityLabel).toContain('Imagen no mostrada');
+    expect(screen.queryByLabelText('Portada del día siguiente · Foto: El País')).toBeNull();
+  });
+
   it('no carga el reproductor hasta aceptar el consentimiento', async () => {
     mockParams = { slug: 'copa-del-rey-2002' };
     await render(<TitleScreen />);

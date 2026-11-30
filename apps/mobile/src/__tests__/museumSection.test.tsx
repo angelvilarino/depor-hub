@@ -34,6 +34,7 @@ const verifiedPhoto = (id: string) => ({
   kind: 'photo' as const,
   width: 800,
   height: 600,
+  caption: null,
   license: 'CC0',
   licenseUrl: null,
   author: 'Autor',

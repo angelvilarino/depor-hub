@@ -58,3 +58,8 @@ export const SHOW_RIVAL_PHOTOS = false;
 // Si se desactivan, la UI cae a monogramas/iniciales sin tocar los datos.
 export const SHOW_SPONSOR_LOGOS = true;
 export const SHOW_BOARD_PHOTOS = true;
+
+// ADR 0042: las imágenes de hemeroteca (prensa) no se muestran por defecto.
+// La ficha enlaza la fuente y enseña el crédito; solo con `true` se carga la
+// imagen remota del medio.
+export const SHOW_PRESS_IMAGES = false;

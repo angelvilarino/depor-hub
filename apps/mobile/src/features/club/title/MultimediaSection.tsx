@@ -6,7 +6,7 @@ import { Pressable } from '@/components/Pressable';
 import { useTranslation } from 'react-i18next';
 import { MediaCredit } from '@/components/club/Editorial';
 import { PaperCard, SectionHeader } from '@/components/design/DesignSystem';
-import { dataImageUrl } from '@/config';
+import { dataImageUrl, SHOW_PRESS_IMAGES } from '@/config';
 import type { MediaRefT, TitleDetailT, TitlePressItemT, TitleVideoT } from '@/data/schemas';
 import { formatDate } from '@/features/club/logic';
 import { useSettings } from '@/store/settings';
@@ -169,22 +169,39 @@ function VideoRow({
 }
 
 function PhotoTile({ photo }: { photo: MediaRefT }) {
+  const { t } = useTranslation();
   const { colors } = useTheme();
-  const uri = dataImageUrl(photo.url);
-  const label = [photo.credit, photo.author].filter(Boolean).join(' · ') || photo.url;
+  const [failed, setFailed] = useState(false);
+  // Las imágenes de prensa se enlazan, no se cargan (ADR 0042) salvo permiso.
+  const hiddenPress = photo.origin === 'press' && !SHOW_PRESS_IMAGES;
+  const uri = hiddenPress ? null : dataImageUrl(photo.url);
+  // Etiqueta = pie + crédito; nunca se describe lo que no se ve.
+  const label = [photo.caption, photo.credit ?? photo.author].filter(Boolean).join(' · ');
+  const showImage = uri !== null && !failed;
+
   return (
-    <View style={[styles.photo, { backgroundColor: colors.background }]}>
-      {uri ? (
+    <View
+      accessible={!showImage}
+      accessibilityLabel={showImage ? undefined : [label, t('titleDetail.imageHidden')].join(' · ')}
+      style={[styles.photo, { backgroundColor: colors.background }]}
+      testID="title-photo"
+    >
+      {showImage ? (
         <Image
-          accessibilityLabel={label}
+          accessibilityLabel={label || t('titleDetail.photo')}
           cachePolicy="memory-disk"
           contentFit="cover"
+          onError={() => setFailed(true)}
           source={{ uri }}
           style={StyleSheet.absoluteFill}
         />
       ) : (
-        <View style={styles.photoFallback}>
+        <View style={[styles.photoFallback, { borderColor: colors.border }]}>
           <Ionicons name="image-outline" size={28} color={colors.textMuted} />
+          <Text numberOfLines={2} style={{ color: colors.textMuted, ...text.caption }}>
+            {[photo.caption, photo.credit].filter(Boolean).join(' · ') ||
+              t('titleDetail.imageHidden')}
+          </Text>
         </View>
       )}
       <View style={styles.photoCredit}>
@@ -237,7 +254,14 @@ const styles = StyleSheet.create({
     overflow: 'hidden',
     justifyContent: 'flex-end',
   },
-  photoFallback: { flex: 1, alignItems: 'center', justifyContent: 'center' },
+  photoFallback: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: spacing.xs,
+    paddingHorizontal: spacing.sm,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+  },
   photoCredit: { padding: spacing.xs },
   video: { gap: spacing.xs },
   videoCover: {
