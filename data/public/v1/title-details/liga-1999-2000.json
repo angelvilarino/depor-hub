@@ -1,0 +1,300 @@
+{
+  "slug": "liga-1999-2000",
+  "competition": "La Liga",
+  "year": 2000,
+  "season": "1999-2000",
+  "status": "verified",
+  "headline": "El partido que cerró el primer título de Liga",
+  "summary": "El Deportivo llegó a la última jornada como líder y dependía de sí mismo. Ganó al Espanyol en Riazor con dos goles en la primera media hora, de Donato y Makaay, y cerró el primer campeonato de Liga de su historia.",
+  "hero": null,
+  "records": [
+    {
+      "label": "Puntos",
+      "value": "69",
+      "detail": "38 jornadas, 21 victorias, 6 empates y 11 derrotas",
+      "sourceUrl": "https://en.wikipedia.org/wiki/1999%E2%80%932000_Deportivo_de_La_Coru%C3%B1a_season"
+    },
+    {
+      "label": "Goles a favor",
+      "value": "66",
+      "detail": "44 goles en contra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/1999%E2%80%932000_Deportivo_de_La_Coru%C3%B1a_season"
+    },
+    {
+      "label": "Máximo goleador",
+      "value": "22",
+      "detail": "Roy Makaay, goles en Liga",
+      "sourceUrl": "https://en.wikipedia.org/wiki/1999%E2%80%932000_Deportivo_de_La_Coru%C3%B1a_season"
+    }
+  ],
+  "matches": [
+    {
+      "date": "2000-05-19",
+      "competition": "La Liga 1999-2000",
+      "round": "Jornada 38",
+      "home": "RC Deportivo de La Coruña",
+      "away": "RCD Espanyol",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "venue": "Estadio de Riazor, A Coruña",
+      "referee": "José María García-Aranda",
+      "goalScorers": [
+        {
+          "player": "Donato",
+          "goals": 1,
+          "minute": 3,
+          "team": "RC Deportivo de La Coruña",
+          "note": null
+        },
+        {
+          "player": "Roy Makaay",
+          "goals": 1,
+          "minute": 34,
+          "team": "RC Deportivo de La Coruña",
+          "note": null
+        }
+      ],
+      "note": "Última jornada de Liga. El Deportivo necesitaba ganar para ser campeón y lo consiguió con dos goles en el primer tiempo.",
+      "sourceUrl": "https://www.bdfutbol.com/en/p/p.php?id=21972",
+      "lineups": [
+        {
+          "team": "RC Deportivo de La Coruña",
+          "coach": "Javier Irureta",
+          "starters": [
+            {
+              "name": "Songo'o",
+              "shirtNumber": 1,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Manuel Pablo",
+              "shirtNumber": 2,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Naybet",
+              "shirtNumber": 4,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Donato",
+              "shirtNumber": 20,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Romero",
+              "shirtNumber": 3,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Fran",
+              "shirtNumber": 10,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Djalminha",
+              "shirtNumber": 8,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Víctor",
+              "shirtNumber": 18,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Mauro Silva",
+              "shirtNumber": 6,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Jokanović",
+              "shirtNumber": 24,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Makaay",
+              "shirtNumber": 7,
+              "bdfutbolId": null
+            }
+          ],
+          "substitutes": [
+            {
+              "name": "Jaime",
+              "shirtNumber": 21,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Pauleta",
+              "shirtNumber": 9,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Turu Flores",
+              "shirtNumber": 11,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Schürrer",
+              "shirtNumber": 5,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Scaloni",
+              "shirtNumber": 12,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Kouba",
+              "shirtNumber": 13,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Manel",
+              "shirtNumber": 17,
+              "bdfutbolId": null
+            }
+          ],
+          "sourceUrl": "https://www.bdfutbol.com/en/p/p.php?id=21972"
+        },
+        {
+          "team": "RCD Espanyol",
+          "coach": "Paco Flores",
+          "starters": [
+            {
+              "name": "Mora",
+              "shirtNumber": 1,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Cristóbal",
+              "shirtNumber": 2,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Soldevilla",
+              "shirtNumber": 32,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Pochettino",
+              "shirtNumber": 5,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Roger",
+              "shirtNumber": 24,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Arteaga",
+              "shirtNumber": 19,
+              "bdfutbolId": null
+            },
+            {
+              "name": "De Lucas",
+              "shirtNumber": 14,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Toni Velamazán",
+              "shirtNumber": 7,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Gâlcă",
+              "shirtNumber": 15,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Sergio",
+              "shirtNumber": 8,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Tamudo",
+              "shirtNumber": 23,
+              "bdfutbolId": null
+            }
+          ],
+          "substitutes": [
+            {
+              "name": "Nando",
+              "shirtNumber": 4,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Posse",
+              "shirtNumber": 11,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Serrano",
+              "shirtNumber": 9,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Rotchen",
+              "shirtNumber": 3,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Navas",
+              "shirtNumber": 18,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Molnár",
+              "shirtNumber": 21,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Cavallero",
+              "shirtNumber": 25,
+              "bdfutbolId": null
+            }
+          ],
+          "sourceUrl": "https://www.bdfutbol.com/en/p/p.html?id=21972"
+        }
+      ]
+    }
+  ],
+  "seasonSummary": {
+    "season": "1999-2000",
+    "competition": "La Liga",
+    "position": 1,
+    "points": 69,
+    "played": 38,
+    "won": 21,
+    "drawn": 6,
+    "lost": 11,
+    "goalsFor": 66,
+    "goalsAgainst": 44,
+    "topScorer": "Roy Makaay",
+    "topScorerGoals": 22,
+    "coach": "Javier Irureta",
+    "squad": [],
+    "sourceUrl": "https://en.wikipedia.org/wiki/1999%E2%80%932000_Deportivo_de_La_Coru%C3%B1a_season",
+    "provenance": {
+      "source": "Wikipedia (temporada 1999-2000) contrastado con BDFutbol",
+      "confidence": "verified",
+      "capturedAt": "2026-11-29"
+    }
+  },
+  "videos": [],
+  "photos": [],
+  "press": [],
+  "curiosities": [
+    {
+      "title": "Un campeón con once derrotas",
+      "body": "El Deportivo ganó la Liga 1999-2000 pese a perder once partidos, y lo hizo con 69 puntos, cinco más que Barcelona y Valencia.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/1999%E2%80%932000_Deportivo_de_La_Coru%C3%B1a_season"
+    }
+  ],
+  "quotes": [],
+  "provenance": {
+    "source": "BDFutbol (acta, alineaciones y goleadores) y Wikipedia (temporada)",
+    "confidence": "verified",
+    "capturedAt": "2026-11-29"
+  },
+  "updatedAt": "2026-11-30T16:02:31Z"
+}

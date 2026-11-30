@@ -1,0 +1,313 @@
+{
+  "slug": "copa-del-rey-2002",
+  "competition": "Copa del Rey",
+  "year": 2002,
+  "season": "2001-02",
+  "status": "verified",
+  "headline": "El Centenariazo",
+  "summary": "El Deportivo ganó la Copa en el Bernabéu el día del centenario del Real Madrid. Sergio y Tristán marcaron antes del descanso y Raúl recortó en la segunda parte sin poder evitar la derrota local.",
+  "hero": null,
+  "records": [
+    {
+      "label": "Títulos de Copa",
+      "value": "2.º",
+      "detail": "Segundo título de Copa del Rey, siete años después del primero",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2001%E2%80%9302_Deportivo_de_La_Coru%C3%B1a_season"
+    },
+    {
+      "label": "Final",
+      "value": "1-2",
+      "detail": "Ganada al Real Madrid CF en el Santiago Bernabéu",
+      "sourceUrl": "https://elpais.com/diario/2002/03/07/deportes/1015455601_850215.html"
+    }
+  ],
+  "matches": [
+    {
+      "date": "2002-03-06",
+      "competition": "Copa del Rey 2001-02",
+      "round": "Final",
+      "home": "Real Madrid CF",
+      "away": "RC Deportivo de La Coruña",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "venue": "Estadio Santiago Bernabéu, Madrid",
+      "referee": "Manuel Mejuto González",
+      "goalScorers": [
+        {
+          "player": "Sergio",
+          "goals": 1,
+          "minute": 6,
+          "team": "RC Deportivo de La Coruña",
+          "note": "Asistido por Valerón."
+        },
+        {
+          "player": "Diego Tristán",
+          "goals": 1,
+          "minute": 38,
+          "team": "RC Deportivo de La Coruña",
+          "note": "Centro raso de Valerón desde la derecha."
+        },
+        {
+          "player": "Raúl",
+          "goals": 1,
+          "minute": 57,
+          "team": "Real Madrid CF",
+          "note": null
+        }
+      ],
+      "note": "Final disputada en la fecha del centenario del Real Madrid, con unos 75.000 espectadores en el Bernabéu.",
+      "sourceUrl": "https://elpais.com/diario/2002/03/07/deportes/1015455601_850215.html",
+      "lineups": [
+        {
+          "team": "Real Madrid CF",
+          "coach": "Vicente del Bosque",
+          "starters": [
+            {
+              "name": "César",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Míchel Salgado",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Fernando Hierro",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Francisco Pavón",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Roberto Carlos",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Iván Helguera",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Claude Makélélé",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Luís Figo",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Raúl",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Zinedine Zidane",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Fernando Morientes",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            }
+          ],
+          "substitutes": [
+            {
+              "name": "Santiago Solari",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Steve McManaman",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Guti",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            }
+          ],
+          "sourceUrl": "https://elpais.com/diario/2002/03/07/deportes/1015455601_850215.html"
+        },
+        {
+          "team": "RC Deportivo de La Coruña",
+          "coach": "Javier Irureta",
+          "starters": [
+            {
+              "name": "José Francisco Molina",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Lionel Scaloni",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "César Martín",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Noureddine Naybet",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Enrique Romero",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Sergio",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Mauro Silva",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Víctor",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Juan Carlos Valerón",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Fran",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Diego Tristán",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            }
+          ],
+          "substitutes": [
+            {
+              "name": "Djalminha",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Aldo Duscher",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Joan Capdevila",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            }
+          ],
+          "sourceUrl": "https://elpais.com/diario/2002/03/07/deportes/1015455601_850215.html"
+        }
+      ]
+    }
+  ],
+  "seasonSummary": {
+    "season": "2001-02",
+    "competition": "La Liga",
+    "position": 2,
+    "points": null,
+    "played": 38,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goalsFor": null,
+    "goalsAgainst": null,
+    "topScorer": "Diego Tristán",
+    "topScorerGoals": 20,
+    "coach": "Javier Irureta",
+    "squad": [],
+    "sourceUrl": "https://en.wikipedia.org/wiki/2001%E2%80%9302_Deportivo_de_La_Coru%C3%B1a_season",
+    "provenance": {
+      "source": "Wikipedia (temporada 2001-02)",
+      "confidence": "cross_checked",
+      "capturedAt": "2026-11-29"
+    }
+  },
+  "videos": [
+    {
+      "provider": "youtube",
+      "videoId": "RLWE2_mZbY8",
+      "title": "Final Copa del Rey 2001-02 R. Madrid 1-2 R.C. Deportivo 06.03.2002",
+      "channel": "RC Deportivo",
+      "durationSeconds": null,
+      "thumbnailUrl": "https://i.ytimg.com/vi/RLWE2_mZbY8/hqdefault.jpg",
+      "publishedAt": null,
+      "official": true,
+      "sourceUrl": "https://www.youtube.com/watch?v=RLWE2_mZbY8",
+      "status": "verified",
+      "capturedAt": "2026-11-29"
+    }
+  ],
+  "photos": [],
+  "press": [
+    {
+      "outlet": "El País",
+      "headline": "Una victoria para la eternidad",
+      "date": "2002-03-07",
+      "url": "https://elpais.com/diario/2002/03/07/deportes/1015455601_850215.html",
+      "page": "Deportes",
+      "excerpt": "El Deportivo derrota al Madrid en Chamartín, en la fecha del centenario, con una justicia inapelable.",
+      "credit": "Santiago Segurola",
+      "license": "Todos los derechos reservados (El País)",
+      "licenseUrl": "https://elpais.com/estaticos/codigo-etico/",
+      "status": "verified"
+    },
+    {
+      "outlet": "El País",
+      "headline": "Valerón conquista el Bernabéu",
+      "date": "2002-03-07",
+      "url": "https://elpais.com/diario/2002/03/07/deportes/1015455602_850215.html",
+      "page": "Deportes",
+      "excerpt": "Tras exhibirse ante el Manchester y el Juventus, el medio canario se consagra ante el Madrid.",
+      "credit": "Cayetano Ros",
+      "license": "Todos los derechos reservados (El País)",
+      "licenseUrl": "https://elpais.com/estaticos/codigo-etico/",
+      "status": "verified"
+    }
+  ],
+  "curiosities": [
+    {
+      "title": "El día del centenario",
+      "body": "La final se jugó el 6 de marzo de 2002, cien años después de la fundación del Real Madrid, en el estadio donde el club blanco celebraba la efeméride.",
+      "sourceUrl": "https://elpais.com/diario/2002/03/07/deportes/1015455601_850215.html"
+    },
+    {
+      "title": "Valerón, en los dos goles",
+      "body": "El canario asistió a Sergio en el 0-1 y puso el centro raso que Tristán convirtió en el 0-2 antes del descanso.",
+      "sourceUrl": "https://elpais.com/diario/2002/03/07/deportes/1015455601_850215.html"
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Es una Copa para la eternidad.",
+      "author": "Santiago Segurola",
+      "role": "Periodista de El País",
+      "date": "2002-03-07",
+      "sourceUrl": "https://elpais.com/diario/2002/03/07/deportes/1015455601_850215.html"
+    }
+  ],
+  "provenance": {
+    "source": "El País (crónica y alineaciones del 7 de marzo de 2002) contrastado con Wikipedia; vídeo comprobado con oEmbed",
+    "confidence": "verified",
+    "capturedAt": "2026-11-29"
+  },
+  "updatedAt": "2026-11-30T16:02:31Z"
+}

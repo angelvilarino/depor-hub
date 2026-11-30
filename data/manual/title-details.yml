@@ -17,4 +17,477 @@
 # Publicación:
 #   python -m depor_hub.cli club title-details
 
-details: []
+details:
+# ---------------------------------------------------------------------------
+# Liga 1999-2000: el partido que cerró el título.
+# Contraste: BDFutbol (ficha del partido, alineaciones y minutos) + temporada
+# 1999-2000 de Wikipedia (clasificación y totales). No hay final, así que el
+# partido es el de la última jornada y se explica en `note`.
+# ---------------------------------------------------------------------------
+- slug: liga-1999-2000
+  competition: La Liga
+  year: 2000
+  season: 1999-2000
+  status: verified
+  headline: El partido que cerró el primer título de Liga
+  summary: >-
+    El Deportivo llegó a la última jornada como líder y dependía de sí mismo.
+    Ganó al Espanyol en Riazor con dos goles en la primera media hora, de
+    Donato y Makaay, y cerró el primer campeonato de Liga de su historia.
+  hero: null
+  records:
+  - label: Puntos
+    value: '69'
+    detail: 38 jornadas, 21 victorias, 6 empates y 11 derrotas
+    source_url: https://en.wikipedia.org/wiki/1999%E2%80%932000_Deportivo_de_La_Coru%C3%B1a_season
+  - label: Goles a favor
+    value: '66'
+    detail: 44 goles en contra
+    source_url: https://en.wikipedia.org/wiki/1999%E2%80%932000_Deportivo_de_La_Coru%C3%B1a_season
+  - label: Máximo goleador
+    value: '22'
+    detail: Roy Makaay, goles en Liga
+    source_url: https://en.wikipedia.org/wiki/1999%E2%80%932000_Deportivo_de_La_Coru%C3%B1a_season
+  matches:
+  - date: '2000-05-19'
+    competition: La Liga 1999-2000
+    round: Jornada 38
+    home: RC Deportivo de La Coruña
+    away: RCD Espanyol
+    home_goals: 2
+    away_goals: 0
+    venue: Estadio de Riazor, A Coruña
+    referee: José María García-Aranda
+    goal_scorers:
+    - player: Donato
+      goals: 1
+      minute: 3
+      team: RC Deportivo de La Coruña
+    - player: Roy Makaay
+      goals: 1
+      minute: 34
+      team: RC Deportivo de La Coruña
+    note: >-
+      Última jornada de Liga. El Deportivo necesitaba ganar para ser campeón y
+      lo consiguió con dos goles en el primer tiempo.
+    source_url: https://www.bdfutbol.com/en/p/p.php?id=21972
+    lineups:
+    - team: RC Deportivo de La Coruña
+      coach: Javier Irureta
+      starters:
+      - name: Songo'o
+        shirt_number: 1
+      - name: Manuel Pablo
+        shirt_number: 2
+      - name: Naybet
+        shirt_number: 4
+      - name: Donato
+        shirt_number: 20
+      - name: Romero
+        shirt_number: 3
+      - name: Fran
+        shirt_number: 10
+      - name: Djalminha
+        shirt_number: 8
+      - name: Víctor
+        shirt_number: 18
+      - name: Mauro Silva
+        shirt_number: 6
+      - name: Jokanović
+        shirt_number: 24
+      - name: Makaay
+        shirt_number: 7
+      substitutes:
+      - name: Jaime
+        shirt_number: 21
+      - name: Pauleta
+        shirt_number: 9
+      - name: Turu Flores
+        shirt_number: 11
+      - name: Schürrer
+        shirt_number: 5
+      - name: Scaloni
+        shirt_number: 12
+      - name: Kouba
+        shirt_number: 13
+      - name: Manel
+        shirt_number: 17
+      source_url: https://www.bdfutbol.com/en/p/p.php?id=21972
+    - team: RCD Espanyol
+      coach: Paco Flores
+      starters:
+      - name: Mora
+        shirt_number: 1
+      - name: Cristóbal
+        shirt_number: 2
+      - name: Soldevilla
+        shirt_number: 32
+      - name: Pochettino
+        shirt_number: 5
+      - name: Roger
+        shirt_number: 24
+      - name: Arteaga
+        shirt_number: 19
+      - name: De Lucas
+        shirt_number: 14
+      - name: Toni Velamazán
+        shirt_number: 7
+      - name: Gâlcă
+        shirt_number: 15
+      - name: Sergio
+        shirt_number: 8
+      - name: Tamudo
+        shirt_number: 23
+      substitutes:
+      - name: Nando
+        shirt_number: 4
+      - name: Posse
+        shirt_number: 11
+      - name: Serrano
+        shirt_number: 9
+      - name: Rotchen
+        shirt_number: 3
+      - name: Navas
+        shirt_number: 18
+      - name: Molnár
+        shirt_number: 21
+      - name: Cavallero
+        shirt_number: 25
+      source_url: https://www.bdfutbol.com/en/p/p.html?id=21972
+  season_summary:
+    season: 1999-2000
+    competition: La Liga
+    position: 1
+    points: 69
+    played: 38
+    won: 21
+    drawn: 6
+    lost: 11
+    goals_for: 66
+    goals_against: 44
+    top_scorer: Roy Makaay
+    top_scorer_goals: 22
+    coach: Javier Irureta
+    squad: []
+    source_url: https://en.wikipedia.org/wiki/1999%E2%80%932000_Deportivo_de_La_Coru%C3%B1a_season
+    provenance:
+      source: Wikipedia (temporada 1999-2000) contrastado con BDFutbol
+      confidence: verified
+      captured_at: '2026-11-29'
+  videos: []
+  photos: []
+  press: []
+  curiosities:
+  - title: Un campeón con once derrotas
+    body: >-
+      El Deportivo ganó la Liga 1999-2000 pese a perder once partidos, y lo hizo
+      con 69 puntos, cinco más que Barcelona y Valencia.
+    source_url: https://en.wikipedia.org/wiki/1999%E2%80%932000_Deportivo_de_La_Coru%C3%B1a_season
+  quotes: []
+  provenance:
+    source: BDFutbol (acta, alineaciones y goleadores) y Wikipedia (temporada)
+    confidence: verified
+    captured_at: '2026-11-29'
+# ---------------------------------------------------------------------------
+# Copa del Rey 1995: la final del agua. Suspendida el 24 de junio con 1-1 y
+# reanudada el 27 de junio. Contraste: Wikipedia (final de 1995, alineaciones),
+# El País (crónica del 25 de junio) y Ciberche (confirmación del once del
+# Valencia y de Rielo como entrenador).
+# Sin dorsales: las dos versiones de Wikipedia no coinciden y no se inventan.
+# ---------------------------------------------------------------------------
+- slug: copa-del-rey-1995
+  competition: Copa del Rey
+  year: 1995
+  season: 1994-95
+  status: verified
+  headline: La primera Copa, ganada en dos días
+  summary: >-
+    La final se suspendió el 24 de junio por una tromba de agua y granizo con
+    1-1 y se reanudó tres días después. Alfredo Santaelena marcó nada más
+    volver al campo y dio al Deportivo su primer título de Copa.
+  hero: null
+  records:
+  - label: Títulos de Copa
+    value: '1.º'
+    detail: Primer título de Copa del Rey de la historia del club
+    source_url: https://en.wikipedia.org/wiki/1995_Copa_del_Rey_final
+  - label: Final
+    value: 2-1
+    detail: Ganada al Valencia CF en el Santiago Bernabéu
+    source_url: https://en.wikipedia.org/wiki/1995_Copa_del_Rey_final
+  matches:
+  - date: '1995-06-24'
+    competition: Copa del Rey 1994-95
+    round: Final
+    home: RC Deportivo de La Coruña
+    away: Valencia CF
+    home_goals: 2
+    away_goals: 1
+    venue: Estadio Santiago Bernabéu, Madrid
+    referee: José María García-Aranda
+    goal_scorers:
+    - player: Javier Manjarín
+      goals: 1
+      minute: 35
+      team: RC Deportivo de La Coruña
+    - player: Predrag Mijatović
+      goals: 1
+      minute: 70
+      team: Valencia CF
+    - player: Alfredo Santaelena
+      goals: 1
+      minute: 81
+      team: RC Deportivo de La Coruña
+      note: Marcado al reanudarse el partido el 27 de junio.
+    note: >-
+      Suspendida en el minuto 79 por la lluvia y el granizo, con 1-1, y
+      reanudada el 27 de junio de 1995 a las 20:30 en el mismo estadio. Hubo
+      95.000 espectadores el día 24 y 81.000 en la reanudación.
+    source_url: https://en.wikipedia.org/wiki/1995_Copa_del_Rey_final
+    lineups:
+    - team: RC Deportivo de La Coruña
+      coach: Arsenio Iglesias
+      starters:
+      - name: Francisco Liaño
+      - name: Luis López Rekarte
+      - name: Voro
+      - name: Miroslav Đukić
+      - name: José Luis Ribera
+      - name: Nando
+      - name: Adolfo Aldana
+      - name: Donato
+      - name: Fran
+      - name: Javier Manjarín
+      - name: Bebeto
+      substitutes:
+      - name: Francisco Villarroya
+      - name: Juan Canales
+      - name: Alfredo Santaelena
+      - name: Claudio Barragán
+      - name: Julio Salinas
+      source_url: https://en.wikipedia.org/wiki/1995_Copa_del_Rey_final
+    - team: Valencia CF
+      coach: José Manuel Rielo
+      starters:
+      - name: Andoni Zubizarreta
+      - name: Gaizka Mendieta
+      - name: Fernando Giner
+      - name: Francisco José Camarasa
+      - name: Juan Carlos
+      - name: Antonio Poyatos
+      - name: Mazinho
+      - name: Fernando
+      - name: Roberto
+      - name: Predrag Mijatović
+      - name: Lyuboslav Penev
+      substitutes:
+      - name: José Serer
+      - name: José Manuel Sempere
+      - name: Vicente Engonga
+      - name: Carlos Arroyo
+      - name: José Gálvez
+      source_url: https://www.ciberche.net/historia/la-historia-del-valencia-cf/1994-1995
+  season_summary: null
+  videos: []
+  photos: []
+  press:
+  - outlet: El País
+    headline: Un diluvio aplaza el título
+    date: '1995-06-25'
+    url: https://elpais.com/diario/1995/06/25/deportes/804031219_850215.html
+    page: Deportes
+    excerpt: >-
+      Una espectacular tromba de agua sobre el campo del Santiago Bernabéu,
+      acompañada en algún momento por un fuerte granizo, obligó ayer a suspender
+      la final de la Copa del Rey.
+    credit: Xosé Hermida y Cayetano Ros
+    license: Todos los derechos reservados (El País)
+    license_url: https://elpais.com/estaticos/codigo-etico/
+    status: verified
+  curiosities:
+  - title: La primera final suspendida por la meteorología
+    body: >-
+      Era la edición 93 de la Copa del Rey y la primera vez que una final tenía
+      que suspenderse por las condiciones meteorológicas.
+    source_url: https://elpais.com/diario/1995/06/25/deportes/804031219_850215.html
+  - title: Diez minutos y medio
+    body: >-
+      El árbitro detuvo el partido cuando faltaban diez minutos y medio para el
+      final del tiempo reglamentario. Los jugadores se fueron al túnel con el
+      césped convertido en una piscina.
+    source_url: https://elpais.com/diario/1995/06/25/deportes/804031219_850215.html
+  quotes: []
+  provenance:
+    source: >-
+      Wikipedia (final de la Copa del Rey 1995) contrastado con El País y con la
+      historia oficial del Valencia CF
+    confidence: verified
+    captured_at: '2026-11-29'
+# ---------------------------------------------------------------------------
+# Copa del Rey 2002: la final del centenario del Real Madrid. Contraste:
+# El País (crónica, alineaciones, goleadores y minutos) + vídeo verificado por
+# oEmbed en el canal oficial del club.
+# ---------------------------------------------------------------------------
+- slug: copa-del-rey-2002
+  competition: Copa del Rey
+  year: 2002
+  season: 2001-02
+  status: verified
+  headline: El Centenariazo
+  summary: >-
+    El Deportivo ganó la Copa en el Bernabéu el día del centenario del Real
+    Madrid. Sergio y Tristán marcaron antes del descanso y Raúl recortó en la
+    segunda parte sin poder evitar la derrota local.
+  hero: null
+  records:
+  - label: Títulos de Copa
+    value: '2.º'
+    detail: Segundo título de Copa del Rey, siete años después del primero
+    source_url: https://en.wikipedia.org/wiki/2001%E2%80%9302_Deportivo_de_La_Coru%C3%B1a_season
+  - label: Final
+    value: 1-2
+    detail: Ganada al Real Madrid CF en el Santiago Bernabéu
+    source_url: https://elpais.com/diario/2002/03/07/deportes/1015455601_850215.html
+  matches:
+  - date: '2002-03-06'
+    competition: Copa del Rey 2001-02
+    round: Final
+    home: Real Madrid CF
+    away: RC Deportivo de La Coruña
+    home_goals: 1
+    away_goals: 2
+    venue: Estadio Santiago Bernabéu, Madrid
+    referee: Manuel Mejuto González
+    goal_scorers:
+    - player: Sergio
+      goals: 1
+      minute: 6
+      team: RC Deportivo de La Coruña
+      note: Asistido por Valerón.
+    - player: Diego Tristán
+      goals: 1
+      minute: 38
+      team: RC Deportivo de La Coruña
+      note: Centro raso de Valerón desde la derecha.
+    - player: Raúl
+      goals: 1
+      minute: 57
+      team: Real Madrid CF
+    note: >-
+      Final disputada en la fecha del centenario del Real Madrid, con unos
+      75.000 espectadores en el Bernabéu.
+    source_url: https://elpais.com/diario/2002/03/07/deportes/1015455601_850215.html
+    lineups:
+    - team: Real Madrid CF
+      coach: Vicente del Bosque
+      starters:
+      - name: César
+      - name: Míchel Salgado
+      - name: Fernando Hierro
+      - name: Francisco Pavón
+      - name: Roberto Carlos
+      - name: Iván Helguera
+      - name: Claude Makélélé
+      - name: Luís Figo
+      - name: Raúl
+      - name: Zinedine Zidane
+      - name: Fernando Morientes
+      substitutes:
+      - name: Santiago Solari
+      - name: Steve McManaman
+      - name: Guti
+      source_url: https://elpais.com/diario/2002/03/07/deportes/1015455601_850215.html
+    - team: RC Deportivo de La Coruña
+      coach: Javier Irureta
+      starters:
+      - name: José Francisco Molina
+      - name: Lionel Scaloni
+      - name: César Martín
+      - name: Noureddine Naybet
+      - name: Enrique Romero
+      - name: Sergio
+      - name: Mauro Silva
+      - name: Víctor
+      - name: Juan Carlos Valerón
+      - name: Fran
+      - name: Diego Tristán
+      substitutes:
+      - name: Djalminha
+      - name: Aldo Duscher
+      - name: Joan Capdevila
+      source_url: https://elpais.com/diario/2002/03/07/deportes/1015455601_850215.html
+  season_summary:
+    season: 2001-02
+    competition: La Liga
+    position: 2
+    played: 38
+    top_scorer: Diego Tristán
+    top_scorer_goals: 20
+    coach: Javier Irureta
+    squad: []
+    source_url: https://en.wikipedia.org/wiki/2001%E2%80%9302_Deportivo_de_La_Coru%C3%B1a_season
+    provenance:
+      source: Wikipedia (temporada 2001-02)
+      confidence: cross_checked
+      captured_at: '2026-11-29'
+  videos:
+  - provider: youtube
+    video_id: RLWE2_mZbY8
+    title: Final Copa del Rey 2001-02 R. Madrid 1-2 R.C. Deportivo 06.03.2002
+    channel: RC Deportivo
+    duration_seconds: null
+    thumbnail_url: https://i.ytimg.com/vi/RLWE2_mZbY8/hqdefault.jpg
+    published_at: null
+    official: true
+    source_url: https://www.youtube.com/watch?v=RLWE2_mZbY8
+    status: verified
+    captured_at: '2026-11-29'
+  photos: []
+  press:
+  - outlet: El País
+    headline: Una victoria para la eternidad
+    date: '2002-03-07'
+    url: https://elpais.com/diario/2002/03/07/deportes/1015455601_850215.html
+    page: Deportes
+    excerpt: >-
+      El Deportivo derrota al Madrid en Chamartín, en la fecha del centenario,
+      con una justicia inapelable.
+    credit: Santiago Segurola
+    license: Todos los derechos reservados (El País)
+    license_url: https://elpais.com/estaticos/codigo-etico/
+    status: verified
+  - outlet: El País
+    headline: Valerón conquista el Bernabéu
+    date: '2002-03-07'
+    url: https://elpais.com/diario/2002/03/07/deportes/1015455602_850215.html
+    page: Deportes
+    excerpt: >-
+      Tras exhibirse ante el Manchester y el Juventus, el medio canario se
+      consagra ante el Madrid.
+    credit: Cayetano Ros
+    license: Todos los derechos reservados (El País)
+    license_url: https://elpais.com/estaticos/codigo-etico/
+    status: verified
+  curiosities:
+  - title: El día del centenario
+    body: >-
+      La final se jugó el 6 de marzo de 2002, cien años después de la fundación
+      del Real Madrid, en el estadio donde el club blanco celebraba la efeméride.
+    source_url: https://elpais.com/diario/2002/03/07/deportes/1015455601_850215.html
+  - title: Valerón, en los dos goles
+    body: >-
+      El canario asistió a Sergio en el 0-1 y puso el centro raso que Tristán
+      convirtió en el 0-2 antes del descanso.
+    source_url: https://elpais.com/diario/2002/03/07/deportes/1015455601_850215.html
+  quotes:
+  - text: Es una Copa para la eternidad.
+    author: Santiago Segurola
+    role: Periodista de El País
+    date: '2002-03-07'
+    source_url: https://elpais.com/diario/2002/03/07/deportes/1015455601_850215.html
+  provenance:
+    source: >-
+      El País (crónica y alineaciones del 7 de marzo de 2002) contrastado con
+      Wikipedia; vídeo comprobado con oEmbed
+    confidence: verified
+    captured_at: '2026-11-29'

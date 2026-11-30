@@ -1,0 +1,278 @@
+{
+  "slug": "copa-del-rey-1995",
+  "competition": "Copa del Rey",
+  "year": 1995,
+  "season": "1994-95",
+  "status": "verified",
+  "headline": "La primera Copa, ganada en dos días",
+  "summary": "La final se suspendió el 24 de junio por una tromba de agua y granizo con 1-1 y se reanudó tres días después. Alfredo Santaelena marcó nada más volver al campo y dio al Deportivo su primer título de Copa.",
+  "hero": null,
+  "records": [
+    {
+      "label": "Títulos de Copa",
+      "value": "1.º",
+      "detail": "Primer título de Copa del Rey de la historia del club",
+      "sourceUrl": "https://en.wikipedia.org/wiki/1995_Copa_del_Rey_final"
+    },
+    {
+      "label": "Final",
+      "value": "2-1",
+      "detail": "Ganada al Valencia CF en el Santiago Bernabéu",
+      "sourceUrl": "https://en.wikipedia.org/wiki/1995_Copa_del_Rey_final"
+    }
+  ],
+  "matches": [
+    {
+      "date": "1995-06-24",
+      "competition": "Copa del Rey 1994-95",
+      "round": "Final",
+      "home": "RC Deportivo de La Coruña",
+      "away": "Valencia CF",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "venue": "Estadio Santiago Bernabéu, Madrid",
+      "referee": "José María García-Aranda",
+      "goalScorers": [
+        {
+          "player": "Javier Manjarín",
+          "goals": 1,
+          "minute": 35,
+          "team": "RC Deportivo de La Coruña",
+          "note": null
+        },
+        {
+          "player": "Predrag Mijatović",
+          "goals": 1,
+          "minute": 70,
+          "team": "Valencia CF",
+          "note": null
+        },
+        {
+          "player": "Alfredo Santaelena",
+          "goals": 1,
+          "minute": 81,
+          "team": "RC Deportivo de La Coruña",
+          "note": "Marcado al reanudarse el partido el 27 de junio."
+        }
+      ],
+      "note": "Suspendida en el minuto 79 por la lluvia y el granizo, con 1-1, y reanudada el 27 de junio de 1995 a las 20:30 en el mismo estadio. Hubo 95.000 espectadores el día 24 y 81.000 en la reanudación.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/1995_Copa_del_Rey_final",
+      "lineups": [
+        {
+          "team": "RC Deportivo de La Coruña",
+          "coach": "Arsenio Iglesias",
+          "starters": [
+            {
+              "name": "Francisco Liaño",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Luis López Rekarte",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Voro",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Miroslav Đukić",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "José Luis Ribera",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Nando",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Adolfo Aldana",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Donato",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Fran",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Javier Manjarín",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Bebeto",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            }
+          ],
+          "substitutes": [
+            {
+              "name": "Francisco Villarroya",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Juan Canales",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Alfredo Santaelena",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Claudio Barragán",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Julio Salinas",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            }
+          ],
+          "sourceUrl": "https://en.wikipedia.org/wiki/1995_Copa_del_Rey_final"
+        },
+        {
+          "team": "Valencia CF",
+          "coach": "José Manuel Rielo",
+          "starters": [
+            {
+              "name": "Andoni Zubizarreta",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Gaizka Mendieta",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Fernando Giner",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Francisco José Camarasa",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Juan Carlos",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Antonio Poyatos",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Mazinho",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Fernando",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Roberto",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Predrag Mijatović",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Lyuboslav Penev",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            }
+          ],
+          "substitutes": [
+            {
+              "name": "José Serer",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "José Manuel Sempere",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Vicente Engonga",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "Carlos Arroyo",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            },
+            {
+              "name": "José Gálvez",
+              "shirtNumber": null,
+              "bdfutbolId": null
+            }
+          ],
+          "sourceUrl": "https://www.ciberche.net/historia/la-historia-del-valencia-cf/1994-1995"
+        }
+      ]
+    }
+  ],
+  "seasonSummary": null,
+  "videos": [],
+  "photos": [],
+  "press": [
+    {
+      "outlet": "El País",
+      "headline": "Un diluvio aplaza el título",
+      "date": "1995-06-25",
+      "url": "https://elpais.com/diario/1995/06/25/deportes/804031219_850215.html",
+      "page": "Deportes",
+      "excerpt": "Una espectacular tromba de agua sobre el campo del Santiago Bernabéu, acompañada en algún momento por un fuerte granizo, obligó ayer a suspender la final de la Copa del Rey.",
+      "credit": "Xosé Hermida y Cayetano Ros",
+      "license": "Todos los derechos reservados (El País)",
+      "licenseUrl": "https://elpais.com/estaticos/codigo-etico/",
+      "status": "verified"
+    }
+  ],
+  "curiosities": [
+    {
+      "title": "La primera final suspendida por la meteorología",
+      "body": "Era la edición 93 de la Copa del Rey y la primera vez que una final tenía que suspenderse por las condiciones meteorológicas.",
+      "sourceUrl": "https://elpais.com/diario/1995/06/25/deportes/804031219_850215.html"
+    },
+    {
+      "title": "Diez minutos y medio",
+      "body": "El árbitro detuvo el partido cuando faltaban diez minutos y medio para el final del tiempo reglamentario. Los jugadores se fueron al túnel con el césped convertido en una piscina.",
+      "sourceUrl": "https://elpais.com/diario/1995/06/25/deportes/804031219_850215.html"
+    }
+  ],
+  "quotes": [],
+  "provenance": {
+    "source": "Wikipedia (final de la Copa del Rey 1995) contrastado con El País y con la historia oficial del Valencia CF",
+    "confidence": "verified",
+    "capturedAt": "2026-11-29"
+  },
+  "updatedAt": "2026-11-30T16:02:31Z"
+}

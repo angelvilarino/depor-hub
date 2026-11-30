@@ -109,6 +109,20 @@ describe('contratos públicos v1 (Zod espejo de Pydantic)', () => {
     }
   });
 
+  it('las fichas de título publicadas validan y su slug coincide con el fichero', () => {
+    const detailsDir = path.resolve(publishedDir, 'title-details');
+    const files = fs.readdirSync(detailsDir).filter((name) => name.endsWith('.json'));
+    expect(files.length).toBeGreaterThan(0);
+    for (const file of files) {
+      const body = TitleDetail.parse(
+        JSON.parse(fs.readFileSync(path.join(detailsDir, file), 'utf8')),
+      );
+      expect(`${body.slug}.json`).toBe(file);
+      expect(body.status).toBe('verified');
+      expect(body.matches.length).toBeGreaterThan(0);
+    }
+  });
+
   it('un campo aditivo en un documento publicado no rompe la pantalla (F3-05)', () => {
     const withExtra = { ...(published('news.json') as object), extraField: true };
     const parsed = News.safeParse(withExtra);

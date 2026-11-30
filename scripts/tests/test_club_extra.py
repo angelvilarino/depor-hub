@@ -815,4 +815,24 @@ def test_title_details_rejects_duplicate_slugs(tmp_path: Path) -> None:
 
 def test_real_title_details_file_loads() -> None:
     details = load_title_details(MANUAL / "title-details.yml")
-    assert details == []
+    assert [detail.slug for detail in details] == [
+        "liga-1999-2000",
+        "copa-del-rey-1995",
+        "copa-del-rey-2002",
+    ]
+    for detail in details:
+        assert detail.status == "verified"
+        assert detail.provenance.confidence == "verified"
+        assert detail.matches, detail.slug
+        for match in detail.matches:
+            # Sin fecha ni marcador no hay ficha: el contrato exige ambos.
+            assert match.date and match.home and match.away
+            assert match.home_goals is not None
+            assert match.away_goals is not None
+            assert match.lineups, detail.slug
+            for lineup in match.lineups:
+                # Once inicial completo o la alineación no se publica.
+                assert len(lineup.starters) == 11, (detail.slug, lineup.team)
+        for video in detail.videos:
+            assert video.provider == "youtube"
+            assert video.status == "verified"
