@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T22:03:28Z",
+  "updatedAt": "2026-11-30T22:04:32Z",
   "season": "2026-27",
   "rivals": [
     {
@@ -17,13 +17,23 @@
         "source": "BDFutbol",
         "confidence": "single_source",
         "sourceUrl": "https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=1",
-        "played": 105,
+        "played": 106,
         "won": 22,
         "drawn": 20,
-        "lost": 63,
-        "goalsFor": 112,
-        "goalsAgainst": 258,
+        "lost": 64,
+        "goalsFor": 113,
+        "goalsAgainst": 263,
         "meetings": [
+          {
+            "date": "2026-11-29",
+            "competition": "Primera División",
+            "round": "Jornada 14",
+            "home": "Deportivo de A Coruña",
+            "away": "Barcelona",
+            "homeGoals": 1,
+            "awayGoals": 5,
+            "deporResult": "L"
+          },
           {
             "date": "2018-04-29",
             "competition": "Primera División",
@@ -62,91 +72,6 @@
             "away": "Deportivo de La Coruña",
             "homeGoals": 4,
             "awayGoals": 0,
-            "deporResult": "L"
-          },
-          {
-            "date": "2016-04-20",
-            "competition": "Primera División",
-            "round": "Jornada 34",
-            "home": "Deportivo de La Coruña",
-            "away": "Barcelona",
-            "homeGoals": 0,
-            "awayGoals": 8,
-            "deporResult": "L"
-          }
-        ]
-      }
-    },
-    {
-      "team": {
-        "id": 86,
-        "name": "Real Madrid CF",
-        "shortName": "Real Madrid",
-        "tla": "RMA",
-        "crestUrl": "https://crests.football-data.org/86.png"
-      },
-      "bdfutbolId": "2",
-      "coach": "José Mourinho",
-      "headToHead": {
-        "scope": "all_official_matches",
-        "source": "BDFutbol",
-        "confidence": "single_source",
-        "sourceUrl": "https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=2",
-        "played": 103,
-        "won": 24,
-        "drawn": 21,
-        "lost": 58,
-        "goalsFor": 128,
-        "goalsAgainst": 210,
-        "meetings": [
-          {
-            "date": "2018-01-21",
-            "competition": "Primera División",
-            "round": "Jornada 20",
-            "home": "Real Madrid",
-            "away": "Deportivo de La Coruña",
-            "homeGoals": 7,
-            "awayGoals": 1,
-            "deporResult": "L"
-          },
-          {
-            "date": "2017-08-20",
-            "competition": "Primera División",
-            "round": "Jornada 1",
-            "home": "Deportivo de La Coruña",
-            "away": "Real Madrid",
-            "homeGoals": 0,
-            "awayGoals": 3,
-            "deporResult": "L"
-          },
-          {
-            "date": "2017-04-26",
-            "competition": "Primera División",
-            "round": "Jornada 34",
-            "home": "Deportivo de La Coruña",
-            "away": "Real Madrid",
-            "homeGoals": 2,
-            "awayGoals": 6,
-            "deporResult": "L"
-          },
-          {
-            "date": "2016-12-10",
-            "competition": "Primera División",
-            "round": "Jornada 15",
-            "home": "Real Madrid",
-            "away": "Deportivo de La Coruña",
-            "homeGoals": 3,
-            "awayGoals": 2,
-            "deporResult": "L"
-          },
-          {
-            "date": "2016-05-14",
-            "competition": "Primera División",
-            "round": "Jornada 38",
-            "home": "Deportivo de La Coruña",
-            "away": "Real Madrid",
-            "homeGoals": 0,
-            "awayGoals": 2,
             "deporResult": "L"
           }
         ]
@@ -229,6 +154,81 @@
     },
     {
       "team": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "tla": "RMA",
+        "crestUrl": "https://crests.football-data.org/86.png"
+      },
+      "bdfutbolId": "2",
+      "coach": "José Mourinho",
+      "headToHead": {
+        "scope": "all_official_matches",
+        "source": "BDFutbol",
+        "confidence": "single_source",
+        "sourceUrl": "https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=2",
+        "played": 103,
+        "won": 24,
+        "drawn": 21,
+        "lost": 58,
+        "goalsFor": 128,
+        "goalsAgainst": 210,
+        "meetings": [
+          {
+            "date": "2018-01-21",
+            "competition": "Primera División",
+            "round": "Jornada 20",
+            "home": "Real Madrid",
+            "away": "Deportivo de La Coruña",
+            "homeGoals": 7,
+            "awayGoals": 1,
+            "deporResult": "L"
+          },
+          {
+            "date": "2017-08-20",
+            "competition": "Primera División",
+            "round": "Jornada 1",
+            "home": "Deportivo de La Coruña",
+            "away": "Real Madrid",
+            "homeGoals": 0,
+            "awayGoals": 3,
+            "deporResult": "L"
+          },
+          {
+            "date": "2017-04-26",
+            "competition": "Primera División",
+            "round": "Jornada 34",
+            "home": "Deportivo de La Coruña",
+            "away": "Real Madrid",
+            "homeGoals": 2,
+            "awayGoals": 6,
+            "deporResult": "L"
+          },
+          {
+            "date": "2016-12-10",
+            "competition": "Primera División",
+            "round": "Jornada 15",
+            "home": "Real Madrid",
+            "away": "Deportivo de La Coruña",
+            "homeGoals": 3,
+            "awayGoals": 2,
+            "deporResult": "L"
+          },
+          {
+            "date": "2016-05-14",
+            "competition": "Primera División",
+            "round": "Jornada 38",
+            "home": "Deportivo de La Coruña",
+            "away": "Real Madrid",
+            "homeGoals": 0,
+            "awayGoals": 2,
+            "deporResult": "L"
+          }
+        ]
+      }
+    },
+    {
+      "team": {
         "id": 90,
         "name": "Real Betis Balompié",
         "shortName": "Real Betis",
@@ -296,81 +296,6 @@
             "home": "Deportivo de La Coruña",
             "away": "Betis",
             "homeGoals": 3,
-            "awayGoals": 1,
-            "deporResult": "W"
-          }
-        ]
-      }
-    },
-    {
-      "team": {
-        "id": 92,
-        "name": "Real Sociedad de Fútbol",
-        "shortName": "Real Sociedad",
-        "tla": "RSO",
-        "crestUrl": "https://crests.football-data.org/92.png"
-      },
-      "bdfutbolId": "30",
-      "coach": "Pellegrino Matarazzo",
-      "headToHead": {
-        "scope": "all_official_matches",
-        "source": "BDFutbol",
-        "confidence": "single_source",
-        "sourceUrl": "https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=30",
-        "played": 91,
-        "won": 35,
-        "drawn": 24,
-        "lost": 32,
-        "goalsFor": 130,
-        "goalsAgainst": 136,
-        "meetings": [
-          {
-            "date": "2026-10-11",
-            "competition": "Primera División",
-            "round": "Jornada 8",
-            "home": "Real Sociedad",
-            "away": "Deportivo de A Coruña",
-            "homeGoals": 3,
-            "awayGoals": 2,
-            "deporResult": "L"
-          },
-          {
-            "date": "2018-02-02",
-            "competition": "Primera División",
-            "round": "Jornada 22",
-            "home": "Real Sociedad",
-            "away": "Deportivo de La Coruña",
-            "homeGoals": 5,
-            "awayGoals": 0,
-            "deporResult": "L"
-          },
-          {
-            "date": "2017-09-10",
-            "competition": "Primera División",
-            "round": "Jornada 3",
-            "home": "Deportivo de La Coruña",
-            "away": "Real Sociedad",
-            "homeGoals": 2,
-            "awayGoals": 4,
-            "deporResult": "L"
-          },
-          {
-            "date": "2017-04-23",
-            "competition": "Primera División",
-            "round": "Jornada 33",
-            "home": "Real Sociedad",
-            "away": "Deportivo de La Coruña",
-            "homeGoals": 1,
-            "awayGoals": 0,
-            "deporResult": "L"
-          },
-          {
-            "date": "2016-12-05",
-            "competition": "Primera División",
-            "round": "Jornada 14",
-            "home": "Deportivo de La Coruña",
-            "away": "Real Sociedad",
-            "homeGoals": 5,
             "awayGoals": 1,
             "deporResult": "W"
           }
@@ -448,6 +373,81 @@
             "homeGoals": 2,
             "awayGoals": 3,
             "deporResult": "L"
+          }
+        ]
+      }
+    },
+    {
+      "team": {
+        "id": 92,
+        "name": "Real Sociedad de Fútbol",
+        "shortName": "Real Sociedad",
+        "tla": "RSO",
+        "crestUrl": "https://crests.football-data.org/92.png"
+      },
+      "bdfutbolId": "30",
+      "coach": "Pellegrino Matarazzo",
+      "headToHead": {
+        "scope": "all_official_matches",
+        "source": "BDFutbol",
+        "confidence": "single_source",
+        "sourceUrl": "https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=30",
+        "played": 91,
+        "won": 35,
+        "drawn": 24,
+        "lost": 32,
+        "goalsFor": 130,
+        "goalsAgainst": 136,
+        "meetings": [
+          {
+            "date": "2026-10-11",
+            "competition": "Primera División",
+            "round": "Jornada 8",
+            "home": "Real Sociedad",
+            "away": "Deportivo de A Coruña",
+            "homeGoals": 3,
+            "awayGoals": 2,
+            "deporResult": "L"
+          },
+          {
+            "date": "2018-02-02",
+            "competition": "Primera División",
+            "round": "Jornada 22",
+            "home": "Real Sociedad",
+            "away": "Deportivo de La Coruña",
+            "homeGoals": 5,
+            "awayGoals": 0,
+            "deporResult": "L"
+          },
+          {
+            "date": "2017-09-10",
+            "competition": "Primera División",
+            "round": "Jornada 3",
+            "home": "Deportivo de La Coruña",
+            "away": "Real Sociedad",
+            "homeGoals": 2,
+            "awayGoals": 4,
+            "deporResult": "L"
+          },
+          {
+            "date": "2017-04-23",
+            "competition": "Primera División",
+            "round": "Jornada 33",
+            "home": "Real Sociedad",
+            "away": "Deportivo de La Coruña",
+            "homeGoals": 1,
+            "awayGoals": 0,
+            "deporResult": "L"
+          },
+          {
+            "date": "2016-12-05",
+            "competition": "Primera División",
+            "round": "Jornada 14",
+            "home": "Deportivo de La Coruña",
+            "away": "Real Sociedad",
+            "homeGoals": 5,
+            "awayGoals": 1,
+            "deporResult": "W"
           }
         ]
       }
@@ -754,81 +754,6 @@
     },
     {
       "team": {
-        "id": 80,
-        "name": "RCD Espanyol de Barcelona",
-        "shortName": "Espanyol",
-        "tla": "ESP",
-        "crestUrl": "https://crests.football-data.org/80.png"
-      },
-      "bdfutbolId": "14",
-      "coach": "Manolo González",
-      "headToHead": {
-        "scope": "all_official_matches",
-        "source": "BDFutbol",
-        "confidence": "single_source",
-        "sourceUrl": "https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=14",
-        "played": 105,
-        "won": 35,
-        "drawn": 29,
-        "lost": 41,
-        "goalsFor": 134,
-        "goalsAgainst": 158,
-        "meetings": [
-          {
-            "date": "2026-11-07",
-            "competition": "Primera División",
-            "round": "Jornada 12",
-            "home": "Espanyol",
-            "away": "Deportivo de A Coruña",
-            "homeGoals": 0,
-            "awayGoals": 0,
-            "deporResult": "D"
-          },
-          {
-            "date": "2018-02-23",
-            "competition": "Primera División",
-            "round": "Jornada 25",
-            "home": "Deportivo de La Coruña",
-            "away": "Espanyol",
-            "homeGoals": 0,
-            "awayGoals": 0,
-            "deporResult": "D"
-          },
-          {
-            "date": "2017-09-24",
-            "competition": "Primera División",
-            "round": "Jornada 6",
-            "home": "Espanyol",
-            "away": "Deportivo de La Coruña",
-            "homeGoals": 4,
-            "awayGoals": 1,
-            "deporResult": "L"
-          },
-          {
-            "date": "2017-05-07",
-            "competition": "Primera División",
-            "round": "Jornada 36",
-            "home": "Deportivo de La Coruña",
-            "away": "Espanyol",
-            "homeGoals": 1,
-            "awayGoals": 2,
-            "deporResult": "L"
-          },
-          {
-            "date": "2017-01-06",
-            "competition": "Primera División",
-            "round": "Jornada 17",
-            "home": "Espanyol",
-            "away": "Deportivo de La Coruña",
-            "homeGoals": 1,
-            "awayGoals": 1,
-            "deporResult": "D"
-          }
-        ]
-      }
-    },
-    {
-      "team": {
         "id": 79,
         "name": "CA Osasuna",
         "shortName": "Osasuna",
@@ -904,71 +829,71 @@
     },
     {
       "team": {
-        "id": 558,
-        "name": "RC Celta de Vigo",
-        "shortName": "Celta",
-        "tla": "CEL",
-        "crestUrl": "https://crests.football-data.org/558.png"
+        "id": 80,
+        "name": "RCD Espanyol de Barcelona",
+        "shortName": "Espanyol",
+        "tla": "ESP",
+        "crestUrl": "https://crests.football-data.org/80.png"
       },
-      "bdfutbolId": "11",
-      "coach": "Claudio",
+      "bdfutbolId": "14",
+      "coach": "Manolo González",
       "headToHead": {
         "scope": "all_official_matches",
         "source": "BDFutbol",
         "confidence": "single_source",
-        "sourceUrl": "https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=11",
-        "played": 133,
-        "won": 49,
-        "drawn": 32,
-        "lost": 52,
-        "goalsFor": 194,
-        "goalsAgainst": 202,
+        "sourceUrl": "https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=14",
+        "played": 105,
+        "won": 35,
+        "drawn": 29,
+        "lost": 41,
+        "goalsFor": 134,
+        "goalsAgainst": 158,
         "meetings": [
           {
-            "date": "2018-05-05",
+            "date": "2026-11-07",
             "competition": "Primera División",
-            "round": "Jornada 36",
-            "home": "Celta de Vigo",
-            "away": "Deportivo de La Coruña",
-            "homeGoals": 1,
-            "awayGoals": 1,
+            "round": "Jornada 12",
+            "home": "Espanyol",
+            "away": "Deportivo de A Coruña",
+            "homeGoals": 0,
+            "awayGoals": 0,
             "deporResult": "D"
           },
           {
-            "date": "2017-12-23",
+            "date": "2018-02-23",
             "competition": "Primera División",
-            "round": "Jornada 17",
+            "round": "Jornada 25",
             "home": "Deportivo de La Coruña",
-            "away": "Celta de Vigo",
-            "homeGoals": 1,
-            "awayGoals": 3,
-            "deporResult": "L"
-          },
-          {
-            "date": "2017-03-19",
-            "competition": "Primera División",
-            "round": "Jornada 28",
-            "home": "Deportivo de La Coruña",
-            "away": "Celta de Vigo",
+            "away": "Espanyol",
             "homeGoals": 0,
-            "awayGoals": 1,
-            "deporResult": "L"
+            "awayGoals": 0,
+            "deporResult": "D"
           },
           {
-            "date": "2016-10-23",
+            "date": "2017-09-24",
             "competition": "Primera División",
-            "round": "Jornada 9",
-            "home": "Celta de Vigo",
+            "round": "Jornada 6",
+            "home": "Espanyol",
             "away": "Deportivo de La Coruña",
             "homeGoals": 4,
             "awayGoals": 1,
             "deporResult": "L"
           },
           {
-            "date": "2016-04-02",
+            "date": "2017-05-07",
             "competition": "Primera División",
-            "round": "Jornada 31",
-            "home": "Celta de Vigo",
+            "round": "Jornada 36",
+            "home": "Deportivo de La Coruña",
+            "away": "Espanyol",
+            "homeGoals": 1,
+            "awayGoals": 2,
+            "deporResult": "L"
+          },
+          {
+            "date": "2017-01-06",
+            "competition": "Primera División",
+            "round": "Jornada 17",
+            "home": "Espanyol",
             "away": "Deportivo de La Coruña",
             "homeGoals": 1,
             "awayGoals": 1,
@@ -1054,6 +979,81 @@
     },
     {
       "team": {
+        "id": 558,
+        "name": "RC Celta de Vigo",
+        "shortName": "Celta",
+        "tla": "CEL",
+        "crestUrl": "https://crests.football-data.org/558.png"
+      },
+      "bdfutbolId": "11",
+      "coach": "Claudio",
+      "headToHead": {
+        "scope": "all_official_matches",
+        "source": "BDFutbol",
+        "confidence": "single_source",
+        "sourceUrl": "https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=11",
+        "played": 133,
+        "won": 49,
+        "drawn": 32,
+        "lost": 52,
+        "goalsFor": 194,
+        "goalsAgainst": 202,
+        "meetings": [
+          {
+            "date": "2018-05-05",
+            "competition": "Primera División",
+            "round": "Jornada 36",
+            "home": "Celta de Vigo",
+            "away": "Deportivo de La Coruña",
+            "homeGoals": 1,
+            "awayGoals": 1,
+            "deporResult": "D"
+          },
+          {
+            "date": "2017-12-23",
+            "competition": "Primera División",
+            "round": "Jornada 17",
+            "home": "Deportivo de La Coruña",
+            "away": "Celta de Vigo",
+            "homeGoals": 1,
+            "awayGoals": 3,
+            "deporResult": "L"
+          },
+          {
+            "date": "2017-03-19",
+            "competition": "Primera División",
+            "round": "Jornada 28",
+            "home": "Deportivo de La Coruña",
+            "away": "Celta de Vigo",
+            "homeGoals": 0,
+            "awayGoals": 1,
+            "deporResult": "L"
+          },
+          {
+            "date": "2016-10-23",
+            "competition": "Primera División",
+            "round": "Jornada 9",
+            "home": "Celta de Vigo",
+            "away": "Deportivo de La Coruña",
+            "homeGoals": 4,
+            "awayGoals": 1,
+            "deporResult": "L"
+          },
+          {
+            "date": "2016-04-02",
+            "competition": "Primera División",
+            "round": "Jornada 31",
+            "home": "Celta de Vigo",
+            "away": "Deportivo de La Coruña",
+            "homeGoals": 1,
+            "awayGoals": 1,
+            "deporResult": "D"
+          }
+        ]
+      }
+    },
+    {
+      "team": {
         "id": 95,
         "name": "Valencia CF",
         "shortName": "Valencia",
@@ -1129,81 +1129,6 @@
     },
     {
       "team": {
-        "id": 82,
-        "name": "Getafe CF",
-        "shortName": "Getafe",
-        "tla": "GET",
-        "crestUrl": "https://crests.football-data.org/82.png"
-      },
-      "bdfutbolId": "16",
-      "coach": "Pepe Bordalás",
-      "headToHead": {
-        "scope": "all_official_matches",
-        "source": "BDFutbol",
-        "confidence": "single_source",
-        "sourceUrl": "https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=16",
-        "played": 25,
-        "won": 7,
-        "drawn": 9,
-        "lost": 9,
-        "goalsFor": 26,
-        "goalsAgainst": 36,
-        "meetings": [
-          {
-            "date": "2026-09-13",
-            "competition": "Primera División",
-            "round": "Jornada 5",
-            "home": "Getafe",
-            "away": "Deportivo de A Coruña",
-            "homeGoals": 1,
-            "awayGoals": 1,
-            "deporResult": "D"
-          },
-          {
-            "date": "2018-02-28",
-            "competition": "Primera División",
-            "round": "Jornada 26",
-            "home": "Getafe",
-            "away": "Deportivo de La Coruña",
-            "homeGoals": 3,
-            "awayGoals": 0,
-            "deporResult": "L"
-          },
-          {
-            "date": "2017-09-30",
-            "competition": "Primera División",
-            "round": "Jornada 7",
-            "home": "Deportivo de La Coruña",
-            "away": "Getafe",
-            "homeGoals": 2,
-            "awayGoals": 1,
-            "deporResult": "W"
-          },
-          {
-            "date": "2016-05-01",
-            "competition": "Primera División",
-            "round": "Jornada 36",
-            "home": "Deportivo de La Coruña",
-            "away": "Getafe",
-            "homeGoals": 0,
-            "awayGoals": 2,
-            "deporResult": "L"
-          },
-          {
-            "date": "2015-12-30",
-            "competition": "Primera División",
-            "round": "Jornada 17",
-            "home": "Getafe",
-            "away": "Deportivo de La Coruña",
-            "homeGoals": 0,
-            "awayGoals": 0,
-            "deporResult": "D"
-          }
-        ]
-      }
-    },
-    {
-      "team": {
         "id": 88,
         "name": "Levante UD",
         "shortName": "Levante",
@@ -1272,6 +1197,81 @@
             "away": "Deportivo de La Coruña",
             "homeGoals": 2,
             "awayGoals": 2,
+            "deporResult": "D"
+          }
+        ]
+      }
+    },
+    {
+      "team": {
+        "id": 82,
+        "name": "Getafe CF",
+        "shortName": "Getafe",
+        "tla": "GET",
+        "crestUrl": "https://crests.football-data.org/82.png"
+      },
+      "bdfutbolId": "16",
+      "coach": "Pepe Bordalás",
+      "headToHead": {
+        "scope": "all_official_matches",
+        "source": "BDFutbol",
+        "confidence": "single_source",
+        "sourceUrl": "https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=16",
+        "played": 25,
+        "won": 7,
+        "drawn": 9,
+        "lost": 9,
+        "goalsFor": 26,
+        "goalsAgainst": 36,
+        "meetings": [
+          {
+            "date": "2026-09-13",
+            "competition": "Primera División",
+            "round": "Jornada 5",
+            "home": "Getafe",
+            "away": "Deportivo de A Coruña",
+            "homeGoals": 1,
+            "awayGoals": 1,
+            "deporResult": "D"
+          },
+          {
+            "date": "2018-02-28",
+            "competition": "Primera División",
+            "round": "Jornada 26",
+            "home": "Getafe",
+            "away": "Deportivo de La Coruña",
+            "homeGoals": 3,
+            "awayGoals": 0,
+            "deporResult": "L"
+          },
+          {
+            "date": "2017-09-30",
+            "competition": "Primera División",
+            "round": "Jornada 7",
+            "home": "Deportivo de La Coruña",
+            "away": "Getafe",
+            "homeGoals": 2,
+            "awayGoals": 1,
+            "deporResult": "W"
+          },
+          {
+            "date": "2016-05-01",
+            "competition": "Primera División",
+            "round": "Jornada 36",
+            "home": "Deportivo de La Coruña",
+            "away": "Getafe",
+            "homeGoals": 0,
+            "awayGoals": 2,
+            "deporResult": "L"
+          },
+          {
+            "date": "2015-12-30",
+            "competition": "Primera División",
+            "round": "Jornada 17",
+            "home": "Getafe",
+            "away": "Deportivo de La Coruña",
+            "homeGoals": 0,
+            "awayGoals": 0,
             "deporResult": "D"
           }
         ]
