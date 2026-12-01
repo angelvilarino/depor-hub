@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:33:21Z",
+  "updatedAt": "2026-12-01T09:39:35Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "93d525747aae38af",
+      "title": "El motivo por el que Aubameyang celebró su gol ante el Barcelona",
+      "url": "https://riazor.org/el-motivo-por-el-que-aubameyang-celebro-su-gol-ante-el-barcelona",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-01T09:08:01Z",
+      "kind": "article",
+      "summary": "Aubameyang explica su celebración ante el Barcelona y los motivos de hacerlo. Esta ha sido su respuesta en Snapchat. La entrada El motivo…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "78d6db171080eefc",
       "title": "Aubameyang responde a la polémica por celebrar el gol ante el Barça: \"Cuando juegas contra tu exequipo, lo que quieres es marcar\"",
@@ -98,18 +112,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "5e55d77532521357",
-      "title": "Yeremay cumple los 150 con el Dépor en busca de la magia perdida",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-30/yeremay-cumple-los-150-con-el-depor-en-busca-de-la-magia-perdida-894129.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-30T16:42:48Z",
-      "kind": "article",
-      "summary": "El canario alcanzó otro hito con el Dépor en un momento irregular tras su pubalgia",
-      "thumbnailUrl": "img/news/7e5c16df7634ebc8.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:33:21Z",
+  "updatedAt": "2026-12-01T09:39:35Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "93d525747aae38af",
+      "title": "El motivo por el que Aubameyang celebró su gol ante el Barcelona",
+      "url": "https://riazor.org/el-motivo-por-el-que-aubameyang-celebro-su-gol-ante-el-barcelona",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-01T09:08:01Z",
+      "kind": "article",
+      "summary": "Aubameyang explica su celebración ante el Barcelona y los motivos de hacerlo. Esta ha sido su respuesta en Snapchat. La entrada El motivo…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "78d6db171080eefc",
       "title": "Aubameyang responde a la polémica por celebrar el gol ante el Barça: \"Cuando juegas contra tu exequipo, lo que quieres es marcar\"",
@@ -2469,21 +2483,6 @@
       "thumbnailUrl": null,
       "tags": [
         "opinion",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "0a60ee552e1615d4",
-      "title": "El Fabril sigue sin encontrar la salida",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-23/el-fabril-sigue-sin-encontrar-la-salida-892718.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-23T16:37:21Z",
-      "kind": "article",
-      "summary": "Los empates ante Barakaldo y Coria impiden al filial blanquiazul aprovechar dos oportunidades para abandonar el descenso",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/22/6b0320e5100a8.r_d.1652-1102-0.jpg",
-      "tags": [
-        "cantera",
         "partido"
       ],
       "alsoIn": []
