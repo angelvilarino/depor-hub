@@ -1,12 +1,24 @@
 import { fireEvent, render } from '@testing-library/react-native';
 import { StyleSheet } from 'react-native';
-import { SettingsHeaderAction } from '../../app/(tabs)/_layout';
+import TabsLayout, { SettingsHeaderAction } from '../../app/(tabs)/_layout';
 
 const mockPush = jest.fn();
+let mockTabsOptions: Record<string, unknown> = {};
 
 jest.mock('expo-router', () => {
+  const Tabs = ({
+    children,
+    screenOptions,
+  }: {
+    children: React.ReactNode;
+    screenOptions: Record<string, unknown>;
+  }) => {
+    mockTabsOptions = screenOptions;
+    return children;
+  };
+  Tabs.Screen = () => null;
   return {
-    Tabs: { Screen: () => null },
+    Tabs,
     router: { push: (...args: unknown[]) => mockPush(...args) },
   };
 });
@@ -25,6 +37,7 @@ jest.mock('@/theme/useTheme', () => {
 describe('settings header action', () => {
   beforeEach(() => {
     mockPush.mockReset();
+    mockTabsOptions = {};
   });
 
   it('uses a neutral and accessible 44pt icon button', async () => {
@@ -43,5 +56,16 @@ describe('settings header action', () => {
     );
     fireEvent.press(button);
     expect(mockPush).toHaveBeenCalledWith('/settings');
+  });
+
+  it('leaves a single settings action on the right and none on the left', async () => {
+    await render(<TabsLayout />);
+
+    const headerLeft = mockTabsOptions.headerLeft as () => null;
+    const headerRight = mockTabsOptions.headerRight as () => React.ReactElement;
+    expect(headerLeft()).toBeNull();
+
+    const { getAllByTestId } = await render(headerRight());
+    expect(getAllByTestId('settings-header-button')).toHaveLength(1);
   });
 });

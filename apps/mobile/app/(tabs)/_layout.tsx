@@ -22,6 +22,9 @@ export default function TabsLayout() {
       screenOptions={{
         headerStyle: { backgroundColor: colors.surface },
         headerTintColor: colors.text,
+        // H7.11: la portada no hereda ninguna acción a la izquierda. El único
+        // acceso a Ajustes es el engranaje de 44 pt alineado a la derecha.
+        headerLeft: () => null,
         headerRightContainerStyle: { paddingRight: spacing.sm },
         tabBarStyle: { backgroundColor: colors.surface, borderTopColor: colors.border },
         tabBarActiveTintColor: colors.primary,
