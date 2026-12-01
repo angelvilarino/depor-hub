@@ -25,3 +25,5 @@ Las decisiones numeradas conservan el orden histórico de asignación. El númer
 | [0041](0041-video-ficha-consentimiento.md)            | Vídeo de una ficha de título con consentimiento previo         |
 | [0042](0042-hemeroteca-aprobacion-humana.md)          | Hemeroteca y multimedia: aprobación humana y derechos          |
 | [0043](0043-ficha-rica-titulos.md)                    | Ficha rica de título: ruta, navegación y accesibilidad         |
+| [0044](0044-video-partido-mitico-consentimiento.md)   | Vídeo de un partido mítico con consentimiento previo           |
+| [0045](0045-rivalidades-contrato-y-pantalla.md)       | Rivalidades: contrato ampliado y pantalla de cartel            |

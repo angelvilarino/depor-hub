@@ -12,7 +12,7 @@ Depor Hub es un proyecto de aficionados sin vinculación oficial con el Real Clu
 | `react-native-gesture-handler` | 3.3.0 | MIT | Gesto táctil del gráfico; versión recomendada por el mapa local del SDK 58 |
 | `react-native-reanimated` / `react-native-worklets` | 4.7.1 / 0.13.0 | MIT | Movimiento reducible y guía animada |
 | `expo-font`, `expo-linear-gradient`, `expo-image` | SDK 58 | MIT | Fuentes, tarjetas Cartel y miniaturas con caché |
-| `react-native-webview` | 14.0.1 | MIT | Reproductor de YouTube embebido y perezoso de himnos y fichas de título (ADR 0037 y 0041) |
+| `react-native-webview` | 14.0.1 | MIT | Reproductor de YouTube embebido y perezoso de himnos, fichas de título y partidos míticos de rivalidades (ADR 0037, 0041 y 0044) |
 | `@react-native-community/netinfo` | 12.0.1 | MIT | Estado de conexión |
 | Resto de dependencias npm | según `package-lock.json` | MIT / Apache-2.0 / BSD | Se consultan en su paquete |
 
@@ -39,7 +39,9 @@ No se copian binarios de imágenes ni HTML de terceros al repositorio. Las fotos
 
 Las tres letras publicadas (`Voa`, `Fillos de Breogán` y `El Rock del Deportivo`) se muestran completas dentro de la app por decisión editorial del responsable del proyecto con fecha **19-nov-2026** (ADR 0037). `club.json` las acompaña de `lyricsRights` con estado `unknown`, titular, nota de uso editorial y `verifiedAt`; la app no las presenta como reutilizables y muestra la atribución y el aviso de riesgo asumido. Si se obtiene permiso, se actualiza el estado y la licencia en `data/manual/club.yml`.
 
-Los tres himnos se reproducen con el reproductor de YouTube sin cookies y solo después de una pulsación. El vídeo de la ficha de la Copa 2002 usa el dominio sin cookies y no se monta hasta aceptar el consentimiento revocable de Ajustes › Vídeos (ADR 0041). Los dos himnos que no proceden del canal oficial se etiquetan como «Vídeo no oficial»; la etiqueta no afirma titularidad ni permiso. La hemeroteca de las fichas solo enlaza al medio y no aloja copias (ADR 0042). La nota de privacidad de YouTube está en «Acerca de».
+Los tres himnos se reproducen con el reproductor de YouTube sin cookies y solo después de una pulsación. El vídeo de la ficha de la Copa 2002 usa el dominio sin cookies y no se monta hasta aceptar el consentimiento revocable de Ajustes › Vídeos (ADR 0041). Los partidos míticos de rivalidades siguen la misma regla y, además, no piden ni la miniatura remota antes del gesto (ADR 0044); hoy no hay ningún vídeo oficial localizado, así que el bloque no se muestra. Los dos himnos que no proceden del canal oficial se etiquetan como «Vídeo no oficial»; la etiqueta no afirma titularidad ni permiso. La hemeroteca de las fichas solo enlaza al medio y no aloja copias (ADR 0042). La nota de privacidad de YouTube está en «Acerca de».
+
+Las fotos de las rivalidades proceden de Wikimedia Commons y conservan la licencia indicada en cada ficha (CC BY-SA 4.0 y CC BY 3.0 en las publicadas), con autor visible, enlace al archivo original y sin copia local. Los escudos de los rivales se enlazan desde football-data.org o Wikipedia EN y se muestran con finalidad informativa; si la URL falla, la app dibuja un monograma.
 
 ## Marcas
 

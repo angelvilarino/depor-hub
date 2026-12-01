@@ -234,7 +234,7 @@ Probar en iPhone: pestaña Noticias con historias agrupadas por día, búsqueda 
 - **Aforo coherente:** `Capacity.total` se valida contra la suma de `breakdown` en Pydantic y en la app. Se publica **32.490 localidades sentadas**, según la web oficial y con contraste independiente; las cifras de palco/VIP/Área 1906/medios no se agregan sin confirmar que sean asientos adicionales. El valor alternativo 34.611 sigue fuera por falta de fuente identificada.
 - **Imágenes locales:** 58 originales + 13 miniaturas WebP en `data/public/v1/img/club/` (14 escudos + 44 equipaciones: 43 vectoriales SVG y la local 2026-27 en JPEG). El contrato guarda rutas relativas (`img/club/escudos/1906.png`, `img/club/escudos/1906-thumb.webp`, `img/club/equipaciones/1999-00-home.svg`); `clubImageUrl` las resuelve contra la base de datos y `ClubImage` encadena medio verificado → miniatura → original (o un marcador si todo falla). La línea de tiempo de Escudo usa la miniatura; el modal conserva el PNG de 512 px. `docs/kits_coverage.md` registra la cobertura real: 42 temporadas, 44 equipaciones, 44 con imagen.
 - **Himnos:** «Voa» (oficial, 2026, Xoel López y créditos), «Fillos de Breogán» (no oficial, 2020, Jesús Suárez / Mar de Fondo) y «El Rock del Deportivo» (popular/histórico, 1987, Gandy Cacahué). Las letras viven en `data/manual/himnos/<id>.txt` y se muestran completas por decisión editorial con `lyricsRights.status = unknown` (ADR 0037). Los tres vídeos se reproducen dentro de la app con un WebView perezoso; el de «Voa» es oficial y los otros dos se etiquetan «Vídeo no oficial». Véase H7.5.
-- **Pantallas:** pestaña Club con identidad, datos y accesos; ruta dinámica `/club/[section]` para himnos, escudo (carrusel de 14 versiones, eje temporal proporcional y visor modal), equipaciones (SectionList por década con selector rápido, imagen o marcador, tipo, fabricante y patrocinadores), estadio (cabecera, ficha en baldosas, plano esquemático de las 8 gradas, servicios oficiales, historia y galería filtrable), museo, ciudad deportiva, junta (entrenador desde `squad.json`, sin duplicarlo), patrocinadores, títulos (estantería y tarjetas compactas), rivalidades y redes/contacto; ruta propia `/club/titulo/[slug]` para las fichas ricas de las tres ediciones verificadas (ADR 0043). Todas cubren carga, vacío, error con reintento y offline con `FreshnessBanner`.
+- **Pantallas:** pestaña Club con identidad, datos y accesos; ruta dinámica `/club/[section]` para himnos, escudo (carrusel de 14 versiones, eje temporal proporcional y visor modal), equipaciones (SectionList por década con selector rápido, imagen o marcador, tipo, fabricante y patrocinadores), estadio (cabecera, ficha en baldosas, plano esquemático de las 8 gradas, servicios oficiales, historia y galería filtrable), museo, ciudad deportiva, junta (entrenador desde `squad.json`, sin duplicarlo), patrocinadores, títulos (estantería y tarjetas compactas), rivalidades (carrusel de escudos con los derbis primero, cartel con parallax, contadores, barra G/E/P, barras por década, partidos míticos con hoja de detalle, últimos cinco cruces, goleadores, personas compartidas, curiosidades, galería y pie de fuentes) y redes/contacto; ruta propia `/club/titulo/[slug]` para las fichas ricas de las tres ediciones verificadas (ADR 0043). Todas cubren carga, vacío, error con reintento y offline con `FreshnessBanner`.
 - **Ajustes:** «Borrar caché de datos» elimina solo la caché persistida de TanStack Query (`persister.removeClient()`), con confirmación, sin tocar ajustes ni recordatorios. La caché vive en una clave por consulta (`deporhub-query:<hash>`), no en un único documento. Muestra versión de la app, `meta.dataHash`, `updatedAt` y enlace a Acerca de.
 - **Acerca de:** nombre y versión, aviso de proyecto no oficial, contacto (incidencias del proyecto) y licencias de terceros agrupadas. `npm run licenses` genera de forma determinista `apps/mobile/src/data/licenses.json` desde `package-lock.json`: **729 paquetes de producción en 15 grupos** (~68 KB, sin fecha). No se listan fuentes de datos.
 - **i18n:** ES/EN con paridad exacta; GL 212/713 sin claves extra y con caída a ES. Letras y nombres propios no se traducen. Las claves nuevas del Lote 6 se añaden a ES/EN y caen a ES en GL; las 501 claves restantes siguen pendientes de decisión.
@@ -459,6 +459,45 @@ false`: la hemeroteca solo enlaza al medio (ADR 0042).
 - **Verificación:** 308 pytest, 519 tests / 57 suites, `ruff`, `tsc`,
   Prettier, `club schemas` sin diff, `validate` (11 JSON + 27 fichas/detalles),
   `licenses` sin cambios y `npm run audit` con el mismo resultado conocido.
+
+### H7.10 — Rivalidades como cartel estadístico (hecho, ADR 0044 y 0045)
+
+- **Contrato:** `RivalryDetail` gana `team` (nombre, escudo, colores y estadio),
+  `headToHead.byDecade`, mayor victoria/derrota, `iconicMatches[].video`,
+  `topScorers`, `sharedPeople`, `facts` y `media`, todo aditivo con
+  `default(null)`/`default([])`. El espejo Zod, el JSON Schema y `buster:
+data-v14` se actualizan juntos. `byDecade` y los extremos se calculan con las
+  filas de `vs.php` ya parseadas, sin peticiones nuevas; un empate publica la
+  fecha más reciente (ADR 0045).
+- **Contenido:** `data/manual/rivalries.yml` cubre los 6 rivales con 4–5
+  partidos míticos, mayor victoria y derrota contrastadas, top 5 de goleadores,
+  5 personas que vistieron ambos escudos, 4 curiosidades y 2 fotos de Commons
+  por rival, con autor, licencia y procedencia. Los goleadores salen de las 398
+  fichas cacheadas y las personas de la intersección real de `P54` en Wikidata.
+  El Celta aporta color (`#60A7FF`/`#FFFFFF`); el resto cae al degradado neutro.
+  Todo lo de una sola fuente se publica con `pending_verification` y badge.
+- **Pantalla propia:** `rivalidades` deja de renderizarse dentro de `Screen`.
+  Ahora tiene carrusel pegajoso de escudos (derbis primero), cartel con
+  parallax, contadores animados, barra G/E/P, barras por década, mayor
+  victoria/derrota, carrusel de partidos con hoja de detalle, últimos cinco
+  cruces, goleadores, personas compartidas, curiosidades, galería y pie con
+  fuentes, fecha y aviso no oficial. La línea de tiempo vertical desaparece.
+- **Identidad y AA:** el color del rival se oscurece hasta que el texto blanco
+  supera 4,5 en claro y oscuro, incluso para el blanco; los escudos van sobre
+  plato blanco y caen a monograma. Un test recorre blanco, amarillo, azul claro,
+  rojo y verde. Sin color verificado no se deduce del escudo.
+- **Movimiento:** «Reducir movimiento» desactiva parallax, crossfade,
+  deslizamiento y reanimación de contadores. El carrusel marca
+  `accessibilityState.selected`; la hoja de detalle cierra con 44 pt y
+  `onAccessibilityEscape`.
+- **Vídeo:** ningún vídeo oficial localizado para los partidos míticos, así que
+  el bloque no se pinta. Si se añade uno, `RivalryVideo` reutiliza el permiso
+  revocable de Ajustes › Vídeos, no pide miniatura remota antes del gesto
+  (`showThumbnail={false}`), usa `youtube-nocookie.com` y mantiene «Abrir en
+  YouTube» (ADR 0044).
+- **Verificación:** `ruff`, 310 pytest, `schemas` sin diff, `validate` y `smoke`
+  en verde; `tsc`, ESLint sin errores, Prettier y **528 tests / 58 suites**.
+  La prueba manual en dispositivo sigue pendiente.
 
 ### Verificación H7
 

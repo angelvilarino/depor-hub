@@ -284,6 +284,38 @@ La salida de `enrich` cuenta solo lo generado: los overrides se suman al aplicar
   `lyricsRights.status = unknown`, titular, nota de uso editorial y fecha de
   comprobación. No se afirma permiso de reutilización.
 
+### Rivalidades ampliadas (ADR 0045)
+
+- **Fichero:** `data/manual/rivalries.yml`, seis rivales con `provenance` y
+  `status` por bloque. `club rivalries` rellena `head_to_head` desde
+  [BDFutbol `vs.php`](https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=11) y
+  publica `data/public/v1/rivalries.json`; no reescribe el YAML.
+- **Agregados:** `byDecade`, mayor victoria y mayor derrota se calculan con las
+  filas del HTML ya parseado y cacheado; no hay peticiones nuevas. Empate en el
+  extremo: se publica la fecha más reciente (ADR 0045).
+- **Escudos:** Celta desde
+  [`crests.football-data.org/558.png`](https://crests.football-data.org/558.png);
+  Compostela, Oviedo, Sporting, Racing de Ferrol y Lugo desde su ficha de
+  Wikipedia EN. Todos se comprobaron con `club probe-media`; si faltan, la app
+  dibuja un monograma.
+- **Colores y estadio:** solo el Celta tiene colores con hex verificado
+  ([Wikidata Q8749, P465](https://www.wikidata.org/wiki/Q8749)) y estadio
+  ([Q1326578](https://www.wikidata.org/wiki/Q1326578)). El resto queda vacío y
+  la app usa el degradado neutro; no se deduce del escudo.
+- **Goleadores:** agregados por `player id` de las 398 fichas de partido ya
+  cacheadas en `data/raw/enrich/club-rivalries`, sin una pasada nueva por
+  BDFutbol.
+- **Personas compartidas:** intersección real de `P54` (`haswbstatement`) entre
+  Deportivo y rival; los años salen de los qualifiers `P580`/`P582`.
+- **Fotos:** solo Wikimedia Commons, con autor, licencia, `license_url` y
+  enlace a la ficha del archivo. No se copian binarios al repositorio.
+- **Vídeos:** no se localizaron vídeos oficiales incrustables para los partidos
+  míticos; `video` queda `null` y el bloque se oculta. Los candidatos se
+  comprueban con oEmbed y `probe-media` antes de publicarse (ADR 0044).
+- **Estado editorial:** el Celta queda `pending_verification` en la narrativa
+  ampliada y el resto conserva el mismo estado; lo dudoso va a
+  `data/manual/rivalries.proposed.yml`. La app muestra el badge de confianza.
+
 ### Fichas ricas de títulos (ADR 0041, 0042 y 0043)
 
 - **Fuente editorial:** `data/manual/title-details.yml` (un bloque por edición
