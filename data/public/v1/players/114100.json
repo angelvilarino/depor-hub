@@ -1071,57 +1071,68 @@
     "shirtNumber": {
       "source": "BDFutbol + Wikipedia",
       "confidence": "cross_checked",
-      "capturedAt": "2026-10-26"
+      "capturedAt": "2026-10-26",
+      "url": null
     },
     "contractUntil": {
       "source": "Wikipedia",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26"
+      "capturedAt": "2026-10-26",
+      "url": null
     },
     "heightCm": {
       "source": "BDFutbol + Wikipedia (es) + Wikipedia (en) + official",
       "confidence": "verified",
-      "capturedAt": "2026-10-26"
+      "capturedAt": "2026-10-26",
+      "url": null
     },
     "weightKg": {
       "source": "BDFutbol",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26"
+      "capturedAt": "2026-10-26",
+      "url": null
     },
     "birthPlace": {
       "source": "BDFutbol + Wikidata + Wikipedia (es)",
       "confidence": "cross_checked",
-      "capturedAt": "2026-10-26"
+      "capturedAt": "2026-10-26",
+      "url": null
     },
     "preferredFoot": {
       "source": "official",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26"
+      "capturedAt": "2026-10-26",
+      "url": null
     },
     "social": {
       "source": "official",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26"
+      "capturedAt": "2026-10-26",
+      "url": null
     },
     "photos": {
       "source": "official",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26"
+      "capturedAt": "2026-10-26",
+      "url": null
     },
     "career": {
       "source": "BDFutbol + Wikidata",
       "confidence": "cross_checked",
-      "capturedAt": "2026-10-26"
+      "capturedAt": "2026-10-26",
+      "url": null
     },
     "careerTotals": {
       "source": "BDFutbol",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26"
+      "capturedAt": "2026-10-26",
+      "url": null
     },
     "deporMatches": {
       "source": "BDFutbol",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26"
+      "capturedAt": "2026-10-26",
+      "url": null
     }
   }
 }

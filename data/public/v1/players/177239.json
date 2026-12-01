@@ -737,57 +737,68 @@
     "shirtNumber": {
       "source": "BDFutbol",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26"
+      "capturedAt": "2026-10-26",
+      "url": null
     },
     "contractUntil": {
       "source": "https://www.rcdeportivo.es/es/noticias/lucas-noubi-nuevo-jugador-del-rc-deportivo-hasta-2029",
       "confidence": "verified",
-      "capturedAt": null
+      "capturedAt": null,
+      "url": null
     },
     "heightCm": {
       "source": "official",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26"
+      "capturedAt": "2026-10-26",
+      "url": null
     },
     "weightKg": {
       "source": "BDFutbol + Wikipedia (es)",
       "confidence": "cross_checked",
-      "capturedAt": "2026-10-26"
+      "capturedAt": "2026-10-26",
+      "url": null
     },
     "birthPlace": {
       "source": "BDFutbol + Wikidata + Wikipedia (es)",
       "confidence": "cross_checked",
-      "capturedAt": "2026-10-26"
+      "capturedAt": "2026-10-26",
+      "url": null
     },
     "preferredFoot": {
       "source": "official",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26"
+      "capturedAt": "2026-10-26",
+      "url": null
     },
     "social": {
       "source": "Wikidata + official",
       "confidence": "cross_checked",
-      "capturedAt": "2026-10-26"
+      "capturedAt": "2026-10-26",
+      "url": null
     },
     "photos": {
       "source": "official",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26"
+      "capturedAt": "2026-10-26",
+      "url": null
     },
     "career": {
       "source": "BDFutbol + Wikidata",
       "confidence": "cross_checked",
-      "capturedAt": "2026-10-26"
+      "capturedAt": "2026-10-26",
+      "url": null
     },
     "careerTotals": {
       "source": "BDFutbol",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26"
+      "capturedAt": "2026-10-26",
+      "url": null
     },
     "deporMatches": {
       "source": "BDFutbol",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26"
+      "capturedAt": "2026-10-26",
+      "url": null
     }
   }
 }
