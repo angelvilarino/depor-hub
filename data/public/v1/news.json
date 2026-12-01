@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:05:03Z",
+  "updatedAt": "2026-12-01T20:38:52Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "0505d2d82e1ce9ea",
+      "title": "El Racing y el Levante, eliminados de la Copa del Rey por Reus y Antequera",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-01/el-racing-y-el-levante-eliminados-de-la-copa-del-rey-por-reus-y-antequera-894428.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-01T20:32:18Z",
+      "kind": "article",
+      "summary": "El equipo cántabro es el próximo rival del Dépor en Liga",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/01/6b0f2e9fb517c.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "eb9a729353e79ac9",
       "title": "El Racing pierde a su francotirador para recibir al Dépor",
@@ -2471,20 +2485,6 @@
       "kind": "article",
       "summary": "Precio, sesiones y cómo comprar entradas para «Dépor, voa», el documental del ascenso del Deportivo, que llega a Los Cantones Cines el 26…",
       "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "e7d5c8bdb0c61ef6",
-      "title": "Lamine Yamal, el jefe final para Quagliata en su ascenso hacia la élite",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-24/lamine-yamal-el-jefe-final-para-quagliata-en-su-ascenso-hacia-la-elite-892871.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-24T10:25:56Z",
-      "kind": "article",
-      "summary": "Giacomo Quagliata afronta el desafío definitivo ante Lamine Yamal en el Dépor-Barcelona de Riazor",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/24/6b0563e9c0203.r_d.1502-1100-0.jpg",
       "tags": [
         "partido"
       ],

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:05:03Z",
+  "updatedAt": "2026-12-01T20:38:52Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -8,14 +8,6 @@
       "kind": "video",
       "homepage": "https://www.youtube.com/@rcdeportivo",
       "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "id": "riazor",
-      "name": "Riazor.org",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.riazor.org/",
-      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
     },
     {
       "id": "dxt-campeon",
@@ -35,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "0505d2d82e1ce9ea",
+      "title": "El Racing y el Levante, eliminados de la Copa del Rey por Reus y Antequera",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-01/el-racing-y-el-levante-eliminados-de-la-copa-del-rey-por-reus-y-antequera-894428.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-01T20:32:18Z",
+      "kind": "article",
+      "summary": "El equipo cántabro es el próximo rival del Dépor en Liga",
+      "thumbnailUrl": "img/news/78a5efa4cd297ee4.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "eb9a729353e79ac9",
       "title": "El Racing pierde a su francotirador para recibir al Dépor",
@@ -101,20 +107,6 @@
       "kind": "article",
       "summary": "El conjunto blanquiazul visitará La Florida en la segunda eliminatoria del torneo del KO",
       "thumbnailUrl": "img/news/83fffd51b411a2f9.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "b0c3b29f067b9fa0",
-      "title": "Así es el Portugalete, próximo rival del Dépor en Copa del Rey",
-      "url": "https://riazor.org/portugalete-proximo-rival-depor-copa-del-rey",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-01T15:00:55Z",
-      "kind": "article",
-      "summary": "El Deportivo visita este miércoles (19:00 horas) al Portugalete, recién ascendido a Segunda Federación, en la Copa del Rey. La entrada Así…",
-      "thumbnailUrl": null,
       "tags": [
         "partido"
       ],
