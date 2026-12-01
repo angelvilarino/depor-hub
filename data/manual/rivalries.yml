@@ -1,7 +1,8 @@
-# Rivalidades ampliadas (H1, fichero opcional rivalries.json).
+# Rivalidades ampliadas (fichero opcional rivalries.json).
 #
 # `club.yml` conserva la lista breve que ya usa la app. Este fichero añade
-# narrativa, cruces icónicos y el balance histórico. El comando
+# narrativa, identidad visual del rival, cruces icónicos, goleadores, personas
+# compartidas, curiosidades y galería. El comando
 # `python -m depor_hub.cli club rivalries` rellena `head_to_head` desde
 # BDFutbol con PoliteClient (caché, robots.txt y 1 s/host) y publica
 # `rivalries.json`; nunca modifica este YAML.
@@ -20,92 +21,1785 @@
 #   pending_verification = dato de partida pendiente de contraste
 # `confidence` solo puede ser verified/cross_checked/single_source/estimated.
 # Lo que no esté documentado se deja en null/[]; no se inventan marcadores,
-# fechas ni goleadores.
+# fechas, goleadores ni colores.
+#
+# Goleadores: agregados de las fichas de partido de BDFutbol ya cacheadas
+# (`data/raw/enrich/club-rivalries/matches`), no de una petición nueva.
+# Personas compartidas: intersección de P54 en Wikidata; los años salen de los
+# qualifiers P580/P582 de cada declaración. Colores: solo los declarados con
+# hexadecimal verificable; el resto queda vacío y la app usa un tono neutro.
 
 rivalries:
 - rival: RC Celta de Vigo
   rival_bdfutbol_id: '11'
-  description: El derbi gallego. Primer enfrentamiento en el campeonato gallego de 1923; es el partido
-    más repetido y tenso del fútbol gallego.
+  description: El derbi gallego. BDFutbol documenta 133 enfrentamientos oficiales, el cruce más repetido de esta selección,
+    desde el campeonato gallego de 1923 hasta el último duelo en Primera División en 2018.
   since_year: 1923
   tier: derbi
-  status: verified
+  status: pending_verification
+  team:
+    name: Real Club Celta de Vigo
+    short_name: Celta
+    crest_url: https://crests.football-data.org/558.png
+    colors:
+    - hex: '#60A7FF'
+      provenance:
+        source: Wikidata (P465)
+        confidence: single_source
+        captured_at: '2026-12-01'
+        url: https://www.wikidata.org/wiki/Q8749
+    - hex: '#FFFFFF'
+      provenance:
+        source: Wikidata (P465)
+        confidence: single_source
+        captured_at: '2026-12-01'
+        url: https://www.wikidata.org/wiki/Q8749
+    stadium:
+      name: Estadio Abanca Balaídos
+      city: Vigo
+      source_url: https://www.wikidata.org/wiki/Q1326578
   head_to_head: null
-  iconic_matches: []
-  facts: []
-  media: []
+  iconic_matches:
+  - date: '1932-03-06'
+    competition: Segunda División
+    round: Jornada 14
+    home: Deportivo de La Coruña
+    away: Celta de Vigo
+    home_goals: 5
+    away_goals: 0
+    note: Primera de las goleadas históricas del Deportivo ante el Celta en Segunda División.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=154709
+    venue: null
+    depor_goals: 5
+    rival_goals: 0
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=154709
+  - date: '1941-04-27'
+    competition: Copa del Generalísimo
+    round: Ronda Previa 3 (vuelta)
+    home: Celta de Vigo
+    away: Deportivo de La Coruña
+    home_goals: 8
+    away_goals: 0
+    note: Mayor derrota del Deportivo en el histórico de la rivalidad, en la vuelta de la ronda previa de Copa.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=514598
+    venue: null
+    depor_goals: 0
+    rival_goals: 8
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=514598
+  - date: '1999-02-03'
+    competition: Copa del Rey
+    round: Octavos de final (vuelta)
+    home: Deportivo de La Coruña
+    away: Celta de Vigo
+    home_goals: 1
+    away_goals: 1
+    note: El Deportivo eliminó al Celta en los octavos de final de la Copa del Rey (2-1 global).
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=502011
+    venue: null
+    depor_goals: 1
+    rival_goals: 1
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=502011
+  - date: '2004-01-03'
+    competition: Primera División
+    round: Jornada 18
+    home: Celta de Vigo
+    away: Deportivo de La Coruña
+    home_goals: 0
+    away_goals: 5
+    note: Mayor victoria del Deportivo en el derbi, con triplete de Víctor.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=23370
+    venue: null
+    depor_goals: 5
+    rival_goals: 0
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=23370
+  - date: '2018-05-05'
+    competition: Primera División
+    round: Jornada 36
+    home: Celta de Vigo
+    away: Deportivo de La Coruña
+    home_goals: 1
+    away_goals: 1
+    note: Último derbi disputado en Primera División hasta la fecha.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=29314
+    venue: null
+    depor_goals: 1
+    rival_goals: 1
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=29314
+  top_scorers:
+  - player: Diego Tristán
+    goals: 5
+    note: Diego Tristán Herrera
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j588.html
+  - player: Turu Flores
+    goals: 5
+    note: José Óscar Flores Bringas
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j1549.html
+  - player: Pahiño
+    goals: 5
+    note: Manuel Joaquín Fernández Fernández
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j9868.html
+  - player: Oswaldo
+    goals: 5
+    note: Oswaldo García Nardi
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j9641.html
+  - player: Tino
+    goals: 5
+    note: Marcelino Fernández Sánchez
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j9770.html
+  shared_people:
+  - name: Michael Krohn-Dehli
+    role: player
+    depor:
+      from: 2018
+      to: 2019
+      note: null
+    rival:
+      from: 2012
+      to: 2015
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q221570
+  - name: Joselu
+    role: player
+    depor:
+      from: 2016
+      to: 2017
+      note: null
+    rival:
+      from: 2009
+      to: 2010
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q134729
+  - name: Pahiño
+    role: player
+    depor:
+      from: 1953
+      to: 1956
+      note: null
+    rival:
+      from: 1943
+      to: 1948
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q525599
+  - name: Goran Đorović
+    role: player
+    depor:
+      from: 2001
+      to: 2004
+      note: null
+    rival:
+      from: 1997
+      to: 2001
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q2333250
+  - name: Luis Otero
+    role: player
+    depor:
+      from: 1924
+      to: 1930
+      note: null
+    rival:
+      from: 1923
+      to: 1924
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q3321905
+  facts:
+  - text: El balance histórico es de 49 victorias del Deportivo, 32 empates y 52 derrotas, con 194 goles a favor y 202 en
+      contra.
+    status: pending_verification
+    provenance:
+      source: BDFutbol
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=11
+  - text: Las décadas de 1980 y la de 1990 concentran 19 partidos cada una.
+    status: pending_verification
+    provenance:
+      source: BDFutbol
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=11
+  - text: 'La mayor victoria del Deportivo fue el 3 de enero de 2004: Celta de Vigo 0-5 Deportivo de La Coruña.'
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=23370
+  - text: 'La mayor derrota del Deportivo fue el 27 de abril de 1941: Celta de Vigo 8-0 Deportivo de La Coruña.'
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=514598
+  media:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e1/Estadio_Abanca_Bala%C3%ADdos.jpg
+    kind: photo
+    width: 4160
+    height: 3120
+    caption: Vista del Estadio Abanca Balaídos
+    license: CC BY-SA 4.0
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    author: Estevoaei
+    credit: Wikimedia Commons
+    source_url: https://commons.wikimedia.org/wiki/File:Estadio_Abanca_Bala%C3%ADdos.jpg
+    origin: commons
+    verified_at: '2026-12-01'
+    status: verified
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/5d/2014-12-06_-_Estadio_de_Bala%C3%ADdos_-_Vigo_-_Spain_%282%29.JPG
+    kind: photo
+    width: 4928
+    height: 3264
+    caption: Grada del Estadio de Balaídos
+    license: CC BY-SA 4.0
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    author: Ploetzlich
+    credit: Wikimedia Commons
+    source_url: https://commons.wikimedia.org/wiki/File:2014-12-06_-_Estadio_de_Bala%C3%ADdos_-_Vigo_-_Spain_(2).JPG
+    origin: commons
+    verified_at: '2026-12-01'
+    status: verified
   provenance:
-    source: BDFutbol y hemeroteca del derbi gallego
+    source: BDFutbol, Wikidata y Wikimedia Commons
     confidence: cross_checked
-    captured_at: '2026-11-06'
+    captured_at: '2026-12-01'
+    url: https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=11
 - rival: SD Compostela
   rival_bdfutbol_id: '12'
-  description: Rivalidad gallega de los años noventa; ambos clubes coincidieron en Primera División en
-    la temporada 1994-95.
-  since_year: null
+  description: Rivalidad gallega de los años noventa. Ambos clubes coincidieron en Primera División en la temporada 1994-95
+    y BDFutbol recoge 11 enfrentamientos oficiales.
+  since_year: 1980
   tier: historico
   status: pending_verification
+  team:
+    name: Sociedad Deportiva Compostela
+    short_name: Compostela
+    crest_url: https://upload.wikimedia.org/wikipedia/en/thumb/2/2b/SD_Compostela_logo.svg/120px-SD_Compostela_logo.svg.png
+    colors: []
+    stadium:
+      name: Estadio Multiusos de San Lázaro
+      city: Santiago de Compostela
+      source_url: https://www.wikidata.org/wiki/Q84019
   head_to_head: null
-  iconic_matches: []
-  facts: []
-  media: []
+  iconic_matches:
+  - date: '1994-10-01'
+    competition: Primera División
+    round: Jornada 5
+    home: Compostela
+    away: Deportivo de La Coruña
+    home_goals: 0
+    away_goals: 1
+    note: Primer Deportivo-Compostela en Primera División.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=19440
+    venue: null
+    depor_goals: 1
+    rival_goals: 0
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=19440
+  - date: '1996-01-24'
+    competition: Primera División
+    round: Jornada 23
+    home: Deportivo de La Coruña
+    away: Compostela
+    home_goals: 2
+    away_goals: 0
+    note: Mayor victoria del Deportivo ante el Compostela.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=20045
+    venue: null
+    depor_goals: 2
+    rival_goals: 0
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=20045
+  - date: '1998-05-10'
+    competition: Primera División
+    round: Jornada 37
+    home: Deportivo de La Coruña
+    away: Compostela
+    home_goals: 2
+    away_goals: 6
+    note: Mayor derrota del Deportivo en la rivalidad.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=21164
+    venue: null
+    depor_goals: 2
+    rival_goals: 6
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=21164
+  - date: '2003-10-07'
+    competition: Copa del Rey
+    round: Treintaidosavos de Final
+    home: Compostela
+    away: Deportivo de La Coruña
+    home_goals: 0
+    away_goals: 1
+    note: Último enfrentamiento oficial entre ambos clubes.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=501273
+    venue: null
+    depor_goals: 1
+    rival_goals: 0
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=501273
+  top_scorers:
+  - player: Bebeto
+    goals: 2
+    note: José Roberto Gama de Oliveira
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j1557.html
+  - player: Diego Tristán
+    goals: 1
+    note: Diego Tristán Herrera
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j588.html
+  - player: Noureddine Naybet
+    goals: 1
+    note: null
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j2095.html
+  - player: Djalminha
+    goals: 1
+    note: Djalma Feitosa Dias
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j608.html
+  - player: Rivaldo
+    goals: 1
+    note: Vítor Borba Ferreira Gomes
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j2614.html
+  shared_people:
+  - name: Dmitri Rádchenko
+    role: player
+    depor:
+      from: 1995
+      to: 1996
+      note: null
+    rival:
+      from: 1998
+      to: 1999
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q612236
+  - name: Adrián López
+    role: player
+    depor:
+      from: 2007
+      to: 2010
+      note: null
+    rival:
+      from: 2018
+      to: 2019
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q195214
+  - name: Pablo Pinillos
+    role: player
+    depor:
+      from: 1997
+      to: 1998
+      note: null
+    rival:
+      from: 2000
+      to: 2003
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q939434
+  - name: José Veloso
+    role: player
+    depor:
+      from: 1958
+      to: 1965
+      note: null
+    rival:
+      from: 1972
+      to: 1973
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q6292877
+  - name: Nando Martínez
+    role: player
+    depor:
+      from: 1992
+      to: 1997
+      note: null
+    rival:
+      from: 2000
+      to: 2001
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q3325518
+  facts:
+  - text: El balance histórico es de 6 victorias del Deportivo, 3 empates y 2 derrotas, con 11 goles a favor y 12 en contra.
+    status: pending_verification
+    provenance:
+      source: BDFutbol
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=12
+  - text: La década de 1990 concentra 8 de los 11 enfrentamientos.
+    status: pending_verification
+    provenance:
+      source: BDFutbol
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=12
+  - text: 'La mayor victoria del Deportivo fue el 24 de enero de 1996: Deportivo de La Coruña 2-0 Compostela.'
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=20045
+  - text: 'La mayor derrota del Deportivo fue el 10 de mayo de 1998: Deportivo de La Coruña 2-6 Compostela.'
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=21164
+  media:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/54/Compos_vs_Lugo.jpg
+    kind: photo
+    width: 1600
+    height: 1370
+    caption: Partido del Compostela en San Lázaro
+    license: CC BY 3.0
+    license_url: https://creativecommons.org/licenses/by/3.0
+    author: Matxonatxo
+    credit: Wikimedia Commons
+    source_url: https://commons.wikimedia.org/wiki/File:Compos_vs_Lugo.jpg
+    origin: commons
+    verified_at: '2026-12-01'
+    status: verified
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e3/Estadio_Multiusos_de_San_Lazaro.jpg
+    kind: photo
+    width: 480
+    height: 360
+    caption: Estadio Multiusos de San Lázaro
+    license: Public domain
+    license_url: null
+    author: JonnyJonny
+    credit: Wikimedia Commons
+    source_url: https://commons.wikimedia.org/wiki/File:Estadio_Multiusos_de_San_Lazaro.jpg
+    origin: commons
+    verified_at: '2026-12-01'
+    status: verified
   provenance:
-    source: BDFutbol
-    confidence: single_source
-    captured_at: '2026-11-06'
+    source: BDFutbol, Wikidata y Wikimedia Commons
+    confidence: cross_checked
+    captured_at: '2026-12-01'
+    url: https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=12
 - rival: Real Oviedo
   rival_bdfutbol_id: '28'
-  description: Enfrentamientos históricos en Primera y Segunda División.
-  since_year: null
+  description: Rivalidad histórica entre dos clubes con pasado en Primera División. BDFutbol recoge 99 enfrentamientos oficiales
+    en Primera, Segunda y Copa.
+  since_year: 1928
   tier: historico
   status: pending_verification
+  team:
+    name: Real Oviedo
+    short_name: Oviedo
+    crest_url: https://upload.wikimedia.org/wikipedia/en/thumb/6/6e/Real_Oviedo_logo.svg/120px-Real_Oviedo_logo.svg.png
+    colors: []
+    stadium:
+      name: Estadio Carlos Tartiere
+      city: Oviedo
+      source_url: https://www.wikidata.org/wiki/Q1369536
   head_to_head: null
-  iconic_matches: []
-  facts: []
-  media: []
+  iconic_matches:
+  - date: '1932-03-13'
+    competition: Segunda División
+    round: Jornada 15
+    home: Oviedo
+    away: Deportivo de La Coruña
+    home_goals: 6
+    away_goals: 0
+    note: Mayor derrota del Deportivo ante el Oviedo.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=154711
+    venue: null
+    depor_goals: 0
+    rival_goals: 6
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=154711
+  - date: '1994-01-12'
+    competition: Copa del Rey
+    round: Octavos de final (vuelta)
+    home: Oviedo
+    away: Deportivo de La Coruña
+    home_goals: 0
+    away_goals: 1
+    note: El Oviedo eliminó al Deportivo en octavos de final (4-1 global).
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=512862
+    venue: null
+    depor_goals: 1
+    rival_goals: 0
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=512862
+  - date: '1994-04-03'
+    competition: Primera División
+    round: Jornada 31
+    home: Oviedo
+    away: Deportivo de La Coruña
+    home_goals: 2
+    away_goals: 5
+    note: Mayor victoria del Deportivo como visitante ante el Oviedo.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=19307
+    venue: null
+    depor_goals: 5
+    rival_goals: 2
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=19307
+  - date: '1996-05-12'
+    competition: Primera División
+    round: Jornada 40
+    home: Deportivo de La Coruña
+    away: Oviedo
+    home_goals: 0
+    away_goals: 4
+    note: Una de las derrotas más duras del Deportivo en Riazor ante el Oviedo.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=20231
+    venue: null
+    depor_goals: 0
+    rival_goals: 4
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=20231
+  - date: '2018-11-10'
+    competition: Segunda División
+    round: Jornada 13
+    home: Deportivo de La Coruña
+    away: Oviedo
+    home_goals: 4
+    away_goals: 0
+    note: Mayor victoria del Deportivo ante el Oviedo en Segunda División.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=130319
+    venue: null
+    depor_goals: 4
+    rival_goals: 0
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=130319
+  top_scorers:
+  - player: Bebeto
+    goals: 7
+    note: José Roberto Gama de Oliveira
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j1557.html
+  - player: Djalminha
+    goals: 5
+    note: Djalma Feitosa Dias
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j608.html
+  - player: Fran
+    goals: 5
+    note: Francisco Javier González Pérez
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j858.html
+  - player: Vicente Celeiro
+    goals: 5
+    note: Vicente Celeiro Leal
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j2745.html
+  - player: Manuel Guimerans
+    goals: 5
+    note: Manuel Guimerans Correa
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j10116.html
+  shared_people:
+  - name: Adrián López
+    role: player
+    depor:
+      from: 2006
+      to: 2011
+      note: null
+    rival:
+      from: 2005
+      to: 2006
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q314113
+  - name: Slaviša Jokanović
+    role: player
+    depor:
+      from: 1999
+      to: 2000
+      note: null
+    rival:
+      from: 1993
+      to: 1995
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q944426
+  - name: César Martín
+    role: player
+    depor:
+      from: 1999
+      to: 2006
+      note: null
+    rival:
+      from: 1995
+      to: 1999
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q454257
+  - name: Alejandro Arribas
+    role: player
+    depor:
+      from: 2015
+      to: 2018
+      note: null
+    rival:
+      from: 2019
+      to: 2021
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q2699666
+  - name: Borja Bastón
+    role: player
+    depor:
+      from: 2013
+      to: 2014
+      note: null
+    rival:
+      from: 2021
+      to: 2024
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q2701593
+  facts:
+  - text: El balance histórico es de 42 victorias del Deportivo, 32 empates y 25 derrotas, con 156 goles a favor y 139 en
+      contra.
+    status: pending_verification
+    provenance:
+      source: BDFutbol
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=28
+  - text: La década de 1990 concentra 19 de los 99 enfrentamientos.
+    status: pending_verification
+    provenance:
+      source: BDFutbol
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=28
+  - text: 'La mayor victoria del Deportivo fue el 10 de noviembre de 2018: Deportivo de La Coruña 4-0 Oviedo.'
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=130319
+  - text: 'La mayor derrota del Deportivo fue el 13 de marzo de 1932: Oviedo 6-0 Deportivo de La Coruña.'
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=154711
+  media:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/1b/Estadio_Carlos_Tartiere_01.jpg
+    kind: photo
+    width: 1600
+    height: 1200
+    caption: Exterior del Estadio Carlos Tartiere
+    license: CC BY-SA 2.5 es
+    license_url: https://creativecommons.org/licenses/by-sa/2.5/es/deed.en
+    author: rsg
+    credit: Wikimedia Commons
+    source_url: https://commons.wikimedia.org/wiki/File:Estadio_Carlos_Tartiere_01.jpg
+    origin: commons
+    verified_at: '2026-12-01'
+    status: verified
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/1d/Interior_del_estadio_Carlos_Tartiere.jpg
+    kind: photo
+    width: 3968
+    height: 2976
+    caption: Interior del Estadio Carlos Tartiere
+    license: CC BY-SA 3.0
+    license_url: https://creativecommons.org/licenses/by-sa/3.0
+    author: Sergio M. Alonso
+    credit: Wikimedia Commons
+    source_url: https://commons.wikimedia.org/wiki/File:Interior_del_estadio_Carlos_Tartiere.jpg
+    origin: commons
+    verified_at: '2026-12-01'
+    status: verified
   provenance:
-    source: BDFutbol
-    confidence: single_source
-    captured_at: '2026-11-06'
+    source: BDFutbol, Wikidata y Wikimedia Commons
+    confidence: cross_checked
+    captured_at: '2026-12-01'
+    url: https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=28
 - rival: Real Sporting de Gijón
   rival_bdfutbol_id: '34'
-  description: Rivalidad deportiva del norte; enfrentamientos históricos en Primera y Segunda División.
-  since_year: null
+  description: Rivalidad deportiva del norte. Los 96 enfrentamientos oficiales incluyen la semifinal de Copa de 1995 que el
+    Deportivo acabaría ganando por 2-1 global.
+  since_year: 1927
   tier: historico
   status: pending_verification
+  team:
+    name: Real Sporting de Gijón
+    short_name: Sporting
+    crest_url: https://upload.wikimedia.org/wikipedia/en/thumb/4/48/Real_Sporting_de_Gijon.svg/120px-Real_Sporting_de_Gijon.svg.png
+    colors: []
+    stadium:
+      name: Estadio El Molinón-Enrique Castro Quini
+      city: Gijón
+      source_url: https://www.wikidata.org/wiki/Q929315
   head_to_head: null
-  iconic_matches: []
-  facts: []
-  media: []
+  iconic_matches:
+  - date: '1929-04-28'
+    competition: Segunda División
+    round: Jornada 9
+    home: Sporting de Gijón
+    away: Deportivo de La Coruña
+    home_goals: 7
+    away_goals: 0
+    note: Mayor derrota del Deportivo ante el Sporting.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=154952
+    venue: null
+    depor_goals: 0
+    rival_goals: 7
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=154952
+  - date: '1952-12-14'
+    competition: Primera División
+    round: Jornada 12
+    home: Deportivo de La Coruña
+    away: Gijón
+    home_goals: 5
+    away_goals: 0
+    note: Mayor victoria del Deportivo ante el Sporting.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=3890
+    venue: null
+    depor_goals: 5
+    rival_goals: 0
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=3890
+  - date: '1995-05-30'
+    competition: Copa del Rey
+    round: Semifinal (ida)
+    home: Sporting de Gijón
+    away: Deportivo de La Coruña
+    home_goals: 0
+    away_goals: 2
+    note: El Deportivo ganó la ida de la semifinal de Copa en El Molinón.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=502777
+    venue: null
+    depor_goals: 2
+    rival_goals: 0
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=502777
+  - date: '1995-06-14'
+    competition: Copa del Rey
+    round: Semifinal (vuelta)
+    home: Deportivo de La Coruña
+    away: Sporting de Gijón
+    home_goals: 0
+    away_goals: 1
+    note: El Deportivo selló el pase a la final de la Copa de 1995 pese a perder en Riazor.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=502778
+    venue: null
+    depor_goals: 0
+    rival_goals: 1
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=502778
+  - date: '1999-01-13'
+    competition: Copa del Rey
+    round: Ronda 4 (vuelta)
+    home: Sporting de Gijón
+    away: Deportivo de La Coruña
+    home_goals: 0
+    away_goals: 1
+    note: El Deportivo eliminó al Sporting en la cuarta ronda (2-1 global).
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=501996
+    venue: null
+    depor_goals: 1
+    rival_goals: 0
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=501996
+  top_scorers:
+  - player: Amancio Amaro
+    goals: 7
+    note: Amancio Amaro Varela
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j5459.html
+  - player: José Luis Veloso
+    goals: 6
+    note: José Luis Fidalgo Veloso
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j7628.html
+  - player: Donato
+    goals: 5
+    note: Donato Gama da Silva
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j616.html
+  - player: Oswaldo
+    goals: 5
+    note: Oswaldo García Nardi
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j9641.html
+  - player: Manuel Loureda
+    goals: 4
+    note: Manuel Loureda Calvete
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j5870.html
+  shared_people:
+  - name: Julio Salinas
+    role: player
+    depor:
+      from: 1994
+      to: 1995
+      note: null
+    rival:
+      from: 1995
+      to: 1996
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q155290
+  - name: Javier Manjarín
+    role: player
+    depor:
+      from: 1993
+      to: 1999
+      note: null
+    rival:
+      from: 1989
+      to: 1993
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q2327907
+  - name: Álex Bergantiños
+    role: player
+    depor:
+      from: 2008
+      to: 2023
+      note: null
+    rival:
+      from: 2017
+      to: 2018
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q2545958
+  - name: Roberto Canella
+    role: player
+    depor:
+      from: 2014
+      to: 2015
+      note: null
+    rival:
+      from: 2006
+      to: 2014
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q562190
+  - name: Pablo Insua
+    role: player
+    depor:
+      from: 2012
+      to: 2015
+      note: null
+    rival:
+      from: 2022
+      to: null
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q3359978
+  facts:
+  - text: El balance histórico es de 39 victorias del Deportivo, 27 empates y 30 derrotas, con 140 goles a favor y 138 en
+      contra.
+    status: pending_verification
+    provenance:
+      source: BDFutbol
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=34
+  - text: La década de 1990 concentra 18 de los 96 enfrentamientos.
+    status: pending_verification
+    provenance:
+      source: BDFutbol
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=34
+  - text: 'La mayor victoria del Deportivo fue el 14 de diciembre de 1952: Deportivo de La Coruña 5-0 Gijón.'
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=3890
+  - text: 'La mayor derrota del Deportivo fue el 28 de abril de 1929: Sporting de Gijón 7-0 Deportivo de La Coruña.'
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=154952
+  media:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/8c/El_Molinon_%28Oeste%29.jpg
+    kind: photo
+    width: 1600
+    height: 1200
+    caption: Grada oeste de El Molinón
+    license: CC BY-SA 3.0
+    license_url: https://creativecommons.org/licenses/by-sa/3.0
+    author: Omarete
+    credit: Wikimedia Commons
+    source_url: https://commons.wikimedia.org/wiki/File:El_Molinon_(Oeste).jpg
+    origin: commons
+    verified_at: '2026-12-01'
+    status: verified
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f5/Interior_de_El_Molin%C3%B3n.JPG
+    kind: photo
+    width: 4000
+    height: 2672
+    caption: Interior de El Molinón
+    license: CC BY-SA 3.0
+    license_url: https://creativecommons.org/licenses/by-sa/3.0
+    author: HesselinK
+    credit: Wikimedia Commons
+    source_url: https://commons.wikimedia.org/wiki/File:Interior_de_El_Molin%C3%B3n.JPG
+    origin: commons
+    verified_at: '2026-12-01'
+    status: verified
   provenance:
-    source: BDFutbol
-    confidence: single_source
-    captured_at: '2026-11-06'
+    source: BDFutbol, Wikidata y Wikimedia Commons
+    confidence: cross_checked
+    captured_at: '2026-12-01'
+    url: https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=34
 - rival: Racing Club de Ferrol
   rival_bdfutbol_id: '48'
-  description: Derbi gallego; enfrentamientos en Segunda y Segunda División B.
-  since_year: null
+  description: Derbi gallego. Racing y Deportivo se han enfrentado 41 veces en Segunda, Segunda B, 1ª RFEF y Copa, con una
+    eliminatoria de 1985 que el Deportivo remontó tras perder 2-0 la ida.
+  since_year: 1934
   tier: derbi
   status: pending_verification
+  team:
+    name: Racing Club de Ferrol
+    short_name: Racing de Ferrol
+    crest_url: https://upload.wikimedia.org/wikipedia/en/thumb/1/1c/Racing_de_Ferrol_logo.svg/120px-Racing_de_Ferrol_logo.svg.png
+    colors: []
+    stadium:
+      name: Estadio Municipal de A Malata
+      city: Ferrol
+      source_url: https://www.wikidata.org/wiki/Q3327491
   head_to_head: null
-  iconic_matches: []
-  facts: []
-  media: []
+  iconic_matches:
+  - date: '1934-12-23'
+    competition: Segunda División
+    round: Jornada 4
+    home: Deportivo de La Coruña
+    away: Racing Ferrol
+    home_goals: 0
+    away_goals: 0
+    note: Primer enfrentamiento documentado por BDFutbol entre ambos clubes.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=154400
+    venue: null
+    depor_goals: 0
+    rival_goals: 0
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=154400
+  - date: '1985-09-18'
+    competition: Copa del Rey
+    round: Ronda 1 (ida)
+    home: Racing de Ferrol
+    away: Deportivo de La Coruña
+    home_goals: 2
+    away_goals: 0
+    note: El Racing ganó la ida de la eliminatoria de Copa.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=515506
+    venue: null
+    depor_goals: 0
+    rival_goals: 2
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=515506
+  - date: '1985-10-02'
+    competition: Copa del Rey
+    round: Ronda 1 (vuelta)
+    home: Deportivo de La Coruña
+    away: Racing de Ferrol
+    home_goals: 4
+    away_goals: 0
+    note: El Deportivo remontó con un 4-0 y pasó la eliminatoria (4-2 global).
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=515570
+    venue: null
+    depor_goals: 4
+    rival_goals: 0
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=515570
+  - date: '2002-11-05'
+    competition: Copa del Rey
+    round: Dieciseisavos de final
+    home: Racing de Ferrol
+    away: Deportivo de La Coruña
+    home_goals: 3
+    away_goals: 4
+    note: Partido de dieciseisavos de la Copa del Rey con siete goles.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=501404
+    venue: null
+    depor_goals: 4
+    rival_goals: 3
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=501404
+  - date: '2022-12-11'
+    competition: 1ª RFEF
+    round: Jornada 16
+    home: Deportivo de La Coruña
+    away: Racing de Ferrol
+    home_goals: 2
+    away_goals: 0
+    note: Victoria del Deportivo en 1ª RFEF.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=293290
+    venue: null
+    depor_goals: 2
+    rival_goals: 0
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=293290
+  top_scorers:
+  - player: Juan Carlos Piris
+    goals: 3
+    note: Juan Carlos Piris Marrones
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j12875.html
+  - player: Antonio Villar Chao
+    goals: 3
+    note: null
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j10288.html
+  - player: Yeremay Hernández
+    goals: 2
+    note: Yeremay Hernández Cubas
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j207162.html
+  - player: Diego Tristán
+    goals: 2
+    note: Diego Tristán Herrera
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j588.html
+  - player: Albert Luque
+    goals: 2
+    note: Albert Luque Martos
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j53.html
+  shared_people:
+  - name: Rubén Martínez
+    role: player
+    depor:
+      from: 2016
+      to: 2018
+      note: null
+    rival:
+      from: 2007
+      to: 2008
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q381809
+  - name: Sabin Merino
+    role: player
+    depor:
+      from: 2019
+      to: 2020
+      note: null
+    rival:
+      from: 2023
+      to: 2024
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q20727311
+  - name: Jaime Sánchez
+    role: player
+    depor:
+      from: 1999
+      to: 2004
+      note: null
+    rival:
+      from: 2005
+      to: 2006
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q1377299
+  - name: Diego Seoane
+    role: player
+    depor:
+      from: 2010
+      to: 2015
+      note: null
+    rival:
+      from: 2018
+      to: 2021
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q3027453
+  - name: Luis Miguel Ramis
+    role: player
+    depor:
+      from: 1997
+      to: 2001
+      note: null
+    rival:
+      from: 2002
+      to: 2003
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q3323952
+  facts:
+  - text: El balance histórico es de 20 victorias del Deportivo, 10 empates y 11 derrotas, con 53 goles a favor y 36 en contra.
+    status: pending_verification
+    provenance:
+      source: BDFutbol
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=48
+  - text: La década de 1940 concentra 11 de los 41 enfrentamientos.
+    status: pending_verification
+    provenance:
+      source: BDFutbol
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=48
+  - text: 'La mayor victoria del Deportivo fue el 2 de octubre de 1985: Deportivo de La Coruña 4-0 Racing de Ferrol.'
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=515570
+  - text: 'La mayor derrota del Deportivo fue el 18 de septiembre de 1985: Racing de Ferrol 2-0 Deportivo de La Coruña.'
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=515506
+  media:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/ba/Racing-Xerez_2005_012.jpg
+    kind: photo
+    width: 2272
+    height: 1704
+    caption: Partido del Racing en A Malata
+    license: CC BY-SA 4.0
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    author: Nexios83
+    credit: Wikimedia Commons
+    source_url: https://commons.wikimedia.org/wiki/File:Racing-Xerez_2005_012.jpg
+    origin: commons
+    verified_at: '2026-12-01'
+    status: verified
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/ad/A_Malata_Ferrol.jpg
+    kind: photo
+    width: 1600
+    height: 1200
+    caption: Estadio Municipal de A Malata
+    license: Public domain
+    license_url: null
+    author: JonnyJonny
+    credit: Wikimedia Commons
+    source_url: https://commons.wikimedia.org/wiki/File:A_Malata_Ferrol.jpg
+    origin: commons
+    verified_at: '2026-12-01'
+    status: verified
   provenance:
-    source: BDFutbol
-    confidence: single_source
-    captured_at: '2026-11-06'
+    source: BDFutbol, Wikidata y Wikimedia Commons
+    confidence: cross_checked
+    captured_at: '2026-12-01'
+    url: https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=48
 - rival: CD Lugo
   rival_bdfutbol_id: '76'
-  description: Rival gallego; enfrentamientos en Segunda y Segunda División B.
-  since_year: null
+  description: Rival gallego. Los 18 enfrentamientos oficiales incluyen el 8-1 de 1981, la mayor goleada del Deportivo en
+    esta rivalidad, y los reencuentros en 1ª RFEF.
+  since_year: 1976
   tier: historico
   status: pending_verification
+  team:
+    name: Club Deportivo Lugo
+    short_name: Lugo
+    crest_url: https://upload.wikimedia.org/wikipedia/en/thumb/0/09/CD_Lugo_logo.svg/120px-CD_Lugo_logo.svg.png
+    colors: []
+    stadium:
+      name: Estadio Anxo Carro
+      city: Lugo
+      source_url: https://www.wikidata.org/wiki/Q1348052
   head_to_head: null
-  iconic_matches: []
-  facts: []
-  media: []
+  iconic_matches:
+  - date: '1976-11-10'
+    competition: Copa del Rey
+    round: Ronda 2 (ida)
+    home: Lugo
+    away: Deportivo de La Coruña
+    home_goals: 0
+    away_goals: 1
+    note: Primer enfrentamiento documentado por BDFutbol entre ambos clubes.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=513401
+    venue: null
+    depor_goals: 1
+    rival_goals: 0
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=513401
+  - date: '1981-09-16'
+    competition: Copa del Rey
+    round: Ronda 1 (vuelta)
+    home: Deportivo de La Coruña
+    away: Lugo
+    home_goals: 8
+    away_goals: 1
+    note: Mayor goleada del Deportivo en el histórico de la rivalidad.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=517159
+    venue: null
+    depor_goals: 8
+    rival_goals: 1
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=517159
+  - date: '2019-05-19'
+    competition: Segunda División
+    round: Jornada 39
+    home: Lugo
+    away: Deportivo de La Coruña
+    home_goals: 1
+    away_goals: 0
+    note: Última derrota del Deportivo ante el Lugo antes del reencuentro en 1ª RFEF.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=130611
+    venue: null
+    depor_goals: 0
+    rival_goals: 1
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=130611
+  - date: '2023-09-02'
+    competition: 1ª RFEF
+    round: Jornada 2
+    home: Lugo
+    away: Deportivo de La Coruña
+    home_goals: 0
+    away_goals: 3
+    note: Victoria del Deportivo en 1ª RFEF.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=262231
+    venue: null
+    depor_goals: 3
+    rival_goals: 0
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=262231
+  - date: '2024-03-03'
+    competition: 1ª RFEF
+    round: Jornada 26
+    home: Deportivo de La Coruña
+    away: Lugo
+    home_goals: 4
+    away_goals: 1
+    note: Goleada del Deportivo en 1ª RFEF.
+    source_url: https://www.bdfutbol.com/es/p/p.php?id=262472
+    venue: null
+    depor_goals: 4
+    rival_goals: 1
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=262472
+  top_scorers:
+  - player: Juan Carlos Verón
+    goals: 3
+    note: Juan Carlos Verón Ramos
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j3653.html
+  - player: Francisco García
+    goals: 3
+    note: Francisco García Fernández
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j12723.html
+  - player: David Mella
+    goals: 2
+    note: David Mella Boullón
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j13605.html
+  - player: Vicente Celeiro
+    goals: 2
+    note: Vicente Celeiro Leal
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j2745.html
+  - player: Fernando Muñoz
+    goals: 2
+    note: Fernando Muñoz Rodríguez
+    status: pending_verification
+    provenance:
+      source: BDFutbol, fichas de partido y ficha de jugador
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/j/j12302.html
+  shared_people:
+  - name: Paco Jémez
+    role: player
+    depor:
+      from: 1993
+      to: 1998
+      note: null
+    rival:
+      from: 2005
+      to: 2006
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q2311040
+  - name: Roberto Canella
+    role: player
+    depor:
+      from: 2014
+      to: 2015
+      note: null
+    rival:
+      from: 2019
+      to: 2022
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q562190
+  - name: Pablo Álvarez
+    role: player
+    depor:
+      from: 2006
+      to: 2012
+      note: null
+    rival:
+      from: 2012
+      to: 2014
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q240811
+  - name: Dani Mallo
+    role: player
+    depor:
+      from: 2001
+      to: 2006
+      note: null
+    rival:
+      from: 2013
+      to: 2015
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q3014423
+  - name: Diego Seoane
+    role: player
+    depor:
+      from: 2010
+      to: 2015
+      note: null
+    rival:
+      from: 2015
+      to: 2015
+      note: null
+    status: verified
+    provenance:
+      source: Wikidata (P54)
+      confidence: cross_checked
+      captured_at: '2026-12-01'
+      url: https://www.wikidata.org/wiki/Q3027453
+  facts:
+  - text: El balance histórico es de 8 victorias del Deportivo, 7 empates y 3 derrotas, con 31 goles a favor y 10 en contra.
+    status: pending_verification
+    provenance:
+      source: BDFutbol
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=76
+  - text: La década de 1980 concentra 6 de los 18 enfrentamientos.
+    status: pending_verification
+    provenance:
+      source: BDFutbol
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=76
+  - text: 'La mayor victoria del Deportivo fue el 16 de septiembre de 1981: Deportivo de La Coruña 8-1 Lugo.'
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=517159
+  - text: 'La mayor derrota del Deportivo fue el 19 de mayo de 2019: Lugo 1-0 Deportivo de La Coruña.'
+    status: pending_verification
+    provenance:
+      source: BDFutbol, ficha de partido
+      confidence: single_source
+      captured_at: '2026-12-01'
+      url: https://www.bdfutbol.com/es/p/p.php?id=130611
+  media:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/78/Estadio_Anxo_Carro.jpg
+    kind: photo
+    width: 1912
+    height: 660
+    caption: Estadio Anxo Carro
+    license: Public domain
+    license_url: null
+    author: Adrián López Fernández
+    credit: Wikimedia Commons
+    source_url: https://commons.wikimedia.org/wiki/File:Estadio_Anxo_Carro.jpg
+    origin: commons
+    verified_at: '2026-12-01'
+    status: verified
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d1/Interior_Estadio_%C3%81ngel_Carro.jpeg
+    kind: photo
+    width: 1600
+    height: 903
+    caption: Interior del Estadio Anxo Carro
+    license: CC BY-SA 4.0
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    author: Asturkian
+    credit: Wikimedia Commons
+    source_url: https://commons.wikimedia.org/wiki/File:Interior_Estadio_%C3%81ngel_Carro.jpeg
+    origin: commons
+    verified_at: '2026-12-01'
+    status: verified
   provenance:
-    source: BDFutbol
-    confidence: single_source
-    captured_at: '2026-11-06'
+    source: BDFutbol, Wikidata y Wikimedia Commons
+    confidence: cross_checked
+    captured_at: '2026-12-01'
+    url: https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=76

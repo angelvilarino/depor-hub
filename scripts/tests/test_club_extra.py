@@ -49,7 +49,9 @@ def test_real_titles_and_rivalries_validate():
     }
     assert all(rivalry.provenance.source for rivalry in rivalries.rivalries)
     celta = next(item for item in rivalries.rivalries if item.rival == "RC Celta de Vigo")
-    assert (celta.tier, celta.status) == ("derbi", "verified")
+    # La narrativa y los goleadores parten de una única fuente (BDFutbol) y se
+    # publican con badge hasta el contraste definitivo (ADR 0045).
+    assert (celta.tier, celta.status) == ("derbi", "pending_verification")
     ferrol = next(
         item for item in rivalries.rivalries if item.rival == "Racing Club de Ferrol"
     )
@@ -714,23 +716,44 @@ def test_rivalries_offline_uses_cache_and_does_not_fail(tmp_path: Path) -> None:
     assert len(rivalries_offline.rivalries) == len(rivalries_online.rivalries)
 
 
-def test_rivalries_iconic_matches_and_facts_start_empty() -> None:
-    """Los campos iconicMatches y facts de las rivalidades curadas arrancan vacíos.
+def test_rivalries_curated_blocks_carry_provenance() -> None:
+    """Los bloques curados se publican con fuente, estado y atribución.
 
-    Solo se rellenan desde YAML manual con fuente verificable; nunca por
-    deducción ni por scraping automático.
+    El contenido puede venir de una sola fuente fiable: se muestra con badge
+    `pending_verification`, nunca como verificado. Cada foto exige crédito,
+    licencia y página de origen; cada partido y persona, su procedencia.
     """
     rivalries = load_rivalries(MANUAL / "rivalries.yml", NOW)
     for rivalry in rivalries.rivalries:
-        assert rivalry.iconic_matches == [], (
-            f"{rivalry.rival}: iconicMatches no vacío en el YAML curado"
+        assert rivalry.team is not None, f"{rivalry.rival}: falta team"
+        assert rivalry.team.crest_url, f"{rivalry.rival}: falta crest_url"
+        assert 3 <= len(rivalry.iconic_matches) <= 5, (
+            f"{rivalry.rival}: {len(rivalry.iconic_matches)} partidos icónicos"
         )
-        assert rivalry.facts == [], (
-            f"{rivalry.rival}: facts no vacío en el YAML curado"
+        assert 3 <= len(rivalry.top_scorers) <= 5, (
+            f"{rivalry.rival}: {len(rivalry.top_scorers)} goleadores"
         )
-        assert rivalry.media == [], (
-            f"{rivalry.rival}: media no vacío en el YAML curado (solo URL con crédito)"
+        assert 3 <= len(rivalry.shared_people) <= 5, (
+            f"{rivalry.rival}: {len(rivalry.shared_people)} personas compartidas"
         )
+        assert 3 <= len(rivalry.facts) <= 4, (
+            f"{rivalry.rival}: {len(rivalry.facts)} curiosidades"
+        )
+        assert len(rivalry.media) >= 2, f"{rivalry.rival}: faltan fotos"
+        for match in rivalry.iconic_matches:
+            assert match.source_url, f"{rivalry.rival}: partido sin source_url"
+            assert match.status in ("verified", "pending_verification")
+        for scorer in rivalry.top_scorers:
+            assert scorer.provenance.url, f"{rivalry.rival}: goleador sin fuente"
+        for person in rivalry.shared_people:
+            assert person.provenance.url.startswith("https://www.wikidata.org/wiki/Q")
+        for fact in rivalry.facts:
+            assert fact.provenance.url, f"{rivalry.rival}: curiosidad sin fuente"
+        for photo in rivalry.media:
+            assert photo.license, f"{rivalry.rival}: foto sin licencia"
+            assert photo.author, f"{rivalry.rival}: foto sin autor"
+            assert photo.credit, f"{rivalry.rival}: foto sin crédito"
+            assert photo.source_url, f"{rivalry.rival}: foto sin página de origen"
 
 
 def test_rivalries_tier_values_are_valid() -> None:
