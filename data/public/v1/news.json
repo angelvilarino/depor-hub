@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T18:07:52Z",
+  "updatedAt": "2026-12-01T19:05:03Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "eb9a729353e79ac9",
+      "title": "El Racing pierde a su francotirador para recibir al Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-01/el-racing-pierde-a-su-francotirador-para-recibir-al-depor-894390.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-01T18:52:43Z",
+      "kind": "article",
+      "summary": "Pablo García, autor de dos golazos en la pasada jornada ante el Levante, sufrió una lesión durante el partido de Copa contra el Reus",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/01/6b0f164929d52.r_d.1448-855-0.jpg",
+      "tags": [
+        "lesiones",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "839f19f471e6987d",
       "title": "Rueda de prensa de Antonio Hidalgo previa al Club Portugalete - RC Deportivo",
@@ -2473,18 +2488,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "896c73bb75224944",
-      "title": "Los dos entrenadores de Portugalete que llevaron al Dépor a las puertas de la Primera División",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-24/los-dos-entrenadores-portugalujos-llevaron-al-depor-a-las-puertas-de-la-primera-division-892727.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-24T10:08:24Z",
-      "kind": "article",
-      "summary": "Chuchi Aranguren y Eusebio Ríos dirigieron a los blanquiazules en dos temporadas en que la fortuna dio la espalda al Deportivo en dos…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/23/6b0476bdac9b1.jpg",
-      "tags": [],
       "alsoIn": []
     }
   ]

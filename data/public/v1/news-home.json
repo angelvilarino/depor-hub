@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T18:07:52Z",
+  "updatedAt": "2026-12-01T19:05:03Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "eb9a729353e79ac9",
+      "title": "El Racing pierde a su francotirador para recibir al Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-01/el-racing-pierde-a-su-francotirador-para-recibir-al-depor-894390.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-01T18:52:43Z",
+      "kind": "article",
+      "summary": "Pablo García, autor de dos golazos en la pasada jornada ante el Levante, sufrió una lesión durante el partido de Copa contra el Reus",
+      "thumbnailUrl": "img/news/a4280a120a921595.webp",
+      "tags": [
+        "lesiones",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "839f19f471e6987d",
       "title": "Rueda de prensa de Antonio Hidalgo previa al Club Portugalete - RC Deportivo",
@@ -103,18 +118,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "6592fbe5fd91c74b",
-      "title": "Yeray Cuello, capitán del Portugalete: \"Tenemos armas para poder ganar al Dépor\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-01/yeray-cuello-capitan-del-portugalete-tenemos-armas-para-poder-ganar-al-depor-894290.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-01T14:42:27Z",
-      "kind": "article",
-      "summary": "El centrocampista del rival copero de los blanquiazules confía en las opciones de su equipo y reconoce que le hace especial ilusión…",
-      "thumbnailUrl": "img/news/c98752f61b9ea8ef.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
