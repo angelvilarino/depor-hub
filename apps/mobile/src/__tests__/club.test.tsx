@@ -98,24 +98,18 @@ describe('pestaña Club', () => {
     expect(mockPush).toHaveBeenCalledWith('/club/himnos');
   });
 
-  it('reúne hitos verificados en una cronología filtrable por sección', async () => {
+  it('retira la cronología de la portada sin perder los accesos por sección', async () => {
     await render(<ClubScreen />);
 
-    expect(screen.getByText('Cronología del club')).toBeTruthy();
-    expect(screen.getByText('Escudo 1906–1908')).toBeTruthy();
-    expect(screen.getByText('Inauguración de Estadio Abanca-Riazor')).toBeTruthy();
-    expect(screen.getByText('Composición actual de la junta')).toBeTruthy();
-    expect(screen.getByText('Acuerdo con Nike')).toBeTruthy();
+    expect(screen.queryByText('Cronología del club')).toBeNull();
+    expect(screen.queryByText('Escudo 1906–1908')).toBeNull();
+    expect(screen.queryByText('Inauguración de Estadio Abanca-Riazor')).toBeNull();
+    expect(screen.queryByText('Composición actual de la junta')).toBeNull();
+    expect(screen.queryByText('Acuerdo con Nike')).toBeNull();
 
-    fireEvent.press(screen.getByRole('button', { name: 'Filtrar cronología' }));
-    await waitFor(() => {
-      expect(screen.getByRole('button', { name: 'Filtrar cronología: Títulos' })).toBeTruthy();
-    });
-    fireEvent.press(screen.getByRole('button', { name: 'Filtrar cronología: Títulos' }));
-    await waitFor(() => {
-      expect(screen.queryByText('Escudo 1906–1908')).toBeNull();
-      expect(screen.getAllByText('Copa del Rey').length).toBeGreaterThan(0);
-    });
+    for (const name of ['Escudo', 'Estadio', 'Títulos', 'Patrocinadores', 'Junta y organigrama']) {
+      expect(screen.getByRole('button', { name })).toBeTruthy();
+    }
   });
 
   it('cubre las 42 temporadas y las 44 equipaciones con imagen o patrón de respaldo', () => {
