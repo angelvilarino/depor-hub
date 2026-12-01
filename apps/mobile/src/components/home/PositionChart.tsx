@@ -57,19 +57,16 @@ function PositionChartBody({ points, matches, selectedMatchday, onSelectMatchday
   });
   const guidePosition = x(selectedIndex);
 
-  const animatedGuide = useAnimatedStyle(
-    () => ({
-      opacity: 1,
-      transform: [
-        {
-          translateX: reduceMotion
-            ? guidePosition
-            : withTiming(guidePosition, { duration: motion.fast }),
-        },
-      ],
-    }),
-    [guidePosition, reduceMotion],
-  );
+  const animatedGuide = useAnimatedStyle(() => ({
+    opacity: 1,
+    transform: [
+      {
+        translateX: reduceMotion
+          ? guidePosition
+          : withTiming(guidePosition, { duration: motion.fast }),
+      },
+    ],
+  }));
 
   const selectAt = useCallback(
     (localX: number) => {

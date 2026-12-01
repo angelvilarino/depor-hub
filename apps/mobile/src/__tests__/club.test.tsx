@@ -642,6 +642,9 @@ describe('secciones del Club', () => {
     expect(screen.getByText('Vistieron ambos escudos')).toBeTruthy();
     expect(screen.getByText('Sabías que…')).toBeTruthy();
     expect(screen.getByText('Galería')).toBeTruthy();
+    // La procedencia y el balance comparten la misma ficha de BDFutbol: el pie
+    // deduplica el enlace y no repite claves de React.
+    expect(screen.getAllByRole('link', { name: /^Abrir la fuente:/ })).toHaveLength(1);
 
     const derby = screen.getByRole('button', { name: 'Ver la rivalidad con Celta' });
     expect(derby.props.accessibilityState).toEqual({ selected: true });

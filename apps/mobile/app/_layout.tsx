@@ -17,7 +17,7 @@ void SplashScreen.preventAutoHideAsync();
 markStartup('layout'); // F3-14: primera marca, al evaluar el layout raíz
 
 /** F3-02: cualquier enlace profundo vuelve a una ruta real. */
-export const unstable_settings = { initialRouteName: '(tabs)' };
+export const unstable_settings = { anchor: '(tabs)' };
 
 /** F3-02: un error de render en cualquier pantalla muestra recuperación, no blanco. */
 export const ErrorBoundary = RouteErrorBoundary;

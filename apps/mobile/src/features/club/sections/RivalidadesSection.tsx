@@ -940,14 +940,23 @@ function SourcesFooter({
 }) {
   const { t } = useTranslation();
   const { colors } = useTheme();
+  // El balance y la procedencia pueden apuntar a la misma ficha de BDFutbol.
+  // Sin deduplicar, React recibe dos hijos con la misma `key` y la pantalla
+  // lanza el error de claves duplicadas.
   const sources = [
-    rivalry.provenance.url
-      ? { label: rivalry.provenance.source, url: rivalry.provenance.url }
-      : null,
-    rivalry.headToHead?.sourceUrl
-      ? { label: t('club.rivalidades.sourceName'), url: rivalry.headToHead.sourceUrl }
-      : null,
-  ].filter((source): source is { label: string; url: string } => Boolean(source));
+    ...new Map(
+      [
+        rivalry.provenance.url
+          ? { label: rivalry.provenance.source, url: rivalry.provenance.url }
+          : null,
+        rivalry.headToHead?.sourceUrl
+          ? { label: t('club.rivalidades.sourceName'), url: rivalry.headToHead.sourceUrl }
+          : null,
+      ]
+        .filter((source): source is { label: string; url: string } => Boolean(source))
+        .map((source) => [source.url, source] as const),
+    ).values(),
+  ];
   const updated = formatDate(updatedAt, locale);
   return (
     <View style={[styles.footer, { borderTopColor: colors.border }]}>
