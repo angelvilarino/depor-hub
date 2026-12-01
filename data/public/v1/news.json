@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T09:39:35Z",
+  "updatedAt": "2026-12-01T10:38:15Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "92191dab71e2928c",
+      "title": "Cedidos del Dépor: Gijselhart celebra su primer título y Diego Gómez levanta al Huesca",
+      "url": "https://riazor.org/cedidos-depor-gijselhart-primer-titulo-diego-gomez",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-01T10:30:25Z",
+      "kind": "article",
+      "summary": "Repasamos la jornada de los cedidos: Gijeslhart celebró la Supercopa emiratí y Diego Gómez anotó el primer tanto en la victoria del…",
+      "thumbnailUrl": "https://www.riazor.org/wp-content/uploads/2026/11/resumen-primerafederacion-algeci.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "93d525747aae38af",
       "title": "El motivo por el que Aubameyang celebró su gol ante el Barcelona",
@@ -2469,21 +2483,6 @@
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2025/09/11/68c2059ed4caf.jpeg",
       "tags": [
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "214906eb954a874c",
-      "title": "Leo Román suma méritos bajo palos: las notas del Alavés – Deportivo",
-      "url": "https://riazor.org/leo-roman-suma-meritos-palos-notas-alaves-deportivo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-23T17:15:50Z",
-      "kind": "article",
-      "summary": "Estas son las notas de los jugadores y el cuerpo técnico blanquiazul en el Alavés - Deportivo de la jornada 13 de LaLiga EA Sports. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "opinion",
-        "partido"
       ],
       "alsoIn": []
     }

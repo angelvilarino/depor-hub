@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T09:39:35Z",
+  "updatedAt": "2026-12-01T10:38:15Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "92191dab71e2928c",
+      "title": "Cedidos del Dépor: Gijselhart celebra su primer título y Diego Gómez levanta al Huesca",
+      "url": "https://riazor.org/cedidos-depor-gijselhart-primer-titulo-diego-gomez",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-01T10:30:25Z",
+      "kind": "article",
+      "summary": "Repasamos la jornada de los cedidos: Gijeslhart celebró la Supercopa emiratí y Diego Gómez anotó el primer tanto en la victoria del…",
+      "thumbnailUrl": "img/news/f68bd79ab5a41d76.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "93d525747aae38af",
       "title": "El motivo por el que Aubameyang celebró su gol ante el Barcelona",
@@ -97,20 +111,6 @@
       "tags": [
         "partido",
         "aficion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "30ae12e47a378278",
-      "title": "Los problemas del Dépor no vienen de la derrota contra el Barcelona",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/30/problemas-depor-vienen-derrota-contra-barcelona/00031796061032025336968.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-11-30T17:54:00Z",
-      "kind": "article",
-      "summary": "Una victoria en diez jornadas da un peso mayúsculo a la visita a Santander",
-      "thumbnailUrl": "img/news/d58b84112832956a.webp",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
