@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T12:45:15Z",
+  "updatedAt": "2026-12-01T15:06:01Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,32 @@
     }
   ],
   "stories": [
+    {
+      "id": "b0c3b29f067b9fa0",
+      "title": "Así es el Portugalete, próximo rival del Dépor en Copa del Rey",
+      "url": "https://riazor.org/portugalete-proximo-rival-depor-copa-del-rey",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-01T15:00:55Z",
+      "kind": "article",
+      "summary": "El Deportivo visita este miércoles (19:00 horas) al Portugalete, recién ascendido a Segunda Federación, en la Copa del Rey. La entrada Así…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "6592fbe5fd91c74b",
+      "title": "Yeray Cuello, capitán del Portugalete: \"Tenemos armas para poder ganar al Dépor\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-01/yeray-cuello-capitan-del-portugalete-tenemos-armas-para-poder-ganar-al-depor-894290.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-01T14:42:27Z",
+      "kind": "article",
+      "summary": "El centrocampista del rival copero de los blanquiazules confía en las opciones de su equipo y reconoce que le hace especial ilusión…",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/01/6b0ed2215d643.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "debb111d5230dbd6",
       "title": "Scaloni regresará a Riazor para celebrar el 120 aniversario del Deportivo",
@@ -2458,34 +2484,6 @@
       "summary": "Los datos de las dos últimas jornadas reflejan el deterioro en el control del juego y la capacidad para generar ocasiones",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/22/6b0353de5ec3f.r_d.2720-953-0.JPG",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "bed7265ac394eaf8",
-      "title": "El Dépor ya conoce el horario de su cita copera ante el Portugalete",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-23/el-depor-ya-conoce-el-horario-de-su-cita-copera-ante-el-portugalete-892834.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-23T20:32:43Z",
-      "kind": "article",
-      "summary": "Los blanquiazules visitarán La Florida el miércoles 2 de diciembre a las 19.00 horas y el partido será televisado por Movistar+",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/10/29/6ae3b232d376e.r_d.1562-1100-0.JPG",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "e08334ed3eed1201",
-      "title": "Son de Riazor #27 | ¿El Dépor sigue de parón?",
-      "url": "https://riazor.org/son-de-riazor-27-depor-sigue-paron",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-23T19:45:23Z",
-      "kind": "article",
-      "summary": "Analizamos el fin de semana en clave blanquiazul: derrota del Deportivo en Mendizorroza en un mal partido de los de Antonio Hidalgo. La…",
-      "thumbnailUrl": "https://www.riazor.org/wp-content/uploads/2026/11/son-de-riazor-alaves-deportivo-1-3-1600x900-1.jpg",
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T12:45:15Z",
+  "updatedAt": "2026-12-01T15:06:01Z",
   "sources": [
     {
       "id": "riazor",
@@ -16,17 +16,35 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
-    },
-    {
-      "id": "la-voz",
-      "name": "La Voz de Galicia",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
-      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "b0c3b29f067b9fa0",
+      "title": "Así es el Portugalete, próximo rival del Dépor en Copa del Rey",
+      "url": "https://riazor.org/portugalete-proximo-rival-depor-copa-del-rey",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-01T15:00:55Z",
+      "kind": "article",
+      "summary": "El Deportivo visita este miércoles (19:00 horas) al Portugalete, recién ascendido a Segunda Federación, en la Copa del Rey. La entrada Así…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "6592fbe5fd91c74b",
+      "title": "Yeray Cuello, capitán del Portugalete: \"Tenemos armas para poder ganar al Dépor\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-01/yeray-cuello-capitan-del-portugalete-tenemos-armas-para-poder-ganar-al-depor-894290.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-01T14:42:27Z",
+      "kind": "article",
+      "summary": "El centrocampista del rival copero de los blanquiazules confía en las opciones de su equipo y reconoce que le hace especial ilusión…",
+      "thumbnailUrl": "img/news/c98752f61b9ea8ef.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "debb111d5230dbd6",
       "title": "Scaloni regresará a Riazor para celebrar el 120 aniversario del Deportivo",
@@ -82,35 +100,6 @@
       "thumbnailUrl": null,
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "78d6db171080eefc",
-      "title": "Aubameyang responde a la polémica por celebrar el gol ante el Barça: \"Cuando juegas contra tu exequipo, lo que quieres es marcar\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-30/aubameyang-responde-a-la-polemica-por-celebrar-el-gol-ante-el-barca-cuando-juegas-contra-tu-exequipo-lo-que-quieres-es-marcar-894217.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-30T20:42:04Z",
-      "kind": "article",
-      "summary": "Parte de la afición culé criticó al delantero blanquiazul por festejar el tanto en Riazor",
-      "thumbnailUrl": "img/news/7624b185e6c29b24.webp",
-      "tags": [
-        "partido",
-        "aficion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "6f643bffed04a90b",
-      "title": "El difícil encaje del puzle de Hidalgo",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/30/dificil-encaje-puzle-hidalgo/00031796064123550501612.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-11-30T18:44:00Z",
-      "kind": "article",
-      "summary": "Tras recuperar lesionados, Amatucci y Nsongo fueron suplentes en Vitoria; Soriano y Luismi frente al Barça; y Yeremay, siempre sustituido",
-      "thumbnailUrl": "img/news/4f1f6fe6c41e6df1.webp",
-      "tags": [
-        "lesiones"
       ],
       "alsoIn": []
     }
