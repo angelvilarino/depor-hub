@@ -495,9 +495,14 @@ data-v14` se actualizan juntos. `byDecade` y los extremos se calculan con las
   revocable de Ajustes › Vídeos, no pide miniatura remota antes del gesto
   (`showThumbnail={false}`), usa `youtube-nocookie.com` y mantiene «Abrir en
   YouTube» (ADR 0044).
-- **Verificación:** `ruff`, 310 pytest, `schemas` sin diff, `validate` y `smoke`
+- **Verificación:** `ruff`, 312 pytest, `schemas` sin diff, `validate` y `smoke`
   en verde; `tsc`, ESLint sin errores, Prettier y **528 tests / 58 suites**.
   La prueba manual en dispositivo sigue pendiente.
+- **Fiabilidad corregida:** el pie de fuentes deduplica la ficha de BDFutbol
+  (claves repetidas que rompían la pantalla), `unstable_settings` usa `anchor`,
+  `PositionChart` ya no pasa dependencias a `useAnimatedStyle` y los workflows
+  aplazan 24 h una ficha de BDFutbol recién jugada y reintentan el despliegue de
+  Pages cuando el artefacto aún no es visible.
 
 ### Verificación H7
 

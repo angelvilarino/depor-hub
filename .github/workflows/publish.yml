@@ -24,7 +24,7 @@ jobs:
     timeout-minutes: 10
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy-retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
@@ -36,4 +36,16 @@ jobs:
           # deploy-pages sustituye Pages entero: siempre subimos el snapshot completo.
           path: data/public
       - id: deploy
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4.0.5
+        # El artefacto y el despliegue se comunican por el servicio de artefactos.
+        # En algunas pasadas `deploy-pages` arranca antes de que el artefacto sea
+        # visible y falla con «No artifacts named github-pages». No es un fallo
+        # del contenido: se reintenta una vez tras unos segundos.
+        continue-on-error: true
+      - name: Esperar si el artefacto aún no está visible
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 20
+      - id: deploy-retry
+        name: Reintentar el despliegue de Pages
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4.0.5

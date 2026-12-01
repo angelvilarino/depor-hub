@@ -61,6 +61,12 @@ def test_publish_is_the_single_definition_of_the_pages_deploy():
     )
     assert upload["with"]["path"] == "data/public"
     assert any(str(item.get("uses", "")).startswith("actions/deploy-pages") for item in deploy)
+    # El artefacto puede tardar en ser visible; hay un reintento explícito.
+    first = step(workflow, "deploy", "deploy")
+    assert first["continue-on-error"] is True
+    retry = step(workflow, "deploy", "deploy-retry")
+    assert retry["if"] == "steps.deploy.outcome == 'failure'"
+    assert str(retry["uses"]).startswith("actions/deploy-pages")
 
 
 def test_all_writers_rebase_before_push_and_validate_before_commit():

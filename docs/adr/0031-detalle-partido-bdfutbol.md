@@ -46,6 +46,10 @@ HTML, fotos, escudos ni textos de la fuente.
    un documento inválido o un partido en juego muestran el aviso actual; el
    workflow de datos no falla si BDFutbol no tiene la ficha, porque el detalle es
    opcional y no debe bloquear `fixtures.json`, los snapshots ni el club.
+   Durante las primeras **24 h** desde el inicio del partido, una ficha que
+   BDFutbol todavía no ha publicado se aplaza con `::warning::` y se reintenta en
+   la pasada siguiente; pasada esa ventana, la ausencia sí es un fallo real
+   (PIPE-04). Así un retraso normal de la fuente no deja el run en rojo.
 7. **Contrato aditivo.** Pydantic es el origen, JSON Schema se regenera y Zod lo
    refleja. `MATCH_DETAIL_FILES` añade `match-detail.schema.json`; la app lo lee
    con `useMatchDetail` y lo pinta solo cuando el partido está terminado.

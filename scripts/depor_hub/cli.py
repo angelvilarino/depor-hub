@@ -489,6 +489,30 @@ def _build_match_detail(
     )
 
 
+def _match_age_hours(match: m.Match, reference: str) -> float | None:
+    """Horas entre el inicio del partido y la pasada de datos.
+
+    `fixtures.updated_at` es el reloj de la ingesta; usar la hora de pared haría
+    los tests dependientes del día en que se ejecutan.
+    """
+    try:
+        kickoff = datetime.fromisoformat(match.utc_date.replace("Z", "+00:00"))
+        now = datetime.fromisoformat(reference.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if kickoff.tzinfo is None:
+        kickoff = kickoff.replace(tzinfo=UTC)
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=UTC)
+    return (now - kickoff).total_seconds() / 3600
+
+
+# BDFutbol publica la ficha unas horas después del partido. Dentro de esta
+# ventana, una fila del calendario todavía sin enlace no es un fallo: se
+# reintenta en la pasada siguiente en vez de poner el workflow en rojo.
+MATCH_DETAIL_GRACE_HOURS = 24
+
+
 def cmd_match_details(args: argparse.Namespace) -> int:
     """Publica alineaciones y eventos de los partidos terminados (ADR 0031)."""
     fixtures = m.Fixtures.model_validate_json(Path(args.fixtures).read_text(encoding="utf-8"))
@@ -506,7 +530,7 @@ def cmd_match_details(args: argparse.Namespace) -> int:
         pending.append((match, target))
 
     if not pending:
-        print(f"season={season} created=0 skipped={skipped} unresolved=0 out={out_dir}")
+        print(f"season={season} created=0 skipped={skipped} unresolved=0 deferred=0 out={out_dir}")
         return 0
 
     http = PoliteClient(
@@ -515,7 +539,7 @@ def cmd_match_details(args: argparse.Namespace) -> int:
         interval=args.interval,
         offline=args.offline,
     )
-    created = unresolved = 0
+    created = unresolved = deferred = 0
     # PIPE-04: distinguir «no había partido pendiente» de «había partido y la
     # fuente falló». Lo segundo se anota en el run; con --strict, además, el
     # comando sale en rojo. El workflow usa continue-on-error para que el rojo
@@ -537,6 +561,16 @@ def cmd_match_details(args: argparse.Namespace) -> int:
                 schedule, match.home.name, match.away.name, match.utc_date[:10]
             )
             if row is None or row.bdf_id is None:
+                age = _match_age_hours(match, fixtures.updated_at)
+                if age is not None and age < MATCH_DETAIL_GRACE_HOURS:
+                    deferred += 1
+                    print(
+                        f"::warning::BDFutbol aún no publica la ficha de {match.id} "
+                        f"({match.home.name} - {match.away.name}, {match.utc_date[:10]}); "
+                        "se reintentará en la próxima pasada",
+                        file=sys.stderr,
+                    )
+                    continue
                 unresolved += 1
                 print(
                     f"::error::sin partido de BDFutbol para {match.id} "
@@ -590,7 +624,7 @@ def cmd_match_details(args: argparse.Namespace) -> int:
 
     print(
         f"season={season} created={created} skipped={skipped} "
-        f"unresolved={unresolved} out={out_dir}"
+        f"unresolved={unresolved} deferred={deferred} out={out_dir}"
     )
     # El detalle es opcional: no debe impedir que se publiquen fixtures, snapshots
     # o el club si BDFutbol no tiene todavía la ficha de un partido (ADR 0031).

@@ -420,3 +420,86 @@ def test_cmd_match_details_skips_a_different_score(monkeypatch, tmp_path):
 
     assert cli.cmd_match_details(args) == 0
     assert not (tmp_path / "match-details" / "2026-27" / "564635.json").exists()
+
+
+def test_cmd_match_details_defers_a_recent_match_missing_from_bdfutbol(
+    monkeypatch, tmp_path, capsys
+):
+    """Una ficha que BDFutbol aún no ha publicado no pone el workflow en rojo."""
+    fixtures_path = tmp_path / "fixtures.json"
+    fixtures_path.write_text(
+        json.dumps(
+            t.dump(
+                m.Fixtures(
+                    updated_at="2026-08-18T10:00:00Z",
+                    season="2026-27",
+                    matches=[_match()],
+                )
+            ),
+            ensure_ascii=False,
+        ),
+        encoding="utf-8",
+    )
+
+    class EmptyClient:
+        def __init__(self, http):
+            pass
+
+        def schedule(self, season):
+            return []
+
+    monkeypatch.setattr(bdfutbol, "BDFutbolClient", EmptyClient)
+    args = argparse.Namespace(
+        fixtures=str(fixtures_path),
+        out=str(tmp_path / "match-details"),
+        raw=str(tmp_path / "raw"),
+        interval=0,
+        offline=True,
+        force=False,
+        strict=True,
+    )
+
+    assert cli.cmd_match_details(args) == 0
+    captured = capsys.readouterr()
+    assert "deferred=1" in captured.out
+    assert "::warning::" in captured.err
+    assert "::error::" not in captured.err
+    assert not (tmp_path / "match-details" / "2026-27" / "564635.json").exists()
+
+
+def test_cmd_match_details_still_fails_for_an_old_unmatched_match(
+    monkeypatch, tmp_path, capsys
+):
+    """Pasada la ventana de gracia, una ficha ausente sigue siendo un fallo real."""
+    fixtures_path = tmp_path / "fixtures.json"
+    fixtures_path.write_text(
+        json.dumps(
+            t.dump(m.Fixtures(updated_at=NOW, season="2026-27", matches=[_match()])),
+            ensure_ascii=False,
+        ),
+        encoding="utf-8",
+    )
+
+    class EmptyClient:
+        def __init__(self, http):
+            pass
+
+        def schedule(self, season):
+            return []
+
+    monkeypatch.setattr(bdfutbol, "BDFutbolClient", EmptyClient)
+    args = argparse.Namespace(
+        fixtures=str(fixtures_path),
+        out=str(tmp_path / "match-details"),
+        raw=str(tmp_path / "raw"),
+        interval=0,
+        offline=True,
+        force=False,
+        strict=True,
+    )
+
+    assert cli.cmd_match_details(args) == 2
+    captured = capsys.readouterr()
+    assert "unresolved=1" in captured.out
+    assert "deferred=0" in captured.out
+    assert "::error::sin partido de BDFutbol" in captured.err
