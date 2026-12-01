@@ -16,7 +16,9 @@ jest.mock('expo-router', () => {
     mockTabsOptions = screenOptions;
     return children;
   };
-  Tabs.Screen = () => null;
+  const TabScreen = () => null;
+  TabScreen.displayName = 'TabScreen';
+  Tabs.Screen = TabScreen;
   return {
     Tabs,
     router: { push: (...args: unknown[]) => mockPush(...args) },

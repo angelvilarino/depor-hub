@@ -35,6 +35,7 @@ import {
   sortSeasons,
   titleTotal,
   trainingFacts,
+  yearsOfHistory,
   webMapUrl,
   youtubeThumbnailUrl,
   youtubeWatchUrl,
@@ -156,6 +157,12 @@ describe('lógica del Club', () => {
       'Diseño del estudio Populous',
       'Energías renovables y reutilización de agua',
     ]);
+  });
+
+  it('calcula los años de historia con el reloj recibido', () => {
+    expect(yearsOfHistory(1906, Date.parse('2026-06-01T00:00:00Z'))).toBe(120);
+    expect(yearsOfHistory(1906, Date.parse('1905-12-31T23:59:59Z'))).toBe(0);
+    expect(yearsOfHistory(Number.NaN, Date.parse('2026-06-01T00:00:00Z'))).toBe(0);
   });
 
   it('calcula el total de títulos y prepara el texto para compartir', () => {

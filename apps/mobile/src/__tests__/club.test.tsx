@@ -1,9 +1,10 @@
 import fs from 'fs';
 import path from 'path';
-import { act, fireEvent, render, screen, waitFor } from '@testing-library/react-native';
+import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react-native';
 import { Linking, Share, StyleSheet } from 'react-native';
 import ClubScreen from '../../app/(tabs)/club';
 import ClubSectionScreen from '../../app/club/[section]';
+import { ClubHero } from '@/components/club/ClubHero';
 import AnthemScreen from '../../app/club/himno/[id]';
 import { Club } from '@/data/schemas';
 import i18n from '@/i18n';
@@ -35,6 +36,9 @@ jest.mock('@/config', () => {
       path && path.trim() ? `https://data.test/v1/${path.replace(/^\//, '')}` : null,
   };
 });
+jest.mock('@/utils/clock', () => ({
+  nowMs: () => Date.parse('2026-06-01T00:00:00Z'),
+}));
 jest.mock('@/data/queries', () => ({
   useClub: () => mockUseClub(),
   useSquad: () => mockUseSquad(),
@@ -88,7 +92,7 @@ describe('pestaña Club', () => {
     await render(<ClubScreen />);
 
     expect(screen.getByText(clubData.identity.officialName)).toBeTruthy();
-    expect(screen.getByText('Fundado en 1906 · A Coruña, España')).toBeTruthy();
+    expect(screen.getByText('Fundado en 1906 · A Coruña')).toBeTruthy();
     expect(screen.getByText('Explorar el club')).toBeTruthy();
     expect(screen.getByText('Himnos')).toBeTruthy();
     expect(screen.getByText('Equipaciones')).toBeTruthy();
@@ -96,6 +100,68 @@ describe('pestaña Club', () => {
 
     fireEvent.press(screen.getByText('Himnos'));
     expect(mockPush).toHaveBeenCalledWith('/club/himnos');
+  });
+
+  it('pinta el hero con escudo centrado, aviso legal y sin apodos dentro', async () => {
+    await render(<ClubScreen />);
+
+    const hero = screen.getByTestId('club-hero');
+    expect(within(hero).getByRole('header', { name: 'RC Deportivo' })).toBeTruthy();
+    expect(within(hero).getByText('Fundado en 1906 · A Coruña')).toBeTruthy();
+    expect(
+      within(hero).getByText(
+        'Proyecto de aficionados sin vinculación oficial con el Real Club Deportivo de La Coruña, S.A.D.',
+      ),
+    ).toBeTruthy();
+    expect(within(hero).getByLabelText('Escudo del club')).toBeTruthy();
+    expect(within(hero).queryByText('Dépor')).toBeNull();
+    expect(screen.getByText('Dépor')).toBeTruthy();
+  });
+
+  it('cae al monograma DH cuando el escudo está desactivado o la imagen falla', async () => {
+    const disabled = await render(<ClubHero club={clubData} showCrest={false} />);
+    expect(
+      screen.getByTestId('club-hero-crest-placeholder', { includeHiddenElements: true }),
+    ).toBeTruthy();
+    expect(screen.getByText('DH', { includeHiddenElements: true })).toBeTruthy();
+    await disabled.unmount();
+
+    await render(<ClubScreen />);
+    const image = screen.getByTestId('club-hero-crest-resolved-image', {
+      includeHiddenElements: true,
+    });
+    fireEvent(image, 'onError', { nativeEvent: { error: 'network' } });
+    await waitFor(() => {
+      expect(
+        screen.getByTestId('club-hero-crest-placeholder', { includeHiddenElements: true }),
+      ).toBeTruthy();
+      expect(screen.getByText('DH', { includeHiddenElements: true })).toBeTruthy();
+    });
+  });
+
+  it('resume el club en cuatro cifras 2×2, sin separador en los años', async () => {
+    mockReducedMotion = true;
+    await render(<ClubScreen />);
+
+    const stats = within(screen.getByTestId('club-stats'));
+    expect(stats.getByLabelText('Fundación: 1906')).toBeTruthy();
+    expect(stats.getByLabelText('Años de historia: 120')).toBeTruthy();
+    expect(stats.getByLabelText('Títulos: 21')).toBeTruthy();
+    expect(stats.getByLabelText('Aforo: 32.490')).toBeTruthy();
+    expect(stats.getByText('1906')).toBeTruthy();
+    expect(stats.getByText('120')).toBeTruthy();
+    expect(stats.queryByText('1.906')).toBeNull();
+  });
+
+  it('oculta la cifra de títulos si no hay ediciones ni palmarés', async () => {
+    mockReducedMotion = true;
+    mockUseTitles.mockReturnValueOnce(query({ updatedAt: '2026-01-01T00:00:00Z', editions: [] }));
+    mockUseClub.mockReturnValueOnce(query({ ...clubData, titles: [] }));
+    await render(<ClubScreen />);
+
+    const stats = within(screen.getByTestId('club-stats'));
+    expect(stats.queryByLabelText(/^Títulos:/)).toBeNull();
+    expect(stats.getByLabelText('Fundación: 1906')).toBeTruthy();
   });
 
   it('retira la cronología de la portada sin perder los accesos por sección', async () => {

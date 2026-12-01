@@ -5,7 +5,7 @@ import { StyleSheet, Text, View } from 'react-native';
 import { Pressable } from '@/components/Pressable';
 import { useTranslation } from 'react-i18next';
 import { BodyText, Card, Screen } from '@/components/Screen';
-import { useClub, useRivalries } from '@/data/queries';
+import { useClub, useRivalries, useTitles } from '@/data/queries';
 import type { ClubT } from '@/data/schemas';
 import { ClubGate } from '@/features/club/ClubGate';
 import {
@@ -18,7 +18,9 @@ import {
 import { useTheme } from '@/theme/useTheme';
 import { spacing, radius, typography, text } from '@/theme/tokens';
 import { clubImageUrl } from '@/config';
-import { HeroHeader, SectionHeader, StatCounter } from '@/components/club/Editorial';
+import { ClubHero } from '@/components/club/ClubHero';
+import { ClubStats } from '@/components/club/ClubStats';
+import { SectionHeader } from '@/components/club/Editorial';
 
 type IconName = React.ComponentProps<typeof Ionicons>['name'];
 function sectionBadge(
@@ -62,52 +64,21 @@ export default function ClubScreen() {
   const { colors } = useTheme();
   const query = useClub();
   const rivalriesQuery = useRivalries();
+  const titlesQuery = useTitles();
 
   return (
     <Screen onRefresh={() => void query.refetch()} refreshing={query.isRefetching}>
       <ClubGate query={query}>
         {(club) => {
           const identity = club.identity;
-          const crest = currentCrest(club.crests);
-          const place = [identity.city, identity.country].filter(Boolean).join(', ');
-          const founded = identity.foundedYear
-            ? t('club.founded', { year: identity.foundedYear })
-            : null;
-          const subtitle = [founded, place].filter(Boolean).join(' · ');
-          const stats = [
-            identity.foundedYear
-              ? { value: identity.foundedYear, label: t('club.stats.founded') }
-              : null,
-            club.kits.length
-              ? { value: club.kits.length, label: t('club.stats.kitSeasons') }
-              : null,
-            titleTotal(club.titles)
-              ? { value: titleTotal(club.titles), label: t('club.stats.titles') }
-              : null,
-            club.stadium?.capacity
-              ? { value: club.stadium.capacity.total, label: t('club.stats.capacity') }
-              : null,
-          ].filter((item): item is { value: number; label: string } => item !== null);
+          const titlesCount = titlesQuery.data
+            ? titlesQuery.data.editions.length
+            : titleTotal(club.titles);
 
           return (
             <>
-              <HeroHeader
-                title={identity.shortName ?? identity.officialName}
-                subtitle={subtitle}
-                chips={identity.nicknames}
-                icon="shield-outline"
-                emblem={clubImageUrl(crest?.image)}
-              />
-              <Text style={[styles.unofficial, { color: colors.textMuted }]}>
-                {t('common.unofficial')}
-              </Text>
-              {stats.length ? (
-                <View style={styles.stats}>
-                  {stats.map((stat) => (
-                    <StatCounter key={stat.label} value={stat.value} label={stat.label} />
-                  ))}
-                </View>
-              ) : null}
+              <ClubHero club={club} />
+              <ClubStats club={club} titlesCount={titlesCount} />
               {identity.motto ? (
                 <Card>
                   <Text style={[styles.motto, { color: colors.text }]}>{identity.motto}</Text>
@@ -148,6 +119,28 @@ export default function ClubScreen() {
                       <Text style={[styles.value, { color: colors.text }]}>
                         {identity.headquarters}
                       </Text>
+                    </View>
+                  ) : null}
+                  {identity.nicknames.length ? (
+                    <View style={styles.identityItem}>
+                      <Text style={[styles.label, { color: colors.textMuted }]}>
+                        {t('club.nicknames')}
+                      </Text>
+                      <View style={styles.nicknameRow}>
+                        {identity.nicknames.map((nickname) => (
+                          <View
+                            key={nickname}
+                            style={[
+                              styles.nicknameChip,
+                              { backgroundColor: colors.background, borderColor: colors.border },
+                            ]}
+                          >
+                            <Text style={[styles.nicknameText, { color: colors.text }]}>
+                              {nickname}
+                            </Text>
+                          </View>
+                        ))}
+                      </View>
                     </View>
                   ) : null}
                 </View>
@@ -268,13 +261,19 @@ export default function ClubScreen() {
 }
 
 const styles = StyleSheet.create({
-  unofficial: { ...text.caption },
-  stats: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.xs },
   motto: { fontFamily: typography.headline, ...text.title, textAlign: 'center' },
   identityGrid: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.md },
   identityItem: { minWidth: '42%', flexGrow: 1, gap: spacing.xs },
   label: { ...text.caption, fontWeight: '700' },
   value: { ...text.bodyLarge },
+  nicknameRow: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.xs },
+  nicknameChip: {
+    borderRadius: radius.pill,
+    borderWidth: StyleSheet.hairlineWidth,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+  },
+  nicknameText: { ...text.caption, fontWeight: '700' },
   sectionGrid: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
   sectionTile: {
     width: '47%',

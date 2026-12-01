@@ -1,7 +1,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import { Image } from 'expo-image';
 import Svg, { Path, Rect } from 'react-native-svg';
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 import { clubImageUrl } from '@/config';
@@ -24,6 +24,8 @@ type Props = {
   placeholderLabel?: string | null;
   testID?: string;
   illustrationColors?: string[];
+  /** Sustituye el marcador genérico (por ejemplo, el monograma DH del hero). */
+  fallback?: ReactNode;
 };
 
 /**
@@ -43,6 +45,7 @@ export function ClubImage({
   placeholderLabel,
   testID,
   illustrationColors,
+  fallback,
 }: Props) {
   const { t } = useTranslation();
   const { colors } = useTheme();
@@ -82,30 +85,36 @@ export function ClubImage({
           testID={testID ? `${testID}-placeholder` : undefined}
           style={styles.placeholder}
         >
-          {illustrationColors?.length ? (
-            <KitIllustration colors={illustrationColors} />
+          {fallback ? (
+            fallback
           ) : (
-            <Ionicons
-              name="image-outline"
-              size={Math.max(18, Math.min(width, height) * 0.32)}
-              color={colors.textMuted}
-            />
-          )}
-          {illustrationColors?.length ? (
-            <Text style={{ color: colors.textMuted, ...text.caption, fontWeight: '700' }}>
-              {t('club.equipaciones.illustration')}
-            </Text>
-          ) : placeholderLabel === null ? null : (
-            <Text
-              numberOfLines={2}
-              style={{
-                color: colors.textMuted,
-                fontSize: text.caption.fontSize,
-                textAlign: 'center',
-              }}
-            >
-              {placeholderLabel ?? t('club.noImage')}
-            </Text>
+            <>
+              {illustrationColors?.length ? (
+                <KitIllustration colors={illustrationColors} />
+              ) : (
+                <Ionicons
+                  name="image-outline"
+                  size={Math.max(18, Math.min(width, height) * 0.32)}
+                  color={colors.textMuted}
+                />
+              )}
+              {illustrationColors?.length ? (
+                <Text style={{ color: colors.textMuted, ...text.caption, fontWeight: '700' }}>
+                  {t('club.equipaciones.illustration')}
+                </Text>
+              ) : placeholderLabel === null ? null : (
+                <Text
+                  numberOfLines={2}
+                  style={{
+                    color: colors.textMuted,
+                    fontSize: text.caption.fontSize,
+                    textAlign: 'center',
+                  }}
+                >
+                  {placeholderLabel ?? t('club.noImage')}
+                </Text>
+              )}
+            </>
           )}
         </View>
       ) : (

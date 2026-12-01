@@ -415,6 +415,13 @@ export function titleTotal(titles: TitleT[]): number {
   return titles.reduce((sum, title) => sum + title.years.length, 0);
 }
 
+/** Años completos de historia según el año local del instante recibido. */
+export function yearsOfHistory(foundedYear: number, now: number): number {
+  if (!Number.isFinite(foundedYear) || !Number.isFinite(now)) return 0;
+  const currentYear = new Date(now).getFullYear();
+  return Math.max(0, currentYear - foundedYear);
+}
+
 /** Número de piezas citado en la descripción del museo, si está publicado. */
 export function museumPieces(text: string | null | undefined): number | null {
   const match = /(\d[\d.]*)\s*(?:piezas|obras|fondos)\b/i.exec(text ?? '');

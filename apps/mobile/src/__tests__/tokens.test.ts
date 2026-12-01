@@ -40,6 +40,17 @@ describe.each([
     },
   );
 
+  // ADR 0046: el hero de la portada pinta subtítulo y aviso sobre todo el
+  // degradado; el acento del icono también debe leerse en cada parada.
+  it.each(
+    c.poster.stops.flatMap((stop, index) => [
+      [`poster muted stop ${index + 1}`, c.poster.muted, stop],
+      [`poster accent stop ${index + 1}`, c.poster.accent, stop],
+    ]),
+  )('%s has readable hero text', (_label, fg, bg) => {
+    expect(contrastRatio(fg, bg)).toBeGreaterThanOrEqual(AA);
+  });
+
   it.each(
     c.news.sourceBadges.map((badge, index) => [`news source ${index + 1}`, c.poster.text, badge]),
   )('%s has readable monogram text', (_label, fg, bg) => {

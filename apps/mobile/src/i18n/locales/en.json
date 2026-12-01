@@ -608,6 +608,7 @@
     "colors": "Colours",
     "president": "President",
     "headquarters": "Headquarters",
+    "nicknames": "Nicknames",
     "facts": "Club facts",
     "explore": "Explore the club",
     "contact": "Contact",
@@ -623,7 +624,7 @@
     },
     "stats": {
       "founded": "Founded",
-      "kitSeasons": "Seasons",
+      "history": "Years of history",
       "titles": "Titles",
       "capacity": "Capacity"
     },

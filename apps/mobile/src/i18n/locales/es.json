@@ -608,6 +608,7 @@
     "colors": "Colores",
     "president": "Presidencia",
     "headquarters": "Sede",
+    "nicknames": "Apodos",
     "facts": "Datos del club",
     "explore": "Explorar el club",
     "contact": "Contacto",
@@ -623,7 +624,7 @@
     },
     "stats": {
       "founded": "Fundación",
-      "kitSeasons": "Temporadas",
+      "history": "Años de historia",
       "titles": "Títulos",
       "capacity": "Aforo"
     },
