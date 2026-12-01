@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-01T16:38:09Z",
+  "updatedAt": "2026-12-01T18:07:52Z",
   "sources": [
+    {
+      "id": "youtube-club",
+      "name": "RC Deportivo (YouTube)",
+      "group": "club",
+      "kind": "video",
+      "homepage": "https://www.youtube.com/@rcdeportivo",
+      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -27,6 +35,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "839f19f471e6987d",
+      "title": "Rueda de prensa de Antonio Hidalgo previa al Club Portugalete - RC Deportivo",
+      "url": "https://youtube.com/watch?v=yT-dWrJ0E6Q",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-01T17:33:41Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/da0aaa2d3a2b883c.webp",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "dff68064540f560a",
       "title": "Egoitz Bilbao, entrenador del Portugalete, sin miedo al Dépor: \"No tememos a nada, lo afrontamos con la máxima confianza\"",
@@ -92,21 +115,6 @@
       "summary": "El centrocampista del rival copero de los blanquiazules confía en las opciones de su equipo y reconoce que le hace especial ilusión…",
       "thumbnailUrl": "img/news/c98752f61b9ea8ef.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "debb111d5230dbd6",
-      "title": "Scaloni regresará a Riazor para celebrar el 120 aniversario del Deportivo",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-01/scaloni-regresara-a-riazor-para-celebrar-el-120-aniversario-del-deportivo-894274.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-01T12:26:38Z",
-      "kind": "article",
-      "summary": "El argentino participará en el partido de leyendas ante el Real Madrid, que se disputará el próximo 8 de diciembre en el estadio coruñés",
-      "thumbnailUrl": "img/news/93109a6c401b0702.webp",
-      "tags": [
-        "club",
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
