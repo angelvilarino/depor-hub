@@ -171,6 +171,14 @@ export const imageTokens = {
   heroTo: 'rgba(4,19,36,0.92)',
   videoBackground: '#000000',
 } as const;
+// ADR 0045: el cartel de rivalidades oscurece el color del rival y usa un plato
+// blanco fijo para que los escudos no pierdan contraste en ningún tema.
+export const rivalryTokens = {
+  deep: '#041324',
+  crestPlate: '#FFFFFF',
+  crestPlateText: '#0B1B2B',
+  heroImageOpacity: 0.55,
+} as const;
 // Portadas de himno: degradados oscuros y estables por id. Todos los extremos
 // se comprueban con texto blanco en `tokens.test.ts` (AA ≥ 4,5).
 export const anthemGradients = [

@@ -629,23 +629,56 @@ describe('secciones del Club', () => {
     expect(screen.getByLabelText('Instagram')).toBeTruthy();
   });
 
-  it('muestra el balance enlazado del derbi gallego', async () => {
+  it('presenta la rivalidad como cartel con balance, décadas y partidos míticos', async () => {
     mockParams = { section: 'rivalidades' };
-    const linking = jest.spyOn(Linking, 'openURL').mockResolvedValue(undefined);
     await render(<ClubSectionScreen />);
-    expect(screen.getByText('RC Celta de Vigo')).toBeTruthy();
-    expect(screen.getAllByText('Balance en BDFutbol').length).toBeGreaterThan(0);
-    expect(screen.getByText('Goles: 194 a favor · 202 en contra · BDFutbol')).toBeTruthy();
-    expect(screen.getAllByText('Enfrentamientos').length).toBeGreaterThan(0);
-    expect(screen.getAllByText('Celta de Vigo 1–1 Deportivo de La Coruña').length).toBeGreaterThan(
-      0,
-    );
-    expect(screen.queryByText('Partidos míticos')).toBeNull();
-    fireEvent.press(screen.getAllByRole('link', { name: 'Balance en BDFutbol' })[0]!);
+
+    // Cabecera y carrusel: el derbi abre la pantalla y queda seleccionado.
+    expect(screen.getByText('La rivalidad en números')).toBeTruthy();
+    expect(screen.getByText('133 partidos oficiales')).toBeTruthy();
+    expect(screen.getByText('Partidos míticos')).toBeTruthy();
+    expect(screen.getByText('Últimos cinco cruces')).toBeTruthy();
+    expect(screen.getByText('Goleadores históricos')).toBeTruthy();
+    expect(screen.getByText('Vistieron ambos escudos')).toBeTruthy();
+    expect(screen.getByText('Sabías que…')).toBeTruthy();
+    expect(screen.getByText('Galería')).toBeTruthy();
+
+    const derby = screen.getByRole('button', { name: 'Ver la rivalidad con Celta' });
+    expect(derby.props.accessibilityState).toEqual({ selected: true });
+
+    // Cambiar de rival mueve el cartel y el balance sin recargar la pantalla.
+    fireEvent.press(screen.getByRole('button', { name: 'Ver la rivalidad con Racing de Ferrol' }));
     await waitFor(() => {
-      expect(linking).toHaveBeenCalledWith('https://www.bdfutbol.com/es/p/vs.php?e1=13&e2=11');
+      expect(screen.getByText('41 partidos oficiales')).toBeTruthy();
     });
-    linking.mockRestore();
+
+    // La ficha del partido se abre en una hoja accesible y enlaza a BDFutbol.
+    fireEvent.press(screen.getAllByRole('button', { name: /^Abrir la ficha de / })[0]!);
+    await waitFor(() => {
+      expect(screen.getByTestId('rivalry-match-sheet')).toBeTruthy();
+      expect(screen.getByText('Ficha del partido')).toBeTruthy();
+      expect(screen.getByText('Ver la ficha en BDFutbol')).toBeTruthy();
+    });
+    fireEvent.press(screen.getByTestId('detail-sheet-close'));
+    await waitFor(() => {
+      expect(screen.queryByTestId('rivalry-match-sheet')).toBeNull();
+    });
+  });
+
+  it('usa el monograma cuando falta un escudo y no pide YouTube antes de play', async () => {
+    mockParams = { section: 'rivalidades' };
+    const withoutCrests = rivalriesData.rivalries.map(
+      (rivalry: { team: { crestUrl: string } }) => ({
+        ...rivalry,
+        team: { ...rivalry.team, crestUrl: null },
+      }),
+    );
+    mockUseRivalries.mockReturnValue(query({ ...rivalriesData, rivalries: withoutCrests }));
+    await render(<ClubSectionScreen />);
+
+    expect(screen.queryByTestId('anthem-player-webview')).toBeNull();
+    expect(screen.queryByText('youtube-nocookie.com')).toBeNull();
+    expect(screen.getAllByTestId('team-crest').length).toBeGreaterThan(0);
   });
 });
 

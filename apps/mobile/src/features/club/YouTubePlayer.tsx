@@ -37,6 +37,11 @@ type Props = {
   seekNonce?: number;
   onPhaseChange?: (phase: PlayerPhase) => void;
   onProgress?: (timeMs: number) => void;
+  /**
+   * Portada remota antes del play. Las fichas de rivalidades lo desactivan:
+   * ninguna petición a YouTube (ni la miniatura) ocurre antes del gesto.
+   */
+  showThumbnail?: boolean;
 };
 
 /**
@@ -57,6 +62,7 @@ export function YouTubePlayer({
   seekNonce = 0,
   onPhaseChange,
   onProgress,
+  showThumbnail = true,
 }: Props) {
   const { t } = useTranslation();
   const { colors } = useTheme();
@@ -68,7 +74,7 @@ export function YouTubePlayer({
   const [coverFailed, setCoverFailed] = useState(false);
   const [offlineBlocked, setOfflineBlocked] = useState(false);
   const webViewRef = useRef<PlayerHandle>(null);
-  const thumbnail = youtubeThumbnailUrl(videoId);
+  const thumbnail = showThumbnail ? youtubeThumbnailUrl(videoId) : null;
   const watchUrl = youtubeWatchUrl(videoId);
 
   useEffect(() => {
