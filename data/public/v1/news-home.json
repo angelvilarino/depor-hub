@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T15:37:51Z",
+  "updatedAt": "2026-12-01T16:38:09Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "dff68064540f560a",
+      "title": "Egoitz Bilbao, entrenador del Portugalete, sin miedo al Dépor: \"No tememos a nada, lo afrontamos con la máxima confianza\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-01/egoitz-bilbao-entrenador-del-portugalete-sin-miedo-al-depor-no-tememos-a-nada-lo-afrontamos-con-la-maxima-confianza-894326.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-01T16:02:09Z",
+      "kind": "article",
+      "summary": "\"Estoy seguro de que tendremos nuestros momentos y necesitamos ese acierto para materializar las situaciones\", afirma",
+      "thumbnailUrl": "img/news/732841eaeedb3514.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "083fed3a58a6cbe0",
       "title": "Scaloni estará presente en el partido de leyendas contra el Madrid: \"Espero disfrutar de este día histórico\"",
@@ -91,21 +103,6 @@
       "kind": "article",
       "summary": "El argentino participará en el partido de leyendas ante el Real Madrid, que se disputará el próximo 8 de diciembre en el estadio coruñés",
       "thumbnailUrl": "img/news/93109a6c401b0702.webp",
-      "tags": [
-        "club",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a94400d38ab3cc32",
-      "title": "Scaloni vuelve a Riazor para celebrar los «120 años de nuestro querido club»",
-      "url": "https://riazor.org/scaloni-riazor-celebrar-120-anos-querido-club",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-01T11:46:03Z",
-      "kind": "article",
-      "summary": "Scaloni volverá a Riazor el 8 de diciembre con motivo del 120 aniversario del Deportivo, para el que está previsto un partido de leyendas…",
-      "thumbnailUrl": null,
       "tags": [
         "club",
         "partido"

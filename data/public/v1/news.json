@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T15:37:51Z",
+  "updatedAt": "2026-12-01T16:38:09Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "dff68064540f560a",
+      "title": "Egoitz Bilbao, entrenador del Portugalete, sin miedo al Dépor: \"No tememos a nada, lo afrontamos con la máxima confianza\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-01/egoitz-bilbao-entrenador-del-portugalete-sin-miedo-al-depor-no-tememos-a-nada-lo-afrontamos-con-la-maxima-confianza-894326.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-01T16:02:09Z",
+      "kind": "article",
+      "summary": "\"Estoy seguro de que tendremos nuestros momentos y necesitamos ese acierto para materializar las situaciones\", afirma",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/01/6b0eef51490ea.r_d.959-601-0.png",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "083fed3a58a6cbe0",
       "title": "Scaloni estará presente en el partido de leyendas contra el Madrid: \"Espero disfrutar de este día histórico\"",
@@ -2472,20 +2484,6 @@
       "tags": [
         "partido",
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "99e5afc9e3173e21",
-      "title": "Portugalete-Dépor, el miércoles 2 a las 19:00 por Movistar: entradas y cómo llegar a La Florida",
-      "url": "https://riazor.org/portugalete-deportivo-copa-horario-tv-entradas",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-24T08:43:29Z",
-      "kind": "article",
-      "summary": "El Portugalete-Deportivo de Copa se juega el miércoles 2 de diciembre a las 19:00 en La Florida, por Movistar Plus+. Aforo, entradas y…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
