@@ -163,6 +163,8 @@ def test_health_runs_once_a_day_and_fails_when_the_light_is_red():
     assert "--runs-dir" in body
     assert "actions/workflows/" in body
     assert "per_page=20" in body
+    # El semáforo refleja `main`; un PR de Dependabot en rojo no lo apaga.
+    assert "branch=main" in body
     # El club ya no se refresca solo: Health no debe esperar su run.
     assert "club-refresh.yml" not in body
     assert "HEAD:status" in body
