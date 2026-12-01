@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T15:06:01Z",
+  "updatedAt": "2026-12-01T15:37:51Z",
   "sources": [
     {
       "id": "riazor",
@@ -16,9 +16,46 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+    },
+    {
+      "id": "marca",
+      "name": "Marca",
+      "group": "nacional",
+      "kind": "article",
+      "homepage": "https://www.marca.com/futbol/deportivo.html",
+      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
     }
   ],
   "stories": [
+    {
+      "id": "083fed3a58a6cbe0",
+      "title": "Scaloni estará presente en el partido de leyendas contra el Madrid: \"Espero disfrutar de este día histórico\"",
+      "url": "https://marca.com/futbol/deportivo/2026/12/01/scaloni-estara-presente-partido-leyendas-madrid-espero-disfrutar-dia-historico.html",
+      "sourceId": "marca",
+      "publishedAt": "2026-12-01T15:27:08Z",
+      "kind": "article",
+      "summary": "El RC Deportivo celebrará su 120 aniversario con una gran fiesta en Abanca-Riazor el próximo 8 de diciembre",
+      "thumbnailUrl": "img/news/18d645d7ab22d3a1.webp",
+      "tags": [
+        "club",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "098db111adcd76ca",
+      "title": "Cómo y dónde ver el Portugalete-Dépor: horario y TV de la segunda ronda de la Copa del Rey",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-01/como-y-donde-ver-el-portugalete-depor-horario-y-tv-de-la-segunda-ronda-de-la-copa-del-rey-894306.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-01T15:05:08Z",
+      "kind": "article",
+      "summary": "El conjunto blanquiazul visitará La Florida en la segunda eliminatoria del torneo del KO",
+      "thumbnailUrl": "img/news/83fffd51b411a2f9.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "b0c3b29f067b9fa0",
       "title": "Así es el Portugalete, próximo rival del Dépor en Copa del Rey",
@@ -71,34 +108,6 @@
       "thumbnailUrl": null,
       "tags": [
         "club",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "92191dab71e2928c",
-      "title": "Cedidos del Dépor: Gijselhart celebra su primer título y Diego Gómez levanta al Huesca",
-      "url": "https://riazor.org/cedidos-depor-gijselhart-primer-titulo-diego-gomez",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-01T10:30:25Z",
-      "kind": "article",
-      "summary": "Repasamos la jornada de los cedidos: Gijeslhart celebró la Supercopa emiratí y Diego Gómez anotó el primer tanto en la victoria del…",
-      "thumbnailUrl": "img/news/f68bd79ab5a41d76.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "93d525747aae38af",
-      "title": "El motivo por el que Aubameyang celebró su gol ante el Barcelona",
-      "url": "https://riazor.org/el-motivo-por-el-que-aubameyang-celebro-su-gol-ante-el-barcelona",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-01T09:08:01Z",
-      "kind": "article",
-      "summary": "Aubameyang explica su celebración ante el Barcelona y los motivos de hacerlo. Esta ha sido su respuesta en Snapchat. La entrada El motivo…",
-      "thumbnailUrl": null,
-      "tags": [
         "partido"
       ],
       "alsoIn": []
