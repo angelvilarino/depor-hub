@@ -506,6 +506,36 @@ data-v14` se actualizan juntos. `byDecade` y los extremos se calculan con las
   `main`. Verificado el 01-dic-2026: `Data refresh`, `Rivals refresh` y `Health`
   en verde y `status.json` con `ok=true`.
 
+### H7.11 — Portada del Club: hero, cifras y ajustes único (hecho, ADR 0046)
+
+- **Hero:** bloque único con el degradado azul de `poster.stops`, radio de cartel
+  y margen estándar. Escudo vigente centrado (112 pt, `ClubImage` con cadena
+  medio verificado → miniatura → original → marcador), «RC Deportivo» en Barlow
+  Condensed, «Fundado en 1906 · A Coruña» y aviso no oficial dentro del hero.
+  Se retiran emblema absoluto, escudo fantasma y chips de apodos. El fallback es
+  el monograma DH y respeta `SHOW_CLUB_CREST_AS_BRAND`.
+- **Cifras 2×2:** Fundación (sin separador), Años de historia (`nowMs()`),
+  Títulos (`titles.json` o suma de `club.titles`) y Aforo (`Intl`). Cada tarjeta
+  se oculta si falta el dato, es accesible como unidad y mide 96 pt. Los años no
+  se animan; títulos y aforo respetan Reducir movimiento.
+- **Cronología fuera:** la portada deja de construir y pintar la cronología con
+  filtros. `Timeline` se conserva para Estadio y Patrocinadores. Los accesos a
+  Escudo, Estadio, Títulos, Patrocinadores y Junta siguen en la rejilla.
+- **Ajustes único:** `headerLeft: () => null`; el engranaje transparente de
+  44 × 44 pt queda como única acción a la derecha. Un test verifica que no se
+  monta ninguna acción a la izquierda.
+- **Apodos:** pasan de los chips del hero a «Identidad del club» como chips
+  compactos. Se corrigen el año «1.906» con separador, el aviso legal fuera del
+  hero y la cifra «Temporadas», sustituida por «Años de historia».
+- **AA y tokens:** el texto del hero (`poster.text`/`poster.muted`) y el acento
+  del icono superan 4,5 sobre las tres paradas del degradado en claro y oscuro.
+  Sin literales nuevos de color, fuente ni espaciado; `expo-image` conserva
+  caché `memory-disk`.
+- **Verificación:** Node 22 `lint`, `typecheck`, `format:check` y **546 tests /
+  58 suites** en verde. Queda la revisión visual en iPhone (claro/oscuro, texto
+  grande, Reducir movimiento, iPhone SE, modo avión con caché, escudo bloqueado
+  y engranaje sin solape).
+
 ### Verificación H7
 
 ```bash
