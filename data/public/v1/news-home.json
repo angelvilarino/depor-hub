@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T12:08:24Z",
+  "updatedAt": "2026-12-01T12:45:15Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "debb111d5230dbd6",
+      "title": "Scaloni regresará a Riazor para celebrar el 120 aniversario del Deportivo",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-01/scaloni-regresara-a-riazor-para-celebrar-el-120-aniversario-del-deportivo-894274.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-01T12:26:38Z",
+      "kind": "article",
+      "summary": "El argentino participará en el partido de leyendas ante el Real Madrid, que se disputará el próximo 8 de diciembre en el estadio coruñés",
+      "thumbnailUrl": "img/news/93109a6c401b0702.webp",
+      "tags": [
+        "club",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "a94400d38ab3cc32",
       "title": "Scaloni vuelve a Riazor para celebrar los «120 años de nuestro querido club»",
@@ -96,21 +111,6 @@
       "thumbnailUrl": "img/news/4f1f6fe6c41e6df1.webp",
       "tags": [
         "lesiones"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "2e7ca79179c27dcb",
-      "title": "El Dépor estudia qué queja trasladar a LaLiga tras los problemas de acceso a Riazor en el partido ante el Barcelona",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-30/el-depor-estudia-que-queja-trasladar-a-laliga-tras-los-problemas-de-acceso-a-riazor-en-partido-ante-el-barcelona-894160.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-30T18:01:15Z",
-      "kind": "article",
-      "summary": "Una caída del servidor informático oficial de la competición ocasionó que los aficionados no pudieran entrar al estadio hasta 45 minutos…",
-      "thumbnailUrl": "img/news/4f87bf1a4ed07e56.webp",
-      "tags": [
-        "partido",
-        "aficion"
       ],
       "alsoIn": []
     }
