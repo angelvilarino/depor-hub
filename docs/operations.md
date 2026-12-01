@@ -30,7 +30,8 @@ curl -fsS https://raw.githubusercontent.com/angelvilarino/depor-hub/status/statu
   workflow tiene su ventana (Data 36 h, News 6 h, Rivals 8 días, Health 30 h);
   `CI` no caduca porque solo corre con pushes. El club ya no tiene workflow: es
   estático y se publica a mano. Rivals ya no queda en `null` porque la consulta
-  es por workflow, no una lista global de 50 runs.
+  es por workflow, no una lista global de 50 runs. Solo se juzgan runs de `main`:
+  un CI rojo en una rama de Dependabot no describe lo publicado.
 - `workflows[].url` enlaza a la ejecución concreta.
 
 ## Proxy en directo
