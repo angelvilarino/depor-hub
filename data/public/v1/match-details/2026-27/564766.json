@@ -1,0 +1,481 @@
+{
+  "matchId": 564766,
+  "season": "2026-27",
+  "source": "BDFutbol",
+  "sourceUrl": "https://www.bdfutbol.com/es/p/p.php?id=32512",
+  "bdfutbolId": 32512,
+  "capturedAt": "2026-12-01T06:25:43Z",
+  "competition": "Primera División",
+  "matchday": 14,
+  "date": "2026-11-29",
+  "venue": "Riazor (A Coruña)",
+  "referee": "Díaz de Mera",
+  "home": {
+    "name": "Deportivo de A Coruña",
+    "bdfutbolId": 13
+  },
+  "away": {
+    "name": "Barcelona",
+    "bdfutbolId": 1
+  },
+  "deporIsHome": true,
+  "score": {
+    "home": 1,
+    "away": 5,
+    "halfTimeHome": null,
+    "halfTimeAway": null,
+    "winner": "AWAY_TEAM"
+  },
+  "lineups": {
+    "home": {
+      "coach": "Antonio Hidalgo",
+      "starters": [
+        {
+          "name": "Leo Román",
+          "shirtNumber": 13,
+          "bdfutbolId": 23528
+        },
+        {
+          "name": "Alti",
+          "shirtNumber": 2,
+          "bdfutbolId": 43226
+        },
+        {
+          "name": "Giménez",
+          "shirtNumber": 20,
+          "bdfutbolId": 15204
+        },
+        {
+          "name": "Loureiro",
+          "shirtNumber": 15,
+          "bdfutbolId": 21263
+        },
+        {
+          "name": "Quagliata",
+          "shirtNumber": 12,
+          "bdfutbolId": 28400
+        },
+        {
+          "name": "Casadó",
+          "shirtNumber": 6,
+          "bdfutbolId": 201571
+        },
+        {
+          "name": "Amatucci",
+          "shirtNumber": 16,
+          "bdfutbolId": 51748
+        },
+        {
+          "name": "Mella",
+          "shirtNumber": 11,
+          "bdfutbolId": 13605
+        },
+        {
+          "name": "Aubameyang",
+          "shirtNumber": 7,
+          "bdfutbolId": 98023
+        },
+        {
+          "name": "Yeremay",
+          "shirtNumber": 10,
+          "bdfutbolId": 207162
+        },
+        {
+          "name": "Nsongo",
+          "shirtNumber": 32,
+          "bdfutbolId": 209558
+        }
+      ],
+      "substitutes": [
+        {
+          "name": "Adama",
+          "shirtNumber": 24,
+          "bdfutbolId": 16329
+        },
+        {
+          "name": "Villares",
+          "shirtNumber": 8,
+          "bdfutbolId": 20846
+        },
+        {
+          "name": "Luismi Cruz",
+          "shirtNumber": 19,
+          "bdfutbolId": 21679
+        },
+        {
+          "name": "Soriano",
+          "shirtNumber": 21,
+          "bdfutbolId": 26683
+        },
+        {
+          "name": "Eddahchouri",
+          "shirtNumber": 9,
+          "bdfutbolId": 40919
+        },
+        {
+          "name": "Ferllo",
+          "shirtNumber": 25,
+          "bdfutbolId": 21334
+        },
+        {
+          "name": "Ximo",
+          "shirtNumber": 23,
+          "bdfutbolId": 300415
+        },
+        {
+          "name": "Angeliño",
+          "shirtNumber": 17,
+          "bdfutbolId": 84096
+        },
+        {
+          "name": "Comas",
+          "shirtNumber": 3,
+          "bdfutbolId": 26745
+        },
+        {
+          "name": "Noubi",
+          "shirtNumber": 4,
+          "bdfutbolId": 64146
+        },
+        {
+          "name": "Riki",
+          "shirtNumber": 14,
+          "bdfutbolId": 20892
+        },
+        {
+          "name": "Jensen",
+          "shirtNumber": 18,
+          "bdfutbolId": 712787
+        }
+      ]
+    },
+    "away": {
+      "coach": "Flick",
+      "starters": [
+        {
+          "name": "Joan Garcia",
+          "shirtNumber": 1,
+          "bdfutbolId": 26538
+        },
+        {
+          "name": "Eric Garcia",
+          "shirtNumber": 24,
+          "bdfutbolId": 304055
+        },
+        {
+          "name": "Gerard Martín",
+          "shirtNumber": 18,
+          "bdfutbolId": 26953
+        },
+        {
+          "name": "Cubarsí",
+          "shirtNumber": 5,
+          "bdfutbolId": 3550
+        },
+        {
+          "name": "João Cancelo",
+          "shirtNumber": 2,
+          "bdfutbolId": 18141
+        },
+        {
+          "name": "Pedri",
+          "shirtNumber": 8,
+          "bdfutbolId": 25651
+        },
+        {
+          "name": "De Jong",
+          "shirtNumber": 21,
+          "bdfutbolId": 78218
+        },
+        {
+          "name": "Dani Olmo",
+          "shirtNumber": 20,
+          "bdfutbolId": 11131
+        },
+        {
+          "name": "Gordon",
+          "shirtNumber": 17,
+          "bdfutbolId": 25403
+        },
+        {
+          "name": "Raphinha",
+          "shirtNumber": 11,
+          "bdfutbolId": 70294
+        },
+        {
+          "name": "Lamine Yamal",
+          "shirtNumber": 10,
+          "bdfutbolId": 304240
+        }
+      ],
+      "substitutes": [
+        {
+          "name": "Koundé",
+          "shirtNumber": 23,
+          "bdfutbolId": 84324
+        },
+        {
+          "name": "Gavi",
+          "shirtNumber": 6,
+          "bdfutbolId": 11269
+        },
+        {
+          "name": "Rodri",
+          "shirtNumber": 16,
+          "bdfutbolId": 23121
+        },
+        {
+          "name": "Christensen",
+          "shirtNumber": 15,
+          "bdfutbolId": 84094
+        },
+        {
+          "name": "Adeyemi",
+          "shirtNumber": 14,
+          "bdfutbolId": 43777
+        },
+        {
+          "name": "Szczęsny",
+          "shirtNumber": 13,
+          "bdfutbolId": 95476
+        },
+        {
+          "name": "Livaković",
+          "shirtNumber": 25,
+          "bdfutbolId": 1047512
+        },
+        {
+          "name": "Campos",
+          "shirtNumber": 41,
+          "bdfutbolId": 210547
+        },
+        {
+          "name": "Fariñas",
+          "shirtNumber": 4,
+          "bdfutbolId": 13657
+        },
+        {
+          "name": "Goren",
+          "shirtNumber": 32,
+          "bdfutbolId": 211394
+        },
+        {
+          "name": "Gabriel Jesus",
+          "shirtNumber": 9,
+          "bdfutbolId": 25286
+        }
+      ]
+    }
+  },
+  "goals": [
+    {
+      "minute": 2,
+      "minuteLabel": "2",
+      "team": "away",
+      "player": "Lamine Yamal",
+      "ownGoal": false,
+      "penalty": false,
+      "scoreAfter": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    {
+      "minute": 9,
+      "minuteLabel": "9",
+      "team": "home",
+      "player": "Aubameyang",
+      "ownGoal": false,
+      "penalty": false,
+      "scoreAfter": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "minute": 20,
+      "minuteLabel": "20",
+      "team": "away",
+      "player": "Dani Olmo",
+      "ownGoal": false,
+      "penalty": false,
+      "scoreAfter": {
+        "home": 1,
+        "away": 2
+      }
+    },
+    {
+      "minute": 50,
+      "minuteLabel": "50",
+      "team": "away",
+      "player": "Raphinha",
+      "ownGoal": false,
+      "penalty": false,
+      "scoreAfter": {
+        "home": 1,
+        "away": 3
+      }
+    },
+    {
+      "minute": 83,
+      "minuteLabel": "83",
+      "team": "away",
+      "player": "Raphinha",
+      "ownGoal": false,
+      "penalty": false,
+      "scoreAfter": {
+        "home": 1,
+        "away": 4
+      }
+    },
+    {
+      "minute": 90,
+      "minuteLabel": "90+1",
+      "team": "away",
+      "player": "Raphinha",
+      "ownGoal": false,
+      "penalty": false,
+      "scoreAfter": {
+        "home": 1,
+        "away": 5
+      }
+    }
+  ],
+  "cards": [
+    {
+      "minute": 5,
+      "minuteLabel": "5",
+      "team": "away",
+      "player": "João Cancelo",
+      "kind": "yellow"
+    },
+    {
+      "minute": 23,
+      "minuteLabel": "23",
+      "team": "home",
+      "player": "Quagliata",
+      "kind": "yellow"
+    },
+    {
+      "minute": 90,
+      "minuteLabel": "90+4",
+      "team": "away",
+      "player": "Lamine Yamal",
+      "kind": "yellow"
+    }
+  ],
+  "substitutions": [
+    {
+      "minute": 56,
+      "minuteLabel": "56",
+      "team": "home",
+      "playerOut": "Quagliata",
+      "playerIn": null
+    },
+    {
+      "minute": 56,
+      "minuteLabel": "56",
+      "team": "home",
+      "playerOut": "Yeremay",
+      "playerIn": null
+    },
+    {
+      "minute": 56,
+      "minuteLabel": "56",
+      "team": "home",
+      "playerOut": null,
+      "playerIn": "Adama"
+    },
+    {
+      "minute": 56,
+      "minuteLabel": "56",
+      "team": "home",
+      "playerOut": null,
+      "playerIn": "Soriano"
+    },
+    {
+      "minute": 57,
+      "minuteLabel": "57",
+      "team": "away",
+      "playerOut": "João Cancelo",
+      "playerIn": null
+    },
+    {
+      "minute": 57,
+      "minuteLabel": "57",
+      "team": "away",
+      "playerOut": "Dani Olmo",
+      "playerIn": null
+    },
+    {
+      "minute": 57,
+      "minuteLabel": "57",
+      "team": "away",
+      "playerOut": null,
+      "playerIn": "Gavi"
+    },
+    {
+      "minute": 57,
+      "minuteLabel": "57",
+      "team": "away",
+      "playerOut": null,
+      "playerIn": "Rodri"
+    },
+    {
+      "minute": 65,
+      "minuteLabel": "65",
+      "team": "away",
+      "playerOut": "Eric Garcia",
+      "playerIn": null
+    },
+    {
+      "minute": 65,
+      "minuteLabel": "65",
+      "team": "away",
+      "playerOut": "De Jong",
+      "playerIn": null
+    },
+    {
+      "minute": 65,
+      "minuteLabel": "65",
+      "team": "away",
+      "playerOut": null,
+      "playerIn": "Koundé"
+    },
+    {
+      "minute": 65,
+      "minuteLabel": "65",
+      "team": "away",
+      "playerOut": null,
+      "playerIn": "Christensen"
+    },
+    {
+      "minute": 70,
+      "minuteLabel": "70",
+      "team": "home",
+      "playerOut": "Casadó",
+      "playerIn": "Luismi Cruz"
+    },
+    {
+      "minute": 71,
+      "minuteLabel": "71",
+      "team": "home",
+      "playerOut": "Amatucci",
+      "playerIn": "Villares"
+    },
+    {
+      "minute": 81,
+      "minuteLabel": "81",
+      "team": "home",
+      "playerOut": "Nsongo",
+      "playerIn": "Eddahchouri"
+    },
+    {
+      "minute": 84,
+      "minuteLabel": "84",
+      "team": "away",
+      "playerOut": "Gordon",
+      "playerIn": "Adeyemi"
+    }
+  ]
+}
