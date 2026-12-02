@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T11:37:29Z",
+  "updatedAt": "2026-12-02T14:05:48Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "6791935656bca9fd",
+      "title": "El Racing ya prepara la cita contra el Dépor sin Pablo García y con el goleador Zabiri tocado en un tobillo",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-02/el-racing-ya-prepara-la-cita-contra-el-depor-sin-pablo-garcia-y-con-el-goleador-zabiri-tocado-en-un-tobillo-894497.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-02T13:45:35Z",
+      "kind": "article",
+      "summary": "Andrés Martín tampoco llegará a tiempo para jugar contra los blanquiazules",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/02/6b10207b8a5f3.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "f83b76ce097d53fb",
       "title": "«Riazor enseñó el camino de la dignidad y el orgullo»: las claves de Manu Sánchez tras el Deportivo – Barcelona",
@@ -2474,21 +2486,6 @@
       "summary": "Diego Tristán reconoce en Panenka que la fama tras el Pichichi de 2002 le superó y que se arrepiente de haberse alejado de la gente en su…",
       "thumbnailUrl": null,
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "b72cffa574b412d5",
-      "title": "El Dépor regresa a Abegondo para disputar la jornada 13 de Liga F ante la Real Sociedad",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor-femenino/2026-11-24/el-depor-regresa-a-abegondo-para-disputar-la-jornada-13-de-liga-f-ante-la-real-sociedad-892900.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-24T13:31:11Z",
-      "kind": "article",
-      "summary": "El club alega \"trabajos de mantenimiento del césped de Riazor\"",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/24/6b0590b893f3d.r_d.1066-596-0.jpg",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
