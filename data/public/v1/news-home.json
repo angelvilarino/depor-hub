@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T20:37:20Z",
+  "updatedAt": "2026-12-02T21:05:20Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -8,14 +8,6 @@
       "kind": "video",
       "homepage": "https://www.youtube.com/@rcdeportivo",
       "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "id": "riazor",
-      "name": "Riazor.org",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.riazor.org/",
-      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
     },
     {
       "id": "dxt-campeon",
@@ -51,6 +43,21 @@
       "alsoIn": []
     },
     {
+      "id": "fc8edf19560335bf",
+      "title": "El 1x1 del Deportivo en el triunfo en Portugalete en la Copa del Rey",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/02/1x1-deportivo-triunfo-portugalete-copa-rey/00031796242615613298719.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-02T20:20:00Z",
+      "kind": "article",
+      "summary": "Zaka, Riki y Ximo Navarro alcanzaron el bien en un partido con varios suspensos entre los jugadores blanquiazules",
+      "thumbnailUrl": "img/news/22236f5f673002e9.webp",
+      "tags": [
+        "partido",
+        "opinion"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "814a0ad8b35f7459",
       "title": "Club Portugalete vs DÉPOR en DIRECTO | Dépor Live by Sotelo",
       "url": "https://youtube.com/watch?v=Phdy4l9eYP0",
@@ -61,6 +68,20 @@
       "thumbnailUrl": "img/news/cab17e3aa001e324.webp",
       "tags": [
         "club",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "fee0c87771204896",
+      "title": "El Dépor sobrevive en Portugalete, remonta y sigue adelante en la Copa del Rey: 2-3",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/02/depor-sobrevive-portugalete-remonta-sigue-adelante-copa-rey-2-3/00031796242029360664340.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-02T20:08:00Z",
+      "kind": "article",
+      "summary": "Los coruñeses sufrieron para pasar a dieciseisavos de final, en un partido que terminó con un remate del equipo local al larguero",
+      "thumbnailUrl": "img/news/2a1ff617b67e858e.webp",
+      "tags": [
         "partido"
       ],
       "alsoIn": []
@@ -91,37 +112,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "126291803ece39e3",
-      "title": "Portugalete-Dépor, en directo: final en La Floirda, el conjunto blanquiazul pasa a la siguiente ronda (2-3)",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/portugalete-depor-en-directo-previa-y-minuto-a-minuto-de-la-segunda-ronda-de-la-copa-del-rey-894531.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-02T16:46:31Z",
-      "kind": "article",
-      "summary": "El conjunto blanquiazul busca en La Florida el pase a la tercera eliminatoria del torneo del KO",
-      "thumbnailUrl": "img/news/ac011ede46c037a6.webp",
-      "tags": [],
-      "alsoIn": [
-        {
-          "sourceId": "riazor",
-          "title": "Portugalete 2–3 Deportivo, en directo | Entran Bil, Mella y Quagliata",
-          "url": "https://riazor.org/portugalete-deportivo-en-directo",
-          "publishedAt": "2026-12-02T16:30:22Z"
-        }
-      ]
-    },
-    {
-      "id": "6791935656bca9fd",
-      "title": "El Racing ya prepara la cita contra el Dépor sin Pablo García y con el goleador Zabiri tocado en un tobillo",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-02/el-racing-ya-prepara-la-cita-contra-el-depor-sin-pablo-garcia-y-con-el-goleador-zabiri-tocado-en-un-tobillo-894497.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-02T13:45:35Z",
-      "kind": "article",
-      "summary": "Andrés Martín tampoco llegará a tiempo para jugar contra los blanquiazules",
-      "thumbnailUrl": "img/news/a0dcda43f7881cf7.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
