@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T20:05:57Z",
+  "updatedAt": "2026-12-02T20:37:20Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,50 @@
     }
   ],
   "stories": [
+    {
+      "id": "16bdba0a3e67ef89",
+      "title": "El 1x1 del Dépor ante el Portugalete: Eddahchouri tiene prisa por volver",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/el-1x1-del-depor-ante-el-portugalete-eddahchouri-tiene-prisa-por-volver-894540.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-02T20:33:06Z",
+      "kind": "article",
+      "summary": "Valoración uno por uno y notas del Portugalete-Dépor de la segunda ronda de la Copa del Rey",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/02/6b107c3fe9522.JPG",
+      "tags": [
+        "opinion",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "814a0ad8b35f7459",
+      "title": "Club Portugalete vs DÉPOR en DIRECTO | Dépor Live by Sotelo",
+      "url": "https://youtube.com/watch?v=Phdy4l9eYP0",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-02T20:10:27Z",
+      "kind": "video",
+      "summary": "Vive en directo el partido de la segunda ronda de Copa del Rey entre el Portugalete y el Dépor",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/Phdy4l9eYP0/hqdefault.jpg",
+      "tags": [
+        "club",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "83937435bddad447",
+      "title": "Crónica | El Dépor sufre, pero avanza en Portugalete (2-3)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/cronica-el-depor-sufre-pero-avanza-en-portugalete-2-894539.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-02T20:06:36Z",
+      "kind": "article",
+      "summary": "Crónica y resultado del Portugalete-Dépor de la segunda ronda de la Copa del Rey",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/02/6b106e8235d43.r_d.1410-861-0.JPG",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "723cecc41517b4c0",
       "title": "En directo: Portugalete - Deportivo, Zakaria Eddahchouri vuelve a la titularidad",
@@ -256,7 +300,14 @@
         "club",
         "partido"
       ],
-      "alsoIn": []
+      "alsoIn": [
+        {
+          "sourceId": "marca",
+          "title": "El Dépor sufre ante un Portugalete que mereció más",
+          "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
+          "publishedAt": "2026-12-02T20:11:12Z"
+        }
+      ]
     },
     {
       "id": "a94400d38ab3cc32",
@@ -2026,21 +2077,6 @@
       "alsoIn": []
     },
     {
-      "id": "814a0ad8b35f7459",
-      "title": "Club Portugalete vs DÉPOR en DIRECTO | Dépor Live by Sotelo",
-      "url": "https://youtube.com/watch?v=Phdy4l9eYP0",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-11-27T10:45:18Z",
-      "kind": "video",
-      "summary": "Vive en directo el partido de la segunda ronda de Copa del Rey entre el Portugalete y el Dépor",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/Phdy4l9eYP0/hqdefault.jpg",
-      "tags": [
-        "club",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
       "id": "62d7af5dc373b0dd",
       "title": "Un elogio al modelo de Flick y preparado para contener a Lamine: \"Tienen un patrón muy claro\", explica Hidalgo sobre el Barça",
       "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-27/un-elogio-al-modelo-de-flick-y-preparado-para-contener-a-lamine-tienen-un-patron-muy-claro-explica-hidalgo-sobre-el-barca-893484.html",
@@ -2466,34 +2502,6 @@
       "publishedAt": "2026-11-25T10:45:34Z",
       "kind": "article",
       "summary": "El exentrenador del Deportivo tomaría las riendas del conjunto charro, antepenúltimo en Primera Federación, y debutaría con el filial…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "77e289ec5afc6ac7",
-      "title": "Óscar Gilsanz asume el banquillo de Unionistas y se estrenará ante 'su' Fabril",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-11-25/oscar-gilsanz-asume-el-banquillo-de-unionistas-y-se-estrenara-ante-su-fabril-893068.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-25T10:14:49Z",
-      "kind": "article",
-      "summary": "El técnico betanceiro volverá a dirigir a un equipa tras su salida del Deportivo y debutará ante el filial blanquiazul",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2025/09/11/68c1fd8f7490b.jpeg",
-      "tags": [
-        "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "7127d9ab1bcf7d34",
-      "title": "El Dépor ABANCA se muda (temporalmente) a Abegondo",
-      "url": "https://riazor.org/el-depor-abanca-se-muda-temporalmente-a-abegondo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-25T06:00:41Z",
-      "kind": "article",
-      "summary": "El encuentro entre el Dépor ABANCA y la Real Sociedad del miércoles 9 de diciembre (18:00 horas) se disputará en el campo Arsenio…",
       "thumbnailUrl": null,
       "tags": [
         "cantera"

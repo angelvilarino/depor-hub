@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-02T20:05:57Z",
+  "updatedAt": "2026-12-02T20:37:20Z",
   "sources": [
+    {
+      "id": "youtube-club",
+      "name": "RC Deportivo (YouTube)",
+      "group": "club",
+      "kind": "video",
+      "homepage": "https://www.youtube.com/@rcdeportivo",
+      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -27,6 +35,50 @@
     }
   ],
   "stories": [
+    {
+      "id": "16bdba0a3e67ef89",
+      "title": "El 1x1 del Dépor ante el Portugalete: Eddahchouri tiene prisa por volver",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/el-1x1-del-depor-ante-el-portugalete-eddahchouri-tiene-prisa-por-volver-894540.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-02T20:33:06Z",
+      "kind": "article",
+      "summary": "Valoración uno por uno y notas del Portugalete-Dépor de la segunda ronda de la Copa del Rey",
+      "thumbnailUrl": "img/news/6f8c346de5565ade.webp",
+      "tags": [
+        "opinion",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "814a0ad8b35f7459",
+      "title": "Club Portugalete vs DÉPOR en DIRECTO | Dépor Live by Sotelo",
+      "url": "https://youtube.com/watch?v=Phdy4l9eYP0",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-02T20:10:27Z",
+      "kind": "video",
+      "summary": "Vive en directo el partido de la segunda ronda de Copa del Rey entre el Portugalete y el Dépor",
+      "thumbnailUrl": "img/news/cab17e3aa001e324.webp",
+      "tags": [
+        "club",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "83937435bddad447",
+      "title": "Crónica | El Dépor sufre, pero avanza en Portugalete (2-3)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/cronica-el-depor-sufre-pero-avanza-en-portugalete-2-894539.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-02T20:06:36Z",
+      "kind": "article",
+      "summary": "Crónica y resultado del Portugalete-Dépor de la segunda ronda de la Copa del Rey",
+      "thumbnailUrl": "img/news/04ae6baf5df65c3d.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "723cecc41517b4c0",
       "title": "En directo: Portugalete - Deportivo, Zakaria Eddahchouri vuelve a la titularidad",
@@ -70,50 +122,6 @@
       "summary": "Andrés Martín tampoco llegará a tiempo para jugar contra los blanquiazules",
       "thumbnailUrl": "img/news/a0dcda43f7881cf7.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "413756dd43dffd6e",
-      "title": "Hugo Ríos, del Fabril a la Copa: el capitán del filial viaja con el primer equipo a Bilbao",
-      "url": "https://riazor.org/hugo-rios-fabril-copa-capitan-viaja-primer-equipo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-02T13:30:17Z",
-      "kind": "article",
-      "summary": "Hugo Ríos ha viajado con el primer equipo a Bilbao y será el único representante del Fabril en la concentración del Deportivo en el norte…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "f83b76ce097d53fb",
-      "title": "«Riazor enseñó el camino de la dignidad y el orgullo»: las claves de Manu Sánchez tras el Deportivo – Barcelona",
-      "url": "https://riazor.org/riazor-dignidad-claves-manu-sanchez-depor-barcelona",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-02T06:00:50Z",
-      "kind": "article",
-      "summary": "El extécnico del Dépor ABANCA analiza las claves de la derrota del Deportivo ante un Barcelona muy superior en su visita a Riazor. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "8c9d6dd4cc0144e3",
-      "title": "Previa | El Dépor busca un punto de inflexión en La Florida",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/previa-el-depor-busca-un-punto-de-inflexion-en-la-florida-894282.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-02T04:00:00Z",
-      "kind": "article",
-      "summary": "El equipo blanquiazul necesita conseguir ante el Portugalete (19.00 horas) un pase de ronda en la Copa que le ayude a cambiar la dinámica",
-      "thumbnailUrl": "img/news/2cc90d38d7e7c9c7.webp",
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
