@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:05:13Z",
+  "updatedAt": "2026-12-02T04:40:54Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "8c9d6dd4cc0144e3",
+      "title": "Previa | El Dépor busca un punto de inflexión en La Florida",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/previa-el-depor-busca-un-punto-de-inflexion-en-la-florida-894282.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-02T04:00:00Z",
+      "kind": "article",
+      "summary": "El equipo blanquiazul necesita conseguir ante el Portugalete (19.00 horas) un pase de ronda en la Copa que le ayude a cambiar la dinámica",
+      "thumbnailUrl": "img/news/2cc90d38d7e7c9c7.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "0505d2d82e1ce9ea",
       "title": "Cuatro equipos de Primera quedan eliminados de la Copa",
@@ -94,20 +108,6 @@
       "thumbnailUrl": "img/news/18d645d7ab22d3a1.webp",
       "tags": [
         "club",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "098db111adcd76ca",
-      "title": "Cómo y dónde ver el Portugalete-Dépor: horario y TV de la segunda ronda de la Copa del Rey",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-01/como-y-donde-ver-el-portugalete-depor-horario-y-tv-de-la-segunda-ronda-de-la-copa-del-rey-894306.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-01T15:05:08Z",
-      "kind": "article",
-      "summary": "El conjunto blanquiazul visitará La Florida en la segunda eliminatoria del torneo del KO",
-      "thumbnailUrl": "img/news/83fffd51b411a2f9.webp",
-      "tags": [
         "partido"
       ],
       "alsoIn": []

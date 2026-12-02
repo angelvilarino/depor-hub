@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:05:13Z",
+  "updatedAt": "2026-12-02T04:40:54Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "8c9d6dd4cc0144e3",
+      "title": "Previa | El Dépor busca un punto de inflexión en La Florida",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/previa-el-depor-busca-un-punto-de-inflexion-en-la-florida-894282.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-02T04:00:00Z",
+      "kind": "article",
+      "summary": "El equipo blanquiazul necesita conseguir ante el Portugalete (19.00 horas) un pase de ronda en la Copa que le ayude a cambiar la dinámica",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/19/6aff37ef935d4.r_d.1500-1000-0.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "0505d2d82e1ce9ea",
       "title": "Cuatro equipos de Primera quedan eliminados de la Copa",
@@ -2471,20 +2485,6 @@
       "kind": "article",
       "summary": "La plantilla no regresará a A Coruña tras el duelo de Copa como ya hizo la temporada pasada tras visitar al Sámano",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/24/6b05767daed4a.r_d.725-1292-0.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "9ba5a0fbc4e5989c",
-      "title": "‘Dépor, voa’ abre la taquilla: así puedes ver el documental del ascenso en el cine",
-      "url": "https://riazor.org/depor-voa-abre-taquilla-ver-documental-ascenso-cine",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-24T11:43:48Z",
-      "kind": "article",
-      "summary": "Precio, sesiones y cómo comprar entradas para «Dépor, voa», el documental del ascenso del Deportivo, que llega a Los Cantones Cines el 26…",
-      "thumbnailUrl": null,
       "tags": [
         "partido"
       ],
