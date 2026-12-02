@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T19:36:37Z",
+  "updatedAt": "2026-12-02T20:05:57Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -59,22 +59,20 @@
     },
     {
       "id": "126291803ece39e3",
-      "title": "Portugalete 2–3 Deportivo, en directo | Entran Bil, Mella y Quagliata",
-      "url": "https://riazor.org/portugalete-deportivo-en-directo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-02T16:30:22Z",
+      "title": "Portugalete-Dépor, en directo: final en La Floirda, el conjunto blanquiazul pasa a la siguiente ronda (2-3)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/portugalete-depor-en-directo-previa-y-minuto-a-minuto-de-la-segunda-ronda-de-la-copa-del-rey-894531.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-02T16:46:31Z",
       "kind": "article",
-      "summary": "Sigue en directo el Portugalete – Deportivo de Copa del Rey (2 de diciembre, 19:00 horas): alineaciones, goles, resultado y minuto a…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/02/6b106e8235d43.r_d.1410-861-0.JPG",
-      "tags": [
-        "partido"
-      ],
+      "summary": "El conjunto blanquiazul busca en La Florida el pase a la tercera eliminatoria del torneo del KO",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/02/6b10732f3fa83.r_d.1476-1087-0.JPG",
+      "tags": [],
       "alsoIn": [
         {
-          "sourceId": "dxt-campeon",
-          "title": "Portugalete-Dépor, en directo: Hidalgo mueve al equipo: salen Angeliño, Jensen y Zaka, entran Quagliata, Mella y Bil (2-3)",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/portugalete-depor-en-directo-previa-y-minuto-a-minuto-de-la-segunda-ronda-de-la-copa-del-rey-894531.html",
-          "publishedAt": "2026-12-02T16:46:31Z"
+          "sourceId": "riazor",
+          "title": "Portugalete 2–3 Deportivo, en directo | Entran Bil, Mella y Quagliata",
+          "url": "https://riazor.org/portugalete-deportivo-en-directo",
+          "publishedAt": "2026-12-02T16:30:22Z"
         }
       ]
     },
