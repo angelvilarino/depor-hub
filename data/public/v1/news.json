@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:05:20Z",
+  "updatedAt": "2026-12-02T21:36:56Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,36 @@
     }
   ],
   "stories": [
+    {
+      "id": "28cd1fd2897ca866",
+      "title": "Comparecencia de Álvaro Ferllo tras el Club Portugalete 2 - 3 RC Deportivo",
+      "url": "https://youtube.com/watch?v=PR-OU5U_98k",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-02T21:07:23Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i1.ytimg.com/vi/PR-OU5U_98k/hqdefault.jpg",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "1f1426488f65c00b",
+      "title": "Rueda de prensa de Antonio Hidalgo tras el Club Portugalete 2 - 3 RC Deportivo",
+      "url": "https://youtube.com/watch?v=8gfuB9B30cI",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-02T21:06:31Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i1.ytimg.com/vi/8gfuB9B30cI/hqdefault.jpg",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "16bdba0a3e67ef89",
       "title": "El 1x1 del Dépor ante el Portugalete: Eddahchouri tiene prisa por volver",
@@ -2481,30 +2511,6 @@
       "kind": "article",
       "summary": "Riki Rodríguez, en RiazorTV: el momento del equipo, su adaptación a Primera y el Dépor - Barça del domingo. Entrevista completa en vídeo…",
       "thumbnailUrl": "https://www.riazor.org/wp-content/uploads/2026/10/deportivo-levante-riki.jpeg",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "32736eeb2395d226",
-      "title": "Carmelo del Pozo vuelve a una secretaría técnica de Primera División",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-11-25/carmelo-del-pozo-vuelve-a-una-secretaria-tecnica-de-primera-division-893099.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-25T13:48:12Z",
-      "kind": "article",
-      "summary": "El exdirector deportivo del Dépor se une al nuevo proyecto de Miguel Ángel Corona en el Málaga tras la salida de Loren Juarros",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2025/11/26/6927001654657.r_d.2112-746-0.jpeg",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "4e722a875ddff1eb",
-      "title": "Eddahchouri completa el entrenamiento con el grupo y apunta al Barça, Ede sigue al margen",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-25/eddahchouri-completa-el-entrenamiento-con-el-grupo-y-apunta-al-barca-ede-sigue-al-margen-893093.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-25T13:22:36Z",
-      "kind": "article",
-      "summary": "El delantero neerlandés se ejercitó por primera vez con normalidad junto a sus compañeros tras pasar por quirófano el pasado 25 de…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b06e0dfc18e0.r_d.896-599-0.jpg",
       "tags": [],
       "alsoIn": []
     }
