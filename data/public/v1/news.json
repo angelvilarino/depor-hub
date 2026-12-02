@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:36:56Z",
+  "updatedAt": "2026-12-02T22:05:39Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "58e966f28c19d669",
+      "title": "Galería | La afición blanquiazul se hizo notar en La Florida para el Portugalete-Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-12-02/galeria-la-aficion-blanquiazul-se-hizo-notar-en-la-florida-para-el-portugalete-depor-894628.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-02T21:38:19Z",
+      "kind": "article",
+      "summary": "Decenas de seguidores estuvieron en las gradas animando al equipo blanquiazul",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/02/6b108d9167a79.JPG",
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "28cd1fd2897ca866",
       "title": "Comparecencia de Álvaro Ferllo tras el Club Portugalete 2 - 3 RC Deportivo",
@@ -2499,18 +2513,6 @@
       "kind": "article",
       "summary": "Su intervención ante el cabezazo de Alejandro Santiago está nominada a mejor parada del mes de noviembre",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b0729806d069.r_d.1472-848-0.jpg",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "9e2f75729795e444",
-      "title": "Riki Rodríguez, protagonista de una nueva entrevista en directo en RiazorTV",
-      "url": "https://riazor.org/riki-rodriguez-nueva-entrevista-directo-riazortv",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-25T15:00:59Z",
-      "kind": "article",
-      "summary": "Riki Rodríguez, en RiazorTV: el momento del equipo, su adaptación a Primera y el Dépor - Barça del domingo. Entrevista completa en vídeo…",
-      "thumbnailUrl": "https://www.riazor.org/wp-content/uploads/2026/10/deportivo-levante-riki.jpeg",
       "tags": [],
       "alsoIn": []
     }

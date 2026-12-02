@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:36:56Z",
+  "updatedAt": "2026-12-02T22:05:39Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "58e966f28c19d669",
+      "title": "Galería | La afición blanquiazul se hizo notar en La Florida para el Portugalete-Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-12-02/galeria-la-aficion-blanquiazul-se-hizo-notar-en-la-florida-para-el-portugalete-depor-894628.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-02T21:38:19Z",
+      "kind": "article",
+      "summary": "Decenas de seguidores estuvieron en las gradas animando al equipo blanquiazul",
+      "thumbnailUrl": "img/news/9fd2976fbbde93c6.webp",
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "28cd1fd2897ca866",
       "title": "Comparecencia de Álvaro Ferllo tras el Club Portugalete 2 - 3 RC Deportivo",
@@ -95,20 +109,6 @@
       "kind": "article",
       "summary": "Crónica y resultado del Portugalete-Dépor de la segunda ronda de la Copa del Rey",
       "thumbnailUrl": "img/news/04ae6baf5df65c3d.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "723cecc41517b4c0",
-      "title": "En directo: Portugalete - Deportivo, Zakaria Eddahchouri vuelve a la titularidad",
-      "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/12/02/directo-portugalete-deportivo/01071796229828225993306.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-02T17:21:00Z",
-      "kind": "article",
-      "summary": "El conjunto de Antonio Hidalgo busca superar la segunda ronda eliminatoria de Copa del Rey ante los vascos, en La Florida, con la…",
-      "thumbnailUrl": "img/news/e5b1919ce57b6ab4.webp",
       "tags": [
         "partido"
       ],
