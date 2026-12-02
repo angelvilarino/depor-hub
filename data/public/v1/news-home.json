@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T19:05:15Z",
+  "updatedAt": "2026-12-02T19:36:37Z",
   "sources": [
     {
       "id": "riazor",
@@ -43,22 +43,22 @@
     },
     {
       "id": "126291803ece39e3",
-      "title": "Portugalete-Dépor, en directo: descanso en La Florida con victoria blanquiazul tras un tanto de Zaka desde el punto de penalti (2-3)",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/portugalete-depor-en-directo-previa-y-minuto-a-minuto-de-la-segunda-ronda-de-la-copa-del-rey-894531.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-02T16:46:31Z",
+      "title": "Portugalete 2–3 Deportivo, en directo | Entran Bil, Mella y Quagliata",
+      "url": "https://riazor.org/portugalete-deportivo-en-directo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-02T16:30:22Z",
       "kind": "article",
-      "summary": "El conjunto blanquiazul busca en La Florida el pase a la tercera eliminatoria del torneo del KO",
-      "thumbnailUrl": "img/news/b30efa94ab8f6f7a.webp",
+      "summary": "Sigue en directo el Portugalete – Deportivo de Copa del Rey (2 de diciembre, 19:00 horas): alineaciones, goles, resultado y minuto a…",
+      "thumbnailUrl": "img/news/04ae6baf5df65c3d.webp",
       "tags": [
         "partido"
       ],
       "alsoIn": [
         {
-          "sourceId": "riazor",
-          "title": "Portugalete 2–2 Deportivo, en directo | Empata Angeliño",
-          "url": "https://riazor.org/portugalete-deportivo-en-directo",
-          "publishedAt": "2026-12-02T16:30:22Z"
+          "sourceId": "dxt-campeon",
+          "title": "Portugalete-Dépor, en directo: Hidalgo mueve al equipo: salen Angeliño, Jensen y Zaka, entran Quagliata, Mella y Bil (2-3)",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/portugalete-depor-en-directo-previa-y-minuto-a-minuto-de-la-segunda-ronda-de-la-copa-del-rey-894531.html",
+          "publishedAt": "2026-12-02T16:46:31Z"
         }
       ]
     },
