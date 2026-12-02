@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T18:07:29Z",
+  "updatedAt": "2026-12-02T18:43:36Z",
   "sources": [
     {
       "id": "riazor",
@@ -43,17 +43,24 @@
     },
     {
       "id": "126291803ece39e3",
-      "title": "Portugalete-Dépor, en directo: empata el equipo vizcaíno segundos después del gol de los blanquiazules (1-1)",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/portugalete-depor-en-directo-previa-y-minuto-a-minuto-de-la-segunda-ronda-de-la-copa-del-rey-894531.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-02T16:46:31Z",
+      "title": "Portugalete 2–2 Deportivo, en directo | Empata Angeliño",
+      "url": "https://riazor.org/portugalete-deportivo-en-directo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-02T16:30:22Z",
       "kind": "article",
-      "summary": "El conjunto blanquiazul busca en La Florida el pase a la tercera eliminatoria del torneo del KO",
-      "thumbnailUrl": "img/news/74da33a83724eab2.webp",
+      "summary": "Sigue en directo el Portugalete – Deportivo de Copa del Rey (2 de diciembre, 19:00 horas): alineaciones, goles, resultado y minuto a…",
+      "thumbnailUrl": "img/news/c141e760b51bfe33.webp",
       "tags": [
         "partido"
       ],
-      "alsoIn": []
+      "alsoIn": [
+        {
+          "sourceId": "dxt-campeon",
+          "title": "Portugalete-Dépor, en directo: Angeliño empata el encuentro (2-2)",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/portugalete-depor-en-directo-previa-y-minuto-a-minuto-de-la-segunda-ronda-de-la-copa-del-rey-894531.html",
+          "publishedAt": "2026-12-02T16:46:31Z"
+        }
+      ]
     },
     {
       "id": "6791935656bca9fd",
