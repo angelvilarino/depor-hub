@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T22:05:39Z",
+  "updatedAt": "2026-12-02T22:35:34Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -10,23 +10,67 @@
       "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
     },
     {
+      "id": "riazor",
+      "name": "Riazor.org",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.riazor.org/",
+      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
+    },
+    {
       "id": "dxt-campeon",
       "name": "DXT Campeón",
       "group": "galicia",
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
-    },
-    {
-      "id": "la-voz",
-      "name": "La Voz de Galicia",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
-      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "919a365904d2f670",
+      "title": "Así lo vivió la afición del Dépor | Entre la ilusión y el sufrimiento: \"Si dura cinco minutos más...\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/asi-lo-vivio-la-aficion-del-depor-entre-la-ilusion-y-el-sufrimiento-si-dura-cinco-minutos-mas-894640.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-02T22:32:42Z",
+      "kind": "article",
+      "summary": "La afición blanquiazul estuvo presente en La Florida y vivió",
+      "thumbnailUrl": "img/news/4c9a1b03ce8248eb.webp",
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "95a51ca44e343113",
+      "title": "El Arosa elimina de la Copa del Rey al Celta gracias a un gol del deportivista Lucas Castro",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-02/el-arosa-elimina-de-la-copa-del-rey-al-celta-gracias-a-un-gol-del-deportivista-lucas-castro-894638.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-02T22:18:14Z",
+      "kind": "article",
+      "summary": "El mediocentro cedido por el club coruñés fue autor del tanto que apeó a los celestes en el 90+3 de partido",
+      "thumbnailUrl": "img/news/27e53a86a0ca7cc4.webp",
+      "tags": [
+        "partido",
+        "fichajes"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "4269322f16bb3d0f",
+      "title": "Sorpresa en Vilagarcía: un gol deportivista deja al Celta sin Copa y clasifica al Arosa",
+      "url": "https://riazor.org/sorpresa-vilagarcia-gol-deportivista-celta-copa",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-02T22:15:51Z",
+      "kind": "article",
+      "summary": "El canterano blanquiazul Lucas Castro, cedido por el Dépor en el Arosa, anotó el gol de la victoria de los arlequinados ante el Celta. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido",
+        "fichajes"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "58e966f28c19d669",
       "title": "Galería | La afición blanquiazul se hizo notar en La Florida para el Portugalete-Dépor",
@@ -67,49 +111,6 @@
       "thumbnailUrl": "img/news/6f8c346de5565ade.webp",
       "tags": [
         "opinion",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "fc8edf19560335bf",
-      "title": "El 1x1 del Deportivo en el triunfo en Portugalete en la Copa del Rey",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/02/1x1-deportivo-triunfo-portugalete-copa-rey/00031796242615613298719.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-02T20:20:00Z",
-      "kind": "article",
-      "summary": "Zaka, Riki y Ximo Navarro alcanzaron el bien en un partido con varios suspensos entre los jugadores blanquiazules",
-      "thumbnailUrl": "img/news/22236f5f673002e9.webp",
-      "tags": [
-        "partido",
-        "opinion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "fee0c87771204896",
-      "title": "El Dépor sobrevive en Portugalete, remonta y sigue adelante en la Copa del Rey: 2-3",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/02/depor-sobrevive-portugalete-remonta-sigue-adelante-copa-rey-2-3/00031796242029360664340.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-02T20:08:00Z",
-      "kind": "article",
-      "summary": "Los coruñeses sufrieron para pasar a dieciseisavos de final, en un partido que terminó con un remate del equipo local al larguero",
-      "thumbnailUrl": "img/news/2a1ff617b67e858e.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "83937435bddad447",
-      "title": "Crónica | El Dépor sufre, pero avanza en Portugalete (2-3)",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/cronica-el-depor-sufre-pero-avanza-en-portugalete-2-894539.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-02T20:06:36Z",
-      "kind": "article",
-      "summary": "Crónica y resultado del Portugalete-Dépor de la segunda ronda de la Copa del Rey",
-      "thumbnailUrl": "img/news/04ae6baf5df65c3d.webp",
-      "tags": [
         "partido"
       ],
       "alsoIn": []

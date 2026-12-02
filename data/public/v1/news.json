@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T22:05:39Z",
+  "updatedAt": "2026-12-02T22:35:34Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,50 @@
     }
   ],
   "stories": [
+    {
+      "id": "919a365904d2f670",
+      "title": "Así lo vivió la afición del Dépor | Entre la ilusión y el sufrimiento: \"Si dura cinco minutos más...\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/asi-lo-vivio-la-aficion-del-depor-entre-la-ilusion-y-el-sufrimiento-si-dura-cinco-minutos-mas-894640.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-02T22:32:42Z",
+      "kind": "article",
+      "summary": "La afición blanquiazul estuvo presente en La Florida y vivió",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/02/6b108ef752656.r_d.1507-870-0.JPG",
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "95a51ca44e343113",
+      "title": "El Arosa elimina de la Copa del Rey al Celta gracias a un gol del deportivista Lucas Castro",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-02/el-arosa-elimina-de-la-copa-del-rey-al-celta-gracias-a-un-gol-del-deportivista-lucas-castro-894638.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-02T22:18:14Z",
+      "kind": "article",
+      "summary": "El mediocentro cedido por el club coruñés fue autor del tanto que apeó a los celestes en el 90+3 de partido",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/02/6b1099072d8fe.r_d.664-485-0.jpeg",
+      "tags": [
+        "partido",
+        "fichajes"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "4269322f16bb3d0f",
+      "title": "Sorpresa en Vilagarcía: un gol deportivista deja al Celta sin Copa y clasifica al Arosa",
+      "url": "https://riazor.org/sorpresa-vilagarcia-gol-deportivista-celta-copa",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-02T22:15:51Z",
+      "kind": "article",
+      "summary": "El canterano blanquiazul Lucas Castro, cedido por el Dépor en el Arosa, anotó el gol de la victoria de los arlequinados ante el Celta. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido",
+        "fichajes"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "58e966f28c19d669",
       "title": "Galería | La afición blanquiazul se hizo notar en La Florida para el Portugalete-Dépor",
@@ -2475,45 +2519,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "e8bc1a067ef76644",
-      "title": "Luismi Cruz: \"Lamine Yamal era muy diferente a los demás, su trayectoria ya tenía este destino\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-26/luismi-cruz-lamine-yamal-era-muy-diferente-a-los-demas-su-trayectoria-ya-tenia-este-destino-893153.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-26T03:10:00Z",
-      "kind": "article",
-      "summary": "El extremo del Dépor hace autocrítica sobre la derrota en Mendizorroza y su año en la cantera del Barça, donde le dio la alternativa al…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b0718fc7ec8e.r_d.1391-884-0.jpg",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "f963e367b4496b62",
-      "title": "Vega Montesinos desplaza el dilema a la derecha",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor-femenino/2026-11-25/vega-montesinos-desplaza-el-dilema-a-la-derecha-893142.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-25T20:03:03Z",
-      "kind": "article",
-      "summary": "La llegada de la murciana permite al Dépor contar con una lateral zurda de garantías tras dos cursos de continuas pruebas",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b070b4323bd1.r_d.1820-823-0.jpg",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "634dddf6c6b90632",
-      "title": "LaLiga reconoce el paradón de Leo Román en el Espanyol-Deportivo",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-25/laliga-reconoce-el-paradon-de-leo-roman-en-el-espanyol-deportivo-893183.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-25T18:44:51Z",
-      "kind": "article",
-      "summary": "Su intervención ante el cabezazo de Alejandro Santiago está nominada a mejor parada del mes de noviembre",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b0729806d069.r_d.1472-848-0.jpg",
-      "tags": [],
       "alsoIn": []
     }
   ]
