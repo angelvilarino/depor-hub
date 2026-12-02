@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T14:05:48Z",
+  "updatedAt": "2026-12-02T15:05:13Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -53,6 +53,21 @@
       "summary": "Andrés Martín tampoco llegará a tiempo para jugar contra los blanquiazules",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/02/6b10207b8a5f3.jpg",
       "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "413756dd43dffd6e",
+      "title": "Hugo Ríos, del Fabril a la Copa: el capitán del filial viaja con el primer equipo a Bilbao",
+      "url": "https://riazor.org/hugo-rios-fabril-copa-capitan-viaja-primer-equipo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-02T13:30:17Z",
+      "kind": "article",
+      "summary": "Hugo Ríos ha viajado con el primer equipo a Bilbao y será el único representante del Fabril en la concentración del Deportivo en el norte…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "partido"
+      ],
       "alsoIn": []
     },
     {
@@ -2473,18 +2488,6 @@
       "kind": "article",
       "summary": "El Dépor genera más peligro, pisa más el área rival y se asocia mejor cuando Bil Nsongo está sobre el césped",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/24/6b05b94a54c3d.jpg",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "bb8259c99857ccfa",
-      "title": "Tristán, sobre su etapa en el Dépor: «Tendría que haber sido más cercano»",
-      "url": "https://riazor.org/tristan-sobre-su-etapa-en-el-depor-tendria-que-haber-sido-mas-cercano",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-24T20:00:33Z",
-      "kind": "article",
-      "summary": "Diego Tristán reconoce en Panenka que la fama tras el Pichichi de 2002 le superó y que se arrepiente de haberse alejado de la gente en su…",
-      "thumbnailUrl": null,
       "tags": [],
       "alsoIn": []
     }
