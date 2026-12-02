@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T22:35:34Z",
+  "updatedAt": "2026-12-02T23:36:03Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -24,9 +24,38 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+    },
+    {
+      "id": "marca",
+      "name": "Marca",
+      "group": "nacional",
+      "kind": "article",
+      "homepage": "https://www.marca.com/futbol/deportivo.html",
+      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
     }
   ],
   "stories": [
+    {
+      "id": "3523201e7e14353b",
+      "title": "La nueva colección del 120 aniversario del Dépor ya está a la venta en la web de Zara",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-nueva-coleccion-del-120-aniversario-del-depor-ya-esta-a-la-venta-en-la-web-de-zara-894437.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-02T23:34:12Z",
+      "kind": "article",
+      "summary": "La nueva colección de Zara por el 120 aniversario del Dépor ya está a la venta online",
+      "thumbnailUrl": "img/news/f3f80f92543bbb84.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "marca",
+          "title": "El Dépor sufre ante un Portugalete que mereció más",
+          "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
+          "publishedAt": "2026-12-02T20:11:12Z"
+        }
+      ]
+    },
     {
       "id": "919a365904d2f670",
       "title": "Así lo vivió la afición del Dépor | Entre la ilusión y el sufrimiento: \"Si dura cinco minutos más...\"",
@@ -49,7 +78,7 @@
       "publishedAt": "2026-12-02T22:18:14Z",
       "kind": "article",
       "summary": "El mediocentro cedido por el club coruñés fue autor del tanto que apeó a los celestes en el 90+3 de partido",
-      "thumbnailUrl": "img/news/27e53a86a0ca7cc4.webp",
+      "thumbnailUrl": "img/news/e6b580c4ac4840b2.webp",
       "tags": [
         "partido",
         "fichajes"
@@ -97,21 +126,6 @@
       "tags": [
         "partido",
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "16bdba0a3e67ef89",
-      "title": "El 1x1 del Dépor ante el Portugalete: Eddahchouri tiene prisa por volver",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/el-1x1-del-depor-ante-el-portugalete-eddahchouri-tiene-prisa-por-volver-894540.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-02T20:33:06Z",
-      "kind": "article",
-      "summary": "Valoración uno por uno y notas del Portugalete-Dépor de la segunda ronda de la Copa del Rey",
-      "thumbnailUrl": "img/news/6f8c346de5565ade.webp",
-      "tags": [
-        "opinion",
-        "partido"
       ],
       "alsoIn": []
     }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T22:35:34Z",
+  "updatedAt": "2026-12-02T23:36:03Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -44,6 +44,27 @@
   ],
   "stories": [
     {
+      "id": "3523201e7e14353b",
+      "title": "La nueva colección del 120 aniversario del Dépor ya está a la venta en la web de Zara",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-nueva-coleccion-del-120-aniversario-del-depor-ya-esta-a-la-venta-en-la-web-de-zara-894437.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-02T23:34:12Z",
+      "kind": "article",
+      "summary": "La nueva colección de Zara por el 120 aniversario del Dépor ya está a la venta online",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/02/6b104508626b3.r_d.352-156-0.JPG",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "marca",
+          "title": "El Dépor sufre ante un Portugalete que mereció más",
+          "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
+          "publishedAt": "2026-12-02T20:11:12Z"
+        }
+      ]
+    },
+    {
       "id": "919a365904d2f670",
       "title": "Así lo vivió la afición del Dépor | Entre la ilusión y el sufrimiento: \"Si dura cinco minutos más...\"",
       "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/asi-lo-vivio-la-aficion-del-depor-entre-la-ilusion-y-el-sufrimiento-si-dura-cinco-minutos-mas-894640.html",
@@ -65,7 +86,7 @@
       "publishedAt": "2026-12-02T22:18:14Z",
       "kind": "article",
       "summary": "El mediocentro cedido por el club coruñés fue autor del tanto que apeó a los celestes en el 90+3 de partido",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/02/6b1099072d8fe.r_d.664-485-0.jpeg",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b10a4302c5b9.r_d.1540-708-0.jpg",
       "tags": [
         "partido",
         "fichajes"
@@ -2504,20 +2525,6 @@
       "thumbnailUrl": null,
       "tags": [
         "fichajes"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "9b5105ca9e9d6b7d",
-      "title": "Cuando tu partido coincide con un Dépor-Barcelona",
-      "url": "https://dxtcampeon.elidealgallego.com/o-noso-futbol/2026-11-26/depor-barca-condiciona-horarios-futbol-modesto-corunes-893218.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-26T03:28:00Z",
-      "kind": "article",
-      "summary": "La mayoría de las negociaciones entre clubes llegaron a buen puerto y los partidos que coinciden con el duelo de Riazor son la excepción",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b0732e7b64aa.r_d.1407-1442-0.jpg",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
