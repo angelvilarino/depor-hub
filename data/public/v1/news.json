@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T04:40:54Z",
+  "updatedAt": "2026-12-02T06:09:37Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "f83b76ce097d53fb",
+      "title": "«Riazor enseñó el camino de la dignidad y el orgullo»: las claves de Manu Sánchez tras el Deportivo – Barcelona",
+      "url": "https://riazor.org/riazor-dignidad-claves-manu-sanchez-depor-barcelona",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-02T06:00:50Z",
+      "kind": "article",
+      "summary": "El extécnico del Dépor ABANCA analiza las claves de la derrota del Deportivo ante un Barcelona muy superior en su visita a Riazor. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "8c9d6dd4cc0144e3",
       "title": "Previa | El Dépor busca un punto de inflexión en La Florida",
@@ -2472,20 +2487,6 @@
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/24/6b0590b893f3d.r_d.1066-596-0.jpg",
       "tags": [
         "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "2e342eb549790a03",
-      "title": "El Dépor prepara una miniconcentración entre los partidos de Portugalete y Santander",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-24/el-depor-prepara-una-miniconcentracion-entre-los-partidos-de-portugalete-y-santander-892883.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-24T11:53:16Z",
-      "kind": "article",
-      "summary": "La plantilla no regresará a A Coruña tras el duelo de Copa como ya hizo la temporada pasada tras visitar al Sámano",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/24/6b05767daed4a.r_d.725-1292-0.jpg",
-      "tags": [
         "partido"
       ],
       "alsoIn": []
