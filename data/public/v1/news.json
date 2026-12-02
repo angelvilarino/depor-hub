@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T15:05:13Z",
+  "updatedAt": "2026-12-02T17:05:08Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "126291803ece39e3",
+      "title": "Portugalete-Dépor, en directo: previa y minuto a minuto de la segunda ronda de la Copa del Rey",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/portugalete-depor-en-directo-previa-y-minuto-a-minuto-de-la-segunda-ronda-de-la-copa-del-rey-894531.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-02T16:46:31Z",
+      "kind": "article",
+      "summary": "El conjunto blanquiazul busca en La Florida el pase a la tercera eliminatoria del torneo del KO",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/02/6b1047fa7f03a.png",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "6791935656bca9fd",
       "title": "El Racing ya prepara la cita contra el Dépor sin Pablo García y con el goleador Zabiri tocado en un tobillo",
@@ -2476,18 +2490,6 @@
       "kind": "article",
       "summary": "El Dépor todavía no ha exprimido al máximo la complementariedad Bil Nsongo y Aubameyang",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/24/6b05c1065a7bc.r_d.692-964-0.jpg",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "be20526b2024b765",
-      "title": "El efecto Bil: el Dépor multiplica las llegadas con el punta en el campo",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-25/el-efecto-bil-el-depor-multiplica-las-llegadas-con-el-punta-en-el-campo-892942.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-25T03:03:00Z",
-      "kind": "article",
-      "summary": "El Dépor genera más peligro, pisa más el área rival y se asocia mejor cuando Bil Nsongo está sobre el césped",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/24/6b05b94a54c3d.jpg",
       "tags": [],
       "alsoIn": []
     }
