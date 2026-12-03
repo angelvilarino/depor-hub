@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:12:33Z",
+  "updatedAt": "2026-12-03T08:42:02Z",
   "sources": [
     {
       "id": "riazor",
@@ -16,6 +16,14 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+    },
+    {
+      "id": "marca",
+      "name": "Marca",
+      "group": "nacional",
+      "kind": "article",
+      "homepage": "https://www.marca.com/futbol/deportivo.html",
+      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
     }
   ],
   "stories": [
@@ -45,6 +53,27 @@
       "thumbnailUrl": "img/news/73ad4d74993c1baf.webp",
       "tags": [],
       "alsoIn": []
+    },
+    {
+      "id": "3523201e7e14353b",
+      "title": "La nueva colección del 120 aniversario del Dépor ya está a la venta en la web de Zara",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-nueva-coleccion-del-120-aniversario-del-depor-ya-esta-a-la-venta-en-la-web-de-zara-894437.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-02T23:34:12Z",
+      "kind": "article",
+      "summary": "La nueva colección de Zara por el 120 aniversario del Dépor ya está a la venta online",
+      "thumbnailUrl": "img/news/f3f80f92543bbb84.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "marca",
+          "title": "El Dépor sufre ante un Portugalete que mereció más",
+          "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
+          "publishedAt": "2026-12-02T20:11:12Z"
+        }
+      ]
     },
     {
       "id": "919a365904d2f670",
@@ -87,20 +116,6 @@
       "tags": [
         "partido",
         "fichajes"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "58e966f28c19d669",
-      "title": "Galería | La afición blanquiazul se hizo notar en La Florida para el Portugalete-Dépor",
-      "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-12-02/galeria-la-aficion-blanquiazul-se-hizo-notar-en-la-florida-para-el-portugalete-depor-894628.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-02T21:38:19Z",
-      "kind": "article",
-      "summary": "Decenas de seguidores estuvieron en las gradas animando al equipo blanquiazul",
-      "thumbnailUrl": "img/news/9fd2976fbbde93c6.webp",
-      "tags": [
-        "aficion"
       ],
       "alsoIn": []
     }

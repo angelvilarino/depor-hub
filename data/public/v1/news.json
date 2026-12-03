@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:12:33Z",
+  "updatedAt": "2026-12-03T08:42:02Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -69,6 +69,27 @@
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/02/6b108b8e670ab.r_d.1315-1021-0.jpg",
       "tags": [],
       "alsoIn": []
+    },
+    {
+      "id": "3523201e7e14353b",
+      "title": "La nueva colección del 120 aniversario del Dépor ya está a la venta en la web de Zara",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-nueva-coleccion-del-120-aniversario-del-depor-ya-esta-a-la-venta-en-la-web-de-zara-894437.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-02T23:34:12Z",
+      "kind": "article",
+      "summary": "La nueva colección de Zara por el 120 aniversario del Dépor ya está a la venta online",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/02/6b104508626b3.r_d.352-156-0.JPG",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "marca",
+          "title": "El Dépor sufre ante un Portugalete que mereció más",
+          "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
+          "publishedAt": "2026-12-02T20:11:12Z"
+        }
+      ]
     },
     {
       "id": "919a365904d2f670",
@@ -2506,18 +2527,6 @@
       "tags": [
         "cantera"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "becd6a93972fc768",
-      "title": "Flick compensa los kilómetros con rotaciones antes de visitar al Dépor: solo cinco habituales fueron titulares en Azerbaiyán",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-26/flick-compensa-los-kilometros-con-rotaciones-antes-de-visitar-al-depor-solo-cinco-habituales-fueron-titulares-en-azerbaiyan-893267.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-26T08:59:10Z",
-      "kind": "article",
-      "summary": "Flick solo alineó de inicio a cinco habituales en el Barcelona-Sabah de Champions League antes de visitar al Dépor",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/26/6b07f2a7b0efd.jpg",
-      "tags": [],
       "alsoIn": []
     }
   ]
