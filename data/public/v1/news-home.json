@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T23:36:03Z",
+  "updatedAt": "2026-12-03T04:41:01Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -24,37 +24,20 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
-    },
-    {
-      "id": "marca",
-      "name": "Marca",
-      "group": "nacional",
-      "kind": "article",
-      "homepage": "https://www.marca.com/futbol/deportivo.html",
-      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
     }
   ],
   "stories": [
     {
-      "id": "3523201e7e14353b",
-      "title": "La nueva colección del 120 aniversario del Dépor ya está a la venta en la web de Zara",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-nueva-coleccion-del-120-aniversario-del-depor-ya-esta-a-la-venta-en-la-web-de-zara-894437.html",
+      "id": "cd3b5cd03547930f",
+      "title": "Angeliño y Zaka aparecen en el momento justo",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/angelino-y-zaka-aparecen-en-el-momento-justo-894621.html",
       "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-02T23:34:12Z",
+      "publishedAt": "2026-12-03T03:00:00Z",
       "kind": "article",
-      "summary": "La nueva colección de Zara por el 120 aniversario del Dépor ya está a la venta online",
-      "thumbnailUrl": "img/news/f3f80f92543bbb84.webp",
-      "tags": [
-        "club"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "marca",
-          "title": "El Dépor sufre ante un Portugalete que mereció más",
-          "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
-          "publishedAt": "2026-12-02T20:11:12Z"
-        }
-      ]
+      "summary": "El lateral y el delantero participaron en la reacción del Dépor en La Florida, cuando el Portugalete estaba por delante y amenazaba con…",
+      "thumbnailUrl": "img/news/73ad4d74993c1baf.webp",
+      "tags": [],
+      "alsoIn": []
     },
     {
       "id": "919a365904d2f670",
