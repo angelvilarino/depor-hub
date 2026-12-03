@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T17:37:13Z",
+  "updatedAt": "2026-12-03T18:42:06Z",
   "sources": [
     {
       "id": "riazor",
@@ -16,22 +16,6 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
-    },
-    {
-      "id": "la-voz",
-      "name": "La Voz de Galicia",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
-      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
-    },
-    {
-      "id": "marca",
-      "name": "Marca",
-      "group": "nacional",
-      "kind": "article",
-      "homepage": "https://www.marca.com/futbol/deportivo.html",
-      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
     }
   ],
   "stories": [
@@ -46,6 +30,20 @@
       "thumbnailUrl": null,
       "tags": [
         "cantera"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "61d2f59cabc37245",
+      "title": "El gol que hizo felices a dos aficiones",
+      "url": "https://dxtcampeon.elidealgallego.com/deportes/arosa/2026-12-03/el-gol-que-hizo-feliz-a-dos-aficiones-894731.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-03T16:10:26Z",
+      "kind": "article",
+      "summary": "“Me llegaron muchísimos mensajes de felicitación de deportivistas”, dice Lucas Castro tras marcar para eliminar al Celta en Copa",
+      "thumbnailUrl": "img/news/24d983026bdabd43.webp",
+      "tags": [
+        "partido"
       ],
       "alsoIn": []
     },
@@ -100,51 +98,6 @@
         "partido"
       ],
       "alsoIn": []
-    },
-    {
-      "id": "3523201e7e14353b",
-      "title": "‘RC Deportivo × ZARA’: así es la nueva colección de ropa del 120 aniversario",
-      "url": "https://riazor.org/deportivo-zara-nueva-coleccion-ropa-120-aniversario",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-03T09:15:29Z",
-      "kind": "article",
-      "summary": "El club blanquiazul y la multinacional textil coruñesa unen fuerzas para celebrar una fecha especial con una colección para toda la…",
-      "thumbnailUrl": "img/news/f3f80f92543bbb84.webp",
-      "tags": [
-        "club"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "dxt-campeon",
-          "title": "La nueva colección del 120 aniversario del Dépor ya está a la venta en la web de Zara",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-nueva-coleccion-del-120-aniversario-del-depor-ya-esta-a-la-venta-en-la-web-de-zara-894437.html",
-          "publishedAt": "2026-12-02T23:34:12Z"
-        },
-        {
-          "sourceId": "la-voz",
-          "title": "El Dépor y Zara presentan una colección especial por el 120 aniversario del club",
-          "url": "https://lavozdegalicia.es/noticia/sociedad/2026/12/03/depor-zara-presentan-coleccion-especial-120-aniversario-club/00031796289092035892668.htm",
-          "publishedAt": "2026-12-03T09:32:00Z"
-        },
-        {
-          "sourceId": "la-voz",
-          "title": "El Deportivo celebrará el 8 de diciembre sus 120 años de historia con una gran fiesta en Abanca Riazor",
-          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
-          "publishedAt": "2026-12-03T16:08:00Z"
-        },
-        {
-          "sourceId": "marca",
-          "title": "Scaloni estará presente en el partido de leyendas contra el Madrid: \"Espero disfrutar de este día histórico\"",
-          "url": "https://marca.com/futbol/deportivo/2026/12/01/scaloni-estara-presente-partido-leyendas-madrid-espero-disfrutar-dia-historico.html",
-          "publishedAt": "2026-12-01T15:27:08Z"
-        },
-        {
-          "sourceId": "marca",
-          "title": "El Dépor sufre ante un Portugalete que mereció más",
-          "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
-          "publishedAt": "2026-12-02T20:11:12Z"
-        }
-      ]
     }
   ]
 }

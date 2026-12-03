@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T17:37:13Z",
+  "updatedAt": "2026-12-03T18:42:06Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -54,6 +54,20 @@
       "thumbnailUrl": null,
       "tags": [
         "cantera"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "61d2f59cabc37245",
+      "title": "El gol que hizo felices a dos aficiones",
+      "url": "https://dxtcampeon.elidealgallego.com/deportes/arosa/2026-12-03/el-gol-que-hizo-feliz-a-dos-aficiones-894731.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-03T16:10:26Z",
+      "kind": "article",
+      "summary": "“Me llegaron muchísimos mensajes de felicitación de deportivistas”, dice Lucas Castro tras marcar para eliminar al Celta en Copa",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/03/6b1193fc83e4b.jpg",
+      "tags": [
+        "partido"
       ],
       "alsoIn": []
     },
@@ -2524,20 +2538,6 @@
       "tags": [
         "fichajes",
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "53e3ed6585859de0",
-      "title": "La imagen del coche de Aubameyang tras el leve incidente en el trayecto hacia Abegondo",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-26/la-imagen-del-coche-de-aubameyang-tras-el-leve-incidente-en-el-trayecto-hacia-abegondo-893324.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-26T15:36:29Z",
-      "kind": "article",
-      "summary": "El jugador pudo acudir a entrenar en su propio vehículo tras un choque en la autopista",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/26/6b084f1329511.jpg",
-      "tags": [
-        "cantera"
       ],
       "alsoIn": []
     }
