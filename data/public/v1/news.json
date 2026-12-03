@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T22:04:36Z",
+  "updatedAt": "2026-12-03T22:35:53Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "2e0cf710e1042ff5",
+      "title": "Lucas Castro, el goleador que apeó al Celta: «Al marcar me volví loco: ¡mi primer gol como sénior y al eterno rival!»",
+      "url": "https://lavozdegalicia.es/noticia/deportes/2026/12/04/marcar-me-volvi-loco-primer-gol-senior-eterno-rival/0003_202612A4C2992.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-03T21:53:01Z",
+      "kind": "article",
+      "summary": "Con 19 años, juega en el Arousa cedido por el Deportivo de A Coruña, en cuyas categorías inferiores se ha formado",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/VIpcna-HWCKzT_Iruxql_49thtM=/768x/2026/12/03/00121796318821461710411/Foto/AD4C2F2_182524.jpg",
+      "tags": [
+        "partido",
+        "fichajes"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "a6ca3865db622e1f",
       "title": "El pase de ronda del Dépor en la Copa del Rey deja las mismas dudas que ya había",
@@ -129,7 +144,7 @@
       "alsoIn": []
     },
     {
-      "id": "6545ea534d040b3e",
+      "id": "bd45d5034b8c4d4e",
       "title": "El partido de leyendas en Abanca Riazor contará con Pandiani y Scaloni e incluirá una gran fiesta en el estadio al finalizar el encuentro",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
       "sourceId": "la-voz",
@@ -221,7 +236,7 @@
       "alsoIn": []
     },
     {
-      "id": "bd45d5034b8c4d4e",
+      "id": "6545ea534d040b3e",
       "title": "‘RC Deportivo × ZARA’: así es la nueva colección de ropa del 120 aniversario",
       "url": "https://riazor.org/deportivo-zara-nueva-coleccion-ropa-120-aniversario",
       "sourceId": "riazor",
@@ -2547,27 +2562,6 @@
         "club"
       ],
       "alsoIn": []
-    },
-    {
-      "id": "92c60b607d5dfa3e",
-      "title": "Gerard Romero: «El Barça es favorito, pero el Dépor sabe que si aprovecha sus oportunidades algún gol puede caer»",
-      "url": "https://riazor.org/gerard-romero-barca-favorito-depor-oportunidades",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-26T19:30:39Z",
-      "kind": "article",
-      "summary": "El director de Jijantes FC destacó en RiazorTV el reencuentro con varios exbarcelonistas en Riazor, especialmente con Marc Casadó. La…",
-      "thumbnailUrl": "https://www.riazor.org/wp-content/uploads/2026/11/gerard-romero-1600x900-1.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Hansi Flick, sobre Marc Casadó: \"Para el Dépor es una pieza importante, estoy contento de que esté de vuelta tras su lesión\"",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-28/hansi-flick-sobre-marc-casado-para-el-depor-es-una-pieza-importante-estoy-contento-de-que-este-de-vuelta-tras-su-lesion-893712.html",
-          "publishedAt": "2026-11-28T13:47:46Z"
-        }
-      ]
     }
   ]
 }
