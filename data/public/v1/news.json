@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T10:05:32Z",
+  "updatedAt": "2026-12-03T11:37:03Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "c3a7d1f6ef43c431",
+      "title": "La cuenta pendiente del Dépor con el Racing",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-cuenta-pendiente-del-depor-con-el-racing-894557.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-03T11:20:05Z",
+      "kind": "article",
+      "summary": "El equipo coruñés encadena un empate y cinco derrotas en los últimos seis enfrentamientos, varios de ellos decisivos en el rumbo de las…",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/01/26/69770c6eb1c42.r_d.2545-772-0.jpeg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "3523201e7e14353b",
       "title": "‘RC Deportivo × ZARA’: así es la nueva colección de ropa del 120 aniversario",
@@ -2529,20 +2543,6 @@
       "thumbnailUrl": null,
       "tags": [
         "lesiones"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "18baa628bc9a66e1",
-      "title": "Otro susto con Aubameyang, que sufrió un accidente en la AP-9 cuando iba a entrenar a Abegondo",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-26/otro-susto-con-aubameyang-que-sufrio-un-accidente-en-la-ap-9-cuando-iba-a-entrenar-a-abegondo-893272.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-26T10:16:34Z",
-      "kind": "article",
-      "summary": "El jugador trabaja con el resto de sus compañeros tras chocar contra otro coche en un incidente sin daños personales",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/20/6b00786ea4d3a.jfif",
-      "tags": [
-        "cantera"
       ],
       "alsoIn": []
     }

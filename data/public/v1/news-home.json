@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T10:05:32Z",
+  "updatedAt": "2026-12-03T11:37:03Z",
   "sources": [
     {
       "id": "riazor",
@@ -35,6 +35,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "c3a7d1f6ef43c431",
+      "title": "La cuenta pendiente del Dépor con el Racing",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-cuenta-pendiente-del-depor-con-el-racing-894557.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-03T11:20:05Z",
+      "kind": "article",
+      "summary": "El equipo coruñés encadena un empate y cinco derrotas en los últimos seis enfrentamientos, varios de ellos decisivos en el rumbo de las…",
+      "thumbnailUrl": "img/news/175f9d10572aa2bc.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "3523201e7e14353b",
       "title": "‘RC Deportivo × ZARA’: así es la nueva colección de ropa del 120 aniversario",
@@ -126,21 +140,6 @@
       "thumbnailUrl": "img/news/4c9a1b03ce8248eb.webp",
       "tags": [
         "aficion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "95a51ca44e343113",
-      "title": "El Arosa elimina de la Copa del Rey al Celta gracias a un gol del deportivista Lucas Castro",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-02/el-arosa-elimina-de-la-copa-del-rey-al-celta-gracias-a-un-gol-del-deportivista-lucas-castro-894638.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-02T22:18:14Z",
-      "kind": "article",
-      "summary": "El mediocentro cedido por el club coruñés fue autor del tanto que apeó a los celestes en el 90+3 de partido",
-      "thumbnailUrl": "img/news/e6b580c4ac4840b2.webp",
-      "tags": [
-        "partido",
-        "fichajes"
       ],
       "alsoIn": []
     }
