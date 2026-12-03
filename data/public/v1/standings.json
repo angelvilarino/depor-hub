@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T18:37:42Z",
+  "updatedAt": "2026-12-03T06:25:34Z",
   "season": "2026-27",
   "matchday": 23,
   "table": [
@@ -12,37 +12,18 @@
         "tla": "FCB",
         "crestUrl": "https://crests.football-data.org/81.png"
       },
-      "played": 14,
-      "won": 13,
+      "played": 15,
+      "won": 14,
       "draw": 0,
       "lost": 1,
-      "points": 39,
-      "goalsFor": 56,
-      "goalsAgainst": 16,
-      "goalDifference": 40,
+      "points": 42,
+      "goalsFor": 58,
+      "goalsAgainst": 17,
+      "goalDifference": 41,
       "form": null
     },
     {
       "position": 2,
-      "team": {
-        "id": 78,
-        "name": "Club Atlético de Madrid",
-        "shortName": "Atleti",
-        "tla": "ATL",
-        "crestUrl": "https://crests.football-data.org/78.png"
-      },
-      "played": 14,
-      "won": 11,
-      "draw": 1,
-      "lost": 2,
-      "points": 34,
-      "goalsFor": 29,
-      "goalsAgainst": 12,
-      "goalDifference": 17,
-      "form": null
-    },
-    {
-      "position": 3,
       "team": {
         "id": 86,
         "name": "Real Madrid CF",
@@ -50,14 +31,33 @@
         "tla": "RMA",
         "crestUrl": "https://crests.football-data.org/86.png"
       },
-      "played": 14,
-      "won": 11,
+      "played": 15,
+      "won": 12,
       "draw": 0,
       "lost": 3,
-      "points": 33,
-      "goalsFor": 34,
+      "points": 36,
+      "goalsFor": 38,
       "goalsAgainst": 13,
-      "goalDifference": 21,
+      "goalDifference": 25,
+      "form": null
+    },
+    {
+      "position": 3,
+      "team": {
+        "id": 78,
+        "name": "Club Atlético de Madrid",
+        "shortName": "Atleti",
+        "tla": "ATL",
+        "crestUrl": "https://crests.football-data.org/78.png"
+      },
+      "played": 15,
+      "won": 11,
+      "draw": 1,
+      "lost": 3,
+      "points": 34,
+      "goalsFor": 30,
+      "goalsAgainst": 14,
+      "goalDifference": 16,
       "form": null
     },
     {
@@ -107,14 +107,14 @@
         "tla": "RSO",
         "crestUrl": "https://crests.football-data.org/92.png"
       },
-      "played": 14,
+      "played": 15,
       "won": 7,
       "draw": 1,
-      "lost": 6,
+      "lost": 7,
       "points": 22,
       "goalsFor": 25,
-      "goalsAgainst": 27,
-      "goalDifference": -2,
+      "goalsAgainst": 31,
+      "goalDifference": -6,
       "form": null
     },
     {
