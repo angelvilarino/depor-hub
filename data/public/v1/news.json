@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T09:40:10Z",
+  "updatedAt": "2026-12-03T10:05:32Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -61,6 +61,12 @@
           "title": "La nueva colección del 120 aniversario del Dépor ya está a la venta en la web de Zara",
           "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-nueva-coleccion-del-120-aniversario-del-depor-ya-esta-a-la-venta-en-la-web-de-zara-894437.html",
           "publishedAt": "2026-12-02T23:34:12Z"
+        },
+        {
+          "sourceId": "la-voz",
+          "title": "El Dépor y Zara presentan una colección especial por el 120 aniversario del club",
+          "url": "https://lavozdegalicia.es/noticia/sociedad/2026/12/03/depor-zara-presentan-coleccion-especial-120-aniversario-club/00031796289092035892668.htm",
+          "publishedAt": "2026-12-03T09:32:00Z"
         },
         {
           "sourceId": "marca",
