@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T12:46:31Z",
+  "updatedAt": "2026-12-03T14:40:42Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "b6e85f41d5eee8ff",
+      "title": "La parada de Leo Román en el Espanyol-Deportivo es la mejor del mes de noviembre",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-parada-de-leo-roman-en-el-espanyol-deportivo-es-la-mejor-del-mes-de-noviembre-894698.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-03T14:18:30Z",
+      "kind": "article",
+      "summary": "El guardameta blanquiazul se ha impuesto en las votaciones a Dimitrievski y a Agirrezabala",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/07/6aef5e3a610b6.r_d.1566-967-0.JPG",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "8f41f7a6722516fc",
       "title": "Zabiri entrena con normalidad y se apunta al Racing-Dépor",
@@ -2527,20 +2539,6 @@
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/21/6b019c3ea3108.JPG",
       "tags": [
         "lesiones"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "8c7083c4472b2fc5",
-      "title": "Aubameyang tranquiliza tras su accidente: \"Lo más importante es que la otra persona no tiene nada\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-26/aubameyang-tranquiliza-tras-su-accidente-lo-mas-importante-es-que-la-otra-persona-no-tiene-nada-893286.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-26T12:10:50Z",
-      "kind": "article",
-      "summary": "El delantero del Dépor habló sobre su percance de este jueves en la autopista camino de Abegondo",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/26/6b0820665004f.jpeg",
-      "tags": [
-        "cantera"
       ],
       "alsoIn": []
     }

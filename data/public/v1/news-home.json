@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T12:46:31Z",
+  "updatedAt": "2026-12-03T14:40:42Z",
   "sources": [
     {
       "id": "riazor",
@@ -35,6 +35,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "b6e85f41d5eee8ff",
+      "title": "La parada de Leo Román en el Espanyol-Deportivo es la mejor del mes de noviembre",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-parada-de-leo-roman-en-el-espanyol-deportivo-es-la-mejor-del-mes-de-noviembre-894698.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-03T14:18:30Z",
+      "kind": "article",
+      "summary": "El guardameta blanquiazul se ha impuesto en las votaciones a Dimitrievski y a Agirrezabala",
+      "thumbnailUrl": "img/news/077aab51419a3af9.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "8f41f7a6722516fc",
       "title": "Zabiri entrena con normalidad y se apunta al Racing-Dépor",
@@ -127,18 +139,6 @@
         "opinion",
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "cd3b5cd03547930f",
-      "title": "Angeliño y Zaka aparecen en el momento justo",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/angelino-y-zaka-aparecen-en-el-momento-justo-894621.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-03T03:00:00Z",
-      "kind": "article",
-      "summary": "El lateral y el delantero participaron en la reacción del Dépor en La Florida, cuando el Portugalete estaba por delante y amenazaba con…",
-      "thumbnailUrl": "img/news/73ad4d74993c1baf.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
