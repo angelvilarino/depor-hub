@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:06:04Z",
+  "updatedAt": "2026-12-03T17:37:13Z",
   "sources": [
     {
       "id": "riazor",
@@ -35,6 +35,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "e4c19ff9642394e0",
+      "title": "El Fabril pierde a Noé Carrillo… pero recupera a Rubén López",
+      "url": "https://riazor.org/fabril-pierde-noe-carrillo-recupera-ruben-lopez",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-03T17:30:01Z",
+      "kind": "article",
+      "summary": "Competición le da la razón al Deportivo y retira la segunda amarilla de Rubén López ante Unionistas. El medio estará disponible para el…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "27bdae93fecf9a59",
       "title": "¿Estuviste en la clasificación copera del Dépor? ¡Búscate en nuestra galería de afición del Portugalete – Deportivo!",
@@ -113,6 +127,12 @@
           "publishedAt": "2026-12-03T09:32:00Z"
         },
         {
+          "sourceId": "la-voz",
+          "title": "El Deportivo celebrará el 8 de diciembre sus 120 años de historia con una gran fiesta en Abanca Riazor",
+          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
+          "publishedAt": "2026-12-03T16:08:00Z"
+        },
+        {
           "sourceId": "marca",
           "title": "Scaloni estará presente en el partido de leyendas contra el Madrid: \"Espero disfrutar de este día histórico\"",
           "url": "https://marca.com/futbol/deportivo/2026/12/01/scaloni-estara-presente-partido-leyendas-madrid-espero-disfrutar-dia-historico.html",
@@ -125,20 +145,6 @@
           "publishedAt": "2026-12-02T20:11:12Z"
         }
       ]
-    },
-    {
-      "id": "3ceac2ae8377a5bd",
-      "title": "Competición le da la razón al Fabril y Rubén López podrá jugar ante el Real Avilés",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-03/competicion-le-da-la-razon-al-fabril-y-ruben-lopez-podra-jugar-ante-el-real-aviles-894663.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-03T09:05:38Z",
-      "kind": "article",
-      "summary": "El Juez Disciplinario Único deja sin efecto la segunda amarilla que vio el centrocampista ante Unionistas tras estimar las alegaciones…",
-      "thumbnailUrl": "img/news/043ccb1a85be4f28.webp",
-      "tags": [
-        "cantera"
-      ],
-      "alsoIn": []
     }
   ]
 }
