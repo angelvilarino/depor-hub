@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:37:03Z",
+  "updatedAt": "2026-12-03T12:46:31Z",
   "sources": [
     {
       "id": "riazor",
@@ -35,6 +35,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "8f41f7a6722516fc",
+      "title": "Zabiri entrena con normalidad y se apunta al Racing-Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-03/zabiri-entrena-con-normalidad-y-se-apunta-al-racing-depor-894685.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-03T12:33:35Z",
+      "kind": "article",
+      "summary": "El delantero verdiblanco, que dio el susto ayer, completó la sesión de hoy junto al resto del grupo",
+      "thumbnailUrl": "img/news/4c658c241b46d13d.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "c3a7d1f6ef43c431",
       "title": "La cuenta pendiente del Dépor con el Racing",
@@ -127,20 +139,6 @@
       "summary": "El lateral y el delantero participaron en la reacción del Dépor en La Florida, cuando el Portugalete estaba por delante y amenazaba con…",
       "thumbnailUrl": "img/news/73ad4d74993c1baf.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "919a365904d2f670",
-      "title": "Así lo vivió la afición del Dépor | Entre la ilusión y el sufrimiento: \"Si dura cinco minutos más...\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/asi-lo-vivio-la-aficion-del-depor-entre-la-ilusion-y-el-sufrimiento-si-dura-cinco-minutos-mas-894640.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-02T22:32:42Z",
-      "kind": "article",
-      "summary": "La afición blanquiazul estuvo presente en La Florida y vivió",
-      "thumbnailUrl": "img/news/4c9a1b03ce8248eb.webp",
-      "tags": [
-        "aficion"
-      ],
       "alsoIn": []
     }
   ]
