@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:05:30Z",
+  "updatedAt": "2026-12-03T21:35:05Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "a6ca3865db622e1f",
+      "title": "El pase de ronda del Dépor en la Copa del Rey deja las mismas dudas que ya había",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/pase-ronda-depor-copa-rey-deja-dudas-habia/00031796319050939740831.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-03T21:01:00Z",
+      "kind": "article",
+      "summary": "Con otros hombres en defensa, el equipo volvió a sufrir en el balón parado en un duelo en el que Ferllo fue el más acertado",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/VRGqJPZw2xNQ5rxmlnujA_d9HQY=/768x/2026/12/03/00121796319122246455918/Foto/efe_20261202_193557101.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "ccb4fa9e7edcae6b",
       "title": "Duelo de leyendas, fiesta y un gran final a las 19:06: así será la celebración del 120 aniversario del Deportivo en Riazor",
@@ -115,7 +129,7 @@
       "alsoIn": []
     },
     {
-      "id": "6545ea534d040b3e",
+      "id": "bd45d5034b8c4d4e",
       "title": "El partido de leyendas en Abanca Riazor contará con Pandiani y Scaloni e incluirá una gran fiesta en el estadio al finalizar el encuentro",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
       "sourceId": "la-voz",
@@ -207,7 +221,7 @@
       "alsoIn": []
     },
     {
-      "id": "bd45d5034b8c4d4e",
+      "id": "6545ea534d040b3e",
       "title": "‘RC Deportivo × ZARA’: así es la nueva colección de ropa del 120 aniversario",
       "url": "https://riazor.org/deportivo-zara-nueva-coleccion-ropa-120-aniversario",
       "sourceId": "riazor",
@@ -2554,20 +2568,6 @@
           "publishedAt": "2026-11-28T13:47:46Z"
         }
       ]
-    },
-    {
-      "id": "aa427e087b05f08d",
-      "title": "¿Bil, o Aubameyang y Yeremay juntos? Elige tu once ante el Barcelona, con Procesos Inmobiliaria",
-      "url": "https://riazor.org/elige-el-once-deportivo-fc-barcelona-jornada-14",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-26T17:30:38Z",
-      "kind": "article",
-      "summary": "Elige el once del Deportivo ante el FC Barcelona · Jornada 14 de LaLiga EA Sports. Votación abierta hasta el domingo 29 de noviembre a las…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
     }
   ]
 }
