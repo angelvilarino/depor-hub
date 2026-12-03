@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:04:45Z",
+  "updatedAt": "2026-12-03T19:33:31Z",
   "sources": [
     {
       "id": "riazor",
@@ -19,6 +19,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "f64c9960d660dd61",
+      "title": "Cinco apuntes del Portugalete-Dépor: el equipo aún busca el camino de vuelta",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/cinco-apuntes-del-portugalete-depor-el-equipo-aun-busca-el-camino-de-vuelta-894772.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-03T19:25:05Z",
+      "kind": "article",
+      "summary": "El conjunto blanquiazul logró avanzar de ronda en Copa, pero siguió dejando dudas y se mantuvo alejado de su mejor versión",
+      "thumbnailUrl": "img/news/37540189dc6dd8bb.webp",
+      "tags": [
+        "opinion",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "b02fe071f09b4c99",
       "title": "Pablo García, baja confirmada en el Racing ante el Dépor",
@@ -84,18 +99,6 @@
       "kind": "article",
       "summary": "El guardameta blanquiazul se ha impuesto en las votaciones a Dimitrievski y a Agirrezabala",
       "thumbnailUrl": "img/news/077aab51419a3af9.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "8f41f7a6722516fc",
-      "title": "Zabiri entrena con normalidad y se apunta al Racing-Dépor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-03/zabiri-entrena-con-normalidad-y-se-apunta-al-racing-depor-894685.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-03T12:33:35Z",
-      "kind": "article",
-      "summary": "El delantero verdiblanco, que dio el susto ayer, completó la sesión de hoy junto al resto del grupo",
-      "thumbnailUrl": "img/news/4c658c241b46d13d.webp",
       "tags": [],
       "alsoIn": []
     }

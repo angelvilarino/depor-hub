@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:04:45Z",
+  "updatedAt": "2026-12-03T19:33:31Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "f64c9960d660dd61",
+      "title": "Cinco apuntes del Portugalete-Dépor: el equipo aún busca el camino de vuelta",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/cinco-apuntes-del-portugalete-depor-el-equipo-aun-busca-el-camino-de-vuelta-894772.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-03T19:25:05Z",
+      "kind": "article",
+      "summary": "El conjunto blanquiazul logró avanzar de ronda en Copa, pero siguió dejando dudas y se mantuvo alejado de su mejor versión",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b11c1df2c7d8.r_d.1791-1121-0.jpg",
+      "tags": [
+        "opinion",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "b02fe071f09b4c99",
       "title": "Pablo García, baja confirmada en el Racing ante el Dépor",
@@ -2526,18 +2541,6 @@
       "tags": [
         "cantera"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "812c3b70615a8231",
-      "title": "Pau Cubarsí y Gerard Martín, una pareja de élite a la que el Dépor castigó en el barro",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-26/pau-cubarsi-y-gerard-martin-una-pareja-de-elite-a-la-que-el-depor-castigo-en-el-barro-893338.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-26T16:34:12Z",
-      "kind": "article",
-      "summary": "Ambos salieron derrotados en el fulgurante camino del equipo blanquiazul hacia Segunda",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/26/6b085dce4dd37.r_d.1213-693-0.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
