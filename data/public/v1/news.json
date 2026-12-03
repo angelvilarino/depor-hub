@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T14:40:42Z",
+  "updatedAt": "2026-12-03T16:06:04Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "27bdae93fecf9a59",
+      "title": "¿Estuviste en la clasificación copera del Dépor? ¡Búscate en nuestra galería de afición del Portugalete – Deportivo!",
+      "url": "https://riazor.org/clasificacion-galeria-aficion-portugalete-deportivo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-03T15:30:47Z",
+      "kind": "article",
+      "summary": "La Florida se llenó para recibir al Dépor. Si viviste el Portugalete - Deportivo desde las gradas del campo vizcaíno, búscate en nuestra…",
+      "thumbnailUrl": null,
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "b6e85f41d5eee8ff",
       "title": "La parada de Leo Román en el Espanyol-Deportivo es la mejor del mes de noviembre",
@@ -2527,20 +2541,6 @@
           "publishedAt": "2026-11-26T11:10:27Z"
         }
       ]
-    },
-    {
-      "id": "9266207ec571a11c",
-      "title": "Aubameyang avisa al Barça: \"Es la primera semana que he podido entrenar sin dolor, estoy al 100%\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-26/aubameyang-avisa-al-barca-es-la-primera-semana-que-he-podido-entrenar-sin-dolor-estoy-al-893289.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-26T12:28:32Z",
-      "kind": "article",
-      "summary": "Aubameyang dejó sus impresiones sobre su vuelta tras la lesión antes del Dépor-Barcelona",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/21/6b019c3ea3108.JPG",
-      "tags": [
-        "lesiones"
-      ],
-      "alsoIn": []
     }
   ]
 }

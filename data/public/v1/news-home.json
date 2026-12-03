@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T14:40:42Z",
+  "updatedAt": "2026-12-03T16:06:04Z",
   "sources": [
     {
       "id": "riazor",
@@ -35,6 +35,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "27bdae93fecf9a59",
+      "title": "¿Estuviste en la clasificación copera del Dépor? ¡Búscate en nuestra galería de afición del Portugalete – Deportivo!",
+      "url": "https://riazor.org/clasificacion-galeria-aficion-portugalete-deportivo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-03T15:30:47Z",
+      "kind": "article",
+      "summary": "La Florida se llenó para recibir al Dépor. Si viviste el Portugalete - Deportivo desde las gradas del campo vizcaíno, búscate en nuestra…",
+      "thumbnailUrl": null,
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "b6e85f41d5eee8ff",
       "title": "La parada de Leo Román en el Espanyol-Deportivo es la mejor del mes de noviembre",
@@ -123,21 +137,6 @@
       "thumbnailUrl": "img/news/043ccb1a85be4f28.webp",
       "tags": [
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "6032913554a0c781",
-      "title": "Eddahchouri vuelve con todo: las notas del Portugalete – Deportivo",
-      "url": "https://riazor.org/eddahchouri-vuelve-todo-notas-portugalete-deportivo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-03T07:00:11Z",
-      "kind": "article",
-      "summary": "Estas son las notas de los jugadores y el cuerpo técnico blanquiazul en el Portugalete - Deportivo de la segunda ronda de Copa del Rey. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "opinion",
-        "partido"
       ],
       "alsoIn": []
     }
