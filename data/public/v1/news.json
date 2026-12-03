@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:33:31Z",
+  "updatedAt": "2026-12-03T20:05:37Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -101,6 +101,46 @@
       "alsoIn": []
     },
     {
+      "id": "6545ea534d040b3e",
+      "title": "El partido de leyendas en Abanca Riazor contará con Pandiani y Scaloni e incluirá una gran fiesta en el estadio al finalizar el encuentro",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-03T16:08:00Z",
+      "kind": "article",
+      "summary": "El momento álgido de la celebración tendrá lugar a las 19.06 horas, y el gran aliciente será el partido de leyendas del Deportivo, con…",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/8V28wZylqqgZnkW4i9feBSlEpMM=/768x/2026/12/03/00121796314021795913555/Foto/j_20261203_170315000.jpg",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "‘RC Deportivo × ZARA’: así es la nueva colección de ropa del 120 aniversario",
+          "url": "https://riazor.org/deportivo-zara-nueva-coleccion-ropa-120-aniversario",
+          "publishedAt": "2026-12-03T09:15:29Z"
+        },
+        {
+          "sourceId": "dxt-campeon",
+          "title": "La nueva colección del 120 aniversario del Dépor ya está a la venta en la web de Zara",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-nueva-coleccion-del-120-aniversario-del-depor-ya-esta-a-la-venta-en-la-web-de-zara-894437.html",
+          "publishedAt": "2026-12-02T23:34:12Z"
+        },
+        {
+          "sourceId": "marca",
+          "title": "Scaloni estará presente en el partido de leyendas contra el Madrid: \"Espero disfrutar de este día histórico\"",
+          "url": "https://marca.com/futbol/deportivo/2026/12/01/scaloni-estara-presente-partido-leyendas-madrid-espero-disfrutar-dia-historico.html",
+          "publishedAt": "2026-12-01T15:27:08Z"
+        },
+        {
+          "sourceId": "marca",
+          "title": "El Dépor sufre ante un Portugalete que mereció más",
+          "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
+          "publishedAt": "2026-12-02T20:11:12Z"
+        }
+      ]
+    },
+    {
       "id": "27bdae93fecf9a59",
       "title": "¿Estuviste en la clasificación copera del Dépor? ¡Búscate en nuestra galería de afición del Portugalete – Deportivo!",
       "url": "https://riazor.org/clasificacion-galeria-aficion-portugalete-deportivo",
@@ -178,12 +218,6 @@
           "publishedAt": "2026-12-03T09:32:00Z"
         },
         {
-          "sourceId": "la-voz",
-          "title": "El Deportivo celebrará el 8 de diciembre sus 120 años de historia con una gran fiesta en Abanca Riazor",
-          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
-          "publishedAt": "2026-12-03T16:08:00Z"
-        },
-        {
           "sourceId": "marca",
           "title": "Scaloni estará presente en el partido de leyendas contra el Madrid: \"Espero disfrutar de este día histórico\"",
           "url": "https://marca.com/futbol/deportivo/2026/12/01/scaloni-estara-presente-partido-leyendas-madrid-espero-disfrutar-dia-historico.html",
@@ -194,6 +228,12 @@
           "title": "El Dépor sufre ante un Portugalete que mereció más",
           "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
           "publishedAt": "2026-12-02T20:11:12Z"
+        },
+        {
+          "sourceId": "la-voz",
+          "title": "El Deportivo celebrará el 8 de diciembre sus 120 años de historia con una gran fiesta en Abanca Riazor",
+          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
+          "publishedAt": "2026-12-03T16:08:00Z"
         }
       ]
     },
@@ -2524,20 +2564,6 @@
       "kind": "article",
       "summary": "Catorce futbolistas del Fabril coincidieron con el técnico betanceiro en sus diferentes etapas en Abegondo",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/26/6b0857989fc1d.jpg",
-      "tags": [
-        "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "51391ba606ce05af",
-      "title": "El Barça vuelve a tener la llave de los 30.000 en Riazor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-26/el-barca-vuelve-a-tener-la-llave-de-los-30-000-en-riazor-893341.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-26T16:51:30Z",
-      "kind": "article",
-      "summary": "El Dépor solo ha superado esa barrera dos veces en diez años y el récord de la última década se produjo ante el filial azulgrana",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/26/6b08610188efb.r_d.1358-1125-0.jpg",
       "tags": [
         "cantera"
       ],
