@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:42:06Z",
+  "updatedAt": "2026-12-03T19:04:45Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "b02fe071f09b4c99",
+      "title": "Pablo García, baja confirmada en el Racing ante el Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/pablo-garcia-baja-confirmada-en-el-racing-ante-el-depor-894753.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-03T18:41:00Z",
+      "kind": "article",
+      "summary": "Sufre una rotura de fibras en los isquiotibiales del muslo izquierdo",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/03/6b11b78e3ac1f.jpg",
+      "tags": [
+        "lesiones"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "e4c19ff9642394e0",
       "title": "El Fabril pierde a Noé Carrillo… pero recupera a Rubén López",
@@ -2524,21 +2538,6 @@
       "summary": "Ambos salieron derrotados en el fulgurante camino del equipo blanquiazul hacia Segunda",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/26/6b085dce4dd37.r_d.1213-693-0.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "f33d9987ac9fdf7b",
-      "title": "El reproche de Florentino Pérez al Deportivo: «Os dejamos a Valverde y lo tuvisteis en el vestuario»",
-      "url": "https://riazor.org/reproche-florentino-perez-deportivo-valverde",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-26T16:00:10Z",
-      "kind": "article",
-      "summary": "El presidente del Real Madrid no quedó del todo satisfecho con el tiempo que el uruguayo pasó cedido en el Deportivo de A Coruña. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "fichajes",
-        "club"
-      ],
       "alsoIn": []
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:42:06Z",
+  "updatedAt": "2026-12-03T19:04:45Z",
   "sources": [
     {
       "id": "riazor",
@@ -19,6 +19,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "b02fe071f09b4c99",
+      "title": "Pablo García, baja confirmada en el Racing ante el Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/pablo-garcia-baja-confirmada-en-el-racing-ante-el-depor-894753.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-03T18:41:00Z",
+      "kind": "article",
+      "summary": "Sufre una rotura de fibras en los isquiotibiales del muslo izquierdo",
+      "thumbnailUrl": "img/news/cecf799c0fb57b97.webp",
+      "tags": [
+        "lesiones"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "e4c19ff9642394e0",
       "title": "El Fabril pierde a Noé Carrillo… pero recupera a Rubén López",
@@ -83,20 +97,6 @@
       "summary": "El delantero verdiblanco, que dio el susto ayer, completó la sesión de hoy junto al resto del grupo",
       "thumbnailUrl": "img/news/4c658c241b46d13d.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "c3a7d1f6ef43c431",
-      "title": "La cuenta pendiente del Dépor con el Racing",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-cuenta-pendiente-del-depor-con-el-racing-894557.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-03T11:20:05Z",
-      "kind": "article",
-      "summary": "El equipo coruñés encadena un empate y cinco derrotas en los últimos seis enfrentamientos, varios de ellos decisivos en el rumbo de las…",
-      "thumbnailUrl": "img/news/175f9d10572aa2bc.webp",
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
