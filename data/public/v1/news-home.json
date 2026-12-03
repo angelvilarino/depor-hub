@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T08:42:02Z",
+  "updatedAt": "2026-12-03T09:40:10Z",
   "sources": [
     {
       "id": "riazor",
@@ -28,6 +28,53 @@
   ],
   "stories": [
     {
+      "id": "3523201e7e14353b",
+      "title": "‘RC Deportivo × ZARA’: así es la nueva colección de ropa del 120 aniversario",
+      "url": "https://riazor.org/deportivo-zara-nueva-coleccion-ropa-120-aniversario",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-03T09:15:29Z",
+      "kind": "article",
+      "summary": "El club blanquiazul y la multinacional textil coruñesa unen fuerzas para celebrar una fecha especial con una colección para toda la…",
+      "thumbnailUrl": "img/news/f3f80f92543bbb84.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "dxt-campeon",
+          "title": "La nueva colección del 120 aniversario del Dépor ya está a la venta en la web de Zara",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-nueva-coleccion-del-120-aniversario-del-depor-ya-esta-a-la-venta-en-la-web-de-zara-894437.html",
+          "publishedAt": "2026-12-02T23:34:12Z"
+        },
+        {
+          "sourceId": "marca",
+          "title": "Scaloni estará presente en el partido de leyendas contra el Madrid: \"Espero disfrutar de este día histórico\"",
+          "url": "https://marca.com/futbol/deportivo/2026/12/01/scaloni-estara-presente-partido-leyendas-madrid-espero-disfrutar-dia-historico.html",
+          "publishedAt": "2026-12-01T15:27:08Z"
+        },
+        {
+          "sourceId": "marca",
+          "title": "El Dépor sufre ante un Portugalete que mereció más",
+          "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
+          "publishedAt": "2026-12-02T20:11:12Z"
+        }
+      ]
+    },
+    {
+      "id": "3ceac2ae8377a5bd",
+      "title": "Competición le da la razón al Fabril y Rubén López podrá jugar ante el Real Avilés",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-03/competicion-le-da-la-razon-al-fabril-y-ruben-lopez-podra-jugar-ante-el-real-aviles-894663.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-03T09:05:38Z",
+      "kind": "article",
+      "summary": "El Juez Disciplinario Único deja sin efecto la segunda amarilla que vio el centrocampista ante Unionistas tras estimar las alegaciones…",
+      "thumbnailUrl": "img/news/043ccb1a85be4f28.webp",
+      "tags": [
+        "cantera"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "6032913554a0c781",
       "title": "Eddahchouri vuelve con todo: las notas del Portugalete – Deportivo",
       "url": "https://riazor.org/eddahchouri-vuelve-todo-notas-portugalete-deportivo",
@@ -55,27 +102,6 @@
       "alsoIn": []
     },
     {
-      "id": "3523201e7e14353b",
-      "title": "La nueva colección del 120 aniversario del Dépor ya está a la venta en la web de Zara",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-nueva-coleccion-del-120-aniversario-del-depor-ya-esta-a-la-venta-en-la-web-de-zara-894437.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-02T23:34:12Z",
-      "kind": "article",
-      "summary": "La nueva colección de Zara por el 120 aniversario del Dépor ya está a la venta online",
-      "thumbnailUrl": "img/news/f3f80f92543bbb84.webp",
-      "tags": [
-        "club"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "marca",
-          "title": "El Dépor sufre ante un Portugalete que mereció más",
-          "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
-          "publishedAt": "2026-12-02T20:11:12Z"
-        }
-      ]
-    },
-    {
       "id": "919a365904d2f670",
       "title": "Así lo vivió la afición del Dépor | Entre la ilusión y el sufrimiento: \"Si dura cinco minutos más...\"",
       "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/asi-lo-vivio-la-aficion-del-depor-entre-la-ilusion-y-el-sufrimiento-si-dura-cinco-minutos-mas-894640.html",
@@ -98,21 +124,6 @@
       "kind": "article",
       "summary": "El mediocentro cedido por el club coruñés fue autor del tanto que apeó a los celestes en el 90+3 de partido",
       "thumbnailUrl": "img/news/e6b580c4ac4840b2.webp",
-      "tags": [
-        "partido",
-        "fichajes"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "4269322f16bb3d0f",
-      "title": "Sorpresa en Vilagarcía: un gol deportivista deja al Celta sin Copa y clasifica al Arosa",
-      "url": "https://riazor.org/sorpresa-vilagarcia-gol-deportivista-celta-copa",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-02T22:15:51Z",
-      "kind": "article",
-      "summary": "El canterano blanquiazul Lucas Castro, cedido por el Dépor en el Arosa, anotó el gol de la victoria de los arlequinados ante el Celta. La…",
-      "thumbnailUrl": null,
       "tags": [
         "partido",
         "fichajes"
