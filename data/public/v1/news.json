@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T04:41:01Z",
+  "updatedAt": "2026-12-03T07:12:33Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "6032913554a0c781",
+      "title": "Eddahchouri vuelve con todo: las notas del Portugalete – Deportivo",
+      "url": "https://riazor.org/eddahchouri-vuelve-todo-notas-portugalete-deportivo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-03T07:00:11Z",
+      "kind": "article",
+      "summary": "Estas son las notas de los jugadores y el cuerpo técnico blanquiazul en el Portugalete - Deportivo de la segunda ronda de Copa del Rey. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "opinion",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "cd3b5cd03547930f",
       "title": "Angeliño y Zaka aparecen en el momento justo",
@@ -2503,20 +2518,6 @@
       "summary": "Flick solo alineó de inicio a cinco habituales en el Barcelona-Sabah de Champions League antes de visitar al Dépor",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/26/6b07f2a7b0efd.jpg",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "7345ffeabc2d48aa",
-      "title": "Giménez quiere seguir en el Dépor: «Mis hijos me dijeron que me quedase cuatro años más»",
-      "url": "https://riazor.org/gimenez-quiere-seguir-en-el-depor-mis-hijos-me-dijeron-que-me-quedase-cuatro-anos-mas",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-26T07:54:03Z",
-      "kind": "article",
-      "summary": "El central no renuncia a los dos años de contrato que le quedan con el Atlético y asegura que todavía no hubo contactos para su…",
-      "thumbnailUrl": null,
-      "tags": [
-        "fichajes"
-      ],
       "alsoIn": []
     }
   ]
