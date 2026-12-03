@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T20:37:20Z",
+  "updatedAt": "2026-12-03T21:05:30Z",
   "sources": [
     {
       "id": "riazor",
@@ -35,6 +35,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "ccb4fa9e7edcae6b",
+      "title": "Duelo de leyendas, fiesta y un gran final a las 19:06: así será la celebración del 120 aniversario del Deportivo en Riazor",
+      "url": "https://riazor.org/duelo-de-leyendas-fiesta-y-un-gran-final-a-las-1906-asi-sera-la-celebracion-del-120-aniversario-del-deportivo-en-riazor",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-03T20:30:47Z",
+      "kind": "article",
+      "summary": "El 120 aniversario se celebrará el martes con un plan lleno de actividades y con varias cosas todavía pendientes de hacer públicas. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "f64c9960d660dd61",
       "title": "Cinco apuntes del Portugalete-Dépor: el equipo aún busca el camino de vuelta",
@@ -93,7 +107,7 @@
       "alsoIn": []
     },
     {
-      "id": "bd45d5034b8c4d4e",
+      "id": "6545ea534d040b3e",
       "title": "El partido de leyendas en Abanca Riazor contará con Pandiani y Scaloni e incluirá una gran fiesta en el estadio al finalizar el encuentro",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
       "sourceId": "la-voz",
@@ -131,20 +145,6 @@
           "publishedAt": "2026-12-02T20:11:12Z"
         }
       ]
-    },
-    {
-      "id": "27bdae93fecf9a59",
-      "title": "¿Estuviste en la clasificación copera del Dépor? ¡Búscate en nuestra galería de afición del Portugalete – Deportivo!",
-      "url": "https://riazor.org/clasificacion-galeria-aficion-portugalete-deportivo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-03T15:30:47Z",
-      "kind": "article",
-      "summary": "La Florida se llenó para recibir al Dépor. Si viviste el Portugalete - Deportivo desde las gradas del campo vizcaíno, búscate en nuestra…",
-      "thumbnailUrl": null,
-      "tags": [
-        "aficion"
-      ],
-      "alsoIn": []
     }
   ]
 }

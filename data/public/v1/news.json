@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T20:37:20Z",
+  "updatedAt": "2026-12-03T21:05:30Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "ccb4fa9e7edcae6b",
+      "title": "Duelo de leyendas, fiesta y un gran final a las 19:06: así será la celebración del 120 aniversario del Deportivo en Riazor",
+      "url": "https://riazor.org/duelo-de-leyendas-fiesta-y-un-gran-final-a-las-1906-asi-sera-la-celebracion-del-120-aniversario-del-deportivo-en-riazor",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-03T20:30:47Z",
+      "kind": "article",
+      "summary": "El 120 aniversario se celebrará el martes con un plan lleno de actividades y con varias cosas todavía pendientes de hacer públicas. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "f64c9960d660dd61",
       "title": "Cinco apuntes del Portugalete-Dépor: el equipo aún busca el camino de vuelta",
@@ -101,7 +115,7 @@
       "alsoIn": []
     },
     {
-      "id": "bd45d5034b8c4d4e",
+      "id": "6545ea534d040b3e",
       "title": "El partido de leyendas en Abanca Riazor contará con Pandiani y Scaloni e incluirá una gran fiesta en el estadio al finalizar el encuentro",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
       "sourceId": "la-voz",
@@ -193,7 +207,7 @@
       "alsoIn": []
     },
     {
-      "id": "6545ea534d040b3e",
+      "id": "bd45d5034b8c4d4e",
       "title": "‘RC Deportivo × ZARA’: así es la nueva colección de ropa del 120 aniversario",
       "url": "https://riazor.org/deportivo-zara-nueva-coleccion-ropa-120-aniversario",
       "sourceId": "riazor",
@@ -2552,20 +2566,6 @@
       "thumbnailUrl": null,
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "71c80ffb8bee26c1",
-      "title": "Los 'niños' de Gilsanz, ahora contra su mentor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-11-26/los-ninos-de-gilsanz-ahora-contra-su-mentor-893319.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-26T17:17:45Z",
-      "kind": "article",
-      "summary": "Catorce futbolistas del Fabril coincidieron con el técnico betanceiro en sus diferentes etapas en Abegondo",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/26/6b0857989fc1d.jpg",
-      "tags": [
-        "cantera"
       ],
       "alsoIn": []
     }
