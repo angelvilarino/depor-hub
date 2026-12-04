@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T11:32:53Z",
+  "updatedAt": "2026-12-04T12:06:21Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "ae0328bba38045a0",
+      "title": "Racing vs DÉPOR en DIRECTO | Dépor Live by Sotelo",
+      "url": "https://youtube.com/watch?v=BiWs53KPEYw",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-04T11:45:35Z",
+      "kind": "video",
+      "summary": "Vive en directo el partido de la jornada 15 de LaLiga EA Sports entre el Racing y el Dépor",
+      "thumbnailUrl": "img/news/a8038323140dbdf8.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "dff56564e358bf3b",
       "title": "El Dépor esquiva la debacle copera de los ’Primeras’ y espera rival para los dieciseisavos este viernes",
@@ -107,21 +121,6 @@
       "thumbnailUrl": "img/news/583f76cb54b5cf34.webp",
       "tags": [
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a6b6349eb37458d9",
-      "title": "Rueda de prensa de Manuel Pablo previa al Fabril - Real Avilés Industrial",
-      "url": "https://youtube.com/watch?v=TdqycGtKIa0",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-04T09:29:44Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/0e1a27b15b614cd5.webp",
-      "tags": [
-        "cantera",
-        "partido"
       ],
       "alsoIn": []
     },
