@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T05:04:28Z",
+  "updatedAt": "2026-12-04T05:32:58Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -144,7 +144,7 @@
       "alsoIn": []
     },
     {
-      "id": "bd45d5034b8c4d4e",
+      "id": "6545ea534d040b3e",
       "title": "El partido de leyendas en Abanca Riazor contará con Pandiani y Scaloni e incluirá una gran fiesta en el estadio al finalizar el encuentro",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
       "sourceId": "la-voz",
@@ -236,7 +236,7 @@
       "alsoIn": []
     },
     {
-      "id": "6545ea534d040b3e",
+      "id": "bd45d5034b8c4d4e",
       "title": "‘RC Deportivo × ZARA’: así es la nueva colección de ropa del 120 aniversario",
       "url": "https://riazor.org/deportivo-zara-nueva-coleccion-ropa-120-aniversario",
       "sourceId": "riazor",
@@ -438,6 +438,37 @@
         "opinion"
       ],
       "alsoIn": []
+    },
+    {
+      "id": "1b1d815a4f1ab1c8",
+      "title": "El Dépor sufre ante un Portugalete que mereció más",
+      "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
+      "sourceId": "marca",
+      "publishedAt": "2026-12-02T20:11:12Z",
+      "kind": "article",
+      "summary": "Los vascos fueron superiores en muchas fases del encuentro y el Dépor pasa de ronda con lo mínimo y dando muestras de mucha debilidad…",
+      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/02/hRdDo1h48o6XPw9Up.jpeg",
+      "tags": [],
+      "alsoIn": [
+        {
+          "sourceId": "la-voz",
+          "title": "El partido de leyendas en Abanca Riazor contará con Pandiani y Scaloni e incluirá una gran fiesta en el estadio al finalizar el encuentro",
+          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
+          "publishedAt": "2026-12-03T16:08:00Z"
+        },
+        {
+          "sourceId": "riazor",
+          "title": "‘RC Deportivo × ZARA’: así es la nueva colección de ropa del 120 aniversario",
+          "url": "https://riazor.org/deportivo-zara-nueva-coleccion-ropa-120-aniversario",
+          "publishedAt": "2026-12-03T09:15:29Z"
+        },
+        {
+          "sourceId": "dxt-campeon",
+          "title": "La nueva colección del 120 aniversario del Dépor ya está a la venta en la web de Zara",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-nueva-coleccion-del-120-aniversario-del-depor-ya-esta-a-la-venta-en-la-web-de-zara-894437.html",
+          "publishedAt": "2026-12-02T23:34:12Z"
+        }
+      ]
     },
     {
       "id": "1b1d815a4f1ab1c8",
@@ -2583,20 +2614,6 @@
       "summary": "El lateral blanquiazul analiza en 'La Tribu' de Radio MARCA el enfrentamiento ante su antiguo equipo, habla del reto de medirse a Lamine…",
       "thumbnailUrl": "https://s2.dmcdn.net/v/hIc0E1h2IkATuAz6Q/x1080",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "de3148c3a08adf38",
-      "title": "Aubameyang matiza su mensaje sobre el Barça: \"Cuando vuelva a Barcelona, sí será especial\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-26/aubameyang-matiza-su-mensaje-sobre-el-barca-cuando-vuelva-a-barcelona-si-sera-especial-893454.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-26T21:24:09Z",
-      "kind": "article",
-      "summary": "El delantero aclara en redes sociales sus palabras en Abegondo sobre su pasado azulgrana",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/26/6b08a11aae553.r_d.1506-464-0.jpg",
-      "tags": [
-        "cantera"
-      ],
       "alsoIn": []
     }
   ]
