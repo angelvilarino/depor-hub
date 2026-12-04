@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:32:57Z",
+  "updatedAt": "2026-12-04T20:04:14Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -123,11 +123,17 @@
       "publishedAt": "2026-12-04T10:30:39Z",
       "kind": "article",
       "summary": "Siete equipos de Primera han caído en las primeras rondas de la Copa del Rey y no estarán en el sorteo de dieciseisavos que se celebrará…",
-      "thumbnailUrl": "img/news/b4e28b26457b72c6.webp",
+      "thumbnailUrl": "img/news/eede7e5553d98687.webp",
       "tags": [
         "partido"
       ],
       "alsoIn": [
+        {
+          "sourceId": "dxt-campeon",
+          "title": "Djalminha se une a la fiesta del 120 aniversario del Dépor",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/djalminha-se-une-a-la-fiesta-del-120-aniversario-del-depor-895015.html",
+          "publishedAt": "2026-12-04T19:51:04Z"
+        },
         {
           "sourceId": "marca",
           "title": "El Dépor sufre ante un Portugalete que mereció más",
