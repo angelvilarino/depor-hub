@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T12:06:21Z",
+  "updatedAt": "2026-12-04T12:37:04Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "a7cfdb43c827ca81",
+      "title": "José Alberto aparca la ‘piquilla’ ante el Dépor: «Para nosotros no hay ningún tipo de rivalidad ni cosas raras»",
+      "url": "https://riazor.org/jose-alberto-aparca-piquilla-depor-no-hay-rivalidad",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-04T12:30:13Z",
+      "kind": "article",
+      "summary": "El entrenador del Racing de Santander hizo balance en rueda de prensa antes de enfrentarse al Deportivo este fin de semana en El…",
+      "thumbnailUrl": "img/news/b8cf3f108fa76d7c.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "ae0328bba38045a0",
       "title": "Racing vs DÉPOR en DIRECTO | Dépor Live by Sotelo",
@@ -135,20 +149,6 @@
       "thumbnailUrl": "img/news/6ebbaa7f301be3f1.webp",
       "tags": [
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "cf6f011e90d84a09",
-      "title": "¿Con qué once sale el Dépor en El Sardinero? Elige tu once ante el Racing de Santander, con Procesos Inmobiliaria",
-      "url": "https://riazor.org/elige-el-once-racing-santander-deportivo-jornada-15",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-04T09:00:58Z",
-      "kind": "article",
-      "summary": "Elige el once del Deportivo ante el Racing · Jornada 15 de LaLiga EA Sports. Votación abierta hasta el sábado a las 11:00 en Riazor.org…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
