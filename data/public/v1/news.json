@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:33:01Z",
+  "updatedAt": "2026-12-04T11:04:14Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -254,7 +254,7 @@
       "alsoIn": []
     },
     {
-      "id": "6545ea534d040b3e",
+      "id": "bd45d5034b8c4d4e",
       "title": "El partido de leyendas en Abanca Riazor contará con Pandiani y Scaloni e incluirá una gran fiesta en el estadio al finalizar el encuentro",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
       "sourceId": "la-voz",
@@ -269,9 +269,15 @@
       "alsoIn": [
         {
           "sourceId": "riazor",
-          "title": "‘RC Deportivo × ZARA’: así es la nueva colección de ropa del 120 aniversario",
-          "url": "https://riazor.org/deportivo-zara-nueva-coleccion-ropa-120-aniversario",
-          "publishedAt": "2026-12-03T09:15:29Z"
+          "title": "El Dépor esquiva la debacle copera de los ’Primeras’ y espera rival para los dieciseisavos este viernes",
+          "url": "https://riazor.org/depor-esquiva-debacle-copera-primeras-rival-viernes",
+          "publishedAt": "2026-12-04T10:30:39Z"
+        },
+        {
+          "sourceId": "marca",
+          "title": "El Dépor sufre ante un Portugalete que mereció más",
+          "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
+          "publishedAt": "2026-12-02T20:11:12Z"
         },
         {
           "sourceId": "dxt-campeon",
@@ -284,12 +290,6 @@
           "title": "Scaloni estará presente en el partido de leyendas contra el Madrid: \"Espero disfrutar de este día histórico\"",
           "url": "https://marca.com/futbol/deportivo/2026/12/01/scaloni-estara-presente-partido-leyendas-madrid-espero-disfrutar-dia-historico.html",
           "publishedAt": "2026-12-01T15:27:08Z"
-        },
-        {
-          "sourceId": "marca",
-          "title": "El Dépor sufre ante un Portugalete que mereció más",
-          "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
-          "publishedAt": "2026-12-02T20:11:12Z"
         }
       ]
     },
@@ -346,7 +346,7 @@
       "alsoIn": []
     },
     {
-      "id": "bd45d5034b8c4d4e",
+      "id": "6545ea534d040b3e",
       "title": "‘RC Deportivo × ZARA’: así es la nueva colección de ropa del 120 aniversario",
       "url": "https://riazor.org/deportivo-zara-nueva-coleccion-ropa-120-aniversario",
       "sourceId": "riazor",
