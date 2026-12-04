@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T18:34:14Z",
+  "updatedAt": "2026-12-04T19:03:53Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -44,6 +44,35 @@
   ],
   "stories": [
     {
+      "id": "7c0c7e55ae4147bb",
+      "title": "El Dépor ya conoce el horario de la visita al Mirandés en la Copa del Rey",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/el-depor-ya-conoce-el-horario-de-la-visita-al-mirandes-en-la-copa-del-rey-894994.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-04T18:37:33Z",
+      "kind": "article",
+      "summary": "El conjunto blanquiazul viajará a Anduva el miércoles 16 de diciembre",
+      "thumbnailUrl": "img/news/30cd09dd47ad4bcb.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "63da5ef1a988522f",
+      "title": "Rueda de prensa de Antonio Hidalgo previa la Real Racing Club - RC Deportivo",
+      "url": "https://youtube.com/watch?v=-SHTXWx2V4k",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-04T18:28:13Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/4c1233f4938cc7f6.webp",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "65c85fbbc96d9303",
       "title": "Altas, bajas y posible once del Dépor ante el Racing de Santander: todos los focos en Mario Soriano",
       "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/altas-bajas-y-posible-once-del-depor-ante-el-racing-de-santander-todos-los-focos-en-mario-soriano-894940.html",
@@ -87,20 +116,6 @@
       "alsoIn": []
     },
     {
-      "id": "ae0328bba38045a0",
-      "title": "Racing vs DÉPOR en DIRECTO | Dépor Live by Sotelo",
-      "url": "https://youtube.com/watch?v=BiWs53KPEYw",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-04T11:45:35Z",
-      "kind": "video",
-      "summary": "Vive en directo el partido de la jornada 15 de LaLiga EA Sports entre el Racing y el Dépor",
-      "thumbnailUrl": "img/news/a8038323140dbdf8.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
       "id": "dff56564e358bf3b",
       "title": "El Dépor esquiva la debacle copera de los ’Primeras’ y espera rival para los dieciseisavos este viernes",
       "url": "https://riazor.org/depor-esquiva-debacle-copera-primeras-rival-viernes",
@@ -138,20 +153,6 @@
           "publishedAt": "2026-12-01T15:27:08Z"
         }
       ]
-    },
-    {
-      "id": "fed824386feb71ff",
-      "title": "El árbitro del Dépor-Racing de Santander: un veterano que pita al equipo blanquiazul desde 2011",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/el-arbitro-del-depor-racing-de-santander-un-veterano-que-pita-al-equipo-blanquiazul-desde-894869.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-04T10:24:32Z",
-      "kind": "article",
-      "summary": "Ricardo de Burgos será el encargado de dirigir el encuentro de este sábado en El Sardinero",
-      "thumbnailUrl": "img/news/a7babb4d0b11fc8a.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T18:34:14Z",
+  "updatedAt": "2026-12-04T19:03:53Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,35 @@
     }
   ],
   "stories": [
+    {
+      "id": "7c0c7e55ae4147bb",
+      "title": "El Dépor ya conoce el horario de la visita al Mirandés en la Copa del Rey",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/el-depor-ya-conoce-el-horario-de-la-visita-al-mirandes-en-la-copa-del-rey-894994.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-04T18:37:33Z",
+      "kind": "article",
+      "summary": "El conjunto blanquiazul viajará a Anduva el miércoles 16 de diciembre",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/04/6b1308221f1ba.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "63da5ef1a988522f",
+      "title": "Rueda de prensa de Antonio Hidalgo previa la Real Racing Club - RC Deportivo",
+      "url": "https://youtube.com/watch?v=-SHTXWx2V4k",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-04T18:28:13Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i2.ytimg.com/vi/-SHTXWx2V4k/hqdefault.jpg",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "65c85fbbc96d9303",
       "title": "Altas, bajas y posible once del Dépor ante el Racing de Santander: todos los focos en Mario Soriano",
@@ -309,6 +338,46 @@
         "partido"
       ],
       "alsoIn": []
+    },
+    {
+      "id": "bd45d5034b8c4d4e",
+      "title": "El partido de leyendas en Abanca Riazor contará con Pandiani y Scaloni e incluirá una gran fiesta en el estadio al finalizar el encuentro",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-03T16:08:00Z",
+      "kind": "article",
+      "summary": "El momento álgido de la celebración tendrá lugar a las 19.06 horas, y el gran aliciente será el partido de leyendas del Deportivo, con…",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/8V28wZylqqgZnkW4i9feBSlEpMM=/768x/2026/12/03/00121796314021795913555/Foto/j_20261203_170315000.jpg",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "El Dépor esquiva la debacle copera de los ’Primeras’ y espera rival para los dieciseisavos este viernes",
+          "url": "https://riazor.org/depor-esquiva-debacle-copera-primeras-rival-viernes",
+          "publishedAt": "2026-12-04T10:30:39Z"
+        },
+        {
+          "sourceId": "marca",
+          "title": "El Dépor sufre ante un Portugalete que mereció más",
+          "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
+          "publishedAt": "2026-12-02T20:11:12Z"
+        },
+        {
+          "sourceId": "dxt-campeon",
+          "title": "La nueva colección del 120 aniversario del Dépor ya está a la venta en la web de Zara",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-nueva-coleccion-del-120-aniversario-del-depor-ya-esta-a-la-venta-en-la-web-de-zara-894437.html",
+          "publishedAt": "2026-12-02T23:34:12Z"
+        },
+        {
+          "sourceId": "marca",
+          "title": "Scaloni estará presente en el partido de leyendas contra el Madrid: \"Espero disfrutar de este día histórico\"",
+          "url": "https://marca.com/futbol/deportivo/2026/12/01/scaloni-estara-presente-partido-leyendas-madrid-espero-disfrutar-dia-historico.html",
+          "publishedAt": "2026-12-01T15:27:08Z"
+        }
+      ]
     },
     {
       "id": "bd45d5034b8c4d4e",
@@ -3134,44 +3203,6 @@
       "kind": "article",
       "summary": "Los blanquiazules acumulan seis fallos que costaron tantos y se miden a un equipo que destaca por su presión",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0afeba2a121.r_d.1371-1170-0.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "143c1392e6c8e3b8",
-      "title": "Giménez y Altimira, las dos excepciones de la plantilla del Dépor ante el Barcelona",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/gimenez-y-altimira-las-dos-excepciones-de-la-plantilla-del-depor-ante-el-barcelona-893771.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-29T04:00:00Z",
-      "kind": "article",
-      "summary": "Los dos defensas son los únicos blanquiazules que saben lo que es ganar al cuadro azulgrana",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/28/6b0b22c413616.jpg",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "10fe6c4705691cd1",
-      "title": "Deportivo - Barcelona: El Barça se rearma",
-      "url": "https://marca.com/futbol/barcelona/2026/11/29/deportivo-barcelona-barca-rearma.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-11-28T23:40:22Z",
-      "kind": "article",
-      "summary": "Los azulgranas se enfrentan al Dépor con el objetivo de afianzar el liderato",
-      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/11/28/6b0b0d94e3ec1.jpeg",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "3a30badd101d2462",
-      "title": "El Dépor es el quinto equipo de Primera que peor se le da al Barça a domicilio",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-28/el-depor-es-el-quinto-equipo-de-primera-que-peor-se-le-da-al-barca-a-domicilio-893736.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-28T21:05:32Z",
-      "kind": "article",
-      "summary": "El conjunto azulgrana ha perdido el 39,1% de sus partidos ligueros en A Coruña, un porcentaje que solo empeoran Real Madrid, Athletic…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0b0722ac7cf.r_d.1504-1081-0.jpg",
       "tags": [
         "partido"
       ],
