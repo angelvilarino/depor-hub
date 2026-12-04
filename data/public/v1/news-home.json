@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T20:32:53Z",
+  "updatedAt": "2026-12-04T21:04:14Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -24,25 +24,23 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
-    },
-    {
-      "id": "la-voz",
-      "name": "La Voz de Galicia",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
-      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
-    },
-    {
-      "id": "marca",
-      "name": "Marca",
-      "group": "nacional",
-      "kind": "article",
-      "homepage": "https://www.marca.com/futbol/deportivo.html",
-      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
     }
   ],
   "stories": [
+    {
+      "id": "d4a0a712bbf0855f",
+      "title": "El parte médico del Racing antes de recibir al Dépor: Zabiri vuelve a entrenar, pero Pablo García es baja confirmada",
+      "url": "https://riazor.org/parte-medico-racing-zabiri-vuelve-pablo-garcia-baja",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-04T21:00:22Z",
+      "kind": "article",
+      "summary": "Repasamos el estado de los jugadores del Racing antes de recibir al Dépor. Todo apunta a que Zabiri llegará al encuentro, Pablo García no…",
+      "thumbnailUrl": null,
+      "tags": [
+        "lesiones"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "7c0c7e55ae4147bb",
       "title": "El Dépor ya conoce el horario de la visita al Mirandés en la Copa del Rey",
@@ -114,51 +112,6 @@
         "partido"
       ],
       "alsoIn": []
-    },
-    {
-      "id": "dff56564e358bf3b",
-      "title": "El Dépor esquiva la debacle copera de los ’Primeras’ y espera rival para los dieciseisavos este viernes",
-      "url": "https://riazor.org/depor-esquiva-debacle-copera-primeras-rival-viernes",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-04T10:30:39Z",
-      "kind": "article",
-      "summary": "Siete equipos de Primera han caído en las primeras rondas de la Copa del Rey y no estarán en el sorteo de dieciseisavos que se celebrará…",
-      "thumbnailUrl": "img/news/eede7e5553d98687.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Djalminha se une a la fiesta del 120 aniversario del Dépor",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/djalminha-se-une-a-la-fiesta-del-120-aniversario-del-depor-895015.html",
-          "publishedAt": "2026-12-04T19:51:04Z"
-        },
-        {
-          "sourceId": "marca",
-          "title": "El Dépor sufre ante un Portugalete que mereció más",
-          "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
-          "publishedAt": "2026-12-02T20:11:12Z"
-        },
-        {
-          "sourceId": "la-voz",
-          "title": "El partido de leyendas en Abanca Riazor contará con Pandiani y Scaloni e incluirá una gran fiesta en el estadio al finalizar el encuentro",
-          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
-          "publishedAt": "2026-12-03T16:08:00Z"
-        },
-        {
-          "sourceId": "dxt-campeon",
-          "title": "La nueva colección del 120 aniversario del Dépor ya está a la venta en la web de Zara",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-nueva-coleccion-del-120-aniversario-del-depor-ya-esta-a-la-venta-en-la-web-de-zara-894437.html",
-          "publishedAt": "2026-12-02T23:34:12Z"
-        },
-        {
-          "sourceId": "marca",
-          "title": "Scaloni estará presente en el partido de leyendas contra el Madrid: \"Espero disfrutar de este día histórico\"",
-          "url": "https://marca.com/futbol/deportivo/2026/12/01/scaloni-estara-presente-partido-leyendas-madrid-espero-disfrutar-dia-historico.html",
-          "publishedAt": "2026-12-01T15:27:08Z"
-        }
-      ]
     }
   ]
 }
