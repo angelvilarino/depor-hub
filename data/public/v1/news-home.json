@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-04T09:05:31Z",
+  "updatedAt": "2026-12-04T09:32:36Z",
   "sources": [
+    {
+      "id": "youtube-club",
+      "name": "RC Deportivo (YouTube)",
+      "group": "club",
+      "kind": "video",
+      "homepage": "https://www.youtube.com/@rcdeportivo",
+      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -28,11 +36,54 @@
   ],
   "stories": [
     {
+      "id": "a6b6349eb37458d9",
+      "title": "Rueda de prensa de Manuel Pablo previa al Fabril - Real Avilés Industrial",
+      "url": "https://youtube.com/watch?v=TdqycGtKIa0",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-04T09:29:44Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/0e1a27b15b614cd5.webp",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "e2355c52da8835e0",
+      "title": "Isi Gómez se despide de un Real Avilés cargado de recuerdos del Dépor de barro",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-04/isi-gomez-se-despide-de-un-real-aviles-cargado-de-recuerdos-del-depor-de-barro-894672.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-04T09:15:07Z",
+      "kind": "article",
+      "summary": "El próximo rival del Fabril reúne a varios nombres ligados a la travesía blanquiazul por el fútbol de bronce",
+      "thumbnailUrl": "img/news/6ebbaa7f301be3f1.webp",
+      "tags": [
+        "cantera"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "cf6f011e90d84a09",
+      "title": "¿Con qué once sale el Dépor en El Sardinero? Elige tu once ante el Racing de Santander, con Procesos Inmobiliaria",
+      "url": "https://riazor.org/elige-el-once-racing-santander-deportivo-jornada-15",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-04T09:00:58Z",
+      "kind": "article",
+      "summary": "Elige el once del Deportivo ante el Racing · Jornada 15 de LaLiga EA Sports. Votación abierta hasta el sábado a las 11:00 en Riazor.org…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "2e0cf710e1042ff5",
       "title": "Lucas Castro, el goleador que apeó al Celta: «Al marcar me volví loco: ¡mi primer gol como sénior y al eterno rival!»",
       "url": "https://lavozdegalicia.es/noticia/deportes/2026/12/04/marcar-me-volvi-loco-primer-gol-senior-eterno-rival/0003_202612A4C2992.htm",
       "sourceId": "la-voz",
-      "publishedAt": "2026-12-03T21:53:01Z",
+      "publishedAt": "2026-12-03T21:53:00Z",
       "kind": "article",
       "summary": "Con 19 años, juega en el Arousa cedido por el Deportivo de A Coruña, en cuyas categorías inferiores se ha formado",
       "thumbnailUrl": "img/news/32983cfb510839e4.webp",
@@ -67,49 +118,6 @@
       "thumbnailUrl": null,
       "tags": [
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "f64c9960d660dd61",
-      "title": "Cinco apuntes del Portugalete-Dépor: el equipo aún busca el camino de vuelta",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/cinco-apuntes-del-portugalete-depor-el-equipo-aun-busca-el-camino-de-vuelta-894772.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-03T19:25:05Z",
-      "kind": "article",
-      "summary": "El conjunto blanquiazul logró avanzar de ronda en Copa, pero siguió dejando dudas y se mantuvo alejado de su mejor versión",
-      "thumbnailUrl": "img/news/37540189dc6dd8bb.webp",
-      "tags": [
-        "opinion",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "b02fe071f09b4c99",
-      "title": "Pablo García, baja confirmada en el Racing ante el Dépor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/pablo-garcia-baja-confirmada-en-el-racing-ante-el-depor-894753.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-03T18:41:00Z",
-      "kind": "article",
-      "summary": "Sufre una rotura de fibras en los isquiotibiales del muslo izquierdo",
-      "thumbnailUrl": "img/news/cecf799c0fb57b97.webp",
-      "tags": [
-        "lesiones"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "e4c19ff9642394e0",
-      "title": "El Fabril pierde a Noé Carrillo… pero recupera a Rubén López",
-      "url": "https://riazor.org/fabril-pierde-noe-carrillo-recupera-ruben-lopez",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-03T17:30:01Z",
-      "kind": "article",
-      "summary": "Competición le da la razón al Deportivo y retira la segunda amarilla de Rubén López ante Unionistas. El medio estará disponible para el…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera"
       ],
       "alsoIn": []
     }
