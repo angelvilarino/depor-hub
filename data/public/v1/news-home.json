@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:04:00Z",
+  "updatedAt": "2026-12-04T10:33:01Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -32,9 +32,84 @@
       "kind": "article",
       "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
       "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
+    },
+    {
+      "id": "marca",
+      "name": "Marca",
+      "group": "nacional",
+      "kind": "article",
+      "homepage": "https://www.marca.com/futbol/deportivo.html",
+      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
     }
   ],
   "stories": [
+    {
+      "id": "dff56564e358bf3b",
+      "title": "El Dépor esquiva la debacle copera de los ’Primeras’ y espera rival para los dieciseisavos este viernes",
+      "url": "https://riazor.org/depor-esquiva-debacle-copera-primeras-rival-viernes",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-04T10:30:39Z",
+      "kind": "article",
+      "summary": "Siete equipos de Primera han caído en las primeras rondas de la Copa del Rey y no estarán en el sorteo de dieciseisavos que se celebrará…",
+      "thumbnailUrl": "img/news/b4e28b26457b72c6.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "marca",
+          "title": "El Dépor sufre ante un Portugalete que mereció más",
+          "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
+          "publishedAt": "2026-12-02T20:11:12Z"
+        },
+        {
+          "sourceId": "la-voz",
+          "title": "El partido de leyendas en Abanca Riazor contará con Pandiani y Scaloni e incluirá una gran fiesta en el estadio al finalizar el encuentro",
+          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
+          "publishedAt": "2026-12-03T16:08:00Z"
+        },
+        {
+          "sourceId": "dxt-campeon",
+          "title": "La nueva colección del 120 aniversario del Dépor ya está a la venta en la web de Zara",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-nueva-coleccion-del-120-aniversario-del-depor-ya-esta-a-la-venta-en-la-web-de-zara-894437.html",
+          "publishedAt": "2026-12-02T23:34:12Z"
+        },
+        {
+          "sourceId": "marca",
+          "title": "Scaloni estará presente en el partido de leyendas contra el Madrid: \"Espero disfrutar de este día histórico\"",
+          "url": "https://marca.com/futbol/deportivo/2026/12/01/scaloni-estara-presente-partido-leyendas-madrid-espero-disfrutar-dia-historico.html",
+          "publishedAt": "2026-12-01T15:27:08Z"
+        }
+      ]
+    },
+    {
+      "id": "fed824386feb71ff",
+      "title": "El árbitro del Dépor-Racing de Santander: un veterano que pita al equipo blanquiazul desde 2011",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/el-arbitro-del-depor-racing-de-santander-un-veterano-que-pita-al-equipo-blanquiazul-desde-894869.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-04T10:24:32Z",
+      "kind": "article",
+      "summary": "Ricardo de Burgos será el encargado de dirigir el encuentro de este sábado en El Sardinero",
+      "thumbnailUrl": "img/news/a7babb4d0b11fc8a.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "5aa6d1a8ef14168a",
+      "title": "Manuel Pablo exige un paso adelante al Fabril: \"Es un crecimiento que hay que hacer ya\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-04/manuel-pablo-exige-un-paso-adelante-al-fabril-es-un-crecimiento-que-hay-que-hacer-ya-894858.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-04T10:04:57Z",
+      "kind": "article",
+      "summary": "El técnico grancanario reclama mayor contundencia en las áreas para afrontar el exigente calendario hasta final de año",
+      "thumbnailUrl": "img/news/583f76cb54b5cf34.webp",
+      "tags": [
+        "cantera"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "a6b6349eb37458d9",
       "title": "Rueda de prensa de Manuel Pablo previa al Fabril - Real Avilés Industrial",
@@ -75,49 +150,6 @@
       "thumbnailUrl": null,
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "2e0cf710e1042ff5",
-      "title": "Lucas Castro, el goleador que apeó al Celta: «Al marcar me volví loco: ¡mi primer gol como sénior y al eterno rival!»",
-      "url": "https://lavozdegalicia.es/noticia/deportes/2026/12/04/marcar-me-volvi-loco-primer-gol-senior-eterno-rival/0003_202612A4C2992.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-03T21:53:00Z",
-      "kind": "article",
-      "summary": "Con 19 años, juega en el Arousa cedido por el Deportivo de A Coruña, en cuyas categorías inferiores se ha formado",
-      "thumbnailUrl": "img/news/32983cfb510839e4.webp",
-      "tags": [
-        "partido",
-        "fichajes"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a6ca3865db622e1f",
-      "title": "El pase de ronda del Dépor en la Copa del Rey deja las mismas dudas que ya había",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/pase-ronda-depor-copa-rey-deja-dudas-habia/00031796319050939740831.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-03T21:01:00Z",
-      "kind": "article",
-      "summary": "Con otros hombres en defensa, el equipo volvió a sufrir en el balón parado en un duelo en el que Ferllo fue el más acertado",
-      "thumbnailUrl": "img/news/75cb51268ebd1227.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "ccb4fa9e7edcae6b",
-      "title": "Duelo de leyendas, fiesta y un gran final a las 19:06: así será la celebración del 120 aniversario del Deportivo en Riazor",
-      "url": "https://riazor.org/duelo-de-leyendas-fiesta-y-un-gran-final-a-las-1906-asi-sera-la-celebracion-del-120-aniversario-del-deportivo-en-riazor",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-03T20:30:47Z",
-      "kind": "article",
-      "summary": "El 120 aniversario se celebrará el martes con un plan lleno de actividades y con varias cosas todavía pendientes de hacer públicas. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "club"
       ],
       "alsoIn": []
     }

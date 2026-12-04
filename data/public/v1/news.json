@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:04:00Z",
+  "updatedAt": "2026-12-04T10:33:01Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,73 @@
     }
   ],
   "stories": [
+    {
+      "id": "dff56564e358bf3b",
+      "title": "El Dépor esquiva la debacle copera de los ’Primeras’ y espera rival para los dieciseisavos este viernes",
+      "url": "https://riazor.org/depor-esquiva-debacle-copera-primeras-rival-viernes",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-04T10:30:39Z",
+      "kind": "article",
+      "summary": "Siete equipos de Primera han caído en las primeras rondas de la Copa del Rey y no estarán en el sorteo de dieciseisavos que se celebrará…",
+      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/02/hRdDo1h48o6XPw9Up.jpeg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "marca",
+          "title": "El Dépor sufre ante un Portugalete que mereció más",
+          "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
+          "publishedAt": "2026-12-02T20:11:12Z"
+        },
+        {
+          "sourceId": "la-voz",
+          "title": "El partido de leyendas en Abanca Riazor contará con Pandiani y Scaloni e incluirá una gran fiesta en el estadio al finalizar el encuentro",
+          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
+          "publishedAt": "2026-12-03T16:08:00Z"
+        },
+        {
+          "sourceId": "dxt-campeon",
+          "title": "La nueva colección del 120 aniversario del Dépor ya está a la venta en la web de Zara",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-nueva-coleccion-del-120-aniversario-del-depor-ya-esta-a-la-venta-en-la-web-de-zara-894437.html",
+          "publishedAt": "2026-12-02T23:34:12Z"
+        },
+        {
+          "sourceId": "marca",
+          "title": "Scaloni estará presente en el partido de leyendas contra el Madrid: \"Espero disfrutar de este día histórico\"",
+          "url": "https://marca.com/futbol/deportivo/2026/12/01/scaloni-estara-presente-partido-leyendas-madrid-espero-disfrutar-dia-historico.html",
+          "publishedAt": "2026-12-01T15:27:08Z"
+        }
+      ]
+    },
+    {
+      "id": "fed824386feb71ff",
+      "title": "El árbitro del Dépor-Racing de Santander: un veterano que pita al equipo blanquiazul desde 2011",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/el-arbitro-del-depor-racing-de-santander-un-veterano-que-pita-al-equipo-blanquiazul-desde-894869.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-04T10:24:32Z",
+      "kind": "article",
+      "summary": "Ricardo de Burgos será el encargado de dirigir el encuentro de este sábado en El Sardinero",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b12928d91184.r_d.1501-895-0.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "5aa6d1a8ef14168a",
+      "title": "Manuel Pablo exige un paso adelante al Fabril: \"Es un crecimiento que hay que hacer ya\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-04/manuel-pablo-exige-un-paso-adelante-al-fabril-es-un-crecimiento-que-hay-que-hacer-ya-894858.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-04T10:04:57Z",
+      "kind": "article",
+      "summary": "El técnico grancanario reclama mayor contundencia en las áreas para afrontar el exigente calendario hasta final de año",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/10/10/6aca732fb952b.r_d.1067-681-0.jpg",
+      "tags": [
+        "cantera"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "a6b6349eb37458d9",
       "title": "Rueda de prensa de Manuel Pablo previa al Fabril - Real Avilés Industrial",
@@ -187,7 +254,7 @@
       "alsoIn": []
     },
     {
-      "id": "bd45d5034b8c4d4e",
+      "id": "6545ea534d040b3e",
       "title": "El partido de leyendas en Abanca Riazor contará con Pandiani y Scaloni e incluirá una gran fiesta en el estadio al finalizar el encuentro",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
       "sourceId": "la-voz",
@@ -279,7 +346,7 @@
       "alsoIn": []
     },
     {
-      "id": "6545ea534d040b3e",
+      "id": "bd45d5034b8c4d4e",
       "title": "‘RC Deportivo × ZARA’: así es la nueva colección de ropa del 120 aniversario",
       "url": "https://riazor.org/deportivo-zara-nueva-coleccion-ropa-120-aniversario",
       "sourceId": "riazor",
@@ -2713,46 +2780,6 @@
       "tags": [
         "cantera",
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "161c0d1aef0dd00b",
-      "title": "El líder vuelve a Riazor ocho años después: hora, televisión y bajas del Dépor – Barça",
-      "url": "https://riazor.org/deportivo-barcelona-horario-tv-entradas-riazor",
-      "sourceId": "riazor",
-      "publishedAt": "2026-11-28T09:00:02Z",
-      "kind": "article",
-      "summary": "El Deportivo recibe al Barcelona el domingo 29 de noviembre a las 16:15 en Riazor. Hora, televisión, once probable, bajas de los dos…",
-      "thumbnailUrl": null,
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "f70cd90197dfa579",
-      "title": "Noche de veteranos del Dépor en el Plaza de A Coruña",
-      "url": "https://lavozdegalicia.es/noticia/coruna/2026/11/27/noche-veteranos-depor-plaza-coruna/00031795812227005175438.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-11-28T04:00:00Z",
-      "kind": "article",
-      "summary": "Es casualidad que este tradicional encuentro de Navidad coincida unas horas antes de unas elecciones generales y de un partido contra el…",
-      "thumbnailUrl": "https://cflvdg.avoz.es/sc/8jlzfPOwwOQR0uS7eDHYR4_35s4=/768x/2026/11/27/00121795812122639709124/Foto/HN28C12F3_214121.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "f02911194daea24f",
-      "title": "Hugo Ríos: \"Gilsanz fue muy importante para mí como entrenador y persona\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-11-28/hugo-rios-gilsanz-fue-muy-importante-para-mi-como-entrenador-y-persona-893091.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-28T04:00:00Z",
-      "kind": "article",
-      "summary": "El capitán del Fabril confía en revertir la mala dinámica de resultados. \"Esto va a cambiar más pronto que tarde\", asegura",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/25/6b06de991b724.jpg",
-      "tags": [
-        "cantera"
       ],
       "alsoIn": []
     }
