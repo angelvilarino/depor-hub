@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T21:04:14Z",
+  "updatedAt": "2026-12-04T21:32:43Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "9c0761580e9b0877",
+      "title": "Previa | El Dépor visita El Sardinero entre fantasmas y sus propios miedos",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/previa-el-depor-visita-el-sardinero-entre-fantasmas-y-sus-propios-miedos-894964.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-04T21:16:15Z",
+      "kind": "article",
+      "summary": "Previa y datos del Racing de Santander-Dépor de la jornada 15 de LaLiga EA Sports",
+      "thumbnailUrl": "img/news/2e77c0baf9fa2a36.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "d4a0a712bbf0855f",
       "title": "El parte médico del Racing antes de recibir al Dépor: Zabiri vuelve a entrenar, pero Pablo García es baja confirmada",
@@ -95,20 +109,6 @@
       "thumbnailUrl": "img/news/fb522935fd57dfda.webp",
       "tags": [
         "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a7cfdb43c827ca81",
-      "title": "José Alberto aparca la ‘piquilla’ ante el Dépor: «Para nosotros no hay ningún tipo de rivalidad ni cosas raras»",
-      "url": "https://riazor.org/jose-alberto-aparca-piquilla-depor-no-hay-rivalidad",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-04T12:30:13Z",
-      "kind": "article",
-      "summary": "El entrenador del Racing de Santander hizo balance en rueda de prensa antes de enfrentarse al Deportivo este fin de semana en El…",
-      "thumbnailUrl": "img/news/b8cf3f108fa76d7c.webp",
-      "tags": [
         "partido"
       ],
       "alsoIn": []
