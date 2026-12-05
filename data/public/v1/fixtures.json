@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:30:46Z",
+  "updatedAt": "2026-12-05T13:10:50Z",
   "season": "2026-27",
   "matches": [
     {
@@ -439,7 +439,7 @@
     {
       "id": 564772,
       "utcDate": "2026-12-05T13:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "home": {
@@ -457,11 +457,11 @@
         "crestUrl": "https://crests.football-data.org/560.png"
       },
       "score": {
-        "home": null,
-        "away": null,
+        "home": 0,
+        "away": 0,
         "halfTimeHome": null,
         "halfTimeAway": null,
-        "winner": null
+        "winner": "DRAW"
       },
       "deporIsHome": false,
       "venue": "Campos de Sport de El Sardinero",
