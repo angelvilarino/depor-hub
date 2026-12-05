@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:05:00Z",
+  "updatedAt": "2026-12-05T03:32:29Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -27,6 +27,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "5e92d14cbe577f82",
+      "title": "Rueda de prensa de Antonio Hidalgo previa al Real Racing Club - RC Deportivo",
+      "url": "https://youtube.com/watch?v=F5-eKbImP0Q",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-05T03:15:28Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/a1944b45dc4392bc.webp",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "9c0761580e9b0877",
       "title": "Previa | El Dépor visita El Sardinero entre fantasmas y sus propios miedos",
@@ -66,21 +81,6 @@
       "thumbnailUrl": "img/news/30cd09dd47ad4bcb.webp",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "63da5ef1a988522f",
-      "title": "Rueda de prensa de Antonio Hidalgo previa la Real Racing Club - RC Deportivo",
-      "url": "https://youtube.com/watch?v=-SHTXWx2V4k",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-04T18:28:13Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/4c1233f4938cc7f6.webp",
-      "tags": [
-        "partido",
-        "club"
       ],
       "alsoIn": []
     },
