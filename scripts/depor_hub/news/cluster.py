@@ -229,33 +229,34 @@ def assign_stable_ids(
 def merge_previous(
     clusters: list[StoryCluster], previous: list[m.NewsStory], now: datetime
 ) -> list[StoryCluster]:
-    by_url: dict[str, m.NewsStory] = {}
+    # Una URL puede estar referenciada por varias historias previas (una como
+    # principal y otra como `alsoIn`). Se indexan todas para que ninguna se
+    # vuelva a publicar como si fuera nueva.
+    by_url: dict[str, list[m.NewsStory]] = {}
     for story in previous:
         for url in _previous_urls(story):
-            by_url.setdefault(url, story)
+            by_url.setdefault(url, []).append(story)
     matched: set[str] = set()
     for cluster in clusters:
         member_urls = {member.url for member in cluster.members}
         for member in cluster.members:
-            old = by_url.get(member.url)
-            if old is None:
-                continue
-            matched.add(old.id)
-            for alt in [old, *old.also_in]:
-                if alt.url in member_urls:
-                    continue
-                if alt.source_id == cluster.representative.source_id:
-                    continue
-                if any(existing.url == alt.url for existing in cluster.extra_also):
-                    continue
-                cluster.extra_also.append(
-                    m.NewsAlsoIn(
-                        source_id=alt.source_id,
-                        title=alt.title,
-                        url=alt.url,
-                        published_at=alt.published_at,
+            for old in by_url.get(member.url, []):
+                matched.add(old.id)
+                for alt in [old, *old.also_in]:
+                    if alt.url in member_urls:
+                        continue
+                    if alt.source_id == cluster.representative.source_id:
+                        continue
+                    if any(existing.url == alt.url for existing in cluster.extra_also):
+                        continue
+                    cluster.extra_also.append(
+                        m.NewsAlsoIn(
+                            source_id=alt.source_id,
+                            title=alt.title,
+                            url=alt.url,
+                            published_at=alt.published_at,
+                        )
                     )
-                )
     cutoff = now - timedelta(days=14)
     for story in previous:
         if story.id in matched:
@@ -322,12 +323,39 @@ def _story_from_cluster(cluster: StoryCluster) -> m.NewsStory:
     )
 
 
+def _unique_stories(stories: list[m.NewsStory]) -> list[m.NewsStory]:
+    """Deja una sola tarjeta por URL y garantiza ids únicos.
+
+    La app usa el id como clave de la `SectionList`; un JSON con ids repetidos
+    rompe la lista en React Native. Se conserva la primera aparición (las
+    historias de clústeres vivos van antes que las conservadas del JSON previo)
+    y, si dos historias distintas comparten id, se reasigna uno estable.
+    """
+
+    urls: set[str] = set()
+    ids: set[str] = set()
+    unique: list[m.NewsStory] = []
+    for story in stories:
+        if story.url in urls:
+            continue
+        candidate = story
+        while candidate.id in ids:
+            candidate = candidate.model_copy(
+                update={"id": stable_id(f"{candidate.id}:{candidate.url}")}
+            )
+        urls.add(candidate.url)
+        ids.add(candidate.id)
+        unique.append(candidate)
+    return unique
+
+
 def build_stories(
     clusters: list[StoryCluster], previous: list[m.NewsStory], now: datetime
 ) -> list[m.NewsStory]:
     clusters = assign_stable_ids(clusters, previous)
     clusters = merge_previous(clusters, previous, now)
     stories = [_story_from_cluster(cluster) for cluster in clusters]
+    stories = _unique_stories(stories)
     stories.sort(key=lambda story: (story.published_at, story.id), reverse=True)
     return stories
 

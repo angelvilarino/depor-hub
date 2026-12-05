@@ -557,6 +557,56 @@ def test_cluster_ids_are_stable_between_runs():
     assert first[0].id == second[0].id
 
 
+def test_duplicate_previous_stories_collapse_to_one_card():
+    story = m.NewsStory(
+        id="dup",
+        title="Deportivo-Barcelona en directo",
+        url="https://dxt.test/directo",
+        source_id="a",
+        published_at="2026-10-27T13:00:00Z",
+    )
+    stories = build_stories([], previous=[story, story.model_copy(deep=True)], now=NOW)
+    assert [item.id for item in stories] == ["dup"]
+    assert len({item.url for item in stories}) == 1
+
+
+def test_distinct_stories_never_share_the_list_key():
+    first = m.NewsStory(
+        id="same",
+        title="Uno",
+        url="https://a.test/uno",
+        source_id="a",
+        published_at="2026-10-27T10:00:00Z",
+    )
+    second = m.NewsStory(
+        id="same",
+        title="Dos",
+        url="https://a.test/dos",
+        source_id="a",
+        published_at="2026-10-27T09:00:00Z",
+    )
+    stories = build_stories([], previous=[first, second], now=NOW)
+    assert len(stories) == 2
+    assert len({item.id for item in stories}) == 2
+    assert {item.url for item in stories} == {first.url, second.url}
+
+
+def test_live_cluster_replaces_the_previous_copy_of_the_same_url():
+    previous = m.NewsStory(
+        id="old",
+        title="Titular viejo",
+        url="https://a.test/1",
+        source_id="a",
+        published_at="2026-10-27T08:00:00Z",
+    )
+    stories = build_stories(
+        cluster_candidates([candidate(title="Titular nuevo")]), previous=[previous], now=NOW
+    )
+    assert len(stories) == 1
+    assert stories[0].title == "Titular nuevo"
+    assert stories[0].url == previous.url
+
+
 def test_retention_drops_old_stories_and_limits_to_150():
     def story(index: int, published: datetime) -> m.NewsStory:
         return m.NewsStory(

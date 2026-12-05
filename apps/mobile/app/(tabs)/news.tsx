@@ -20,6 +20,7 @@ import {
   tagOptions,
   todayKey,
   unreadCount,
+  uniqueStories,
   type NewsFilters,
   type NewsKindFilter,
   type NewsSection,
@@ -79,7 +80,7 @@ export default function NewsScreen() {
   const [undo, setUndo] = useState<{ ids: string[]; count: number } | null>(null);
   const debouncedQuery = useDebounced(query);
 
-  const stories = news.data?.stories ?? NO_STORIES;
+  const stories = useMemo(() => uniqueStories(news.data?.stories ?? NO_STORIES), [news.data]);
   const sources = news.data?.sources ?? NO_SOURCES;
   const effectiveFilters = useMemo(
     () => ({ ...filters, text: debouncedQuery }),

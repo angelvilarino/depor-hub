@@ -238,6 +238,20 @@ export function topHeadlines(stories: NewsStoryT[], limit = HOME_HEADLINES): New
   return out;
 }
 
+/** Una tarjeta por id y URL: la clave de la lista debe ser única en React Native. */
+export function uniqueStories(stories: NewsStoryT[]): NewsStoryT[] {
+  const ids = new Set<string>();
+  const urls = new Set<string>();
+  const unique: NewsStoryT[] = [];
+  for (const story of stories) {
+    if (ids.has(story.id) || urls.has(story.url)) continue;
+    ids.add(story.id);
+    urls.add(story.url);
+    unique.push(story);
+  }
+  return unique;
+}
+
 export function sourceOptions(stories: NewsStoryT[], sources: NewsSourceT[]): SourceOption[] {
   const counts = new Map<string, number>();
   for (const story of stories) {

@@ -17,6 +17,7 @@ import {
   todayKey,
   topHeadlines,
   unreadCount,
+  uniqueStories,
 } from '@/features/news/logic';
 
 const NOW = Date.parse('2026-10-27T12:00:00Z');
@@ -143,6 +144,18 @@ describe('lógica de noticias', () => {
     ];
     expect(topHeadlines(stories).map((entry) => entry.id)).toEqual(['a', 'd', 'e', 'f', 'g']);
     expect(topHeadlines(stories, 2)).toHaveLength(2);
+  });
+
+  it('elimina historias repetidas para que la clave de la lista sea única', () => {
+    const stories = [
+      story({ id: 'a', url: 'https://e.test/1' }),
+      story({ id: 'a', url: 'https://e.test/1' }),
+      story({ id: 'b', url: 'https://e.test/1' }),
+      story({ id: 'b', url: 'https://e.test/2' }),
+      story({ id: 'c', url: 'https://e.test/3' }),
+    ];
+    expect(uniqueStories(stories).map((entry) => entry.id)).toEqual(['a', 'b', 'c']);
+    expect(uniqueStories([])).toEqual([]);
   });
 
   it('lista solo las fuentes y etiquetas presentes, por volumen', () => {
