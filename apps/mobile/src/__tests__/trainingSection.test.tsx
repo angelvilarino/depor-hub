@@ -136,7 +136,7 @@ describe('Ciudad deportiva (TrainingSection)', () => {
 
     expect(screen.getByText('140.000 m²')).toBeTruthy();
     expect(screen.getByText('Gimnasio de alto rendimiento')).toBeTruthy();
-    expect(screen.getAllByText(/Pendiente de verificación/).length).toBeGreaterThanOrEqual(2);
+    expect(screen.queryAllByText(/Pendiente de verificación/)).toHaveLength(0);
     expect(screen.getByTestId('training-gallery-carousel')).toBeTruthy();
     expect(screen.getByTestId('carousel-counter')).toHaveTextContent('1/2');
     expect(screen.getByRole('button', { name: 'Cómo llegar' })).toBeTruthy();

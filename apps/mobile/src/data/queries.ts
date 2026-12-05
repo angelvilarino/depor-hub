@@ -40,12 +40,19 @@ export async function optionalDocument<T>(name: string, read: () => Promise<T>):
 }
 
 function useData<T extends z.ZodType>(name: string, schema: T) {
+  const fixtures = name === 'fixtures.json';
   return useQuery({
     // La URL forma parte de la clave: la caché de GitHub Pages no se mezcla con la local.
     queryKey: ['data', DATA_BASE_URL, name],
     queryFn: () => fetchData(name, schema),
     // En desarrollo queremos ver los cambios de data/public al recargar, sin esperar 5 minutos.
-    staleTime: __DEV__ ? 0 : STALE_TIME,
+    // Los fixtures caducan antes: un partido recién terminado no debe quedar oculto
+    // por una caché de 5 minutos (ADR 0047).
+    staleTime: __DEV__ ? 0 : fixtures ? 60_000 : STALE_TIME,
+    // Calendario e Inicio fuerzan una comprobación al volver a primer plano,
+    // incluso dentro de la ventana de staleTime.
+    refetchOnWindowFocus: fixtures ? 'always' : true,
+    refetchOnReconnect: fixtures ? 'always' : true,
     gcTime: GC_TIME,
     // No reintentar lo que no se arregla reintentando.
     // Un solo reintento: con 8 s de timeout el peor caso baja de ~45 s a ~16 s.

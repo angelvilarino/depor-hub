@@ -94,34 +94,114 @@
       "role": "player",
       "from": "2026",
       "to": null,
-      "appearances": 7,
+      "appearances": 12,
       "goals": 0,
       "assists": null,
-      "minutes": 573,
-      "yellowCards": 3,
+      "minutes": 937,
+      "yellowCards": 4,
       "redCards": 1,
       "seasons": [
         {
           "season": "2026-27",
-          "appearances": 7,
+          "appearances": 12,
           "goals": 0,
           "assists": null,
-          "minutes": 573,
-          "yellowCards": 3,
+          "minutes": 937,
+          "yellowCards": 4,
           "redCards": 1
         }
       ]
     }
   ],
   "careerTotals": {
-    "appearances": 49,
+    "appearances": 54,
     "goals": 0,
     "assists": null,
-    "minutes": 3932,
-    "yellowCards": 8,
+    "minutes": 4296,
+    "yellowCards": 9,
     "redCards": 1
   },
   "deporMatches": [
+    {
+      "date": "2026-11-29",
+      "opponent": "Barcelona",
+      "opponentCrestUrl": null,
+      "competition": "LaLiga",
+      "home": true,
+      "teamGoals": 1,
+      "opponentGoals": 5,
+      "result": "L",
+      "started": true,
+      "minutes": 71,
+      "goals": 0,
+      "assists": null,
+      "yellowCards": 0,
+      "redCards": 0
+    },
+    {
+      "date": "2026-11-21",
+      "opponent": "Alavés",
+      "opponentCrestUrl": null,
+      "competition": "LaLiga",
+      "home": false,
+      "teamGoals": 1,
+      "opponentGoals": 3,
+      "result": "L",
+      "started": false,
+      "minutes": 30,
+      "goals": 0,
+      "assists": null,
+      "yellowCards": 0,
+      "redCards": 0
+    },
+    {
+      "date": "2026-11-07",
+      "opponent": "Espanyol",
+      "opponentCrestUrl": null,
+      "competition": "LaLiga",
+      "home": false,
+      "teamGoals": 0,
+      "opponentGoals": 0,
+      "result": "D",
+      "started": true,
+      "minutes": 89,
+      "goals": 0,
+      "assists": null,
+      "yellowCards": 1,
+      "redCards": 0
+    },
+    {
+      "date": "2026-11-02",
+      "opponent": "Osasuna",
+      "opponentCrestUrl": null,
+      "competition": "LaLiga",
+      "home": true,
+      "teamGoals": 2,
+      "opponentGoals": 1,
+      "result": "W",
+      "started": true,
+      "minutes": 90,
+      "goals": 0,
+      "assists": null,
+      "yellowCards": 0,
+      "redCards": 0
+    },
+    {
+      "date": "2026-10-24",
+      "opponent": "Atlético de Madrid",
+      "opponentCrestUrl": null,
+      "competition": "LaLiga",
+      "home": false,
+      "teamGoals": 0,
+      "opponentGoals": 1,
+      "result": "L",
+      "started": true,
+      "minutes": 84,
+      "goals": 0,
+      "assists": null,
+      "yellowCards": 0,
+      "redCards": 0
+    },
     {
       "date": "2026-10-11",
       "opponent": "Real Sociedad",
@@ -287,19 +367,19 @@
     "career": {
       "source": "BDFutbol",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26",
+      "capturedAt": "2026-12-05",
       "url": null
     },
     "careerTotals": {
       "source": "BDFutbol",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26",
+      "capturedAt": "2026-12-05",
       "url": null
     },
     "deporMatches": {
       "source": "BDFutbol",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26",
+      "capturedAt": "2026-12-05",
       "url": null
     }
   }

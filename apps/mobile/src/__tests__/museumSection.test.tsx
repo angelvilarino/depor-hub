@@ -151,7 +151,7 @@ describe('Museo (MuseoSection)', () => {
     expect(screen.getByText('custom_service_key')).toBeTruthy();
     expect(screen.getByText('Acceso por la puerta del Estadio ABANCA-RIAZOR.')).toBeTruthy();
     expect(screen.getByTestId('museum-room-blanca')).toBeTruthy();
-    expect(screen.getAllByText(/Pendiente de verificación/).length).toBeGreaterThanOrEqual(1);
+    expect(screen.queryAllByText(/Pendiente de verificación/)).toHaveLength(0);
     expect(screen.getByTestId('museum-gallery-carousel')).toBeTruthy();
 
     await fireEvent.press(screen.getByRole('button', { name: 'Camiseta del título de Liga' }));

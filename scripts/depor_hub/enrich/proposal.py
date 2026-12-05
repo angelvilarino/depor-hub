@@ -823,6 +823,134 @@ def collect_player(
     return proposal
 
 
+def collect_matches(
+    player: m.Player,
+    bdf: BDFutbolClient | None,
+    wd: WikidataClient | None = None,
+    previous_matches: list[dict[str, Any]] | None = None,
+    previous_career: list[dict[str, Any]] | None = None,
+) -> PlayerProposal:
+    """Recolecta solo lo que cambia jornada a jornada: partidos, totales y carrera.
+
+    Pensado para ``enrich --only-matches``: no consulta fotos, redes ni datos
+    biográficos, así que puede correr a diario sin reescribir medio fichero. Si
+    BDFutbol falla para un jugador, devuelve una propuesta sin decisiones y el
+    llamador conserva lo que ya estaba publicado.
+    """
+    proposal = PlayerProposal(player_id=player.id, name=player.name)
+    if bdf is None:
+        proposal.notes.append("BDFutbol: omitido (--no-bdfutbol)")
+        return proposal
+
+    wd_data: WikidataData | None = None
+    if wd is not None:
+        try:
+            entity = wd.resolve(player.name, player.date_of_birth)
+            if entity is not None:
+                wd_data = wd.extract(entity)
+        except Exception as exc:  # Wikidata solo aporta alias; no bloquea los partidos
+            proposal.notes.append(f"Wikidata: {exc}")
+
+    candidate: Candidate | None = None
+    profile: Profile | None = None
+    matches: list[MatchData] = []
+    try:
+        aliases = tuple(
+            term
+            for term in ([wd_data.label, *wd_data.aliases] if wd_data else [])
+            if term
+        )
+        candidate = bdf.resolve(player.name, player.date_of_birth, aliases)
+        near_match = False
+        if candidate is None:
+            candidate = bdf.resolve_near(player.name, player.date_of_birth)
+            near_match = candidate is not None
+            if candidate is None:
+                proposal.notes.append("BDFutbol: sin candidato con fecha de nacimiento exacta")
+        if candidate is not None:
+            profile = bdf.profile(candidate)
+            if (
+                player.date_of_birth
+                and profile.date_of_birth
+                and profile.date_of_birth != player.date_of_birth
+            ):
+                if near_match:
+                    proposal.notes.append(
+                        f"BDFutbol: la ficha tiene {profile.date_of_birth}, no "
+                        f"{player.date_of_birth}; se acepta solo para carrera/partidos "
+                        "(mismo jugador y mismo club, fecha casi idéntica)"
+                    )
+                else:
+                    proposal.notes.append(
+                        f"BDFutbol: la ficha tiene {profile.date_of_birth}, no "
+                        f"{player.date_of_birth}; se descarta"
+                    )
+                    profile = None
+                    candidate = None
+            if profile is not None:
+                proposal.bdf = profile
+                proposal.source_urls["BDFutbol"] = candidate.url
+                try:
+                    matches = bdf.matches(candidate)
+                except Exception as exc:  # una fuente secundaria no tumba al jugador
+                    proposal.notes.append(f"BDFutbol partidos: {exc}")
+    except Exception as exc:
+        proposal.notes.append(f"BDFutbol: {exc}")
+
+    if profile is not None and profile.career:
+        confidence = (
+            "cross_checked" if wd_data and _career_overlap(profile.career, wd_data.career)
+            else "single_source"
+        )
+        if previous_career:
+            crests = {
+                (_norm(str(row.get("club") or "")), str(row.get("from") or "")): row.get(
+                    "crest_url"
+                )
+                for row in previous_career
+            }
+            for entry in profile.career:
+                if entry.crest_url is None:
+                    entry.crest_url = crests.get((_norm(entry.club), entry.from_ or ""))
+        proposal.decisions["career"] = Decision(
+            value=profile.career,
+            confidence=confidence,
+            sources=("BDFutbol", "Wikidata") if confidence == "cross_checked" else ("BDFutbol",),
+            urls=(profile.url, wd_data.url if wd_data else ""),
+        )
+    if profile is not None:
+        totals = profile.totals
+        if not any(v is not None for v in totals.values()):
+            totals = _totals_from_seasons(profile.seasons)
+        if any(v is not None for v in totals.values()):
+            proposal.decisions["career_totals"] = Decision(
+                value=totals,
+                confidence="single_source",
+                sources=("BDFutbol",),
+                urls=(profile.url,),
+            )
+    if matches:
+        if previous_matches:
+            crests = {
+                (str(row.get("date")), _norm(str(row.get("opponent") or ""))): row.get(
+                    "opponent_crest_url"
+                )
+                for row in previous_matches
+            }
+            for match in matches:
+                if match.opponent_crest_url is None:
+                    match.opponent_crest_url = crests.get(
+                        (match.date, _norm(match.opponent))
+                    )
+        proposal.decisions["depor_matches"] = Decision(
+            value=matches,
+            confidence="single_source",
+            sources=("BDFutbol",),
+            urls=(f"{bdfutbol.BASE}/es/p/{candidate.bdf_id}.html",) if candidate else (),
+        )
+    return proposal
+
+
 def build_proposals(
     squad: m.Squad,
     bdf: BDFutbolClient | None,
@@ -1012,6 +1140,7 @@ __all__ = [
     "EnrichmentProposal",
     "PlayerProposal",
     "build_proposals",
+    "collect_matches",
     "collect_player",
     "load_manual",
     "merge_extras",

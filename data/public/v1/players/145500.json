@@ -237,6 +237,38 @@
   },
   "deporMatches": [
     {
+      "date": "2026-12-02",
+      "opponent": "Portugalete",
+      "opponentCrestUrl": null,
+      "competition": "COP",
+      "home": false,
+      "teamGoals": 3,
+      "opponentGoals": 2,
+      "result": "W",
+      "started": true,
+      "minutes": 90,
+      "goals": 0,
+      "assists": null,
+      "yellowCards": 0,
+      "redCards": 0
+    },
+    {
+      "date": "2026-10-29",
+      "opponent": "Auriense",
+      "opponentCrestUrl": null,
+      "competition": "COP",
+      "home": false,
+      "teamGoals": 3,
+      "opponentGoals": 0,
+      "result": "W",
+      "started": true,
+      "minutes": 90,
+      "goals": 0,
+      "assists": null,
+      "yellowCards": 0,
+      "redCards": 0
+    },
+    {
       "date": "2026-05-31",
       "opponent": "Las Palmas",
       "opponentCrestUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/20/UD_Las_Palmas_logo.svg/120px-UD_Las_Palmas_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -705,19 +737,19 @@
     "career": {
       "source": "BDFutbol + Wikidata",
       "confidence": "cross_checked",
-      "capturedAt": "2026-10-26",
+      "capturedAt": "2026-12-05",
       "url": null
     },
     "careerTotals": {
       "source": "BDFutbol",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26",
+      "capturedAt": "2026-12-05",
       "url": null
     },
     "deporMatches": {
       "source": "BDFutbol",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26",
+      "capturedAt": "2026-12-05",
       "url": null
     }
   }

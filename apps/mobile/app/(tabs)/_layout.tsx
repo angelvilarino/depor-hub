@@ -1,6 +1,8 @@
 import { Ionicons } from '@expo/vector-icons';
 import { router, Tabs } from 'expo-router';
+import { View } from 'react-native';
 import { Pressable } from '@/components/Pressable';
+import { SourcesHeaderAction } from '@/components/SourcesHeaderAction';
 import { useTranslation } from 'react-i18next';
 import { minTouch, spacing } from '@/theme/tokens';
 import { useTheme } from '@/theme/useTheme';
@@ -13,6 +15,9 @@ const TABS: { name: string; key: string; icon: IconName }[] = [
   { name: 'news', key: 'news', icon: 'newspaper-outline' },
   { name: 'club', key: 'club', icon: 'shield-outline' },
 ];
+
+/** Pantallas con fotos de terceros: «i» de fuentes + engranaje en el mismo borde. */
+const WITH_SOURCES = new Set(['index', 'team', 'club']);
 
 export default function TabsLayout() {
   const { colors } = useTheme();
@@ -38,6 +43,14 @@ export default function TabsLayout() {
           name={name}
           options={{
             title: t(`tabs.${key}`),
+            headerRight: WITH_SOURCES.has(name)
+              ? () => (
+                  <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+                    <SourcesHeaderAction />
+                    <SettingsHeaderAction />
+                  </View>
+                )
+              : undefined,
             tabBarIcon: ({ focused, size }) => (
               <Ionicons
                 name={icon}

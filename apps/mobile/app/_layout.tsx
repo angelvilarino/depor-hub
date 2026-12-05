@@ -8,6 +8,7 @@ import { useTranslation } from 'react-i18next';
 import { DataProvider } from '@/data/DataProvider';
 import { RouteErrorBoundary } from '@/components/RouteErrorBoundary';
 import { ReminderSync } from '@/features/reminders/ReminderSync';
+import { SourcesHeaderAction } from '@/components/SourcesHeaderAction';
 import i18n, { resolveLanguage } from '@/i18n';
 import { markStartup } from '@/perf/startup';
 import { useSettings } from '@/store/settings';
@@ -72,17 +73,45 @@ export default function RootLayout() {
             options={{ presentation: 'modal', title: t('settings.title') }}
           />
           <Stack.Screen name="match/[id]" options={{ title: t('match.title') }} />
-          <Stack.Screen name="player/[id]" options={{ title: t('player.title') }} />
-          <Stack.Screen name="coach" options={{ title: t('coach.title') }} />
-          <Stack.Screen name="rival/[teamId]" options={{ title: t('home.rivalProfile') }} />
-          <Stack.Screen name="club/[section]" options={{ title: t('tabs.club') }} />
+          <Stack.Screen
+            name="player/[id]"
+            options={{
+              title: t('player.title'),
+              headerRight: () => <SourcesHeaderAction />,
+            }}
+          />
+          <Stack.Screen
+            name="coach"
+            options={{ title: t('coach.title'), headerRight: () => <SourcesHeaderAction /> }}
+          />
+          <Stack.Screen
+            name="rival/[teamId]"
+            options={{
+              title: t('home.rivalProfile'),
+              headerRight: () => <SourcesHeaderAction />,
+            }}
+          />
+          <Stack.Screen
+            name="club/[section]"
+            options={{ title: t('tabs.club'), headerRight: () => <SourcesHeaderAction /> }}
+          />
           <Stack.Screen
             name="club/himno/[id]"
-            options={{ title: t('club.sections.himnos.title') }}
+            options={{
+              title: t('club.sections.himnos.title'),
+              headerRight: () => <SourcesHeaderAction />,
+            }}
           />
           <Stack.Screen
             name="club/titulo/[slug]"
-            options={{ title: t('club.sections.titulos.title') }}
+            options={{
+              title: t('club.sections.titulos.title'),
+              headerRight: () => <SourcesHeaderAction />,
+            }}
+          />
+          <Stack.Screen
+            name="sources"
+            options={{ presentation: 'modal', title: t('sources.title') }}
           />
           <Stack.Screen name="about" options={{ presentation: 'modal', title: t('about.title') }} />
         </Stack>

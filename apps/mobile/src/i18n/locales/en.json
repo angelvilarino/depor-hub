@@ -17,7 +17,8 @@
       "cross_checked": "cross-checked",
       "single_source": "single source",
       "estimated": "estimated"
-    }
+    },
+    "clearFilters": "Clear"
   },
   "settings": {
     "title": "Settings",
@@ -46,7 +47,9 @@
     "videos": "Videos",
     "videosOn": "Allow",
     "videosOff": "Block",
-    "videosHint": "The YouTube player only loads after you allow it, and only when you press play. You can revoke it at any time."
+    "videosHint": "The YouTube player only loads after you allow it, and only when you press play. You can revoke it at any time.",
+    "sources": "Sources & credits",
+    "sourcesHint": "Where every fact and image comes from"
   },
   "data": {
     "loading": "Loading data…",
@@ -162,7 +165,8 @@
       "sourceLink": "View source at BDFutbol",
       "meetingsNote": "Crests and score · most recent first",
       "coachSource": "Source: football-data.org",
-      "meetingA11y": "{{date}}, {{competition}}: {{home}} {{homeGoals}} to {{awayGoals}} {{away}}. Depor: {{result}}."
+      "meetingA11y": "{{date}}, {{competition}}: {{home}} {{homeGoals}} to {{awayGoals}} {{away}}. Depor: {{result}}.",
+      "headToHeadNote": "All competitive matches"
     },
     "seasonCard": {
       "position": "Position",
@@ -1156,5 +1160,37 @@
     "licensesIntro": "{{count}} third-party packages grouped into {{groups}} licences, generated from package-lock.json.",
     "youtube": "YouTube players",
     "youtubePrivacy": "Anthems use the YouTube no-cookie player (youtube-nocookie.com). The video only loads after you press play; the cover thumbnail is served from i.ytimg.com. When you play a video, YouTube may log technical data under its own terms."
+  },
+  "sources": {
+    "title": "Sources & credits",
+    "intro": "This project is unofficial. Each block lists the source behind the data, its licence or condition and where to check it. Unknown values stay null: nothing is invented.",
+    "open": "Open source",
+    "imagesTitle": "Linked images",
+    "imagesHint": "Generated from the JSON metadata: author, licence and original record. Deduplicated by author and source.",
+    "noImages": "There are no images with credit metadata yet.",
+    "license": "Licence: {{license}}",
+    "original": "View original record",
+    "unknownAuthor": "Uncredited",
+    "note": "Images and articles are linked from their origin; the repository stores no binaries and does not redistribute third-party content.",
+    "groups": {
+      "matches": "Matches & standings",
+      "squad": "Squad & profiles",
+      "news": "News",
+      "club": "Club",
+      "history": "History & titles",
+      "images": "Images & videos",
+      "weather": "Weather",
+      "crests": "Club crests"
+    },
+    "licenses": {
+      "matches": "Competition data from the free tier; shown with attribution.",
+      "squad": "Sports facts from public profiles. Wikipedia under CC BY-SA; Wikidata under CC0; official photo linked only.",
+      "news": "Headline, summary and thumbnail as published by the feed. The app links to the original article and does not redistribute the body.",
+      "club": "Club data and editorial media linked from the official site. Official photos and logos are not relicensed.",
+      "history": "Historical facts and honours; Wikipedia text under CC BY-SA.",
+      "images": "Every image keeps its author, licence and original record. Linked only; not copied into the repository.",
+      "weather": "Weather forecast under CC BY 4.0. Only with verified coordinates.",
+      "crests": "Crests linked at 96 px. If no reliable crest exists, the app draws a monogram."
+    }
   }
 }

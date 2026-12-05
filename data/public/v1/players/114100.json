@@ -94,19 +94,19 @@
       "role": "player",
       "from": "2026",
       "to": null,
-      "appearances": 4,
+      "appearances": 5,
       "goals": 1,
       "assists": null,
-      "minutes": 69,
+      "minutes": 78,
       "yellowCards": 0,
       "redCards": 0,
       "seasons": [
         {
           "season": "2026-27",
-          "appearances": 4,
+          "appearances": 5,
           "goals": 1,
           "assists": null,
-          "minutes": 69,
+          "minutes": 78,
           "yellowCards": 0,
           "redCards": 0
         }
@@ -114,14 +114,46 @@
     }
   ],
   "careerTotals": {
-    "appearances": 57,
+    "appearances": 58,
     "goals": 17,
     "assists": null,
-    "minutes": 2664,
+    "minutes": 2673,
     "yellowCards": 9,
     "redCards": 0
   },
   "deporMatches": [
+    {
+      "date": "2026-12-02",
+      "opponent": "Portugalete",
+      "opponentCrestUrl": null,
+      "competition": "COP",
+      "home": false,
+      "teamGoals": 3,
+      "opponentGoals": 2,
+      "result": "W",
+      "started": true,
+      "minutes": 70,
+      "goals": 1,
+      "assists": null,
+      "yellowCards": 0,
+      "redCards": 0
+    },
+    {
+      "date": "2026-11-29",
+      "opponent": "Barcelona",
+      "opponentCrestUrl": null,
+      "competition": "LaLiga",
+      "home": true,
+      "teamGoals": 1,
+      "opponentGoals": 5,
+      "result": "L",
+      "started": false,
+      "minutes": 9,
+      "goals": 0,
+      "assists": null,
+      "yellowCards": 0,
+      "redCards": 0
+    },
     {
       "date": "2026-09-16",
       "opponent": "Sevilla",
@@ -1119,19 +1151,19 @@
     "career": {
       "source": "BDFutbol + Wikidata",
       "confidence": "cross_checked",
-      "capturedAt": "2026-10-26",
+      "capturedAt": "2026-12-05",
       "url": null
     },
     "careerTotals": {
       "source": "BDFutbol",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26",
+      "capturedAt": "2026-12-05",
       "url": null
     },
     "deporMatches": {
       "source": "BDFutbol",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26",
+      "capturedAt": "2026-12-05",
       "url": null
     }
   }

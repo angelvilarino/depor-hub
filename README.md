@@ -2,7 +2,7 @@
 
 Proyecto de aficionados sin vinculación oficial con el Real Club Deportivo de La Coruña, S.A.D.
 
-App Expo (React Native + TypeScript) con datos públicos del Depor: Inicio con identidad Cartel + Prensa, resultado y cuenta atrás, ficha del rival con histórico BDFutbol, temporada interactiva, prensa con noticias agrupadas, calendario, plantilla y fichas enriquecidas, vídeos, redes oficiales y ficha completa del club (historia, himnos, escudo, equipaciones, estadio, museo, junta, palmarés y enlaces). Las estadísticas y fotos individuales de rivales se omiten al no usar una fuente gratuita verificada para 2026/27. Los datos se publican como JSON estático en GitHub Pages; la app no contiene claves.
+App Expo (React Native + TypeScript) con datos públicos del Depor: Inicio con identidad Cartel + Prensa, resultado y cuenta atrás, ficha del rival con histórico BDFutbol, temporada interactiva, prensa con noticias agrupadas, calendario, plantilla y fichas enriquecidas, vídeos, redes oficiales y ficha completa del club (historia, himnos, escudo, equipaciones, estadio, museo, junta, palmarés y enlaces). Todas las fuentes, licencias y créditos de imagen se consultan en **Ajustes → Fuentes y créditos**. Las estadísticas y fotos individuales de rivales se omiten al no usar una fuente gratuita verificada para 2026/27. Los datos se publican como JSON estático en GitHub Pages; la app no contiene claves.
 
 ## Requisitos
 
@@ -24,7 +24,7 @@ npm run mobile      # sirve data/public en local y arranca Expo
 
 ## Estado de Actions y actualización local
 
-**Actions está reactivado (17-nov-2026)** y los crons publican y despliegan Pages. La cadencia es: Data una vez al día (`0 6 * * *`) y cada 10 min en la ventana de un partido del Depor (supervisor `data-matchday.yml`), News cada 30 min, Rivals los lunes a las 22:00 UTC y Health una vez al día a las 07:00 UTC. El Club es estático y se publica a mano. Data, News y Rivals comparten el grupo `main-write` y despliegan con el workflow reutilizable `publish.yml`; las acciones de las workflows están fijadas por SHA. La operación y la verificación están en [`docs/operations.md`](docs/operations.md).
+**Actions está reactivado (17-nov-2026)** y los crons publican y despliegan Pages. La cadencia es: Data una vez al día (`0 6 * * *`) y cada 10 min en la ventana de un partido del Depor (supervisor `data-matchday.yml`), News cada 30 min, Rivals los lunes a las 22:00 UTC y Health una vez al día a las 07:00 UTC. Las estadísticas de jugador (`careerTotals` y partidos) se actualizan con `squad-stats.yml`: lunes a las 08:00 UTC, a mano y tras un `Data refresh` con un partido terminado en las últimas 36 h. El Club es estático y se publica a mano. Data, News, Rivals y Squad stats comparten el grupo `main-write` y despliegan con el workflow reutilizable `publish.yml`; las acciones de las workflows están fijadas por SHA. La operación y la verificación están en [`docs/operations.md`](docs/operations.md).
 
 La actualización también se puede lanzar a mano y en local:
 
@@ -53,6 +53,8 @@ python -m depor_hub.cli ingest --if-due             # refresca solo si toca (10 
 python -m depor_hub.cli schemas                     # regenera packages/schemas
 python -m depor_hub.cli enrich                      # propone carrera/estadísticas/escudos (no aplica)
 python -m depor_hub.cli enrich --apply              # aplica y actualiza el JSON público
+python -m depor_hub.cli enrich --only-matches       # solo partidos, totales y temporada actual
+python -m depor_hub.cli enrich --only-matches --dry-run  # informe sin escribir
 python -m depor_hub.cli enrich --apply --offline    # repite desde data/raw/enrich
 python -m depor_hub.cli enrich --apply --no-crests  # sin resolver escudos
 python -m depor_hub.cli coach                       # regenera la ficha del entrenador y el staff

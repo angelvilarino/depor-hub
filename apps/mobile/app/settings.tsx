@@ -175,6 +175,25 @@ export default function SettingsScreen() {
       </Card>
 
       <Card>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={t('settings.sources')}
+          onPress={() => router.push('/sources')}
+          style={styles.linkRow}
+        >
+          <View style={{ flex: 1, gap: spacing.xs }}>
+            <Text style={{ color: colors.text, ...text.bodyLarge, fontWeight: '600' }}>
+              {t('settings.sources')}
+            </Text>
+            <Text style={{ color: colors.textMuted, ...text.body }}>
+              {t('settings.sourcesHint')}
+            </Text>
+          </View>
+          <Ionicons name="chevron-forward" size={20} color={colors.textMuted} />
+        </Pressable>
+      </Card>
+
+      <Card>
         <BodyText muted>
           {t('settings.version')}: {Constants.expoConfig?.version ?? '—'}
         </BodyText>

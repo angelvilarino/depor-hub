@@ -496,3 +496,17 @@ OK: **87** · locales: **0** · rotas: **43** · bloqueadas: **0** · ausentes: 
 > `/images/scn1tr4b/production/*.jpg` responden 200, por lo que se interpreta como una
 > caída externa del CDN. No se han sustituido ni eliminado esas URLs: la app ya usa el
 > patrón de respaldo cuando falta la imagen.
+
+## Fuentes dentro de la app
+
+Desde la ADR 0047 la app no pinta créditos ni «Fuente: …» en cada ficha. Todo se
+consulta en **Ajustes → Fuentes y créditos** (`/sources`), agrupado por partidos,
+plantilla, noticias, club, historia, imágenes, tiempo y escudos. Cada grupo
+declara fuente, licencia o condición y enlace.
+
+La lista de imágenes no es manual: `apps/mobile/src/features/credits/logic.ts`
+recorre los documentos ya descargados (`club`, `news`, `squad`, `titles` y
+`rivalries`), recoge `credit`, `author`, `license`, `licenseUrl`, `sourceUrl` y
+`caption`, ignora vídeos y deduplica por autor + ficha original. Los metadatos
+siguen viviendo en los JSON; la pantalla solo los presenta. Las pantallas con
+fotos de terceros muestran un icono «i» de 44 pt que abre esa sección filtrada.

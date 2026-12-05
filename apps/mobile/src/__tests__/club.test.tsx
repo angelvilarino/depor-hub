@@ -188,7 +188,7 @@ describe('pestaña Club', () => {
     ).toHaveLength(3);
   });
 
-  it('renders a verified historical shirt photo with visible credit and SVG fallback', async () => {
+  it('renders a verified historical shirt photo without visible credit and keeps the SVG fallback', async () => {
     mockParams = { section: 'equipaciones' };
     const season = clubData.kits.find((item) => item.season === '1999-00')!;
     mockUseClub.mockReturnValueOnce(query({ ...clubData, kits: [season] }));
@@ -200,8 +200,8 @@ describe('pestaña Club', () => {
     expect(image.props.source).toEqual([{ uri: season.kits[0]!.media!.url }]);
     expect(season.kits[0]!.image).toMatch(/\.svg$/);
     expect(
-      screen.getByLabelText('Crédito de imagen: Magno2002 / Wikimedia Commons · Magno2002 · CC0'),
-    ).toBeTruthy();
+      screen.queryByLabelText('Crédito de imagen: Magno2002 / Wikimedia Commons · Magno2002 · CC0'),
+    ).toBeNull();
 
     fireEvent(image, 'onError', { nativeEvent: { error: 'network' } });
     await waitFor(() => {
@@ -273,8 +273,8 @@ describe('secciones del Club', () => {
     expect(screen.getAllByText('1906-1908').length).toBeGreaterThan(0);
     expect(screen.getByText('Década destacada · 1900s')).toBeTruthy();
     expect(
-      screen.getAllByLabelText('Crédito de imagen: Fuente: 1000logos.net · Licencia no verificada'),
-    ).toHaveLength(1);
+      screen.queryAllByLabelText('Crédito de imagen: Fuente: 1000logos.net · Licencia no verificada'),
+    ).toHaveLength(0);
 
     fireEvent.press(screen.getByLabelText('Escudo siguiente'));
     await waitFor(() => {
@@ -300,10 +300,10 @@ describe('secciones del Club', () => {
     expect(screen.getByTestId('kit-2026-27-home-image')).toBeTruthy();
     expect(screen.getByTestId('kit-2026-27-away-image')).toBeTruthy();
     expect(
-      screen.getByLabelText(
+      screen.queryByLabelText(
         'Crédito de imagen: Foto de producto: Deportienda · Derechos reservados',
       ),
-    ).toBeTruthy();
+    ).toBeNull();
     expect(screen.getAllByText('Ilustración').length).toBeGreaterThan(0);
 
     fireEvent.press(screen.getByLabelText('Ir a la década de 1980s'));
@@ -457,9 +457,7 @@ describe('secciones del Club', () => {
 
     fireEvent.press(screen.getByLabelText('Ver imagen ampliada de Foto de ejemplo'));
     expect(screen.queryByLabelText('Ver imagen ampliada de Foto sin verificar')).toBeNull();
-    expect(screen.getAllByLabelText('Crédito de imagen: Foto de ejemplo').length).toBeGreaterThan(
-      0,
-    );
+    expect(screen.queryAllByLabelText('Crédito de imagen: Foto de ejemplo')).toHaveLength(0);
     await waitFor(() => {
       expect(screen.getByTestId('club-photo-fullscreen-viewer')).toBeTruthy();
     });
@@ -618,7 +616,7 @@ describe('secciones del Club', () => {
     expect(screen.getAllByTestId('title-edition-link')).toHaveLength(3);
     // …y las otras 18 solo muestran la tarjeta con su aviso.
     expect(screen.getAllByTestId('title-edition-pending')).toHaveLength(18);
-    expect(screen.getAllByText('Pendiente de verificación')).toHaveLength(18);
+    expect(screen.queryAllByText('Pendiente de verificación')).toHaveLength(0);
     // Los bloques ricos ya no se duplican en la lista.
     expect(screen.queryByText('Entrenador: Arsenio Iglesias')).toBeNull();
     expect(screen.queryByText('Plantilla de la temporada campeona')).toBeNull();

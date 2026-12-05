@@ -1466,6 +1466,74 @@ def _apply_to_public(
     return changed
 
 
+def _enrich_only_matches(
+    args: argparse.Namespace,
+    squad: m.Squad,
+    bdf: bdfutbol.BDFutbolClient | None,
+    wd: wikidata.WikidataClient | None,
+) -> int:
+    """Actualiza partidos, totales y carrera sin volver a enriquecer la ficha entera.
+
+    Es la pasada barata que puede correr tras cada jornada. Conserva los datos que
+    BDFutbol no responda para un jugador y mantiene los escudos ya resueltos.
+    """
+    extras_path = Path(args.extras)
+    previous = proposal.load_manual(extras_path)
+    overrides_path = Path(args.overrides)
+    overrides = proposal.load_manual(overrides_path) if overrides_path.exists() else {}
+
+    players = squad.players[: args.limit] if args.limit else squad.players
+    results = []
+    for player in players:
+        print(f"· {player.name}")
+        row = previous.get(player.id) or {}
+        result = proposal.collect_matches(
+            player,
+            bdf,
+            wd,
+            previous_matches=list(row.get("depor_matches") or []),
+            previous_career=list(row.get("career") or []),
+        )
+        results.append(result)
+        for note in result.notes:
+            print(f"  AVISO {note}", file=sys.stderr)
+
+    generated: dict[int, dict] = {}
+    for result in results:
+        extras = result.to_extras(args.min_confidence)
+        if extras:
+            generated[result.player_id] = extras
+    updated = sum(1 for result in results if "depor_matches" in result.decisions)
+    print(
+        f"\nJugadores: {len(results)} · con partidos: {updated} · "
+        f"sin cambios: {len(results) - updated}"
+    )
+    if args.dry_run:
+        return 0
+
+    # Base = lo que ya había; solo se sustituyen los campos de jornada. Así un
+    # fallo puntual de BDFutbol no vacía el historial publicado.
+    base = {pid: dict(value) for pid, value in previous.items()}
+    for player_id, extras in generated.items():
+        current = dict(base.get(player_id) or {})
+        for key in ("career", "career_totals", "depor_matches"):
+            if key in extras:
+                current[key] = extras[key]
+        sources = {**(current.get("provenance") or {}), **(extras.get("provenance") or {})}
+        if sources:
+            current["provenance"] = sources
+        for key in ("name", "source", "confidence", "captured_at"):
+            if extras.get(key) is not None:
+                current[key] = extras[key]
+        base[player_id] = current
+
+    merged = proposal.merge_extras(overrides, base)
+    proposal.write_extras(extras_path, merged)
+    print(f"Datos aplicados: {extras_path} ({len(generated)} jugadores)")
+    _apply_to_public(Path(args.squad), extras_path, Path(args.out), Path(args.coach))
+    return 0
+
+
 def cmd_enrich(args: argparse.Namespace) -> int:
     squad_path = Path(args.squad)
     squad = _load_squad(squad_path)
@@ -1489,6 +1557,8 @@ def cmd_enrich(args: argparse.Namespace) -> int:
     try:
         bdf = None if args.no_bdfutbol else bdfutbol.BDFutbolClient(http)
         wd = None if args.no_wikidata else wikidata.WikidataClient(http)
+        if args.only_matches:
+            return _enrich_only_matches(args, squad, bdf, wd)
         if not args.no_crests:
             crest_resolver = crests.CrestResolver(
                 http=http,
@@ -1761,6 +1831,11 @@ def main(argv: list[str] | None = None) -> int:
     )
     sp.add_argument("--dry-run", action="store_true")
     sp.add_argument("--apply", action="store_true")
+    sp.add_argument(
+        "--only-matches",
+        action="store_true",
+        help="Actualiza solo partidos, totales y carrera (implica aplicar; ideal tras jornada)",
+    )
     sp.add_argument("--limit", type=int, default=None)
     sp.add_argument("--interval", type=float, default=1.0)
     sp.add_argument("--offline", action="store_true")

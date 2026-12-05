@@ -200,7 +200,7 @@ export default function RivalScreen() {
 
       {rival.coach ? (
         <PaperCard>
-          <SectionHeader title={t('home.rival.coach')} subtitle={t('home.rival.coachSource')} />
+          <SectionHeader title={t('home.rival.coach')} />
           <View style={styles.coachRow}>
             <View
               style={[
@@ -219,7 +219,7 @@ export default function RivalScreen() {
         <PaperCard>
           <SectionHeader
             title={t('home.rival.headToHead')}
-            subtitle={t('home.rival.headToHeadScope', { source: head.source })}
+            subtitle={t('home.rival.headToHeadNote')}
           />
           <View style={styles.stats}>
             <StatTile label={t('home.rival.matchesShort')} value={head.played} />
@@ -227,11 +227,6 @@ export default function RivalScreen() {
             <StatTile label={t('home.rival.goalsAgainstShort')} value={head.goalsAgainst} />
           </View>
           <HeadToHeadBar head={head} />
-          <Text style={{ color: colors.paper.muted, ...text.caption }}>
-            {t('home.rival.confidence', {
-              confidence: t(`common.confidenceLevel.${head.confidence}`),
-            })}
-          </Text>
           <Pressable
             accessibilityRole="link"
             accessibilityLabel={t('home.rival.openSource')}

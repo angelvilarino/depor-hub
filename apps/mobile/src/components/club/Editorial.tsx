@@ -208,39 +208,12 @@ export function Timeline({ entries }: { entries: TimelineEntry[] }) {
   );
 }
 
-export function MediaCredit({ media, inline = false }: { media: MediaRefT; inline?: boolean }) {
-  const { t } = useTranslation();
-  const label =
-    [media.credit, media.author, media.license].filter(Boolean).join(' · ') ||
-    media.sourceUrl ||
-    media.url;
-  return (
-    <Pressable
-      accessibilityRole="button"
-      accessibilityLabel={`${t('club.mediaCredit')}: ${label}`}
-      onPress={() =>
-        Alert.alert(
-          t('club.mediaCredit'),
-          label,
-          media.sourceUrl
-            ? [
-                { text: t('common.close'), style: 'cancel' },
-                {
-                  text: t('club.openSource'),
-                  onPress: () => void Linking.openURL(media.sourceUrl!),
-                },
-              ]
-            : [{ text: t('common.close') }],
-        )
-      }
-      style={[styles.credit, inline && styles.inlineCredit]}
-    >
-      <Ionicons name="information-circle-outline" size={18} color={imageTokens.text} />
-      <Text numberOfLines={1} style={styles.creditText}>
-        {t('club.mediaCredit')}
-      </Text>
-    </Pressable>
-  );
+/**
+ * ADR 0047: el crédito ya no ocupa la interfaz. La procedencia sigue en el JSON
+ * y se consulta en Ajustes → Fuentes y créditos.
+ */
+export function MediaCredit(_props: { media: MediaRefT; inline?: boolean }) {
+  return null;
 }
 
 type GalleryPhoto = MediaRefT & { caption?: string | null };
@@ -396,34 +369,9 @@ function ModalPhoto({ photo, width, height }: { photo: MediaRefT; width: number;
   );
 }
 
-export function ConfidenceBadge({
-  label,
-  status,
-  block = false,
-}: {
-  label?: string;
-  status: string;
-  block?: boolean;
-}) {
-  const { colors } = useTheme();
-  const { t } = useTranslation();
-  const statusText = t(`club.status.${status}`, { defaultValue: status });
-  const content = label ? `${label} · ${statusText}` : statusText;
-  return status === 'verified' ? null : (
-    <View
-      accessibilityLabel={content}
-      style={[
-        styles.confidence,
-        block ? styles.confidenceBlock : null,
-        { borderColor: colors.border },
-      ]}
-    >
-      <Ionicons name="alert-circle-outline" size={14} color={colors.textMuted} />
-      <Text style={{ color: colors.textMuted, ...text.caption, flexShrink: 1, minWidth: 0 }}>
-        {content}
-      </Text>
-    </View>
-  );
+/** ADR 0047: la confianza no se pinta en la ficha; se conserva en los datos. */
+export function ConfidenceBadge(_props: { label?: string; status: string; block?: boolean }) {
+  return null;
 }
 
 export function MapActions({

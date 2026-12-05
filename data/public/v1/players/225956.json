@@ -73,7 +73,7 @@
       "appearances": 1,
       "goals": 0,
       "assists": null,
-      "minutes": 90,
+      "minutes": 76,
       "yellowCards": 0,
       "redCards": 0,
       "seasons": [
@@ -82,7 +82,7 @@
           "appearances": 1,
           "goals": 0,
           "assists": null,
-          "minutes": 90,
+          "minutes": 76,
           "yellowCards": 0,
           "redCards": 0
         }
@@ -127,19 +127,19 @@
       "role": "player",
       "from": "2026",
       "to": null,
-      "appearances": 4,
+      "appearances": 8,
       "goals": 0,
       "assists": null,
-      "minutes": 168,
+      "minutes": 467,
       "yellowCards": 1,
       "redCards": 0,
       "seasons": [
         {
           "season": "2026-27",
-          "appearances": 4,
+          "appearances": 8,
           "goals": 0,
           "assists": null,
-          "minutes": 168,
+          "minutes": 467,
           "yellowCards": 1,
           "redCards": 0
         }
@@ -147,14 +147,110 @@
     }
   ],
   "careerTotals": {
-    "appearances": 95,
+    "appearances": 99,
     "goals": 17,
     "assists": null,
-    "minutes": 6301,
+    "minutes": 6586,
     "yellowCards": 6,
     "redCards": 1
   },
   "deporMatches": [
+    {
+      "date": "2026-12-02",
+      "opponent": "Portugalete",
+      "opponentCrestUrl": null,
+      "competition": "COP",
+      "home": false,
+      "teamGoals": 3,
+      "opponentGoals": 2,
+      "result": "W",
+      "started": false,
+      "minutes": 20,
+      "goals": 0,
+      "assists": null,
+      "yellowCards": 0,
+      "redCards": 0
+    },
+    {
+      "date": "2026-11-29",
+      "opponent": "Barcelona",
+      "opponentCrestUrl": null,
+      "competition": "LaLiga",
+      "home": true,
+      "teamGoals": 1,
+      "opponentGoals": 5,
+      "result": "L",
+      "started": true,
+      "minutes": 90,
+      "goals": 0,
+      "assists": null,
+      "yellowCards": 0,
+      "redCards": 0
+    },
+    {
+      "date": "2026-11-07",
+      "opponent": "Espanyol",
+      "opponentCrestUrl": null,
+      "competition": "LaLiga",
+      "home": false,
+      "teamGoals": 0,
+      "opponentGoals": 0,
+      "result": "D",
+      "started": true,
+      "minutes": 61,
+      "goals": 0,
+      "assists": null,
+      "yellowCards": 0,
+      "redCards": 0
+    },
+    {
+      "date": "2026-11-02",
+      "opponent": "Osasuna",
+      "opponentCrestUrl": null,
+      "competition": "LaLiga",
+      "home": true,
+      "teamGoals": 2,
+      "opponentGoals": 1,
+      "result": "W",
+      "started": true,
+      "minutes": 90,
+      "goals": 0,
+      "assists": null,
+      "yellowCards": 0,
+      "redCards": 0
+    },
+    {
+      "date": "2026-10-29",
+      "opponent": "Auriense",
+      "opponentCrestUrl": null,
+      "competition": "COP",
+      "home": false,
+      "teamGoals": 3,
+      "opponentGoals": 0,
+      "result": "W",
+      "started": false,
+      "minutes": 21,
+      "goals": 0,
+      "assists": null,
+      "yellowCards": 0,
+      "redCards": 0
+    },
+    {
+      "date": "2026-10-24",
+      "opponent": "Atlético de Madrid",
+      "opponentCrestUrl": null,
+      "competition": "LaLiga",
+      "home": false,
+      "teamGoals": 0,
+      "opponentGoals": 1,
+      "result": "L",
+      "started": true,
+      "minutes": 58,
+      "goals": 0,
+      "assists": null,
+      "yellowCards": 0,
+      "redCards": 0
+    },
     {
       "date": "2026-10-11",
       "opponent": "Real Sociedad",
@@ -1856,19 +1952,19 @@
     "career": {
       "source": "BDFutbol + Wikidata",
       "confidence": "cross_checked",
-      "capturedAt": "2026-10-26",
+      "capturedAt": "2026-12-05",
       "url": null
     },
     "careerTotals": {
       "source": "BDFutbol",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26",
+      "capturedAt": "2026-12-05",
       "url": null
     },
     "deporMatches": {
       "source": "BDFutbol",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26",
+      "capturedAt": "2026-12-05",
       "url": null
     }
   }

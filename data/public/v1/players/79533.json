@@ -284,7 +284,7 @@
       "goals": 0,
       "assists": null,
       "minutes": 0,
-      "yellowCards": 0,
+      "yellowCards": 1,
       "redCards": 0,
       "seasons": [
         {
@@ -293,7 +293,7 @@
           "goals": 0,
           "assists": null,
           "minutes": 0,
-          "yellowCards": 0,
+          "yellowCards": 1,
           "redCards": 0
         }
       ]
@@ -304,10 +304,42 @@
     "goals": 0,
     "assists": null,
     "minutes": 16992,
-    "yellowCards": 13,
+    "yellowCards": 14,
     "redCards": 0
   },
   "deporMatches": [
+    {
+      "date": "2026-12-02",
+      "opponent": "Portugalete",
+      "opponentCrestUrl": null,
+      "competition": "COP",
+      "home": false,
+      "teamGoals": 3,
+      "opponentGoals": 2,
+      "result": "W",
+      "started": true,
+      "minutes": 90,
+      "goals": 0,
+      "assists": null,
+      "yellowCards": 0,
+      "redCards": 0
+    },
+    {
+      "date": "2026-10-29",
+      "opponent": "Auriense",
+      "opponentCrestUrl": null,
+      "competition": "COP",
+      "home": false,
+      "teamGoals": 3,
+      "opponentGoals": 0,
+      "result": "W",
+      "started": true,
+      "minutes": 90,
+      "goals": 0,
+      "assists": null,
+      "yellowCards": 0,
+      "redCards": 0
+    },
     {
       "date": "2026-05-24",
       "opponent": "Valladolid",
@@ -713,19 +745,19 @@
     "career": {
       "source": "BDFutbol + Wikidata",
       "confidence": "cross_checked",
-      "capturedAt": "2026-10-26",
+      "capturedAt": "2026-12-05",
       "url": null
     },
     "careerTotals": {
       "source": "BDFutbol",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26",
+      "capturedAt": "2026-12-05",
       "url": null
     },
     "deporMatches": {
       "source": "BDFutbol",
       "confidence": "single_source",
-      "capturedAt": "2026-10-26",
+      "capturedAt": "2026-12-05",
       "url": null
     }
   }

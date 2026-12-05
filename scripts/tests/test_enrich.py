@@ -18,6 +18,7 @@ from depor_hub.enrich.proposal import (
     _birth_place_decision,
     _decide,
     _match_dict,
+    collect_matches,
     collect_player,
     load_manual,
     merge_extras,
@@ -491,6 +492,148 @@ def test_enrich_apply_offline_is_idempotent(tmp_path, capsys):
     assert "changed=true" in capsys.readouterr().out
     assert cli.main(args) == 0
     assert "changed=false" in capsys.readouterr().out
+
+
+class _FakeBdfutbol:
+    def __init__(self, profile, matches, *, fail_matches: bool = False):
+        self._profile = profile
+        self._matches = matches
+        self._fail_matches = fail_matches
+
+    def resolve(self, name, date_of_birth, aliases=()):
+        return bdfutbol.Candidate(
+            bdf_id="j123",
+            name=name,
+            date_of_birth=date_of_birth or "1998-04-13",
+            clubs=("Deportivo de La Coruña",),
+            url="https://example.test/j/j123.html",
+        )
+
+    def resolve_near(self, name, date_of_birth):  # pragma: no cover - no debe usarse
+        raise AssertionError("resolve_near no debe usarse con fecha exacta")
+
+    def profile(self, candidate):
+        return self._profile
+
+    def matches(self, candidate):
+        if self._fail_matches:
+            raise bdfutbol.SourceError("BDFutbol no responde")
+        return self._matches
+
+
+def _matches_fixture():
+    return bdfutbol.parse_matches("P=" + json.dumps(MATCHES) + ";")
+
+
+def test_collect_matches_only_touches_match_fields_and_keeps_crests():
+    profile = bdfutbol.parse_profile(PROFILE, "j123", "https://example.test/j/j123.html")
+    player = m.Player(id=1, name="Álvaro Fernández", date_of_birth="1998-04-13")
+    proposal = collect_matches(
+        player,
+        _FakeBdfutbol(profile, _matches_fixture()),
+        previous_matches=[
+            {
+                "date": "2026-05-24",
+                "opponent": "Valladolid",
+                "opponent_crest_url": "https://crest.example/valladolid.png",
+            }
+        ],
+        previous_career=[
+            {
+                "club": "Deportivo de La Coruña",
+                "from": "2025",
+                "crest_url": "https://crest.example/depor.png",
+            }
+        ],
+    )
+
+    assert set(proposal.decisions) == {"career", "career_totals", "depor_matches"}
+    extras = proposal.to_extras("single_source")
+    assert "height_cm" not in extras and "photos" not in extras and "social" not in extras
+    assert extras["career_totals"]["appearances"] == 60
+    assert extras["depor_matches"][0]["opponent_crest_url"] == (
+        "https://crest.example/valladolid.png"
+    )
+    assert extras["career"][-1]["crest_url"] == "https://crest.example/depor.png"
+    assert extras["provenance"]["careerTotals"]["source"] == "BDFutbol"
+
+
+def test_only_matches_keeps_previous_data_when_bdfutbol_fails(tmp_path, monkeypatch, capsys):
+    from depor_hub import cli
+
+    out = tmp_path / "out"
+    out.mkdir()
+    for name in ("meta.json", "standings.json", "fixtures.json"):
+        (out / name).write_bytes((Path("data/public/v1") / name).read_bytes())
+    squad_path = out / "squad.json"
+    squad_path.write_text(squad().model_dump_json(by_alias=True, indent=2), encoding="utf-8")
+
+    extras = tmp_path / "extras.yml"
+    extras.write_text(
+        """
+players:
+  1:
+    name: A
+    height_cm: 186
+    source: BDFutbol
+    confidence: single_source
+    captured_at: '2026-10-26'
+    career_totals: {appearances: 10, goals: 1}
+    depor_matches:
+    - date: '2026-05-24'
+      opponent: Valladolid
+      opponent_crest_url: https://crest.example/valladolid.png
+      home: true
+      minutes: 90
+    provenance:
+      heightCm: {source: BDFutbol, confidence: single_source, captured_at: '2026-10-26'}
+""",
+        encoding="utf-8",
+    )
+    profile = bdfutbol.parse_profile(PROFILE, "j123", "https://example.test/j/j123.html")
+    fake = _FakeBdfutbol(profile, _matches_fixture())
+    monkeypatch.setattr(bdfutbol, "BDFutbolClient", lambda _http: fake)
+
+    args = [
+        "enrich",
+        "--only-matches",
+        "--squad", str(squad_path),
+        "--out", str(out),
+        "--extras", str(extras),
+        "--overrides", str(tmp_path / "sin-overrides.yml"),
+        "--proposal", str(tmp_path / "proposal.yml"),
+        "--raw", str(tmp_path / "raw"),
+        "--no-wikidata",
+        "--no-wikipedia",
+        "--no-official",
+        "--no-crests",
+        "--limit", "1",
+    ]
+    assert cli.main(args) == 0
+    assert "changed=true" in capsys.readouterr().out
+
+    updated = yaml.safe_load(extras.read_text(encoding="utf-8"))["players"][1]
+    assert updated["height_cm"] == 186
+    assert updated["depor_matches"][0]["date"] == "2026-05-24"
+    assert updated["depor_matches"][0]["opponent_crest_url"] == (
+        "https://crest.example/valladolid.png"
+    )
+    assert updated["career_totals"]["appearances"] == 60
+
+    # Segunda pasada idéntica: no cambia el contenido publicado.
+    assert cli.main(args) == 0
+    assert "changed=false" in capsys.readouterr().out
+
+    # Si BDFutbol falla, se conserva el historial anterior y no se vacía nada.
+    failure = _FakeBdfutbol(profile, [], fail_matches=True)
+    monkeypatch.setattr(bdfutbol, "BDFutbolClient", lambda _http: failure)
+    before = extras.read_text(encoding="utf-8")
+    assert cli.main(args) == 0
+    capsys.readouterr()
+    after = yaml.safe_load(extras.read_text(encoding="utf-8"))["players"][1]
+    assert after["depor_matches"] == updated["depor_matches"]
+    assert after["height_cm"] == 186
+    assert "depor_matches:" in before
 
 
 def test_csv_template_round_trip(tmp_path):

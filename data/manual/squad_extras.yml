@@ -38,15 +38,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       contractUntil:
         source: https://www.rcdeportivo.es/es/noticias/lucas-noubi-nuevo-jugador-del-rc-deportivo-hasta-2029
         confidence: verified
@@ -131,28 +131,70 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 5
+      appearances: 6
       goals: 0
       assists: null
-      minutes: 450
+      minutes: 540
       yellow_cards: 1
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 5
+        appearances: 6
         goals: 0
         assists: null
-        minutes: 450
+        minutes: 540
         yellow_cards: 1
         red_cards: 0
     career_totals:
-      appearances: 64
+      appearances: 65
       goals: 1
       assists: null
-      minutes: 4192
+      minutes: 4282
       yellow_cards: 8
       red_cards: 1
     depor_matches:
+    - date: '2026-12-02'
+      opponent: Portugalete
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 2
+      result: W
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-21'
+      opponent: Alavés
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 1
+      opponent_goals: 3
+      result: L
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-29'
+      opponent: Auriense
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 0
+      result: W
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-09-13'
       opponent: Getafe
       opponent_crest_url: https://crests.football-data.org/82.png
@@ -672,7 +714,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
   226242:
     name: Dani Barcia
     contract_until: '2028'
@@ -709,15 +751,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       contractUntil:
         source: https://www.rcdeportivo.es/es/noticias/dani-barcia-renueva-por-el-depor-hasta-2028
         confidence: verified
@@ -1689,7 +1731,7 @@ players:
       yellow_cards: 1
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
   289952:
     name: Noé Carrillo
     contract_until: '2029'
@@ -1726,15 +1768,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       contractUntil:
         source: https://www.rcdeportivo.es/es/noticias/noe-carrillo-renueva-por-el-depor-hasta-2029
         confidence: verified
@@ -1823,28 +1865,42 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 1
-      goals: 0
+      appearances: 5
+      goals: 1
       assists: null
-      minutes: 61
-      yellow_cards: 0
+      minutes: 387
+      yellow_cards: 2
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 1
-        goals: 0
+        appearances: 5
+        goals: 1
         assists: null
-        minutes: 61
-        yellow_cards: 0
+        minutes: 387
+        yellow_cards: 2
         red_cards: 0
     career_totals:
-      appearances: 39
-      goals: 3
+      appearances: 43
+      goals: 4
       assists: null
-      minutes: 2480
-      yellow_cards: 9
+      minutes: 2806
+      yellow_cards: 11
       red_cards: 0
     depor_matches:
+    - date: '2026-10-29'
+      opponent: Auriense
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 0
+      result: W
+      started: true
+      minutes: 61
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-05-31'
       opponent: Las Palmas
       opponent_crest_url: https://thumb.wikimedia.org/wikipedia/en/thumb/2/20/UD_Las_Palmas_logo.svg/120px-UD_Las_Palmas_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -1958,7 +2014,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
   245913:
     name: Teun Gijselhart
     contract_until: '2030'
@@ -1990,15 +2046,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       contractUntil:
         source: https://www.rcdeportivo.es/es/noticias/teun-gijselhart-nuevo-jugador-del-depor
         confidence: verified
@@ -2081,7 +2137,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
   79533:
     name: Álvaro Fernández
     social:
@@ -2121,15 +2177,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       social:
         source: https://www.instagram.com/alvaroferllo + https://x.com/alvaroferllo98
         confidence: single_source
@@ -2341,7 +2397,7 @@ players:
       goals: 0
       assists: null
       minutes: 0
-      yellow_cards: 0
+      yellow_cards: 1
       red_cards: 0
       seasons:
       - season: 2026-27
@@ -2349,16 +2405,44 @@ players:
         goals: 0
         assists: null
         minutes: 0
-        yellow_cards: 0
+        yellow_cards: 1
         red_cards: 0
     career_totals:
       appearances: 191
       goals: 0
       assists: null
       minutes: 16992
-      yellow_cards: 13
+      yellow_cards: 14
       red_cards: 0
     depor_matches:
+    - date: '2026-12-02'
+      opponent: Portugalete
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 2
+      result: W
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-29'
+      opponent: Auriense
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 0
+      result: W
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-05-24'
       opponent: Valladolid
       opponent_crest_url: https://thumb.wikimedia.org/wikipedia/en/thumb/a/a9/Real_Valladolid_CF_crest.svg/120px-Real_Valladolid_CF_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -2668,7 +2752,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
   172628:
     name: Leo Román
     social:
@@ -2708,15 +2792,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       social:
         source: https://www.instagram.com/leo_rr0
         confidence: single_source
@@ -2841,28 +2925,98 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 9
+      appearances: 14
       goals: 0
       assists: null
-      minutes: 810
+      minutes: 1260
       yellow_cards: 0
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 9
+        appearances: 14
         goals: 0
         assists: null
-        minutes: 810
+        minutes: 1260
         yellow_cards: 0
         red_cards: 0
     career_totals:
-      appearances: 100
+      appearances: 105
       goals: 0
       assists: null
-      minutes: 9000
+      minutes: 9450
       yellow_cards: 9
       red_cards: 0
     depor_matches:
+    - date: '2026-11-29'
+      opponent: Barcelona
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 1
+      opponent_goals: 5
+      result: L
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-21'
+      opponent: Alavés
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 1
+      opponent_goals: 3
+      result: L
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-07'
+      opponent: Espanyol
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 0
+      result: D
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-02'
+      opponent: Osasuna
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-24'
+      opponent: Atlético de Madrid
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 1
+      result: L
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-10-16'
       opponent: Levante
       opponent_crest_url: https://crests.football-data.org/88.png
@@ -2990,7 +3144,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
   185093:
     name: Adrià Altimira
     social:
@@ -3030,15 +3184,15 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       social:
         source: https://www.instagram.com/adrialti_ + https://x.com/adrialti72
         confidence: single_source
@@ -3196,28 +3350,84 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 6
+      appearances: 10
       goals: 0
       assists: null
-      minutes: 301
+      minutes: 661
       yellow_cards: 3
       red_cards: 1
       seasons:
       - season: 2026-27
-        appearances: 6
+        appearances: 10
         goals: 0
         assists: null
-        minutes: 301
+        minutes: 661
         yellow_cards: 3
         red_cards: 1
     career_totals:
-      appearances: 175
+      appearances: 179
       goals: 3
       assists: null
-      minutes: 12163
+      minutes: 12523
       yellow_cards: 30
       red_cards: 2
     depor_matches:
+    - date: '2026-11-29'
+      opponent: Barcelona
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 1
+      opponent_goals: 5
+      result: L
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-07'
+      opponent: Espanyol
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 0
+      result: D
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-02'
+      opponent: Osasuna
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-24'
+      opponent: Atlético de Madrid
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 1
+      result: L
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-10-16'
       opponent: Levante
       opponent_crest_url: https://crests.football-data.org/88.png
@@ -3625,7 +3835,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
   213277:
     name: José Giménez
     social:
@@ -3669,15 +3879,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       social:
         source: https://www.instagram.com/josemariagimenez + https://x.com/josemagimenez13
         confidence: single_source
@@ -3812,28 +4022,98 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 6
+      appearances: 11
       goals: 0
       assists: null
-      minutes: 509
+      minutes: 913
       yellow_cards: 2
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 6
+        appearances: 11
         goals: 0
         assists: null
-        minutes: 509
+        minutes: 913
         yellow_cards: 2
         red_cards: 0
     career_totals:
-      appearances: 276
+      appearances: 281
       goals: 6
       assists: null
-      minutes: 21773
+      minutes: 22177
       yellow_cards: 68
       red_cards: 0
     depor_matches:
+    - date: '2026-11-29'
+      opponent: Barcelona
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 1
+      opponent_goals: 5
+      result: L
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-21'
+      opponent: Alavés
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 1
+      opponent_goals: 3
+      result: L
+      started: false
+      minutes: 44
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-07'
+      opponent: Espanyol
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 0
+      result: D
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-02'
+      opponent: Osasuna
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-24'
+      opponent: Atlético de Madrid
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 1
+      result: L
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-10-16'
       opponent: Levante
       opponent_crest_url: https://crests.football-data.org/88.png
@@ -3919,7 +4199,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
   298636:
     name: Ede Bright
     social:
@@ -3955,15 +4235,15 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       social:
         source: https://www.instagram.com/bright_ede
         confidence: single_source
@@ -4094,7 +4374,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
   98199:
     name: Riki Rodríguez
     social:
@@ -4134,15 +4414,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       social:
         source: https://www.instagram.com/rikirgc6
         confidence: single_source
@@ -4339,28 +4619,112 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 6
+      appearances: 10
       goals: 0
       assists: null
-      minutes: 364
+      minutes: 418
       yellow_cards: 0
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 6
+        appearances: 10
         goals: 0
         assists: null
-        minutes: 364
+        minutes: 418
         yellow_cards: 0
         red_cards: 0
     career_totals:
-      appearances: 254
+      appearances: 258
       goals: 10
       assists: null
-      minutes: 18557
+      minutes: 18611
       yellow_cards: 43
       red_cards: 2
     depor_matches:
+    - date: '2026-12-02'
+      opponent: Portugalete
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 2
+      result: W
+      started: true
+      minutes: 90
+      goals: 1
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-21'
+      opponent: Alavés
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 1
+      opponent_goals: 3
+      result: L
+      started: true
+      minutes: 46
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-07'
+      opponent: Espanyol
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 0
+      result: D
+      started: false
+      minutes: 1
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-02'
+      opponent: Osasuna
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: false
+      minutes: 1
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-29'
+      opponent: Auriense
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 0
+      result: W
+      started: true
+      minutes: 61
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-24'
+      opponent: Atlético de Madrid
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 1
+      result: L
+      started: false
+      minutes: 6
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-10-16'
       opponent: Levante
       opponent_crest_url: https://crests.football-data.org/88.png
@@ -4656,7 +5020,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
   190825:
     name: Lorenzo Amatucci
     social:
@@ -4696,15 +5060,15 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       social:
         source: https://www.instagram.com/lorenzo.amatucci
         confidence: single_source
@@ -4772,28 +5136,98 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 7
+      appearances: 12
       goals: 0
       assists: null
-      minutes: 573
-      yellow_cards: 3
+      minutes: 937
+      yellow_cards: 4
       red_cards: 1
       seasons:
       - season: 2026-27
-        appearances: 7
+        appearances: 12
         goals: 0
         assists: null
-        minutes: 573
-        yellow_cards: 3
+        minutes: 937
+        yellow_cards: 4
         red_cards: 1
     career_totals:
-      appearances: 49
+      appearances: 54
       goals: 0
       assists: null
-      minutes: 3932
-      yellow_cards: 8
+      minutes: 4296
+      yellow_cards: 9
       red_cards: 1
     depor_matches:
+    - date: '2026-11-29'
+      opponent: Barcelona
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 1
+      opponent_goals: 5
+      result: L
+      started: true
+      minutes: 71
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-21'
+      opponent: Alavés
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 1
+      opponent_goals: 3
+      result: L
+      started: false
+      minutes: 30
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-07'
+      opponent: Espanyol
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 0
+      result: D
+      started: true
+      minutes: 89
+      goals: 0
+      assists: null
+      yellow_cards: 1
+      red_cards: 0
+    - date: '2026-11-02'
+      opponent: Osasuna
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-24'
+      opponent: Atlético de Madrid
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 1
+      result: L
+      started: true
+      minutes: 84
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-10-11'
       opponent: Real Sociedad
       opponent_crest_url: https://crests.football-data.org/92.png
@@ -4893,7 +5327,7 @@ players:
       yellow_cards: 1
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
   246474:
     name: Jonathan Asp-Jensen
     social:
@@ -4929,15 +5363,15 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       social:
         source: https://www.instagram.com/jonathan_asp1
         confidence: single_source
@@ -5004,28 +5438,84 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 7
+      appearances: 9
       goals: 0
       assists: null
-      minutes: 248
+      minutes: 282
       yellow_cards: 0
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 7
+        appearances: 9
         goals: 0
         assists: null
-        minutes: 248
+        minutes: 282
         yellow_cards: 0
         red_cards: 0
     career_totals:
-      appearances: 37
+      appearances: 39
       goals: 8
       assists: null
-      minutes: 2655
+      minutes: 2689
       yellow_cards: 3
       red_cards: 0
     depor_matches:
+    - date: '2026-12-02'
+      opponent: Portugalete
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 2
+      result: W
+      started: true
+      minutes: 70
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-21'
+      opponent: Alavés
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 1
+      opponent_goals: 3
+      result: L
+      started: false
+      minutes: 24
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-29'
+      opponent: Auriense
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 0
+      result: W
+      started: true
+      minutes: 90
+      goals: 2
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-24'
+      opponent: Atlético de Madrid
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 1
+      result: L
+      started: false
+      minutes: 10
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-10-16'
       opponent: Levante
       opponent_crest_url: https://crests.football-data.org/88.png
@@ -5125,7 +5615,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
   171678:
     shirt_number: 1
     contract_until: '2028'
@@ -6201,9 +6691,9 @@ players:
       yellow_cards: 0
       red_cards: 0
     name: German Parreno
-    source: BDFutbol + Wikidata + Wikipedia + Wikipedia (en) + Wikipedia (es) + official
+    source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -6240,15 +6730,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
   3134:
     shirt_number: 23
     contract_until: '2027'
@@ -6518,28 +7008,84 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 8
+      appearances: 10
       goals: 0
       assists: null
-      minutes: 652
-      yellow_cards: 2
+      minutes: 699
+      yellow_cards: 3
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 8
+        appearances: 10
         goals: 0
         assists: null
-        minutes: 652
-        yellow_cards: 2
+        minutes: 699
+        yellow_cards: 3
         red_cards: 0
     career_totals:
-      appearances: 464
+      appearances: 466
       goals: 11
       assists: null
-      minutes: 37612
-      yellow_cards: 120
+      minutes: 37659
+      yellow_cards: 121
       red_cards: 6
     depor_matches:
+    - date: '2026-12-02'
+      opponent: Portugalete
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 2
+      result: W
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-21'
+      opponent: Alavés
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 1
+      opponent_goals: 3
+      result: L
+      started: true
+      minutes: 46
+      goals: 0
+      assists: null
+      yellow_cards: 1
+      red_cards: 0
+    - date: '2026-11-02'
+      opponent: Osasuna
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: false
+      minutes: 1
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-29'
+      opponent: Auriense
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 0
+      result: W
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-10-16'
       opponent: Levante
       opponent_crest_url: https://crests.football-data.org/88.png
@@ -7745,9 +8291,9 @@ players:
       yellow_cards: 1
       red_cards: 0
     name: Ximo Navarro
-    source: BDFutbol + Wikidata + Wikipedia + Wikipedia (en) + Wikipedia (es) + official
+    source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -7784,15 +8330,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
   7646:
     shirt_number: 17
     contract_until: '2027'
@@ -8064,6 +8610,34 @@ players:
       yellow_cards: 28
       red_cards: 1
     depor_matches:
+    - date: '2026-12-02'
+      opponent: Portugalete
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 2
+      result: W
+      started: true
+      minutes: 70
+      goals: 1
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-29'
+      opponent: Auriense
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 0
+      result: W
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-10-16'
       opponent: Levante
       opponent_crest_url: https://crests.football-data.org/88.png
@@ -8093,9 +8667,9 @@ players:
       yellow_cards: 0
       red_cards: 1
     name: Angeliño
-    source: BDFutbol + Wikidata + Wikipedia + Wikipedia (en) + Wikipedia (es) + official
+    source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -8136,15 +8710,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
   124711:
     shirt_number: 12
     contract_until: '2028'
@@ -8239,28 +8813,112 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 9
+      appearances: 14
       goals: 0
       assists: null
-      minutes: 738
-      yellow_cards: 1
+      minutes: 1110
+      yellow_cards: 4
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 9
+        appearances: 14
         goals: 0
         assists: null
-        minutes: 738
-        yellow_cards: 1
+        minutes: 1110
+        yellow_cards: 4
         red_cards: 0
     career_totals:
-      appearances: 121
+      appearances: 126
       goals: 3
       assists: null
-      minutes: 8912
-      yellow_cards: 26
+      minutes: 9284
+      yellow_cards: 29
       red_cards: 1
     depor_matches:
+    - date: '2026-12-02'
+      opponent: Portugalete
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 2
+      result: W
+      started: false
+      minutes: 20
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-29'
+      opponent: Barcelona
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 1
+      opponent_goals: 5
+      result: L
+      started: true
+      minutes: 56
+      goals: 0
+      assists: null
+      yellow_cards: 1
+      red_cards: 0
+    - date: '2026-11-21'
+      opponent: Alavés
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 1
+      opponent_goals: 3
+      result: L
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 1
+      red_cards: 0
+    - date: '2026-11-07'
+      opponent: Espanyol
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 0
+      result: D
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-02'
+      opponent: Osasuna
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: true
+      minutes: 56
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-24'
+      opponent: Atlético de Madrid
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 1
+      result: L
+      started: true
+      minutes: 80
+      goals: 0
+      assists: null
+      yellow_cards: 1
+      red_cards: 0
     - date: '2026-10-16'
       opponent: Levante
       opponent_crest_url: https://crests.football-data.org/88.png
@@ -8948,9 +9606,9 @@ players:
       yellow_cards: 0
       red_cards: 0
     name: Giacomo Quagliata
-    source: BDFutbol + Wikidata + Wikipedia + Wikipedia (en) + Wikipedia (es) + official
+    source: BDFutbol
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -8987,15 +9645,15 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
   145500:
     shirt_number: 3
     contract_until: '2028'
@@ -9173,6 +9831,34 @@ players:
       yellow_cards: 37
       red_cards: 3
     depor_matches:
+    - date: '2026-12-02'
+      opponent: Portugalete
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 2
+      result: W
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-29'
+      opponent: Auriense
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 0
+      result: W
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-05-31'
       opponent: Las Palmas
       opponent_crest_url: https://thumb.wikimedia.org/wikipedia/en/thumb/2/20/UD_Las_Palmas_logo.svg/120px-UD_Las_Palmas_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -9538,9 +10224,9 @@ players:
       yellow_cards: 0
       red_cards: 0
     name: Arnau Comas
-    source: BDFutbol + Wikidata + Wikipedia + Wikipedia (en) + official
+    source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -9577,15 +10263,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
   186699:
     shirt_number: 15
     contract_until: '2028'
@@ -9766,28 +10452,98 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 5
+      appearances: 10
       goals: 0
       assists: null
-      minutes: 200
-      yellow_cards: 0
+      minutes: 650
+      yellow_cards: 1
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 5
+        appearances: 10
         goals: 0
         assists: null
-        minutes: 200
-        yellow_cards: 0
+        minutes: 650
+        yellow_cards: 1
         red_cards: 0
     career_totals:
-      appearances: 308
+      appearances: 313
       goals: 8
       assists: null
-      minutes: 25937
-      yellow_cards: 80
+      minutes: 26387
+      yellow_cards: 81
       red_cards: 5
     depor_matches:
+    - date: '2026-11-29'
+      opponent: Barcelona
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 1
+      opponent_goals: 5
+      result: L
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-21'
+      opponent: Alavés
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 1
+      opponent_goals: 3
+      result: L
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 1
+      red_cards: 0
+    - date: '2026-11-07'
+      opponent: Espanyol
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 0
+      result: D
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-02'
+      opponent: Osasuna
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-24'
+      opponent: Atlético de Madrid
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 1
+      result: L
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-10-16'
       opponent: Levante
       opponent_crest_url: https://crests.football-data.org/88.png
@@ -10419,9 +11175,9 @@ players:
       yellow_cards: 0
       red_cards: 0
     name: Miguel Loureiro
-    source: BDFutbol + Wikidata + Wikipedia + Wikipedia (en) + Wikipedia (es) + official
+    source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -10458,15 +11214,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
   69837:
     shirt_number: 21
     contract_until: '2028'
@@ -10604,28 +11360,112 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 9
-      goals: 1
+      appearances: 14
+      goals: 2
       assists: null
-      minutes: 688
+      minutes: 1034
       yellow_cards: 1
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 9
-        goals: 1
+        appearances: 14
+        goals: 2
         assists: null
-        minutes: 688
+        minutes: 1034
         yellow_cards: 1
         red_cards: 0
     career_totals:
-      appearances: 222
-      goals: 27
+      appearances: 227
+      goals: 28
       assists: null
-      minutes: 16806
+      minutes: 17152
       yellow_cards: 21
       red_cards: 1
     depor_matches:
+    - date: '2026-12-02'
+      opponent: Portugalete
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 2
+      result: W
+      started: false
+      minutes: 15
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-29'
+      opponent: Barcelona
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 1
+      opponent_goals: 5
+      result: L
+      started: false
+      minutes: 34
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-21'
+      opponent: Alavés
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 1
+      opponent_goals: 3
+      result: L
+      started: true
+      minutes: 60
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-07'
+      opponent: Espanyol
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 0
+      result: D
+      started: true
+      minutes: 72
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-02'
+      opponent: Osasuna
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: true
+      minutes: 90
+      goals: 1
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-24'
+      opponent: Atlético de Madrid
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 1
+      result: L
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-10-16'
       opponent: Levante
       opponent_crest_url: https://crests.football-data.org/88.png
@@ -12539,7 +13379,7 @@ players:
       opponent_goals: 0
       result: W
       started: false
-      minutes: 26
+      minutes: 44
       goals: 1
       assists: null
       yellow_cards: 0
@@ -12979,9 +13819,9 @@ players:
       yellow_cards: 0
       red_cards: 0
     name: Mario Soriano
-    source: BDFutbol + Wikidata + Wikipedia + Wikipedia (en) + Wikipedia (es) + official
+    source: BDFutbol
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -13018,15 +13858,15 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
   188817:
     shirt_number: 6
     contract_until: '2027'
@@ -13158,28 +13998,84 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 3
+      appearances: 6
       goals: 0
       assists: null
-      minutes: 120
+      minutes: 298
       yellow_cards: 0
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 3
+        appearances: 6
         goals: 0
         assists: null
-        minutes: 120
+        minutes: 298
         yellow_cards: 0
         red_cards: 0
     career_totals:
-      appearances: 113
+      appearances: 116
       goals: 1
       assists: null
-      minutes: 7807
+      minutes: 7985
       yellow_cards: 24
       red_cards: 1
     depor_matches:
+    - date: '2026-12-02'
+      opponent: Portugalete
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 2
+      result: W
+      started: false
+      minutes: 4
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-29'
+      opponent: Barcelona
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 1
+      opponent_goals: 5
+      result: L
+      started: true
+      minutes: 70
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-21'
+      opponent: Alavés
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 1
+      opponent_goals: 3
+      result: L
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-07'
+      opponent: Espanyol
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 0
+      result: D
+      started: false
+      minutes: 18
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-09-20'
       opponent: Betis
       opponent_crest_url: https://crests.football-data.org/90.png
@@ -13223,9 +14119,9 @@ players:
       yellow_cards: 0
       red_cards: 0
     name: Marc Casado
-    source: BDFutbol + Wikidata + Wikipedia + Wikipedia (en) + official
+    source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -13266,15 +14162,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
   226170:
     shirt_number: 8
     contract_until: '2028'
@@ -13372,28 +14268,98 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 5
+      appearances: 8
       goals: 1
       assists: null
-      minutes: 261
-      yellow_cards: 0
+      minutes: 382
+      yellow_cards: 1
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 5
+        appearances: 8
         goals: 1
         assists: null
-        minutes: 261
-        yellow_cards: 0
+        minutes: 382
+        yellow_cards: 1
         red_cards: 0
     career_totals:
-      appearances: 206
+      appearances: 209
       goals: 17
       assists: null
-      minutes: 15379
-      yellow_cards: 24
+      minutes: 15500
+      yellow_cards: 25
       red_cards: 1
     depor_matches:
+    - date: '2026-12-02'
+      opponent: Portugalete
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 2
+      result: W
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-29'
+      opponent: Barcelona
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 1
+      opponent_goals: 5
+      result: L
+      started: false
+      minutes: 19
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-07'
+      opponent: Espanyol
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 0
+      result: D
+      started: false
+      minutes: 44
+      goals: 0
+      assists: null
+      yellow_cards: 1
+      red_cards: 0
+    - date: '2026-10-29'
+      opponent: Auriense
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 0
+      result: W
+      started: true
+      minutes: 79
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-24'
+      opponent: Atlético de Madrid
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 1
+      result: L
+      started: true
+      minutes: 58
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-10-16'
       opponent: Levante
       opponent_crest_url: https://crests.football-data.org/88.png
@@ -16307,9 +17273,9 @@ players:
       yellow_cards: 0
       red_cards: 0
     name: Diego Villares
-    source: BDFutbol + Wikidata + Wikipedia + Wikipedia (en) + official
+    source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -16346,15 +17312,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
   4221:
     shirt_number: 24
     contract_until: '2028'
@@ -16621,28 +17587,126 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 6
+      appearances: 11
       goals: 0
       assists: null
-      minutes: 172
-      yellow_cards: 0
+      minutes: 345
+      yellow_cards: 1
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 6
+        appearances: 11
         goals: 0
         assists: null
-        minutes: 172
-        yellow_cards: 0
+        minutes: 345
+        yellow_cards: 1
         red_cards: 0
     career_totals:
-      appearances: 352
+      appearances: 357
       goals: 22
       assists: null
-      minutes: 17725
-      yellow_cards: 32
+      minutes: 17898
+      yellow_cards: 33
       red_cards: 1
     depor_matches:
+    - date: '2026-12-02'
+      opponent: Portugalete
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 2
+      result: W
+      started: true
+      minutes: 75
+      goals: 0
+      assists: null
+      yellow_cards: 1
+      red_cards: 0
+    - date: '2026-11-29'
+      opponent: Barcelona
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 1
+      opponent_goals: 5
+      result: L
+      started: false
+      minutes: 34
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-21'
+      opponent: Alavés
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 1
+      opponent_goals: 3
+      result: L
+      started: false
+      minutes: 44
+      goals: 0
+      assists: null
+      yellow_cards: 1
+      red_cards: 0
+    - date: '2026-11-07'
+      opponent: Espanyol
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 0
+      result: D
+      started: false
+      minutes: 29
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-02'
+      opponent: Osasuna
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: false
+      minutes: 34
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-29'
+      opponent: Auriense
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 0
+      result: W
+      started: true
+      minutes: 69
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-24'
+      opponent: Atlético de Madrid
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 1
+      result: L
+      started: false
+      minutes: 32
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-10-16'
       opponent: Levante
       opponent_crest_url: https://crests.football-data.org/88.png
@@ -16728,9 +17792,9 @@ players:
       yellow_cards: 0
       red_cards: 0
     name: Adama Traoré
-    source: BDFutbol + Wikidata + Wikipedia + Wikipedia (en) + Wikipedia (es) + official
+    source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -16767,15 +17831,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
   7801:
     shirt_number: 7
     contract_until: '2028'
@@ -17030,28 +18094,84 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 7
-      goals: 5
+      appearances: 11
+      goals: 6
       assists: null
-      minutes: 560
-      yellow_cards: 0
+      minutes: 805
+      yellow_cards: 1
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 7
-        goals: 5
+        appearances: 11
+        goals: 6
         assists: null
-        minutes: 560
-        yellow_cards: 0
+        minutes: 805
+        yellow_cards: 1
         red_cards: 0
     career_totals:
-      appearances: 496
-      goals: 251
+      appearances: 500
+      goals: 252
       assists: null
-      minutes: 37618
-      yellow_cards: 33
+      minutes: 37863
+      yellow_cards: 34
       red_cards: 2
     depor_matches:
+    - date: '2026-11-29'
+      opponent: Barcelona
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 1
+      opponent_goals: 5
+      result: L
+      started: true
+      minutes: 90
+      goals: 1
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-21'
+      opponent: Alavés
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 1
+      opponent_goals: 3
+      result: L
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-07'
+      opponent: Espanyol
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 0
+      result: D
+      started: false
+      minutes: 44
+      goals: 0
+      assists: null
+      yellow_cards: 1
+      red_cards: 0
+    - date: '2026-11-02'
+      opponent: Osasuna
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: false
+      minutes: 21
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-09-20'
       opponent: Betis
       opponent_crest_url: https://crests.football-data.org/90.png
@@ -17151,9 +18271,9 @@ players:
       yellow_cards: 0
       red_cards: 0
     name: Pierre-Emerick Aubameyang
-    source: BDFutbol + Wikidata + Wikipedia + Wikipedia (en) + Wikipedia (es) + official
+    source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -17190,15 +18310,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
   114100:
     shirt_number: 9
     contract_until: '2028'
@@ -17268,28 +18388,56 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 4
+      appearances: 5
       goals: 1
       assists: null
-      minutes: 69
+      minutes: 78
       yellow_cards: 0
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 4
+        appearances: 5
         goals: 1
         assists: null
-        minutes: 69
+        minutes: 78
         yellow_cards: 0
         red_cards: 0
     career_totals:
-      appearances: 57
+      appearances: 58
       goals: 17
       assists: null
-      minutes: 2664
+      minutes: 2673
       yellow_cards: 9
       red_cards: 0
     depor_matches:
+    - date: '2026-12-02'
+      opponent: Portugalete
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 2
+      result: W
+      started: true
+      minutes: 70
+      goals: 1
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-29'
+      opponent: Barcelona
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 1
+      opponent_goals: 5
+      result: L
+      started: false
+      minutes: 9
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-09-16'
       opponent: Sevilla
       opponent_crest_url: https://crests.football-data.org/559.png
@@ -18117,9 +19265,9 @@ players:
       yellow_cards: 0
       red_cards: 0
     name: Zakaria Eddahchouri
-    source: BDFutbol + Wikidata + Wikipedia + Wikipedia (en) + Wikipedia (es) + official
+    source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -18156,15 +19304,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
   176255:
     shirt_number: 19
     contract_until: '2029'
@@ -18309,28 +19457,126 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 9
+      appearances: 14
       goals: 1
       assists: null
-      minutes: 518
-      yellow_cards: 1
+      minutes: 751
+      yellow_cards: 2
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 9
+        appearances: 14
         goals: 1
         assists: null
-        minutes: 518
-        yellow_cards: 1
+        minutes: 751
+        yellow_cards: 2
         red_cards: 0
     career_totals:
-      appearances: 210
+      appearances: 215
       goals: 23
       assists: null
-      minutes: 13857
-      yellow_cards: 27
+      minutes: 14090
+      yellow_cards: 28
       red_cards: 3
     depor_matches:
+    - date: '2026-12-02'
+      opponent: Portugalete
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 2
+      result: W
+      started: true
+      minutes: 86
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-29'
+      opponent: Barcelona
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 1
+      opponent_goals: 5
+      result: L
+      started: false
+      minutes: 20
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-21'
+      opponent: Alavés
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 1
+      opponent_goals: 3
+      result: L
+      started: true
+      minutes: 66
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-07'
+      opponent: Espanyol
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 0
+      result: D
+      started: true
+      minutes: 46
+      goals: 0
+      assists: null
+      yellow_cards: 1
+      red_cards: 0
+    - date: '2026-11-02'
+      opponent: Osasuna
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: true
+      minutes: 69
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-29'
+      opponent: Auriense
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 0
+      result: W
+      started: false
+      minutes: 29
+      goals: 1
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-24'
+      opponent: Atlético de Madrid
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 1
+      result: L
+      started: false
+      minutes: 32
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-10-16'
       opponent: Levante
       opponent_crest_url: https://crests.football-data.org/88.png
@@ -19060,9 +20306,9 @@ players:
       yellow_cards: 0
       red_cards: 0
     name: Luismi Cruz
-    source: BDFutbol + Wikidata + Wikipedia + Wikipedia (en) + Wikipedia (es) + official
+    source: BDFutbol
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -19099,15 +20345,15 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
   225956:
     shirt_number: 11
     contract_until: '2029'
@@ -19162,7 +20408,7 @@ players:
       appearances: 1
       goals: 0
       assists: null
-      minutes: 90
+      minutes: 76
       yellow_cards: 0
       red_cards: 0
       seasons:
@@ -19170,7 +20416,7 @@ players:
         appearances: 1
         goals: 0
         assists: null
-        minutes: 90
+        minutes: 76
         yellow_cards: 0
         red_cards: 0
     - club: Deportivo de La Coruña
@@ -19202,28 +20448,112 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 4
+      appearances: 8
       goals: 0
       assists: null
-      minutes: 168
+      minutes: 467
       yellow_cards: 1
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 4
+        appearances: 8
         goals: 0
         assists: null
-        minutes: 168
+        minutes: 467
         yellow_cards: 1
         red_cards: 0
     career_totals:
-      appearances: 95
+      appearances: 99
       goals: 17
       assists: null
-      minutes: 6301
+      minutes: 6586
       yellow_cards: 6
       red_cards: 1
     depor_matches:
+    - date: '2026-12-02'
+      opponent: Portugalete
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 2
+      result: W
+      started: false
+      minutes: 20
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-29'
+      opponent: Barcelona
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 1
+      opponent_goals: 5
+      result: L
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-07'
+      opponent: Espanyol
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 0
+      result: D
+      started: true
+      minutes: 61
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-02'
+      opponent: Osasuna
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-29'
+      opponent: Auriense
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 0
+      result: W
+      started: false
+      minutes: 21
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-24'
+      opponent: Atlético de Madrid
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 1
+      result: L
+      started: true
+      minutes: 58
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-10-11'
       opponent: Real Sociedad
       opponent_crest_url: https://crests.football-data.org/92.png
@@ -20667,9 +21997,9 @@ players:
       yellow_cards: 0
       red_cards: 0
     name: David Mella
-    source: BDFutbol + Wikidata + Wikipedia + Wikipedia (es) + official
+    source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -20706,15 +22036,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
   227683:
     shirt_number: 10
     contract_until: '2030'
@@ -20794,28 +22124,98 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 8
+      appearances: 13
       goals: 1
       assists: null
-      minutes: 331
-      yellow_cards: 1
+      minutes: 679
+      yellow_cards: 2
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 8
+        appearances: 13
         goals: 1
         assists: null
-        minutes: 331
-        yellow_cards: 1
+        minutes: 679
+        yellow_cards: 2
         red_cards: 0
     career_totals:
-      appearances: 139
+      appearances: 144
       goals: 33
       assists: null
-      minutes: 8989
-      yellow_cards: 19
+      minutes: 9337
+      yellow_cards: 20
       red_cards: 1
     depor_matches:
+    - date: '2026-11-29'
+      opponent: Barcelona
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 1
+      opponent_goals: 5
+      result: L
+      started: true
+      minutes: 56
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-21'
+      opponent: Alavés
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 1
+      opponent_goals: 3
+      result: L
+      started: true
+      minutes: 66
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-07'
+      opponent: Espanyol
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 0
+      result: D
+      started: true
+      minutes: 46
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-02'
+      opponent: Osasuna
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-24'
+      opponent: Atlético de Madrid
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 1
+      result: L
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 1
+      red_cards: 0
     - date: '2026-10-16'
       opponent: Levante
       opponent_crest_url: https://crests.football-data.org/88.png
@@ -22847,9 +24247,9 @@ players:
       yellow_cards: 0
       red_cards: 0
     name: Peke
-    source: BDFutbol + Wikidata + Wikipedia + Wikipedia (en) + Wikipedia (es) + official
+    source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -22886,15 +24286,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
   288836:
     shirt_number: 32
     contract_until: '2030'
@@ -22964,28 +24364,112 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 9
-      goals: 1
+      appearances: 14
+      goals: 2
       assists: null
-      minutes: 586
+      minutes: 951
       yellow_cards: 1
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 9
-        goals: 1
+        appearances: 14
+        goals: 2
         assists: null
-        minutes: 586
+        minutes: 951
         yellow_cards: 1
         red_cards: 0
     career_totals:
-      appearances: 76
-      goals: 24
+      appearances: 81
+      goals: 25
       assists: null
-      minutes: 4201
+      minutes: 4566
       yellow_cards: 10
       red_cards: 0
     depor_matches:
+    - date: '2026-12-02'
+      opponent: Portugalete
+      opponent_crest_url: null
+      competition: COP
+      home: false
+      team_goals: 3
+      opponent_goals: 2
+      result: W
+      started: false
+      minutes: 20
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-29'
+      opponent: Barcelona
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 1
+      opponent_goals: 5
+      result: L
+      started: true
+      minutes: 81
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-21'
+      opponent: Alavés
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 1
+      opponent_goals: 3
+      result: L
+      started: false
+      minutes: 24
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-07'
+      opponent: Espanyol
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 0
+      result: D
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-11-02'
+      opponent: Osasuna
+      opponent_crest_url: null
+      competition: LaLiga
+      home: true
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: true
+      minutes: 90
+      goals: 1
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
+    - date: '2026-10-24'
+      opponent: Atlético de Madrid
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 0
+      opponent_goals: 1
+      result: L
+      started: true
+      minutes: 80
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-10-16'
       opponent: Levante
       opponent_crest_url: https://crests.football-data.org/88.png
@@ -23393,9 +24877,9 @@ players:
       yellow_cards: 0
       red_cards: 0
     name: Nsongo Tonfack
-    source: BDFutbol + Wikipedia + official
+    source: BDFutbol
     confidence: single_source
-    captured_at: '2026-10-26'
+    captured_at: '2026-12-05'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -23432,12 +24916,12 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-10-26'
+        captured_at: '2026-12-05'

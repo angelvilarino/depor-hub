@@ -536,6 +536,58 @@ data-v14` se actualizan juntos. `byDecade` y los extremos se calculan con las
   grande, Reducir movimiento, iPhone SE, modo avión con caché, escudo bloqueado
   y engranaje sin solape).
 
+### H7.12 — Rediseño Sofascore, fuentes centralizadas y stats al día (hecho, ADR 0047)
+
+- **Sistema visual:** nuevo `src/components/ui` con `HeroCard`, `MediaCard`,
+  `StatPill`, `SectionHeader`, `HorizontalCarousel`, `FilterBar` y `PhotoImage`.
+  Imagen a sangre con degradado, superficies oscuras con borde hairline y
+  movimiento corto (fundido/escala) que se desactiva con `useReducedMotion`.
+  Reutiliza `expo-image`, `expo-linear-gradient` y Reanimated, sin dependencias
+  nuevas.
+- **FilterBar:** una fila con «Todo» fijo, chips desplazables y «Limpiar»;
+  el chip activo se puede volver a pulsar para desactivarlo. Equipaciones lo usa
+  y corrige el filtro que antes no se podía quitar.
+- **Créditos fuera de las fichas:** `MediaCredit`, `ConfidenceBadge` y
+  `ProvenanceLine` ya no pintan nada, y se retiran de la ficha de jugador la
+  autoría/licencia/enlace de la foto y del rival el texto de confianza y el
+  subtítulo «Fuente: …». La procedencia, la confianza y el crédito siguen
+  intactos en los JSON.
+- **Ajustes → Fuentes y créditos:** pantalla `/sources` agrupada en partidos,
+  plantilla, noticias, club, historia, imágenes, tiempo y escudos; cada grupo
+  declara fuente, licencia o condición y enlace. La lista de imágenes se genera
+  en ejecución desde `club`, `news`, `squad`, `titles` y `rivalries`
+  (`src/features/credits/logic.ts`): recorre `credit`, `author`, `license`,
+  `licenseUrl` y `sourceUrl` y deduplica por autor + ficha original.
+- **Icono «i»:** `SourcesHeaderAction` de 44 pt abre la sección de imágenes
+  desde Inicio, Equipo, Club, jugador, entrenador, rival e himnos y títulos. El
+  engranaje de Ajustes conserva su sitio y el aviso de proyecto no oficial sigue
+  en Inicio y Acerca de.
+- **Stats de jugador:** `python -m depor_hub.cli enrich --only-matches` actualiza
+  solo `career`, `careerTotals` y `deporMatches`; conserva escudos, fotos y
+  redes, es idempotente (`changed=false` en la segunda pasada) y mantiene el
+  historial si BDFutbol falla. El workflow `squad-stats.yml` lo ejecuta los
+  lunes, a mano y tras un `Data refresh` con partido terminado reciente.
+- **Frescura en la app:** `fixtures.json` caduca a los 60 s y se comprueba al
+  volver a primer plano y al recuperar conexión; Inicio y Calendario mantienen
+  el pull-to-refresh. La caché persistida sigue sirviendo para arrancar sin red.
+- **Verificación:** `pytest scripts/tests/test_enrich.py` (31 pruebas, incluye
+  idempotencia, actualización de un partido nuevo y fallo de BDFutbol),
+  `ruff check scripts`, `npm run lint`, `npm run typecheck` y `npm test`
+  (**551 tests / 60 suites**). Pasada real ejecutada el **05-dic-2026**:
+  `enrich --only-matches` actualizó los 28 jugadores; el último partido pasó a
+  `2026-12-02` y, por ejemplo, `114100` quedó en 58 partidos, 17 goles y 2.673
+  minutos. La segunda pasada devolvió `changed=false`. `validate` y `smoke`
+  quedaron en verde. Capturas reales del simulador iPhone 17 Pro en
+  [`docs/capturas/`](capturas/): Inicio, Club, Equipaciones, Ajustes, Fuentes y la
+  ficha de `114100` con la temporada 26-27 ya actualizada (6 PJ, 2 goles, 148 min).
+  La revisión se hizo con tema oscuro del sistema. El círculo azul que aparecía
+  sobre el engranaje en capturas previas era el botón flotante del menú de
+  desarrollo de Expo Go (`EXDevMenuShowFloatingActionButton`), no el botón de la
+  app: al ocultarlo, el engranaje se ve transparente de 44 pt como está
+  implementado. En las pantallas empujadas (por ejemplo Equipaciones) iOS 26
+  dibuja su propio cristal de barra en los botones de navegación; no es un
+  relleno de la app.
+
 ### Verificación H7
 
 ```bash

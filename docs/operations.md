@@ -1,6 +1,6 @@
 # Operación del pipeline
 
-> **Actions está deshabilitado (11-nov-2026).** Mientras siga así no hay crons, no se publica `status.json` nuevo y Pages no recibe despliegues. Los comandos de este documento sirven para operar en local; la reactivación queda pendiente de decisión del propietario.
+> **Actions está activo (comprobado 05-dic-2026).** Los crons publican datos y `status.json`; si el repositorio vuelve a deshabilitarlo, los comandos de este documento siguen sirviendo para operar en local.
 
 ## Estado publicado
 
@@ -72,6 +72,13 @@ en [`adr/0030-proxy-directo-worker.md`](adr/0030-proxy-directo-worker.md).
 - **News** cada 30 minutos, **Rivals** los **lunes a las 22:00 UTC**
   (`0 22 * * 1`), cuando ya ha terminado la jornada del fin de semana. **Health**
   una vez al día a las 07:00 UTC (`0 7 * * *`).
+- **Squad stats** los **lunes a las 08:00 UTC** (`0 8 * * 1`), por
+  `workflow_dispatch` o justo después de una pasada correcta de Data si hay un
+  partido terminado en las últimas 36 h. Ejecuta solo
+  `python -m depor_hub.cli enrich --only-matches`: actualiza `deporMatches`,
+  `careerTotals` y la temporada actual de `career`, conserva fotos, redes,
+  dorsales y escudos, y no vacía el historial si BDFutbol falla. Valida antes
+  del commit y despliega con el mismo `publish.yml`.
 - **Club** es estático: **no hay `club-refresh.yml`**. Sus documentos se publican
   a mano cuando cambian los YAML curados (ver [Club manual](#club-manual)).
 - Data, News y Rivals comparten el grupo de concurrencia `main-write`: solo
@@ -155,6 +162,28 @@ python -m depor_hub.cli match-details --force    # reescribe todos y revisa el d
 - El riesgo legal asumido y sus límites están en
   [`bdfutbol-legal-risk.md`](bdfutbol-legal-risk.md) y
   [`adr/0031-detalle-partido-bdfutbol.md`](adr/0031-detalle-partido-bdfutbol.md).
+
+## Estadísticas de jugador (partidos y totales)
+
+`enrich --apply` completo sigue siendo una operación manual de revisión. Para el
+día a día existe la pasada barata:
+
+```bash
+python -m depor_hub.cli enrich --only-matches --dry-run   # informe sin escribir
+python -m depor_hub.cli enrich --only-matches             # aplica y publica
+```
+
+- Solo toca `career`, `careerTotals` y `deporMatches` de cada jugador. No vuelve
+  a pedir altura, peso, fotos, redes ni contrato.
+- Usa la misma resolución por fecha de nacimiento y el mismo cliente educado
+  (1 s por host, caché en `data/raw/enrich/`). Reutiliza los escudos ya
+  resueltos de partidos y carrera.
+- Si BDFutbol falla para un jugador, conserva su historial anterior; no escribe
+  listas vacías ni `null` inventados.
+- Es idempotente: una segunda pasada sin cambios publica `changed=false`.
+- `squad-stats.yml` ejecuta este comando y es el encargado de commitear
+  `data/manual/squad_extras.yml` y `data/public`. No ejecutes el comando a mano
+  sobre `main` mientras el workflow esté en cola: comparte el grupo `main-write`.
 
 ## Club manual
 

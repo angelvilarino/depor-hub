@@ -17,7 +17,8 @@
       "cross_checked": "contrastado",
       "single_source": "una fuente",
       "estimated": "estimado"
-    }
+    },
+    "clearFilters": "Limpiar"
   },
   "settings": {
     "title": "Ajustes",
@@ -46,7 +47,9 @@
     "videos": "Vídeos",
     "videosOn": "Permitir",
     "videosOff": "Bloquear",
-    "videosHint": "Solo al permitirlo se carga el reproductor de YouTube, y solo cuando pulsas reproducir. Puedes revocarlo cuando quieras."
+    "videosHint": "Solo al permitirlo se carga el reproductor de YouTube, y solo cuando pulsas reproducir. Puedes revocarlo cuando quieras.",
+    "sources": "Fuentes y créditos",
+    "sourcesHint": "De dónde sale cada dato y cada imagen"
   },
   "data": {
     "loading": "Cargando datos…",
@@ -162,7 +165,8 @@
       "sourceLink": "Ver fuente en BDFutbol",
       "meetingsNote": "Escudos y marcador · del más reciente al más antiguo",
       "coachSource": "Fuente: football-data.org",
-      "meetingA11y": "{{date}}, {{competition}}: {{home}} {{homeGoals}} a {{awayGoals}} {{away}}. Depor: {{result}}."
+      "meetingA11y": "{{date}}, {{competition}}: {{home}} {{homeGoals}} a {{awayGoals}} {{away}}. Depor: {{result}}.",
+      "headToHeadNote": "Todos los partidos oficiales"
     },
     "seasonCard": {
       "position": "Posición",
@@ -1156,5 +1160,37 @@
     "licensesIntro": "{{count}} paquetes de terceros agrupados en {{groups}} licencias, generados desde package-lock.json.",
     "youtube": "Reproductores de YouTube",
     "youtubePrivacy": "Los himnos usan el reproductor de YouTube sin cookies (youtube-nocookie.com). El vídeo solo se carga al pulsar reproducir; la miniatura de portada se sirve desde i.ytimg.com. Al reproducir, YouTube puede registrar datos técnicos conforme a sus propias condiciones."
+  },
+  "sources": {
+    "title": "Fuentes y créditos",
+    "intro": "Este proyecto no es oficial. Cada bloque dice qué fuente lo alimenta, con qué licencia o condición y dónde consultarla. Los datos desconocidos se quedan en null: no se inventan.",
+    "open": "Abrir la fuente",
+    "imagesTitle": "Imágenes enlazadas",
+    "imagesHint": "Lista generada desde los metadatos de los JSON: autor, licencia y ficha original. Se deduplica por autor y fuente.",
+    "noImages": "Todavía no hay imágenes con metadatos de crédito.",
+    "license": "Licencia: {{license}}",
+    "original": "Ver ficha original",
+    "unknownAuthor": "Autoría sin declarar",
+    "note": "Las imágenes y los artículos se enlazan desde su origen; el repositorio no guarda binarios ni redistribuye contenido de terceros.",
+    "groups": {
+      "matches": "Partidos y clasificación",
+      "squad": "Plantilla y fichas",
+      "news": "Noticias",
+      "club": "Club",
+      "history": "Historia y títulos",
+      "images": "Imágenes y vídeos",
+      "weather": "Tiempo",
+      "crests": "Escudos de clubes"
+    },
+    "licenses": {
+      "matches": "Datos de competición del plan gratuito; se muestran con atribución.",
+      "squad": "Hechos deportivos de fichas públicas. Wikipedia bajo CC BY-SA; Wikidata bajo CC0; foto oficial solo enlazada.",
+      "news": "Titular, resumen y miniatura tal como los publica el feed. La app enlaza al artículo original y no redistribuye el cuerpo.",
+      "club": "Datos y medios editoriales enlazados desde el club. Las fotos y logotipos oficiales no se relicencian.",
+      "history": "Hechos históricos y palmarés; texto de Wikipedia bajo CC BY-SA.",
+      "images": "Cada imagen conserva autor, licencia y ficha original. Solo se enlaza; no se copia al repositorio.",
+      "weather": "Previsión meteorológica bajo CC BY 4.0. Solo con coordenadas verificadas.",
+      "crests": "Escudos enlazados a 96 px. Si no hay escudo fiable, la app pinta un monograma."
+    }
   }
 }

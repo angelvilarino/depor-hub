@@ -88,7 +88,7 @@ describe('H-B componentes compartidos de Club', () => {
     );
 
     expect(screen.getByText('Gimnasio')).toBeTruthy();
-    expect(screen.getByText(/Pendiente de verificación/)).toBeTruthy();
+    expect(screen.queryByText(/Pendiente de verificación/)).toBeNull();
     await fireEvent.press(screen.getByRole('button', { name: 'Ver más' }));
     expect(screen.getByRole('button', { name: 'Ver menos' })).toBeTruthy();
   });

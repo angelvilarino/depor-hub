@@ -132,8 +132,6 @@ function PhotoModal({
 
   if (!photo) return null;
 
-  const author = photo.author && photo.author !== photo.credit ? photo.author : null;
-
   return (
     <Modal
       animationType={reducedMotion ? 'none' : 'fade'}
@@ -176,37 +174,7 @@ function PhotoModal({
             style={[styles.modalImage, { backgroundColor: colors.background }]}
             transition={reducedMotion ? 0 : 150}
           />
-          <View style={styles.attribution}>
-            {photo.credit ? (
-              <Text style={{ color: colors.text, ...text.body, fontWeight: '600' }}>
-                {photo.credit}
-              </Text>
-            ) : null}
-            {author ? (
-              <Text style={{ color: colors.textMuted, ...text.body }}>
-                {t('player.photoAuthor', { author })}
-              </Text>
-            ) : null}
-            {photo.license ? (
-              <Text style={{ color: colors.textMuted, ...text.body }}>
-                {t('player.photoLicense', { license: photo.license })}
-              </Text>
-            ) : null}
-            {photo.sourceUrl ? (
-              <Pressable
-                accessibilityRole="link"
-                onPress={() => void Linking.openURL(photo.sourceUrl as string)}
-                style={styles.sourceLink}
-              >
-                <Text style={{ color: colors.primary, ...text.body, fontWeight: '700' }}>
-                  {t('player.photoSource')}
-                </Text>
-              </Pressable>
-            ) : null}
-            <Text style={{ color: colors.textMuted, ...text.caption }}>
-              {t('player.photoNote')}
-            </Text>
-          </View>
+          {/* ADR 0047: sin crédito en la ficha; la procedencia está en Fuentes y créditos. */}
         </View>
       </View>
     </Modal>

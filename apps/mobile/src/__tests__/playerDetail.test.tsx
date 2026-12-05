@@ -320,20 +320,17 @@ describe('ficha de jugador', () => {
     expect(mockOpenURL).toHaveBeenCalledWith('https://x.com/deporhub');
   });
 
-  it('abre la foto en un modal con atribución y la cierra', async () => {
+  it('abre la foto en un modal sin crédito visible y la cierra', async () => {
     mockUseSquad.mockReturnValue(squad([basePlayer]));
     await render(<PlayerDetail />);
 
     expect(screen.queryByText('© Autora de Ejemplo')).toBeNull();
     await fireEvent.press(screen.getByLabelText('Ampliar foto'));
 
-    expect(screen.getByText('© Autora de Ejemplo')).toBeTruthy();
-    expect(screen.getByText('Autoría: Autora de Ejemplo')).toBeTruthy();
-    expect(screen.getByText('Licencia: CC BY-SA 4.0')).toBeTruthy();
-    expect(screen.getByText(/no se redistribuyen/)).toBeTruthy();
-
-    await fireEvent.press(screen.getByText('Ver ficha de la foto'));
-    expect(mockOpenURL).toHaveBeenCalledWith('https://commons.wikimedia.org/wiki/File:Jugador.jpg');
+    expect(screen.queryByText('© Autora de Ejemplo')).toBeNull();
+    expect(screen.queryByText('Autoría: Autora de Ejemplo')).toBeNull();
+    expect(screen.queryByText('Licencia: CC BY-SA 4.0')).toBeNull();
+    expect(screen.queryByText(/no se redistribuyen/)).toBeNull();
 
     await fireEvent.press(screen.getByLabelText('Cerrar'));
     expect(screen.queryByText('© Autora de Ejemplo')).toBeNull();

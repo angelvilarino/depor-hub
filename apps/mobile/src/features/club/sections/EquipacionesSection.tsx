@@ -3,8 +3,8 @@ import { ScrollView, SectionList, StyleSheet, Text, View } from 'react-native';
 import { Pressable } from '@/components/Pressable';
 import { useTranslation } from 'react-i18next';
 import { ClubImage } from '@/components/club/ClubImage';
-import { MediaCredit } from '@/components/club/Editorial';
 import { EmptyState } from '@/components/StateViews';
+import { FilterBar } from '@/components/ui';
 import type { ClubT, KitT, SeasonKitsT } from '@/data/schemas';
 import { decadeLabel, groupSeasonsByDecade, kitTypeKey } from '@/features/club/logic';
 import { radius, spacing, text } from '@/theme/tokens';
@@ -40,9 +40,8 @@ function KitRow({ season, kit }: { season: string; kit: KitT }) {
           illustrationColors={kit.colors}
           testID={`kit-${season}-${kit.type}`}
         />
-        {kit.media?.kind === 'photo' && kit.media.status === 'verified' ? (
-          <MediaCredit media={kit.media} inline />
-        ) : kit.image?.toLowerCase().endsWith('.svg') ? (
+        {kit.image?.toLowerCase().endsWith('.svg') &&
+        !(kit.media?.kind === 'photo' && kit.media.status === 'verified') ? (
           <Text style={{ color: colors.textMuted, ...text.caption, fontWeight: '700' }}>
             {t('club.equipaciones.illustration')}
           </Text>
@@ -149,34 +148,19 @@ export function EquipacionesSection({ club }: { club: ClubT }) {
 
   return (
     <View style={styles.container}>
-      <ScrollView
-        horizontal
-        showsHorizontalScrollIndicator={false}
-        contentContainerStyle={styles.selectorContent}
-      >
-        {[null, ...kitTypes].map((type) => {
-          const selected = type === kitFilter;
-          return (
-            <Pressable
-              key={type ?? 'all-kits'}
-              accessibilityRole="button"
-              accessibilityState={{ selected }}
-              onPress={() => setKitFilter(type)}
-              style={[
-                styles.chip,
-                {
-                  backgroundColor: selected ? colors.primary : colors.surface,
-                  borderColor: colors.border,
-                },
-              ]}
-            >
-              <Text style={{ color: selected ? colors.onPrimary : colors.text, fontWeight: '700' }}>
-                {type ? t(`club.kitTypes.${type}`) : t('club.equipaciones.allTypes')}
-              </Text>
-            </Pressable>
-          );
-        })}
-      </ScrollView>
+      <View style={styles.filterWrap}>
+        <FilterBar
+          allLabel={t('club.equipaciones.allTypes')}
+          clearLabel={t('common.clearFilters')}
+          onChange={setKitFilter}
+          options={kitTypes.map((type) => ({
+            value: type,
+            label: t(`club.kitTypes.${type}`),
+          }))}
+          testID="kit-filter-bar"
+          value={kitFilter}
+        />
+      </View>
       <View style={[styles.selector, { borderBottomColor: colors.border }]}>
         <ScrollView
           horizontal
@@ -245,6 +229,7 @@ export function EquipacionesSection({ club }: { club: ClubT }) {
 const styles = StyleSheet.create({
   container: { flex: 1 },
   kitImageColumn: { alignItems: 'flex-start' },
+  filterWrap: { paddingHorizontal: spacing.md },
   selector: {
     borderBottomWidth: StyleSheet.hairlineWidth,
     paddingVertical: spacing.sm,
