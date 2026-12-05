@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T14:10:52Z",
+  "updatedAt": "2026-12-05T14:30:57Z",
   "season": "2026-27",
   "matches": [
     {
@@ -458,10 +458,10 @@
       },
       "score": {
         "home": 1,
-        "away": 1,
+        "away": 2,
         "halfTimeHome": 1,
         "halfTimeAway": 1,
-        "winner": "DRAW"
+        "winner": "AWAY_TEAM"
       },
       "deporIsHome": false,
       "venue": "Campos de Sport de El Sardinero",
