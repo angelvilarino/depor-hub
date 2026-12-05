@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:04:51Z",
+  "updatedAt": "2026-12-05T18:32:23Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -8,14 +8,6 @@
       "kind": "video",
       "homepage": "https://www.youtube.com/@rcdeportivo",
       "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "id": "riazor",
-      "name": "Riazor.org",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.riazor.org/",
-      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
     },
     {
       "id": "dxt-campeon",
@@ -35,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "8f6372b4475c8f65",
+      "title": "Así lo vivió la afición del Dépor | Mantilla, peinetas y un infierno que terminó siendo blanquiazul",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-05/asi-lo-vivio-la-aficion-del-depor-mantilla-peinetas-y-un-infierno-que-termino-siendo-blanquiazul-895126.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-05T17:13:34Z",
+      "kind": "article",
+      "summary": "Cientos de seguidores del conjunto coruñés vivieron la remontada desde la grada y cruzaro diferentes gestos con el canterano del Racing",
+      "thumbnailUrl": "img/news/ccf4d3217cd8c720.webp",
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "d635d8b0ba069345",
       "title": "Rueda de prensa de Antonio Hidalgo tras el Racing de Santander 1 - 2 RC Deportivo",
@@ -57,7 +63,7 @@
       "publishedAt": "2026-12-05T15:57:01Z",
       "kind": "article",
       "summary": "El lateral marcó un golazo para igualar el choque en la primera mitad y dedicó el gol a su futuro hijo",
-      "thumbnailUrl": "img/news/9d85570a3cc30590.webp",
+      "thumbnailUrl": "img/news/90af8c44cac78c02.webp",
       "tags": [
         "partido"
       ],
@@ -104,27 +110,6 @@
         "partido"
       ],
       "alsoIn": []
-    },
-    {
-      "id": "a31da0250869d508",
-      "title": "Racing de Santander 1–2 Deportivo, en directo | Gol de Aubameyang",
-      "url": "https://riazor.org/racing-deportivo-en-directo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-05T11:43:38Z",
-      "kind": "article",
-      "summary": "Sigue en directo el Racing – Deportivo de LaLiga (5 de diciembre, 14:00 horas, El Sardinero): alineaciones, goles, resultado y minuto a…",
-      "thumbnailUrl": "img/news/58e7e835cb97b89b.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Racing de Santander-Deportivo en directo | Gol del equipo blanquiazul, Aubameyang le da la vuelta al marcador (1-2)",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-05/racing-de-santander-deportivo-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-el-sardinero-895083.html",
-          "publishedAt": "2026-12-05T11:41:40Z"
-        }
-      ]
     }
   ]
 }
