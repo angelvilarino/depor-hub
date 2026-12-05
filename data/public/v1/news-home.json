@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T16:32:57Z",
+  "updatedAt": "2026-12-05T17:03:47Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -36,17 +36,16 @@
   ],
   "stories": [
     {
-      "id": "470e6e1ae992e894",
-      "title": "Comparecencia de Giacomo Quagliata tras el Real Racing Club 1 - 2 RC Deportivo",
-      "url": "https://youtube.com/watch?v=XA1ATrX0l9A",
+      "id": "d635d8b0ba069345",
+      "title": "Rueda de prensa de Antonio Hidalgo tras el Racing de Santander 1 - 2 RC Deportivo",
+      "url": "https://youtube.com/watch?v=P7Nw3dg3xG8",
       "sourceId": "youtube-club",
-      "publishedAt": "2026-12-05T16:18:47Z",
+      "publishedAt": "2026-12-05T16:38:05Z",
       "kind": "video",
       "summary": null,
-      "thumbnailUrl": "img/news/d388e8010a93192a.webp",
+      "thumbnailUrl": "img/news/e7b4ea36220cabfc.webp",
       "tags": [
-        "partido",
-        "club"
+        "partido"
       ],
       "alsoIn": []
     },
