@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T14:32:28Z",
+  "updatedAt": "2026-12-05T15:04:04Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "0103a0284ad65266",
+      "title": "Aubameyang revive al Dépor y culmina la semana negra del Racing",
+      "url": "https://marca.com/futbol/primera-division/cronica/2026/12/05/aubameyang-revive-depor-culmina-semana-negra-racing.html",
+      "sourceId": "marca",
+      "publishedAt": "2026-12-05T14:54:00Z",
+      "kind": "article",
+      "summary": "El séptimo gol del curso del gabonés rompe la mala racha de los gallegos y frena en seco a los cántabros, que llegaban con tres victorias…",
+      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/05/6b1423d34ef78.jpeg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "a31da0250869d508",
       "title": "Racing de Santander 1–2 Deportivo, en directo | Gol de Aubameyang",
@@ -448,6 +462,52 @@
         "partido"
       ],
       "alsoIn": []
+    },
+    {
+      "id": "bd45d5034b8c4d4e",
+      "title": "El partido de leyendas en Abanca Riazor contará con Pandiani y Scaloni e incluirá una gran fiesta en el estadio al finalizar el encuentro",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-03T16:08:00Z",
+      "kind": "article",
+      "summary": "El momento álgido de la celebración tendrá lugar a las 19.06 horas, y el gran aliciente será el partido de leyendas del Deportivo, con…",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/8V28wZylqqgZnkW4i9feBSlEpMM=/768x/2026/12/03/00121796314021795913555/Foto/j_20261203_170315000.jpg",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "El Dépor esquiva la debacle copera de los ’Primeras’ y espera rival para los dieciseisavos este viernes",
+          "url": "https://riazor.org/depor-esquiva-debacle-copera-primeras-rival-viernes",
+          "publishedAt": "2026-12-04T10:30:39Z"
+        },
+        {
+          "sourceId": "dxt-campeon",
+          "title": "Djalminha se une a la fiesta del 120 aniversario del Dépor",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/djalminha-se-une-a-la-fiesta-del-120-aniversario-del-depor-895015.html",
+          "publishedAt": "2026-12-04T19:51:04Z"
+        },
+        {
+          "sourceId": "marca",
+          "title": "El Dépor sufre ante un Portugalete que mereció más",
+          "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
+          "publishedAt": "2026-12-02T20:11:12Z"
+        },
+        {
+          "sourceId": "dxt-campeon",
+          "title": "La nueva colección del 120 aniversario del Dépor ya está a la venta en la web de Zara",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-nueva-coleccion-del-120-aniversario-del-depor-ya-esta-a-la-venta-en-la-web-de-zara-894437.html",
+          "publishedAt": "2026-12-02T23:34:12Z"
+        },
+        {
+          "sourceId": "marca",
+          "title": "Scaloni estará presente en el partido de leyendas contra el Madrid: \"Espero disfrutar de este día histórico\"",
+          "url": "https://marca.com/futbol/deportivo/2026/12/01/scaloni-estara-presente-partido-leyendas-madrid-espero-disfrutar-dia-historico.html",
+          "publishedAt": "2026-12-01T15:27:08Z"
+        }
+      ]
     },
     {
       "id": "bd45d5034b8c4d4e",
@@ -4097,34 +4157,6 @@
           "publishedAt": "2026-11-29T18:34:31Z"
         }
       ]
-    },
-    {
-      "id": "184e37f2239fadc5",
-      "title": "La goleada no apagó la fiesta en el Abanca Riazor",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/29/goleada-apago-fiesta-abanca-riazor/00031795981185074352885.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-11-29T19:49:00Z",
-      "kind": "article",
-      "summary": "La afición respondió como se esperaba y protagonizó la mejor entrada de la temporada, animando al Dépor incluso cuando todo estaba decidido",
-      "thumbnailUrl": "https://cflvdg.avoz.es/sc/2QyzutBn0TdID34wNqwmIKGNXMs=/768x/2026/11/29/00121795981502046657567/Foto/i_20261129_192605002.jpg",
-      "tags": [
-        "aficion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "4906a9cdfaa400de",
-      "title": "Galería | Búscate en la grada de Riazor durante el Dépor-Barcelona",
-      "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-11-29/galeria-buscate-en-la-grada-de-riazor-durante-el-depor-barcelona-893980.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-29T19:36:52Z",
-      "kind": "article",
-      "summary": "Imágenes de todos los aficionados presentes en Riazor durante el Dépor-Barcelona",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c7d724aae3.r_d.1486-830-0.jpg",
-      "tags": [
-        "aficion"
-      ],
-      "alsoIn": []
     }
   ]
 }

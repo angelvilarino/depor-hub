@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T14:32:28Z",
+  "updatedAt": "2026-12-05T15:04:04Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "0103a0284ad65266",
+      "title": "Aubameyang revive al Dépor y culmina la semana negra del Racing",
+      "url": "https://marca.com/futbol/primera-division/cronica/2026/12/05/aubameyang-revive-depor-culmina-semana-negra-racing.html",
+      "sourceId": "marca",
+      "publishedAt": "2026-12-05T14:54:00Z",
+      "kind": "article",
+      "summary": "El séptimo gol del curso del gabonés rompe la mala racha de los gallegos y frena en seco a los cántabros, que llegaban con tres victorias…",
+      "thumbnailUrl": "img/news/3f67effc01cd015d.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "a31da0250869d508",
       "title": "Racing de Santander 1–2 Deportivo, en directo | Gol de Aubameyang",
@@ -108,20 +122,6 @@
       "tags": [
         "partido",
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "9c0761580e9b0877",
-      "title": "Previa | El Dépor visita El Sardinero entre fantasmas y sus propios miedos",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/previa-el-depor-visita-el-sardinero-entre-fantasmas-y-sus-propios-miedos-894964.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-04T21:16:15Z",
-      "kind": "article",
-      "summary": "Previa y datos del Racing de Santander-Dépor de la jornada 15 de LaLiga EA Sports",
-      "thumbnailUrl": "img/news/2e77c0baf9fa2a36.webp",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
