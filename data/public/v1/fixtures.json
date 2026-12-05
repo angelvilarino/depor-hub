@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T06:16:54Z",
+  "updatedAt": "2026-12-05T12:30:46Z",
   "season": "2026-27",
   "matches": [
     {
@@ -465,7 +465,7 @@
       },
       "deporIsHome": false,
       "venue": "Campos de Sport de El Sardinero",
-      "referee": null
+      "referee": "Ricardo de Burgos"
     },
     {
       "id": 564781,
