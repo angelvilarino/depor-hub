@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T14:04:01Z",
+  "updatedAt": "2026-12-05T14:32:28Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -37,15 +37,24 @@
   "stories": [
     {
       "id": "a31da0250869d508",
-      "title": "Racing de Santander-Deportivo en directo | Vuelve Soriano... e Hidalgo deja a Yeremay en el banquillo",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-05/racing-de-santander-deportivo-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-el-sardinero-895083.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-05T11:41:40Z",
+      "title": "Racing de Santander 1–2 Deportivo, en directo | Gol de Aubameyang",
+      "url": "https://riazor.org/racing-deportivo-en-directo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-05T11:43:38Z",
       "kind": "article",
-      "summary": "El equipo blanquiazul busca recuperar las buenas sensaciones tras dos derrotas seguidas",
-      "thumbnailUrl": "img/news/5697ce65aabcd5ad.webp",
-      "tags": [],
-      "alsoIn": []
+      "summary": "Sigue en directo el Racing – Deportivo de LaLiga (5 de diciembre, 14:00 horas, El Sardinero): alineaciones, goles, resultado y minuto a…",
+      "thumbnailUrl": "img/news/58e7e835cb97b89b.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "dxt-campeon",
+          "title": "Racing de Santander-Deportivo en directo | Gol del equipo blanquiazul, Aubameyang le da la vuelta al marcador (1-2)",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-05/racing-de-santander-deportivo-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-el-sardinero-895083.html",
+          "publishedAt": "2026-12-05T11:41:40Z"
+        }
+      ]
     },
     {
       "id": "6611d7bab2b143f5",
