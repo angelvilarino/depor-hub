@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:32:52Z",
+  "updatedAt": "2026-12-05T16:04:06Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,48 @@
     }
   ],
   "stories": [
+    {
+      "id": "3c1fb8b794392bef",
+      "title": "Quagliata: \"Este equipo siempre sale más fuerte de los momentos de dificultad\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-05/quagliata-este-equipo-siempre-sale-mas-fuerte-de-los-momentos-de-dificultad-895115.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-05T15:57:01Z",
+      "kind": "article",
+      "summary": "El lateral marcó un golazo para igualar el choque en la primera mitad y dedicó el gol a su futuro hijo",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b142f839201a.r_d.1500-989-0.JPG",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "7051606dd7501248",
+      "title": "David Mella celebra la victoria del Deportivo ante el Racing desde el 'inferno'",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-05/david-mella-celebra-la-victoria-del-deportivo-ante-el-racing-desde-el-inferno-895114.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-05T15:52:39Z",
+      "kind": "article",
+      "summary": "El canterno publicó una foto en su cuenta de Instagram",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b1432b54f5dd.r_d.281-523-0.jpeg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "c6a58692a725a000",
+      "title": "El 1x1 del Dépor ante el Racing de Santander: Mella corre, Quagliata dispara",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-05/el-1x1-del-depor-ante-el-racing-de-santander-mella-corre-quagliata-dispara-895097.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-05T15:31:02Z",
+      "kind": "article",
+      "summary": "Los dos zurdos sobresalen en una notable actuación colectiva del equipo blanquiazul",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/05/6b1417d8594b5.JPG",
+      "tags": [
+        "opinion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "0103a0284ad65266",
       "title": "Aubameyang revive al Dépor y culmina la semana negra del Racing",
@@ -462,6 +504,52 @@
         "partido"
       ],
       "alsoIn": []
+    },
+    {
+      "id": "bd45d5034b8c4d4e",
+      "title": "El partido de leyendas en Abanca Riazor contará con Pandiani y Scaloni e incluirá una gran fiesta en el estadio al finalizar el encuentro",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-03T16:08:00Z",
+      "kind": "article",
+      "summary": "El momento álgido de la celebración tendrá lugar a las 19.06 horas, y el gran aliciente será el partido de leyendas del Deportivo, con…",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/8V28wZylqqgZnkW4i9feBSlEpMM=/768x/2026/12/03/00121796314021795913555/Foto/j_20261203_170315000.jpg",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "El Dépor esquiva la debacle copera de los ’Primeras’ y espera rival para los dieciseisavos este viernes",
+          "url": "https://riazor.org/depor-esquiva-debacle-copera-primeras-rival-viernes",
+          "publishedAt": "2026-12-04T10:30:39Z"
+        },
+        {
+          "sourceId": "dxt-campeon",
+          "title": "Djalminha se une a la fiesta del 120 aniversario del Dépor",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/djalminha-se-une-a-la-fiesta-del-120-aniversario-del-depor-895015.html",
+          "publishedAt": "2026-12-04T19:51:04Z"
+        },
+        {
+          "sourceId": "marca",
+          "title": "El Dépor sufre ante un Portugalete que mereció más",
+          "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
+          "publishedAt": "2026-12-02T20:11:12Z"
+        },
+        {
+          "sourceId": "dxt-campeon",
+          "title": "La nueva colección del 120 aniversario del Dépor ya está a la venta en la web de Zara",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-nueva-coleccion-del-120-aniversario-del-depor-ya-esta-a-la-venta-en-la-web-de-zara-894437.html",
+          "publishedAt": "2026-12-02T23:34:12Z"
+        },
+        {
+          "sourceId": "marca",
+          "title": "Scaloni estará presente en el partido de leyendas contra el Madrid: \"Espero disfrutar de este día histórico\"",
+          "url": "https://marca.com/futbol/deportivo/2026/12/01/scaloni-estara-presente-partido-leyendas-madrid-espero-disfrutar-dia-historico.html",
+          "publishedAt": "2026-12-01T15:27:08Z"
+        }
+      ]
     },
     {
       "id": "bd45d5034b8c4d4e",
@@ -3071,23 +3159,17 @@
     },
     {
       "id": "6545ea534d040b3e",
-      "title": "‘RC Deportivo × ZARA’: así es la nueva colección de ropa del 120 aniversario",
-      "url": "https://riazor.org/deportivo-zara-nueva-coleccion-ropa-120-aniversario",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-03T09:15:29Z",
+      "title": "El Dépor y Zara presentan una colección especial por el 120 aniversario del club",
+      "url": "https://lavozdegalicia.es/noticia/sociedad/2026/12/03/depor-zara-presentan-coleccion-especial-120-aniversario-club/00031796289092035892668.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-03T09:32:00Z",
       "kind": "article",
-      "summary": "El club blanquiazul y la multinacional textil coruñesa unen fuerzas para celebrar una fecha especial con una colección para toda la…",
+      "summary": "Bajo el nombre «RC Deportivo x Zara», ambas entidades vuelven a unir fuerzas y reivindican sus raíces coruñesas",
       "thumbnailUrl": "https://cflvdg.avoz.es/sc/glzV_xqchCUZvpzj_Md62e-HWnI=/768x/2026/12/03/00121796290299045504115/Foto/zara3.jpg",
       "tags": [
         "club"
       ],
       "alsoIn": [
-        {
-          "sourceId": "la-voz",
-          "title": "El Dépor y Zara presentan una colección especial por el 120 aniversario del club",
-          "url": "https://lavozdegalicia.es/noticia/sociedad/2026/12/03/depor-zara-presentan-coleccion-especial-120-aniversario-club/00031796289092035892668.htm",
-          "publishedAt": "2026-12-03T09:32:00Z"
-        },
         {
           "sourceId": "marca",
           "title": "Scaloni estará presente en el partido de leyendas contra el Madrid: \"Espero disfrutar de este día histórico\"",
@@ -3095,10 +3177,10 @@
           "publishedAt": "2026-12-01T15:27:08Z"
         },
         {
-          "sourceId": "la-voz",
-          "title": "El partido de leyendas en Abanca Riazor contará con Pandiani y Scaloni e incluirá una gran fiesta en el estadio al finalizar el encuentro",
-          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
-          "publishedAt": "2026-12-03T16:08:00Z"
+          "sourceId": "riazor",
+          "title": "‘RC Deportivo × ZARA’: así es la nueva colección de ropa del 120 aniversario",
+          "url": "https://riazor.org/deportivo-zara-nueva-coleccion-ropa-120-aniversario",
+          "publishedAt": "2026-12-03T09:15:29Z"
         },
         {
           "sourceId": "dxt-campeon",
@@ -3117,6 +3199,12 @@
           "title": "Djalminha se une a la fiesta del 120 aniversario del Dépor",
           "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/djalminha-se-une-a-la-fiesta-del-120-aniversario-del-depor-895015.html",
           "publishedAt": "2026-12-04T19:51:04Z"
+        },
+        {
+          "sourceId": "riazor",
+          "title": "El Dépor esquiva la debacle copera de los ’Primeras’ y espera rival para los dieciseisavos este viernes",
+          "url": "https://riazor.org/depor-esquiva-debacle-copera-primeras-rival-viernes",
+          "publishedAt": "2026-12-04T10:30:39Z"
         }
       ]
     },
@@ -4123,61 +4211,6 @@
       "kind": "article",
       "summary": "Aubameyang volvió a marcar con el Deportivo más de dos meses después. El gabonés anotó el 1-1 ante el Barcelona, superando a Cubarsí y…",
       "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "f6c369139d9c8a9d",
-      "title": "Cinco apuntes del Dépor-Barça: renunciar al balón a cambio de nada",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-30/cinco-apuntes-del-depor-barca-renunciar-al-balon-a-cambio-de-nada-894057.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-30T09:40:36Z",
-      "kind": "article",
-      "summary": "Estas son las cinco claves de la derrota del Deportivo ante el Barcelona en LaLiga EA Sports",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/30/6b0d438cd4787.jpg",
-      "tags": [
-        "opinion",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "46f4bd92f8aefc2d",
-      "title": "La manta corta de Hidalgo y las dos caras de Dani Olmo",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-30/la-manta-corta-de-hidalgo-y-las-dos-caras-de-dani-olmo-893955.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-30T08:01:18Z",
-      "kind": "article",
-      "summary": "El técnico priorizó las armas ofensivas y dejó al Dépor en inferioridad por dentro, un escenario que castigó el mediapunta con sutileza y…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c70a5e21fb.r_d.1399-1841-0.jpg",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "0811775022f78355",
-      "title": "DÉPOR vs FC Barcelona en DIRECTO | Dépor Live by Sotelo",
-      "url": "https://youtube.com/watch?v=oEphw_3sj7s",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-11-30T06:19:25Z",
-      "kind": "video",
-      "summary": "Vive en directo el partido entre el Dépor y el Barça perteneciente a la jornada 14 de LaLiga.",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/oEphw_3sj7s/hqdefault.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "f5f9f4131479799e",
-      "title": "Resumen del RC Deportivo 1 - 5 FC Barcelona",
-      "url": "https://youtube.com/watch?v=t9VCyZCVupU",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-11-29T22:00:12Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i1.ytimg.com/vi/t9VCyZCVupU/hqdefault.jpg",
       "tags": [
         "partido"
       ],

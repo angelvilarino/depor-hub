@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-05T15:32:52Z",
+  "updatedAt": "2026-12-05T16:04:06Z",
   "sources": [
-    {
-      "id": "youtube-club",
-      "name": "RC Deportivo (YouTube)",
-      "group": "club",
-      "kind": "video",
-      "homepage": "https://www.youtube.com/@rcdeportivo",
-      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -35,6 +27,48 @@
     }
   ],
   "stories": [
+    {
+      "id": "3c1fb8b794392bef",
+      "title": "Quagliata: \"Este equipo siempre sale más fuerte de los momentos de dificultad\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-05/quagliata-este-equipo-siempre-sale-mas-fuerte-de-los-momentos-de-dificultad-895115.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-05T15:57:01Z",
+      "kind": "article",
+      "summary": "El lateral marcó un golazo para igualar el choque en la primera mitad y dedicó el gol a su futuro hijo",
+      "thumbnailUrl": "img/news/9d85570a3cc30590.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "7051606dd7501248",
+      "title": "David Mella celebra la victoria del Deportivo ante el Racing desde el 'inferno'",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-05/david-mella-celebra-la-victoria-del-deportivo-ante-el-racing-desde-el-inferno-895114.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-05T15:52:39Z",
+      "kind": "article",
+      "summary": "El canterno publicó una foto en su cuenta de Instagram",
+      "thumbnailUrl": "img/news/5d0aebd7f2bf421d.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "c6a58692a725a000",
+      "title": "El 1x1 del Dépor ante el Racing de Santander: Mella corre, Quagliata dispara",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-05/el-1x1-del-depor-ante-el-racing-de-santander-mella-corre-quagliata-dispara-895097.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-05T15:31:02Z",
+      "kind": "article",
+      "summary": "Los dos zurdos sobresalen en una notable actuación colectiva del equipo blanquiazul",
+      "thumbnailUrl": "img/news/f119aa27c38085d5.webp",
+      "tags": [
+        "opinion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "0103a0284ad65266",
       "title": "Aubameyang revive al Dépor y culmina la semana negra del Racing",
@@ -81,47 +115,6 @@
       "thumbnailUrl": "img/news/ef79d1450fce5a6e.webp",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "9a757189dadf7648",
-      "title": "El Celta-Dépor ya tiene fecha y hora",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-05/el-celta-depor-ya-tiene-fecha-y-hora-895076.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-05T10:54:04Z",
-      "kind": "article",
-      "summary": "El conjunto blanquiazul jugará su primer partido del 2027 en Balaídos",
-      "thumbnailUrl": "img/news/0995df32cc83fb8a.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "3eb32db1f6d24ec4",
-      "title": "Los lectores de Riazor.org ven a Mario Soriano de regreso al once inicial para visitar al Racing de Santander",
-      "url": "https://riazor.org/los-lectores-de-riazor-org-ven-a-mario-soriano-de-regreso-al-once-inicial-para-visitar-al-racing-de-santander",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-05T06:00:54Z",
-      "kind": "article",
-      "summary": "El Deportivo visita este sábado a otro recién ascendido como el Racing de Santander en un duelo entre dos equipos que atraviesan momentos…",
-      "thumbnailUrl": null,
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "5e92d14cbe577f82",
-      "title": "Rueda de prensa de Antonio Hidalgo previa al Real Racing Club - RC Deportivo",
-      "url": "https://youtube.com/watch?v=F5-eKbImP0Q",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-05T03:15:28Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/a1944b45dc4392bc.webp",
-      "tags": [
-        "partido",
-        "club"
       ],
       "alsoIn": []
     }
