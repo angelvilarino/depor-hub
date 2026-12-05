@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T10:32:46Z",
+  "updatedAt": "2026-12-05T11:03:41Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "9a757189dadf7648",
+      "title": "El Celta-Dépor ya tiene fecha y hora",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-05/el-celta-depor-ya-tiene-fecha-y-hora-895076.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-05T10:54:04Z",
+      "kind": "article",
+      "summary": "El conjunto blanquiazul jugará su primer partido del 2027 en Balaídos",
+      "thumbnailUrl": "img/news/0995df32cc83fb8a.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "3eb32db1f6d24ec4",
       "title": "Los lectores de Riazor.org ven a Mario Soriano de regreso al once inicial para visitar al Racing de Santander",
@@ -91,20 +105,6 @@
       "kind": "article",
       "summary": "El conjunto blanquiazul viajará a Anduva el miércoles 16 de diciembre",
       "thumbnailUrl": "img/news/30cd09dd47ad4bcb.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "65c85fbbc96d9303",
-      "title": "Altas, bajas y posible once del Dépor ante el Racing de Santander: todos los focos en Mario Soriano",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/altas-bajas-y-posible-once-del-depor-ante-el-racing-de-santander-todos-los-focos-en-mario-soriano-894940.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-04T15:56:54Z",
-      "kind": "article",
-      "summary": "El centrocampista madrileño apunta a volver a una alineación en la que Hidalgo no hará demasiados cambios con respecto al equipo que cayó…",
-      "thumbnailUrl": "img/news/b08e5fa9291e97d2.webp",
       "tags": [
         "partido"
       ],
