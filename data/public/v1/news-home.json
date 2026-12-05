@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T11:03:41Z",
+  "updatedAt": "2026-12-05T11:33:07Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -24,9 +24,31 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+    },
+    {
+      "id": "marca",
+      "name": "Marca",
+      "group": "nacional",
+      "kind": "article",
+      "homepage": "https://www.marca.com/futbol/deportivo.html",
+      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
     }
   ],
   "stories": [
+    {
+      "id": "6611d7bab2b143f5",
+      "title": "Dónde ver hoy el Racing de Santander - Deportivo de A Coruña de LaLiga EA Sports: a qué hora es y canal de TV",
+      "url": "https://marca.com/futbol/primera-division/2026/12/05/donde-ver-hoy-racing-santander-deportivo-coruna-laliga-ea-sports-que-hora-canal-tv.html",
+      "sourceId": "marca",
+      "publishedAt": "2026-12-05T11:15:31Z",
+      "kind": "article",
+      "summary": "Te contamos todo sobre el partido",
+      "thumbnailUrl": "img/news/ef79d1450fce5a6e.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "9a757189dadf7648",
       "title": "El Celta-Dépor ya tiene fecha y hora",
@@ -93,20 +115,6 @@
       "thumbnailUrl": null,
       "tags": [
         "lesiones"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "7c0c7e55ae4147bb",
-      "title": "El Dépor ya conoce el horario de la visita al Mirandés en la Copa del Rey",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/el-depor-ya-conoce-el-horario-de-la-visita-al-mirandes-en-la-copa-del-rey-894994.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-04T18:37:33Z",
-      "kind": "article",
-      "summary": "El conjunto blanquiazul viajará a Anduva el miércoles 16 de diciembre",
-      "thumbnailUrl": "img/news/30cd09dd47ad4bcb.webp",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
