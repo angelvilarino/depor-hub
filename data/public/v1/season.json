@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T14:30:57Z",
+  "updatedAt": "2026-12-05T15:11:00Z",
   "season": "2026-27",
   "matchday": 23,
   "team": {
@@ -21,6 +21,22 @@
     "goalDifference": -4
   },
   "form": [
+    {
+      "matchId": 564772,
+      "matchday": 15,
+      "date": "2026-12-05",
+      "opponent": {
+        "id": 5335,
+        "name": "Real Racing Club de Santander",
+        "shortName": "Santander",
+        "tla": "SAN",
+        "crestUrl": "https://crests.football-data.org/5335.png"
+      },
+      "home": false,
+      "scoreFor": 2,
+      "scoreAgainst": 1,
+      "result": "W"
+    },
     {
       "matchId": 564766,
       "matchday": 14,
@@ -84,22 +100,6 @@
       "scoreFor": 2,
       "scoreAgainst": 1,
       "result": "W"
-    },
-    {
-      "matchId": 564724,
-      "matchday": 10,
-      "date": "2026-10-24",
-      "opponent": {
-        "id": 78,
-        "name": "Club Atlético de Madrid",
-        "shortName": "Atleti",
-        "tla": "ATL",
-        "crestUrl": "https://crests.football-data.org/78.png"
-      },
-      "home": false,
-      "scoreFor": 0,
-      "scoreAgainst": 1,
-      "result": "L"
     }
   ],
   "positionEvolution": [
@@ -172,25 +172,30 @@
       "matchday": 14,
       "position": 13,
       "points": 15
+    },
+    {
+      "matchday": 15,
+      "position": 11,
+      "points": 18
     }
   ],
   "provenance": {
     "summary": {
       "source": "football-data.org",
       "confidence": "verified",
-      "capturedAt": "2026-12-05T14:30:57Z",
+      "capturedAt": "2026-12-05T15:11:00Z",
       "url": null
     },
     "form": {
       "source": "football-data.org",
       "confidence": "verified",
-      "capturedAt": "2026-12-05T14:30:57Z",
+      "capturedAt": "2026-12-05T15:11:00Z",
       "url": null
     },
     "positionEvolution": {
       "source": "football-data.org (cálculo propio por jornada)",
       "confidence": "estimated",
-      "capturedAt": "2026-12-05T14:30:57Z",
+      "capturedAt": "2026-12-05T15:11:00Z",
       "url": null
     }
   }
