@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:04:04Z",
+  "updatedAt": "2026-12-05T15:32:52Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,7 +43,7 @@
       "publishedAt": "2026-12-05T14:54:00Z",
       "kind": "article",
       "summary": "El séptimo gol del curso del gabonés rompe la mala racha de los gallegos y frena en seco a los cántabros, que llegaban con tres victorias…",
-      "thumbnailUrl": "img/news/3f67effc01cd015d.webp",
+      "thumbnailUrl": null,
       "tags": [
         "partido"
       ],
