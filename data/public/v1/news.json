@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T11:33:07Z",
+  "updatedAt": "2026-12-05T12:05:45Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "a31da0250869d508",
+      "title": "Racing de Santander-Deportivo en directo | Vuelve Soriano... e Hidalgo deja a Yeremay en el banquillo",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-05/racing-de-santander-deportivo-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-el-sardinero-895083.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-05T11:41:40Z",
+      "kind": "article",
+      "summary": "El equipo blanquiazul busca recuperar las buenas sensaciones tras dos derrotas seguidas",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/05/6b13f8175827d.png",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "6611d7bab2b143f5",
       "title": "Dónde ver hoy el Racing de Santander - Deportivo de A Coruña de LaLiga EA Sports: a qué hora es y canal de TV",
@@ -427,6 +439,52 @@
         "partido"
       ],
       "alsoIn": []
+    },
+    {
+      "id": "bd45d5034b8c4d4e",
+      "title": "El partido de leyendas en Abanca Riazor contará con Pandiani y Scaloni e incluirá una gran fiesta en el estadio al finalizar el encuentro",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-03T16:08:00Z",
+      "kind": "article",
+      "summary": "El momento álgido de la celebración tendrá lugar a las 19.06 horas, y el gran aliciente será el partido de leyendas del Deportivo, con…",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/8V28wZylqqgZnkW4i9feBSlEpMM=/768x/2026/12/03/00121796314021795913555/Foto/j_20261203_170315000.jpg",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "El Dépor esquiva la debacle copera de los ’Primeras’ y espera rival para los dieciseisavos este viernes",
+          "url": "https://riazor.org/depor-esquiva-debacle-copera-primeras-rival-viernes",
+          "publishedAt": "2026-12-04T10:30:39Z"
+        },
+        {
+          "sourceId": "dxt-campeon",
+          "title": "Djalminha se une a la fiesta del 120 aniversario del Dépor",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/djalminha-se-une-a-la-fiesta-del-120-aniversario-del-depor-895015.html",
+          "publishedAt": "2026-12-04T19:51:04Z"
+        },
+        {
+          "sourceId": "marca",
+          "title": "El Dépor sufre ante un Portugalete que mereció más",
+          "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
+          "publishedAt": "2026-12-02T20:11:12Z"
+        },
+        {
+          "sourceId": "dxt-campeon",
+          "title": "La nueva colección del 120 aniversario del Dépor ya está a la venta en la web de Zara",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-nueva-coleccion-del-120-aniversario-del-depor-ya-esta-a-la-venta-en-la-web-de-zara-894437.html",
+          "publishedAt": "2026-12-02T23:34:12Z"
+        },
+        {
+          "sourceId": "marca",
+          "title": "Scaloni estará presente en el partido de leyendas contra el Madrid: \"Espero disfrutar de este día histórico\"",
+          "url": "https://marca.com/futbol/deportivo/2026/12/01/scaloni-estara-presente-partido-leyendas-madrid-espero-disfrutar-dia-historico.html",
+          "publishedAt": "2026-12-01T15:27:08Z"
+        }
+      ]
     },
     {
       "id": "bd45d5034b8c4d4e",
@@ -3893,35 +3951,6 @@
       "summary": "El equipo coruñés saca algunas conclusiones positivas, pero se retrata muy lejos del nivel de un grande europeo como el conjunto culé",
       "thumbnailUrl": "https://cflvdg.avoz.es/sc/ljYZicikIiDoR2XNpte-FRL_y40=/768x/2026/11/29/00121795975021836285686/Foto/i_20261129_184710001.jpg",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "10f30784d9b4cb2c",
-      "title": "El «1x1» del Deportivo en la derrota ante el Barcelona",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/11/29/1x1-deportivo-derrota-ante-barcelona/00031795973778158677466.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-11-29T17:49:00Z",
-      "kind": "article",
-      "summary": "Aubameyang y Leo Román destacaron en un conjunto blanquiazul con varios suspensos",
-      "thumbnailUrl": "https://cflvdg.avoz.es/sc/JHhoBvgDcCJYsYF8aSjleYIhizg=/768x/2026/11/29/00121795970643151290684/Foto/i_20261129_172513001.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "b4c719074994c935",
-      "title": "El 1x1 del Dépor ante el Barça: Aubameyang y poco más",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-11-29/el-1x1-del-depor-ante-el-barca-aubameyang-y-poco-mas-893908.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-11-29T17:40:08Z",
-      "kind": "article",
-      "summary": "Valoración uno por uno y notas de los jugadores del Dépor ante el Barcelona en la jornada 14 de LaLiga EA Sports",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/29/6b0c4799ef95f.jpeg",
-      "tags": [
-        "opinion",
-        "partido"
-      ],
       "alsoIn": []
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T11:33:07Z",
+  "updatedAt": "2026-12-05T12:05:45Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "a31da0250869d508",
+      "title": "Racing de Santander-Deportivo en directo | Vuelve Soriano... e Hidalgo deja a Yeremay en el banquillo",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-05/racing-de-santander-deportivo-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-el-sardinero-895083.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-05T11:41:40Z",
+      "kind": "article",
+      "summary": "El equipo blanquiazul busca recuperar las buenas sensaciones tras dos derrotas seguidas",
+      "thumbnailUrl": "img/news/5697ce65aabcd5ad.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "6611d7bab2b143f5",
       "title": "Dónde ver hoy el Racing de Santander - Deportivo de A Coruña de LaLiga EA Sports: a qué hora es y canal de TV",
@@ -101,20 +113,6 @@
       "thumbnailUrl": "img/news/2e77c0baf9fa2a36.webp",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "d4a0a712bbf0855f",
-      "title": "El parte médico del Racing antes de recibir al Dépor: Zabiri vuelve a entrenar, pero Pablo García es baja confirmada",
-      "url": "https://riazor.org/parte-medico-racing-zabiri-vuelve-pablo-garcia-baja",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-04T21:00:22Z",
-      "kind": "article",
-      "summary": "Repasamos el estado de los jugadores del Racing antes de recibir al Dépor. Todo apunta a que Zabiri llegará al encuentro, Pablo García no…",
-      "thumbnailUrl": null,
-      "tags": [
-        "lesiones"
       ],
       "alsoIn": []
     }
