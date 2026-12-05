@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T05:33:26Z",
+  "updatedAt": "2026-12-05T06:06:26Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -27,6 +27,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "3eb32db1f6d24ec4",
+      "title": "Los lectores de Riazor.org ven a Mario Soriano de regreso al once inicial para visitar al Racing de Santander",
+      "url": "https://riazor.org/los-lectores-de-riazor-org-ven-a-mario-soriano-de-regreso-al-once-inicial-para-visitar-al-racing-de-santander",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-05T06:00:54Z",
+      "kind": "article",
+      "summary": "El Deportivo visita este sábado a otro recién ascendido como el Racing de Santander en un duelo entre dos equipos que atraviesan momentos…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "5e92d14cbe577f82",
       "title": "Rueda de prensa de Antonio Hidalgo previa al Real Racing Club - RC Deportivo",
@@ -94,21 +106,6 @@
       "summary": "El centrocampista madrileño apunta a volver a una alineación en la que Hidalgo no hará demasiados cambios con respecto al equipo que cayó…",
       "thumbnailUrl": "img/news/b08e5fa9291e97d2.webp",
       "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "fe1612ef42dba042",
-      "title": "Así es el Mirandés: presionar, correr y golpear",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/asi-es-el-mirandes-presionar-correr-y-golpear-894888.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-04T12:46:19Z",
-      "kind": "article",
-      "summary": "El rival del Dépor en la Copa es tercero en Primera RFEF y recibirá en Anduva el fin de semana anterior al Fabril",
-      "thumbnailUrl": "img/news/fb522935fd57dfda.webp",
-      "tags": [
-        "cantera",
         "partido"
       ],
       "alsoIn": []
