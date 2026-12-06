@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T09:33:02Z",
+  "updatedAt": "2026-12-06T10:03:59Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "ea6e89dd8b2f9400",
+      "title": "Manuel Pablo pide un paso al frente del Fabril: «El equipo está compitiendo bien, pero nos falta crecer más en los detalles»",
+      "url": "https://riazor.org/manuel-pablo-paso-frente-fabril-crecer-detalles",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-06T09:45:36Z",
+      "kind": "article",
+      "summary": "El entrenador del Fabril destacó que la competitividad del filial blanquiazul, pero echa en falta mayor contundencia en ambas áreas. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "862090fffa84ef0b",
       "title": "Quagliata, el infierno del Sardinero: las notas del Racing – Deportivo",
@@ -105,20 +119,6 @@
       "thumbnailUrl": "img/news/ccf4d3217cd8c720.webp",
       "tags": [
         "aficion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "3c1fb8b794392bef",
-      "title": "Quagliata: \"Este equipo siempre sale más fuerte de los momentos de dificultad\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-05/quagliata-este-equipo-siempre-sale-mas-fuerte-de-los-momentos-de-dificultad-895115.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-05T15:57:01Z",
-      "kind": "article",
-      "summary": "El lateral marcó un golazo para igualar el choque en la primera mitad y dedicó el gol a su futuro hijo",
-      "thumbnailUrl": "img/news/90af8c44cac78c02.webp",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
