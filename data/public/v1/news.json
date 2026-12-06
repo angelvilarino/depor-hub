@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T04:04:56Z",
+  "updatedAt": "2026-12-06T04:32:37Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -55,6 +55,21 @@
       "tags": [
         "cantera",
         "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "899e6160dff88d28",
+      "title": "Previa | El momento de una reacción impostergable",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-06/previa-el-momento-de-una-reaccion-impostergable-895089.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-06T04:00:00Z",
+      "kind": "article",
+      "summary": "El Fabril recibe a un Real Avilés que presume del mejor ataque de la competición y comparte con los blanquiazules el gusto por el balón",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/21/6b01dd6c89a12.r_d.1554-1155-0.jpg",
+      "tags": [
+        "partido",
+        "cantera"
       ],
       "alsoIn": []
     },
@@ -576,6 +591,52 @@
         "partido"
       ],
       "alsoIn": []
+    },
+    {
+      "id": "bd45d5034b8c4d4e",
+      "title": "El partido de leyendas en Abanca Riazor contará con Pandiani y Scaloni e incluirá una gran fiesta en el estadio al finalizar el encuentro",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-03T16:08:00Z",
+      "kind": "article",
+      "summary": "El momento álgido de la celebración tendrá lugar a las 19.06 horas, y el gran aliciente será el partido de leyendas del Deportivo, con…",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/8V28wZylqqgZnkW4i9feBSlEpMM=/768x/2026/12/03/00121796314021795913555/Foto/j_20261203_170315000.jpg",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "El Dépor esquiva la debacle copera de los ’Primeras’ y espera rival para los dieciseisavos este viernes",
+          "url": "https://riazor.org/depor-esquiva-debacle-copera-primeras-rival-viernes",
+          "publishedAt": "2026-12-04T10:30:39Z"
+        },
+        {
+          "sourceId": "marca",
+          "title": "El Dépor sufre ante un Portugalete que mereció más",
+          "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
+          "publishedAt": "2026-12-02T20:11:12Z"
+        },
+        {
+          "sourceId": "dxt-campeon",
+          "title": "Djalminha se une a la fiesta del 120 aniversario del Dépor",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/djalminha-se-une-a-la-fiesta-del-120-aniversario-del-depor-895015.html",
+          "publishedAt": "2026-12-04T19:51:04Z"
+        },
+        {
+          "sourceId": "dxt-campeon",
+          "title": "La nueva colección del 120 aniversario del Dépor ya está a la venta en la web de Zara",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-nueva-coleccion-del-120-aniversario-del-depor-ya-esta-a-la-venta-en-la-web-de-zara-894437.html",
+          "publishedAt": "2026-12-02T23:34:12Z"
+        },
+        {
+          "sourceId": "marca",
+          "title": "Scaloni estará presente en el partido de leyendas contra el Madrid: \"Espero disfrutar de este día histórico\"",
+          "url": "https://marca.com/futbol/deportivo/2026/12/01/scaloni-estara-presente-partido-leyendas-madrid-espero-disfrutar-dia-historico.html",
+          "publishedAt": "2026-12-01T15:27:08Z"
+        }
+      ]
     },
     {
       "id": "bd45d5034b8c4d4e",
@@ -4939,34 +5000,6 @@
       "kind": "article",
       "summary": "Los coruñeses sufrieron para pasar a dieciseisavos de final, en un partido que terminó con un remate del equipo local al larguero",
       "thumbnailUrl": "https://cflvdg.avoz.es/sc/qPBO3yNxFTqr9VDqOypqEYrOD0M=/768x/2026/12/02/00121796240222774348419/Foto/j_20261202_201106000.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "83937435bddad447",
-      "title": "Crónica | El Dépor sufre, pero avanza en Portugalete (2-3)",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/cronica-el-depor-sufre-pero-avanza-en-portugalete-2-894539.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-02T20:06:36Z",
-      "kind": "article",
-      "summary": "Crónica y resultado del Portugalete-Dépor de la segunda ronda de la Copa del Rey",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/02/6b106e8235d43.r_d.1410-861-0.JPG",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "723cecc41517b4c0",
-      "title": "En directo: Portugalete - Deportivo, Zakaria Eddahchouri vuelve a la titularidad",
-      "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/12/02/directo-portugalete-deportivo/01071796229828225993306.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-02T17:21:00Z",
-      "kind": "article",
-      "summary": "El conjunto de Antonio Hidalgo busca superar la segunda ronda eliminatoria de Copa del Rey ante los vascos, en La Florida, con la…",
-      "thumbnailUrl": "https://cflvdg.avoz.es/sc/7__xMoIl_t8iqLJFMRlai1CmRJQ=/768x/2026/12/02/00121796230682165520140/Foto/efe_20261029_213715853.jpg",
       "tags": [
         "partido"
       ],

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T04:04:56Z",
+  "updatedAt": "2026-12-06T04:32:37Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -39,6 +39,21 @@
       "tags": [
         "cantera",
         "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "899e6160dff88d28",
+      "title": "Previa | El momento de una reacción impostergable",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-06/previa-el-momento-de-una-reaccion-impostergable-895089.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-06T04:00:00Z",
+      "kind": "article",
+      "summary": "El Fabril recibe a un Real Avilés que presume del mejor ataque de la competición y comparte con los blanquiazules el gusto por el balón",
+      "thumbnailUrl": "img/news/cc6e528159c69c1c.webp",
+      "tags": [
+        "partido",
+        "cantera"
       ],
       "alsoIn": []
     },
@@ -95,20 +110,6 @@
       "thumbnailUrl": "img/news/5d0aebd7f2bf421d.webp",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "c6a58692a725a000",
-      "title": "El 1x1 del Dépor ante el Racing de Santander: Mella corre, Quagliata dispara",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-05/el-1x1-del-depor-ante-el-racing-de-santander-mella-corre-quagliata-dispara-895097.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-05T15:31:02Z",
-      "kind": "article",
-      "summary": "Los dos zurdos sobresalen en una notable actuación colectiva del equipo blanquiazul",
-      "thumbnailUrl": "img/news/f119aa27c38085d5.webp",
-      "tags": [
-        "opinion"
       ],
       "alsoIn": []
     }
