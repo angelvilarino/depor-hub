@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T13:33:03Z",
+  "updatedAt": "2026-12-06T14:03:52Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "b5f33ea94645e07b",
+      "title": "Fabril – Real Avilés: En busca de la ansiada reacción",
+      "url": "https://riazor.org/fabril-busca-real-aviles-ansiada-reaccion",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-06T14:00:53Z",
+      "kind": "article",
+      "summary": "El filial del Deportivo quiere volver a ganar más de un mes después de la última victoria ante el Real Avilés en el campo Arsenio…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "0035403116a5770e",
       "title": "De Manuel Pablo a Quagliata: los laterales del Deportivo limpian las telarañas del Sardinero",
@@ -94,21 +109,6 @@
       "tags": [
         "cantera",
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "899e6160dff88d28",
-      "title": "Previa | El momento de una reacción impostergable",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-06/previa-el-momento-de-una-reaccion-impostergable-895089.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-06T04:00:00Z",
-      "kind": "article",
-      "summary": "El Fabril recibe a un Real Avilés que presume del mejor ataque de la competición y comparte con los blanquiazules el gusto por el balón",
-      "thumbnailUrl": "img/news/cc6e528159c69c1c.webp",
-      "tags": [
-        "partido",
-        "cantera"
       ],
       "alsoIn": []
     }
