@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:11:00Z",
+  "updatedAt": "2026-12-06T06:16:56Z",
   "season": "2026-27",
   "matchday": 23,
   "table": [
@@ -12,14 +12,14 @@
         "tla": "FCB",
         "crestUrl": "https://crests.football-data.org/81.png"
       },
-      "played": 15,
-      "won": 14,
+      "played": 16,
+      "won": 15,
       "draw": 0,
       "lost": 1,
-      "points": 42,
-      "goalsFor": 58,
-      "goalsAgainst": 17,
-      "goalDifference": 41,
+      "points": 45,
+      "goalsFor": 62,
+      "goalsAgainst": 18,
+      "goalDifference": 44,
       "form": null
     },
     {
@@ -107,18 +107,37 @@
         "tla": "RSO",
         "crestUrl": "https://crests.football-data.org/92.png"
       },
-      "played": 15,
+      "played": 16,
       "won": 7,
       "draw": 1,
-      "lost": 7,
+      "lost": 8,
       "points": 22,
-      "goalsFor": 25,
-      "goalsAgainst": 31,
-      "goalDifference": -6,
+      "goalsFor": 26,
+      "goalsAgainst": 34,
+      "goalDifference": -8,
       "form": null
     },
     {
       "position": 7,
+      "team": {
+        "id": 94,
+        "name": "Villarreal CF",
+        "shortName": "Villarreal",
+        "tla": "VIL",
+        "crestUrl": "https://crests.football-data.org/94.png"
+      },
+      "played": 15,
+      "won": 6,
+      "draw": 3,
+      "lost": 6,
+      "points": 21,
+      "goalsFor": 24,
+      "goalsAgainst": 20,
+      "goalDifference": 4,
+      "form": null
+    },
+    {
+      "position": 8,
       "team": {
         "id": 263,
         "name": "Deportivo Alavés",
@@ -137,7 +156,7 @@
       "form": null
     },
     {
-      "position": 8,
+      "position": 9,
       "team": {
         "id": 5335,
         "name": "Real Racing Club de Santander",
@@ -156,7 +175,7 @@
       "form": null
     },
     {
-      "position": 9,
+      "position": 10,
       "team": {
         "id": 77,
         "name": "Athletic Club",
@@ -172,25 +191,6 @@
       "goalsFor": 19,
       "goalsAgainst": 15,
       "goalDifference": 4,
-      "form": null
-    },
-    {
-      "position": 10,
-      "team": {
-        "id": 94,
-        "name": "Villarreal CF",
-        "shortName": "Villarreal",
-        "tla": "VIL",
-        "crestUrl": "https://crests.football-data.org/94.png"
-      },
-      "played": 14,
-      "won": 5,
-      "draw": 3,
-      "lost": 6,
-      "points": 18,
-      "goalsFor": 21,
-      "goalsAgainst": 19,
-      "goalDifference": 2,
       "form": null
     },
     {
@@ -215,6 +215,25 @@
     {
       "position": 12,
       "team": {
+        "id": 87,
+        "name": "Rayo Vallecano de Madrid",
+        "shortName": "Rayo Vallecano",
+        "tla": "RAY",
+        "crestUrl": "https://crests.football-data.org/87.png"
+      },
+      "played": 14,
+      "won": 5,
+      "draw": 3,
+      "lost": 6,
+      "points": 18,
+      "goalsFor": 18,
+      "goalsAgainst": 23,
+      "goalDifference": -5,
+      "form": null
+    },
+    {
+      "position": 13,
+      "team": {
         "id": 80,
         "name": "RCD Espanyol de Barcelona",
         "shortName": "Espanyol",
@@ -232,7 +251,7 @@
       "form": null
     },
     {
-      "position": 13,
+      "position": 14,
       "team": {
         "id": 79,
         "name": "CA Osasuna",
@@ -251,25 +270,6 @@
       "form": null
     },
     {
-      "position": 14,
-      "team": {
-        "id": 87,
-        "name": "Rayo Vallecano de Madrid",
-        "shortName": "Rayo Vallecano",
-        "tla": "RAY",
-        "crestUrl": "https://crests.football-data.org/87.png"
-      },
-      "played": 13,
-      "won": 4,
-      "draw": 3,
-      "lost": 6,
-      "points": 15,
-      "goalsFor": 16,
-      "goalsAgainst": 22,
-      "goalDifference": -6,
-      "form": null
-    },
-    {
       "position": 15,
       "team": {
         "id": 558,
@@ -278,14 +278,14 @@
         "tla": "CEL",
         "crestUrl": "https://crests.football-data.org/558.png"
       },
-      "played": 14,
+      "played": 15,
       "won": 2,
       "draw": 7,
-      "lost": 5,
+      "lost": 6,
       "points": 13,
-      "goalsFor": 12,
-      "goalsAgainst": 14,
-      "goalDifference": -2,
+      "goalsFor": 13,
+      "goalsAgainst": 18,
+      "goalDifference": -5,
       "form": null
     },
     {
@@ -335,14 +335,14 @@
         "tla": "LEV",
         "crestUrl": "https://crests.football-data.org/88.png"
       },
-      "played": 14,
+      "played": 15,
       "won": 2,
       "draw": 6,
-      "lost": 6,
+      "lost": 7,
       "points": 12,
-      "goalsFor": 18,
-      "goalsAgainst": 25,
-      "goalDifference": -7,
+      "goalsFor": 19,
+      "goalsAgainst": 27,
+      "goalDifference": -8,
       "form": null
     },
     {
