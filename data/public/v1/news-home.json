@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:04:40Z",
+  "updatedAt": "2026-12-06T19:03:38Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -24,6 +24,14 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+    },
+    {
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
@@ -80,12 +88,19 @@
       "publishedAt": "2026-12-06T17:15:57Z",
       "kind": "article",
       "summary": "Crónica y resultado del Fabril – Real Avilés de la jornada 15 de Primera Federación, que finalizó con derrota deportivista por 1-2. La…",
-      "thumbnailUrl": null,
+      "thumbnailUrl": "img/news/1678259d7a1bc66b.webp",
       "tags": [
         "cantera",
         "partido"
       ],
-      "alsoIn": []
+      "alsoIn": [
+        {
+          "sourceId": "la-voz",
+          "title": "El Avilés remonta en el Campo Arsenio Iglesias y coloca en una situación delicada al Fabril (1-2)",
+          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/06/aviles-remonta-campo-arsenio-iglesias-pone-situacion-delicada-fabril-1-2/00031796581692429776726.htm",
+          "publishedAt": "2026-12-06T18:35:01Z"
+        }
+      ]
     },
     {
       "id": "b5f33ea94645e07b",

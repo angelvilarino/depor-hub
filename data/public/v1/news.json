@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:04:40Z",
+  "updatedAt": "2026-12-06T19:03:38Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -111,12 +111,19 @@
       "publishedAt": "2026-12-06T17:15:57Z",
       "kind": "article",
       "summary": "Crónica y resultado del Fabril – Real Avilés de la jornada 15 de Primera Federación, que finalizó con derrota deportivista por 1-2. La…",
-      "thumbnailUrl": null,
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/QAGvs_xEJX3K9seqWyf27YAvgV4=/768x/2026/12/06/00121796581622157842529/Foto/yyd.jpg",
       "tags": [
         "cantera",
         "partido"
       ],
-      "alsoIn": []
+      "alsoIn": [
+        {
+          "sourceId": "la-voz",
+          "title": "El Avilés remonta en el Campo Arsenio Iglesias y coloca en una situación delicada al Fabril (1-2)",
+          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/06/aviles-remonta-campo-arsenio-iglesias-pone-situacion-delicada-fabril-1-2/00031796581692429776726.htm",
+          "publishedAt": "2026-12-06T18:35:01Z"
+        }
+      ]
     },
     {
       "id": "b5f33ea94645e07b",
@@ -172,6 +179,43 @@
         "cantera"
       ],
       "alsoIn": []
+    },
+    {
+      "id": "dff56564e358bf3b",
+      "title": "¿Qué hay detrás de las celebraciones de Aubameyang a lo Michael Jackson?",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-06/que-hay-detras-de-las-celebraciones-de-aubameyang-a-lo-michael-jackson-895230.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-06T08:08:22Z",
+      "kind": "article",
+      "summary": "Por segunda semana consecutiva, el delantero del Dépor marcó y celebró imitando al 'Rey del Pop'",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/06/6b150ac356446.r_d.834-491-0.png",
+      "tags": [],
+      "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "El Dépor esquiva la debacle copera de los ’Primeras’ y espera rival para los dieciseisavos este viernes",
+          "url": "https://riazor.org/depor-esquiva-debacle-copera-primeras-rival-viernes",
+          "publishedAt": "2026-12-04T10:30:39Z"
+        },
+        {
+          "sourceId": "marca",
+          "title": "El Dépor sufre ante un Portugalete que mereció más",
+          "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
+          "publishedAt": "2026-12-02T20:11:12Z"
+        },
+        {
+          "sourceId": "la-voz",
+          "title": "El partido de leyendas en Abanca Riazor contará con Pandiani y Scaloni e incluirá una gran fiesta en el estadio al finalizar el encuentro",
+          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
+          "publishedAt": "2026-12-03T16:08:00Z"
+        },
+        {
+          "sourceId": "marca",
+          "title": "Scaloni estará presente en el partido de leyendas contra el Madrid: \"Espero disfrutar de este día histórico\"",
+          "url": "https://marca.com/futbol/deportivo/2026/12/01/scaloni-estara-presente-partido-leyendas-madrid-espero-disfrutar-dia-historico.html",
+          "publishedAt": "2026-12-01T15:27:08Z"
+        }
+      ]
     },
     {
       "id": "862090fffa84ef0b",
@@ -297,7 +341,7 @@
       "publishedAt": "2026-12-05T15:57:01Z",
       "kind": "article",
       "summary": "El lateral marcó un golazo para igualar el choque en la primera mitad y dedicó el gol a su futuro hijo",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/05/6b144b115d18a.JPG",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b144b115d18a.r_d.1245-985-0.JPG",
       "tags": [
         "partido"
       ],
@@ -520,57 +564,6 @@
         "partido"
       ],
       "alsoIn": []
-    },
-    {
-      "id": "dff56564e358bf3b",
-      "title": "El Dépor esquiva la debacle copera de los ’Primeras’ y espera rival para los dieciseisavos este viernes",
-      "url": "https://riazor.org/depor-esquiva-debacle-copera-primeras-rival-viernes",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-04T10:30:39Z",
-      "kind": "article",
-      "summary": "Siete equipos de Primera han caído en las primeras rondas de la Copa del Rey y no estarán en el sorteo de dieciseisavos que se celebrará…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/06/6b150ac356446.r_d.834-491-0.png",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "dxt-campeon",
-          "title": "¿Qué hay detrás de las celebraciones de Aubameyang a lo Michael Jackson?",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-06/que-hay-detras-de-las-celebraciones-de-aubameyang-a-lo-michael-jackson-895230.html",
-          "publishedAt": "2026-12-06T08:08:22Z"
-        },
-        {
-          "sourceId": "marca",
-          "title": "El Dépor sufre ante un Portugalete que mereció más",
-          "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
-          "publishedAt": "2026-12-02T20:11:12Z"
-        },
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Djalminha se une a la fiesta del 120 aniversario del Dépor",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/djalminha-se-une-a-la-fiesta-del-120-aniversario-del-depor-895015.html",
-          "publishedAt": "2026-12-04T19:51:04Z"
-        },
-        {
-          "sourceId": "la-voz",
-          "title": "El partido de leyendas en Abanca Riazor contará con Pandiani y Scaloni e incluirá una gran fiesta en el estadio al finalizar el encuentro",
-          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
-          "publishedAt": "2026-12-03T16:08:00Z"
-        },
-        {
-          "sourceId": "dxt-campeon",
-          "title": "La nueva colección del 120 aniversario del Dépor ya está a la venta en la web de Zara",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-nueva-coleccion-del-120-aniversario-del-depor-ya-esta-a-la-venta-en-la-web-de-zara-894437.html",
-          "publishedAt": "2026-12-02T23:34:12Z"
-        },
-        {
-          "sourceId": "marca",
-          "title": "Scaloni estará presente en el partido de leyendas contra el Madrid: \"Espero disfrutar de este día histórico\"",
-          "url": "https://marca.com/futbol/deportivo/2026/12/01/scaloni-estara-presente-partido-leyendas-madrid-espero-disfrutar-dia-historico.html",
-          "publishedAt": "2026-12-01T15:27:08Z"
-        }
-      ]
     },
     {
       "id": "fed824386feb71ff",
