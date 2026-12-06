@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:03:35Z",
+  "updatedAt": "2026-12-06T17:32:48Z",
   "sources": [
     {
       "id": "riazor",
@@ -16,17 +16,39 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
-    },
-    {
-      "id": "la-voz",
-      "name": "La Voz de Galicia",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
-      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "88e4fdd5e9b640b1",
+      "title": "Crónica | El Fabril continúa atrapado en un déjà vu (1-2)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-06/cronica-el-fabril-continua-atrapado-en-un-deja-vu-1-895273.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-06T17:20:14Z",
+      "kind": "article",
+      "summary": "CC",
+      "thumbnailUrl": "img/news/c3f01b19313d5e5a.webp",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "e26864dffc776223",
+      "title": "El Real Avilés remonta en Abegondo y ahonda en la mala situación del Fabril (2-1)",
+      "url": "https://riazor.org/real-aviles-remonta-abegondo-mala-situacion-fabril",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-06T17:15:57Z",
+      "kind": "article",
+      "summary": "Crónica y resultado del Fabril – Real Avilés de la jornada 15 de Primera Federación, que finalizó con derrota deportivista por 1-2. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "b5f33ea94645e07b",
       "title": "Fabril – Real Avilés: En busca de la ansiada reacción",
@@ -79,36 +101,6 @@
       "thumbnailUrl": null,
       "tags": [
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "862090fffa84ef0b",
-      "title": "Quagliata, el infierno del Sardinero: las notas del Racing – Deportivo",
-      "url": "https://riazor.org/quagliata-infierno-sardinero-notas-racing-deportivo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-06T07:00:04Z",
-      "kind": "article",
-      "summary": "Estas son las notas de los jugadores y el cuerpo técnico blanquiazul en el Racing - Deportivo de la jornada 15 de LaLiga EA Sports. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "opinion",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "d8f6807852f8a9c6",
-      "title": "<span lang=\"gl\">Sara Rodo: «Para min, ir á biblioteca é como un acto de resistencia»</span>",
-      "url": "https://lavozdegalicia.es/noticia/carballo/cee/2026/12/06/span-langglsara-rodo-min-ir-a-biblioteca-e-acto-resistenciaspan/0003_202612C6C7991.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-06T04:00:00Z",
-      "kind": "article",
-      "summary": "La cantera del talento | Graduada en Historia, le gusta el ciclismo y es socia del Dépor, « dende sempre ». Es técnica de la biblioteca…",
-      "thumbnailUrl": "img/news/a7c6668c59522e8f.webp",
-      "tags": [
-        "cantera",
-        "club"
       ],
       "alsoIn": []
     }
