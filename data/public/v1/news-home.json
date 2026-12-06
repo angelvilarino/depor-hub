@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-06T17:32:48Z",
+  "updatedAt": "2026-12-06T18:04:40Z",
   "sources": [
+    {
+      "id": "youtube-club",
+      "name": "RC Deportivo (YouTube)",
+      "group": "club",
+      "kind": "video",
+      "homepage": "https://www.youtube.com/@rcdeportivo",
+      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -20,6 +28,36 @@
   ],
   "stories": [
     {
+      "id": "56007fe7e928c36a",
+      "title": "Resumen del Fabril 1 - 2 Real Avilés Industrial",
+      "url": "https://youtube.com/watch?v=lcXXeltm6WU",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-06T17:58:11Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/c40cc3a86e34f751.webp",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "75820a9083f8559f",
+      "title": "El 1x1 del Fabril-Real Avilés: Un Hugo Ríos de sobresaliente y dos fallos de suspenso",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-06/el-1x1-del-fabril-real-aviles-un-hugo-rios-de-sobresaliente-y-dos-fallos-de-suspenso-895297.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-06T17:54:55Z",
+      "kind": "article",
+      "summary": "El guardameta de Ordes protagonizó una actuación soberbia que terminó eclipsada por los errores de sus compañeros",
+      "thumbnailUrl": "img/news/72c86e343ad8d522.webp",
+      "tags": [
+        "cantera",
+        "opinion"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "88e4fdd5e9b640b1",
       "title": "Crónica | El Fabril continúa atrapado en un déjà vu (1-2)",
       "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-06/cronica-el-fabril-continua-atrapado-en-un-deja-vu-1-895273.html",
@@ -36,7 +74,7 @@
     },
     {
       "id": "e26864dffc776223",
-      "title": "El Real Avilés remonta en Abegondo y ahonda en la mala situación del Fabril (2-1)",
+      "title": "El Real Avilés remonta en Abegondo y ahonda en la mala situación del Fabril (1-2)",
       "url": "https://riazor.org/real-aviles-remonta-abegondo-mala-situacion-fabril",
       "sourceId": "riazor",
       "publishedAt": "2026-12-06T17:15:57Z",
@@ -74,34 +112,6 @@
       "summary": "Quagliata marcó este sábado en El Sardinero un golazo muy similar a otro de Manuel Pablo en ese mismo campo, pero hace 26 años. La entrada…",
       "thumbnailUrl": "img/news/8e6ae3114c783a61.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "e90f93a08d556fd8",
-      "title": "Cinco apuntes del Racing de Santander-Dépor: una vuelta a los orígenes",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-06/cinco-apuntes-del-racing-de-santander-depor-una-vuelta-a-los-origenes-895231.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-06T10:34:18Z",
-      "kind": "article",
-      "summary": "Hidalgo recuperó pinceladas del inicio de curso y rasgos de la temporada pasada para volver a ganar tres jornadas después",
-      "thumbnailUrl": "img/news/3ee57e655d83a6c1.webp",
-      "tags": [
-        "opinion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "ea6e89dd8b2f9400",
-      "title": "Manuel Pablo pide un paso al frente del Fabril: «El equipo está compitiendo bien, pero nos falta crecer más en los detalles»",
-      "url": "https://riazor.org/manuel-pablo-paso-frente-fabril-crecer-detalles",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-06T09:45:36Z",
-      "kind": "article",
-      "summary": "El entrenador del Fabril destacó que la competitividad del filial blanquiazul, pero echa en falta mayor contundencia en ambas áreas. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera"
-      ],
       "alsoIn": []
     }
   ]
