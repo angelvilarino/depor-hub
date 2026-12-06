@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T06:38:21Z",
+  "updatedAt": "2026-12-06T07:04:13Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -8,6 +8,14 @@
       "kind": "video",
       "homepage": "https://www.youtube.com/@rcdeportivo",
       "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "riazor",
+      "name": "Riazor.org",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.riazor.org/",
+      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
     },
     {
       "id": "dxt-campeon",
@@ -27,6 +35,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "862090fffa84ef0b",
+      "title": "Quagliata, el infierno del Sardinero: las notas del Racing – Deportivo",
+      "url": "https://riazor.org/quagliata-infierno-sardinero-notas-racing-deportivo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-06T07:00:04Z",
+      "kind": "article",
+      "summary": "Estas son las notas de los jugadores y el cuerpo técnico blanquiazul en el Racing - Deportivo de la jornada 15 de LaLiga EA Sports. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "opinion",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "d8f6807852f8a9c6",
       "title": "<span lang=\"gl\">Sara Rodo: «Para min, ir á biblioteca é como un acto de resistencia»</span>",
@@ -94,20 +117,6 @@
       "kind": "article",
       "summary": "El lateral marcó un golazo para igualar el choque en la primera mitad y dedicó el gol a su futuro hijo",
       "thumbnailUrl": "img/news/90af8c44cac78c02.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "7051606dd7501248",
-      "title": "David Mella celebra la victoria del Deportivo ante el Racing desde el 'inferno'",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-05/david-mella-celebra-la-victoria-del-deportivo-ante-el-racing-desde-el-inferno-895114.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-05T15:52:39Z",
-      "kind": "article",
-      "summary": "El canterno publicó una foto en su cuenta de Instagram",
-      "thumbnailUrl": "img/news/5d0aebd7f2bf421d.webp",
       "tags": [
         "partido"
       ],
