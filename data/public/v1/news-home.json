@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:33:23Z",
+  "updatedAt": "2026-12-06T04:04:56Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -18,24 +18,39 @@
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
     },
     {
-      "id": "marca",
-      "name": "Marca",
-      "group": "nacional",
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
       "kind": "article",
-      "homepage": "https://www.marca.com/futbol/deportivo.html",
-      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
     {
-      "id": "6a69aaa9d461e95b",
-      "title": "Resumen del Racing de Santander 1 - 2 RC Deportivo",
-      "url": "https://youtube.com/watch?v=3sZBE7gRpnc",
+      "id": "d8f6807852f8a9c6",
+      "title": "<span lang=\"gl\">Sara Rodo: «Para min, ir á biblioteca é como un acto de resistencia»</span>",
+      "url": "https://lavozdegalicia.es/noticia/carballo/cee/2026/12/06/span-langglsara-rodo-min-ir-a-biblioteca-e-acto-resistenciaspan/0003_202612C6C7991.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-06T04:00:00Z",
+      "kind": "article",
+      "summary": "La cantera del talento | Graduada en Historia, le gusta el ciclismo y es socia del Dépor, « dende sempre ». Es técnica de la biblioteca…",
+      "thumbnailUrl": "img/news/a7c6668c59522e8f.webp",
+      "tags": [
+        "cantera",
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "ae0328bba38045a0",
+      "title": "Racing vs DÉPOR en DIRECTO | Dépor Live by Sotelo",
+      "url": "https://youtube.com/watch?v=BiWs53KPEYw",
       "sourceId": "youtube-club",
-      "publishedAt": "2026-12-05T22:00:33Z",
+      "publishedAt": "2026-12-06T03:46:45Z",
       "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/1131a1a3cb66585d.webp",
+      "summary": "Vive en directo el partido de la jornada 15 de LaLiga EA Sports entre el Racing y el Dépor",
+      "thumbnailUrl": "img/news/a8038323140dbdf8.webp",
       "tags": [
         "partido"
       ],
@@ -94,20 +109,6 @@
       "thumbnailUrl": "img/news/f119aa27c38085d5.webp",
       "tags": [
         "opinion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "0103a0284ad65266",
-      "title": "Aubameyang revive al Dépor y culmina la semana negra del Racing",
-      "url": "https://marca.com/futbol/primera-division/cronica/2026/12/05/aubameyang-revive-depor-culmina-semana-negra-racing.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-12-05T14:54:00Z",
-      "kind": "article",
-      "summary": "El séptimo gol del curso del gabonés rompe la mala racha de los gallegos y frena en seco a los cántabros, que llegaban con tres victorias…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
