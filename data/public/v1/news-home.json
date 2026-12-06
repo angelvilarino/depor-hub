@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-06T11:32:59Z",
+  "updatedAt": "2026-12-06T12:05:52Z",
   "sources": [
-    {
-      "id": "youtube-club",
-      "name": "RC Deportivo (YouTube)",
-      "group": "club",
-      "kind": "video",
-      "homepage": "https://www.youtube.com/@rcdeportivo",
-      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -35,6 +27,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "0035403116a5770e",
+      "title": "De Manuel Pablo a Quagliata: los laterales del Deportivo limpian las telarañas del Sardinero",
+      "url": "https://riazor.org/manuel-pablo-quagliata-laterales-deportivo-sardinero",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-06T11:45:28Z",
+      "kind": "article",
+      "summary": "Quagliata marcó este sábado en El Sardinero un golazo muy similar a otro de Manuel Pablo en ese mismo campo, pero hace 26 años. La entrada…",
+      "thumbnailUrl": "img/news/8e6ae3114c783a61.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "e90f93a08d556fd8",
       "title": "Cinco apuntes del Racing de Santander-Dépor: una vuelta a los orígenes",
@@ -105,20 +109,6 @@
       "tags": [
         "partido",
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "ae0328bba38045a0",
-      "title": "Racing vs DÉPOR en DIRECTO | Dépor Live by Sotelo",
-      "url": "https://youtube.com/watch?v=BiWs53KPEYw",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-06T03:46:45Z",
-      "kind": "video",
-      "summary": "Vive en directo el partido de la jornada 15 de LaLiga EA Sports entre el Racing y el Dépor",
-      "thumbnailUrl": "img/news/a8038323140dbdf8.webp",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
