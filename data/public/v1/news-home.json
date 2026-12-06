@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T10:32:39Z",
+  "updatedAt": "2026-12-06T11:03:34Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "e90f93a08d556fd8",
+      "title": "Cinco apuntes del Racing de Santander-Dépor: una vuelta a los orígenes",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-06/cinco-apuntes-del-racing-de-santander-depor-una-vuelta-a-los-origenes-895231.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-06T10:34:18Z",
+      "kind": "article",
+      "summary": "Hidalgo recuperó pinceladas del inicio de curso y rasgos de la temporada pasada para volver a ganar tres jornadas después",
+      "thumbnailUrl": "img/news/3ee57e655d83a6c1.webp",
+      "tags": [
+        "opinion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "ea6e89dd8b2f9400",
       "title": "Manuel Pablo pide un paso al frente del Fabril: «El equipo está compitiendo bien, pero nos falta crecer más en los detalles»",
@@ -105,20 +119,6 @@
       "thumbnailUrl": "img/news/a8038323140dbdf8.webp",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "8f6372b4475c8f65",
-      "title": "Así lo vivió la afición del Dépor | Mantilla, peinetas y un infierno que terminó siendo blanquiazul",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-05/asi-lo-vivio-la-aficion-del-depor-mantilla-peinetas-y-un-infierno-que-termino-siendo-blanquiazul-895126.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-05T17:13:34Z",
-      "kind": "article",
-      "summary": "Cientos de seguidores del conjunto coruñés vivieron la remontada desde la grada y cruzaro diferentes gestos con el canterano del Racing",
-      "thumbnailUrl": "img/news/ccf4d3217cd8c720.webp",
-      "tags": [
-        "aficion"
       ],
       "alsoIn": []
     }
