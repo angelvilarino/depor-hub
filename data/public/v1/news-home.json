@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T17:32:46Z",
+  "updatedAt": "2026-12-07T18:34:03Z",
   "sources": [
     {
       "id": "riazor",
@@ -29,6 +29,21 @@
       "summary": "Repasamos en imágenes la victoria del Deportivo en El Sardinero. Los blanquiazules remontaron ante el Racing y volvieron a ganar en Liga…",
       "thumbnailUrl": null,
       "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "894cd1ee9c0e3dee",
+      "title": "El regreso de Dipanda, un hilo de esperanza para el Fabril",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-07/el-regreso-de-dipanda-un-hilo-de-esperanza-para-el-fabril-895356.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-07T17:19:04Z",
+      "kind": "article",
+      "summary": "El delantero camerunés reapareció en la derrota ante el Real Avilés",
+      "thumbnailUrl": "img/news/3a3498fc82c1684e.webp",
+      "tags": [
+        "cantera",
         "partido"
       ],
       "alsoIn": []
@@ -88,18 +103,6 @@
       "tags": [
         "lesiones"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "e4a1e5437ac6cc79",
-      "title": "Acuerdo cerrado entre Concello y Dépor: concesión de Riazor y de la Torre de Marathón durante 50 años",
-      "url": "https://riazor.org/acuerdo-cerrado-concello-depor-concesion-riazor",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-07T13:31:39Z",
-      "kind": "article",
-      "summary": "El Concello de A Coruña y el Deportivo han llegado a un acuerdo para ampliar la concesión de Riazor hasta los 50 años e incluir también la…",
-      "thumbnailUrl": null,
-      "tags": [],
       "alsoIn": []
     }
   ]
