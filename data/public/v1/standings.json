@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T06:16:56Z",
+  "updatedAt": "2026-12-07T06:25:52Z",
   "season": "2026-27",
   "matchday": 23,
   "table": [
@@ -31,13 +31,13 @@
         "tla": "RMA",
         "crestUrl": "https://crests.football-data.org/86.png"
       },
-      "played": 15,
+      "played": 16,
       "won": 12,
-      "draw": 0,
+      "draw": 1,
       "lost": 3,
-      "points": 36,
-      "goalsFor": 38,
-      "goalsAgainst": 13,
+      "points": 37,
+      "goalsFor": 39,
+      "goalsAgainst": 14,
       "goalDifference": 25,
       "form": null
     },
@@ -50,14 +50,14 @@
         "tla": "ATL",
         "crestUrl": "https://crests.football-data.org/78.png"
       },
-      "played": 15,
+      "played": 16,
       "won": 11,
       "draw": 1,
-      "lost": 3,
+      "lost": 4,
       "points": 34,
-      "goalsFor": 30,
-      "goalsAgainst": 14,
-      "goalDifference": 16,
+      "goalsFor": 35,
+      "goalsAgainst": 20,
+      "goalDifference": 15,
       "form": null
     },
     {
@@ -69,14 +69,14 @@
         "tla": "BET",
         "crestUrl": "https://crests.football-data.org/90.png"
       },
-      "played": 14,
-      "won": 8,
+      "played": 15,
+      "won": 9,
       "draw": 3,
       "lost": 3,
-      "points": 27,
-      "goalsFor": 21,
-      "goalsAgainst": 17,
-      "goalDifference": 4,
+      "points": 30,
+      "goalsFor": 27,
+      "goalsAgainst": 22,
+      "goalDifference": 5,
       "form": null
     },
     {
@@ -139,6 +139,25 @@
     {
       "position": 8,
       "team": {
+        "id": 77,
+        "name": "Athletic Club",
+        "shortName": "Athletic",
+        "tla": "ATH",
+        "crestUrl": "https://crests.football-data.org/77.png"
+      },
+      "played": 14,
+      "won": 5,
+      "draw": 5,
+      "lost": 4,
+      "points": 20,
+      "goalsFor": 20,
+      "goalsAgainst": 16,
+      "goalDifference": 4,
+      "form": null
+    },
+    {
+      "position": 9,
+      "team": {
         "id": 263,
         "name": "Deportivo Alavés",
         "shortName": "Alavés",
@@ -156,7 +175,7 @@
       "form": null
     },
     {
-      "position": 9,
+      "position": 10,
       "team": {
         "id": 5335,
         "name": "Real Racing Club de Santander",
@@ -175,26 +194,26 @@
       "form": null
     },
     {
-      "position": 10,
+      "position": 11,
       "team": {
-        "id": 77,
-        "name": "Athletic Club",
-        "shortName": "Athletic",
-        "tla": "ATH",
-        "crestUrl": "https://crests.football-data.org/77.png"
+        "id": 79,
+        "name": "CA Osasuna",
+        "shortName": "Osasuna",
+        "tla": "OSA",
+        "crestUrl": "https://crests.football-data.org/79.png"
       },
-      "played": 13,
+      "played": 15,
       "won": 5,
       "draw": 4,
-      "lost": 4,
+      "lost": 6,
       "points": 19,
-      "goalsFor": 19,
-      "goalsAgainst": 15,
-      "goalDifference": 4,
+      "goalsFor": 16,
+      "goalsAgainst": 24,
+      "goalDifference": -8,
       "form": null
     },
     {
-      "position": 11,
+      "position": 12,
       "team": {
         "id": 560,
         "name": "RC Deportivo La Coruña",
@@ -213,7 +232,7 @@
       "form": null
     },
     {
-      "position": 12,
+      "position": 13,
       "team": {
         "id": 87,
         "name": "Rayo Vallecano de Madrid",
@@ -232,7 +251,7 @@
       "form": null
     },
     {
-      "position": 13,
+      "position": 14,
       "team": {
         "id": 80,
         "name": "RCD Espanyol de Barcelona",
@@ -251,26 +270,26 @@
       "form": null
     },
     {
-      "position": 14,
+      "position": 15,
       "team": {
-        "id": 79,
-        "name": "CA Osasuna",
-        "shortName": "Osasuna",
-        "tla": "OSA",
-        "crestUrl": "https://crests.football-data.org/79.png"
+        "id": 95,
+        "name": "Valencia CF",
+        "shortName": "Valencia",
+        "tla": "VAL",
+        "crestUrl": "https://crests.football-data.org/95.png"
       },
-      "played": 14,
+      "played": 15,
       "won": 4,
       "draw": 4,
-      "lost": 6,
+      "lost": 7,
       "points": 16,
-      "goalsFor": 14,
-      "goalsAgainst": 24,
-      "goalDifference": -10,
+      "goalsFor": 13,
+      "goalsAgainst": 21,
+      "goalDifference": -8,
       "form": null
     },
     {
-      "position": 15,
+      "position": 16,
       "team": {
         "id": 558,
         "name": "RC Celta de Vigo",
@@ -289,25 +308,6 @@
       "form": null
     },
     {
-      "position": 16,
-      "team": {
-        "id": 95,
-        "name": "Valencia CF",
-        "shortName": "Valencia",
-        "tla": "VAL",
-        "crestUrl": "https://crests.football-data.org/95.png"
-      },
-      "played": 14,
-      "won": 3,
-      "draw": 4,
-      "lost": 7,
-      "points": 13,
-      "goalsFor": 10,
-      "goalsAgainst": 21,
-      "goalDifference": -11,
-      "form": null
-    },
-    {
       "position": 17,
       "team": {
         "id": 82,
@@ -316,14 +316,14 @@
         "tla": "GET",
         "crestUrl": "https://crests.football-data.org/82.png"
       },
-      "played": 14,
+      "played": 15,
       "won": 3,
       "draw": 4,
-      "lost": 7,
+      "lost": 8,
       "points": 13,
       "goalsFor": 8,
-      "goalsAgainst": 21,
-      "goalDifference": -13,
+      "goalsAgainst": 24,
+      "goalDifference": -16,
       "form": null
     },
     {
@@ -354,14 +354,14 @@
         "tla": "ELC",
         "crestUrl": "https://crests.football-data.org/285.png"
       },
-      "played": 14,
+      "played": 15,
       "won": 2,
       "draw": 5,
-      "lost": 7,
+      "lost": 8,
       "points": 11,
       "goalsFor": 17,
-      "goalsAgainst": 24,
-      "goalDifference": -7,
+      "goalsAgainst": 26,
+      "goalDifference": -9,
       "form": null
     },
     {
