@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T06:50:32Z",
+  "updatedAt": "2026-12-07T10:04:36Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -24,17 +24,23 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
-    },
-    {
-      "id": "la-voz",
-      "name": "La Voz de Galicia",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
-      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "e6bf4eebc4802630",
+      "title": "Cedidos del Dépor: Así fue el golazo de falta de Diego Gómez para la victoria del Huesca",
+      "url": "https://riazor.org/cedidos-depor-golazo-falta-diego-gomez-huesca",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-07T10:00:16Z",
+      "kind": "article",
+      "summary": "Repasamos la jornada de los cedidos del Deportivo: Diego Gómez sigue de dulce y anota un golazo de falta para sentenciar el Huesca - Real…",
+      "thumbnailUrl": "img/news/25bf23dc016b198e.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "99040e71253a8e4c",
       "title": "«Prescindir de Yeremay es sinónimo de restar talento, aunque el resultado avala la decisión»: las claves de Manu Sánchez tras el Racing – Deportivo",
@@ -106,28 +112,6 @@
         "partido"
       ],
       "alsoIn": []
-    },
-    {
-      "id": "e26864dffc776223",
-      "title": "El Real Avilés remonta en Abegondo y ahonda en la mala situación del Fabril (1-2)",
-      "url": "https://riazor.org/real-aviles-remonta-abegondo-mala-situacion-fabril",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-06T17:15:57Z",
-      "kind": "article",
-      "summary": "Crónica y resultado del Fabril – Real Avilés de la jornada 15 de Primera Federación, que finalizó con derrota deportivista por 1-2. La…",
-      "thumbnailUrl": "img/news/1678259d7a1bc66b.webp",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "la-voz",
-          "title": "El Avilés remonta en el Campo Arsenio Iglesias y coloca en una situación delicada al Fabril (1-2)",
-          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/06/aviles-remonta-campo-arsenio-iglesias-pone-situacion-delicada-fabril-1-2/00031796581692429776726.htm",
-          "publishedAt": "2026-12-06T18:35:01Z"
-        }
-      ]
     }
   ]
 }
