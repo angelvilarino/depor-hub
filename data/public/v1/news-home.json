@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T06:09:57Z",
+  "updatedAt": "2026-12-07T06:50:32Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -48,6 +48,18 @@
         "cantera",
         "partido"
       ],
+      "alsoIn": []
+    },
+    {
+      "id": "df31e783e475fb42",
+      "title": "Quagliata despega a 117 kilómetros por hora con el Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-07/quagliata-despega-a-117-kilometros-por-hora-con-el-depor-895308.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-07T03:00:00Z",
+      "kind": "article",
+      "summary": "El lateral italiano xxxx",
+      "thumbnailUrl": "img/news/134f630a1e75f0ca.webp",
+      "tags": [],
       "alsoIn": []
     },
     {
@@ -116,21 +128,6 @@
           "publishedAt": "2026-12-06T18:35:01Z"
         }
       ]
-    },
-    {
-      "id": "b5f33ea94645e07b",
-      "title": "Fabril – Real Avilés: En busca de la ansiada reacción",
-      "url": "https://riazor.org/fabril-busca-real-aviles-ansiada-reaccion",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-06T14:00:53Z",
-      "kind": "article",
-      "summary": "El filial del Deportivo quiere volver a ganar más de un mes después de la última victoria ante el Real Avilés en el campo Arsenio…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
     }
   ]
 }
