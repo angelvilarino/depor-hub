@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-07T19:41:00Z",
+  "updatedAt": "2026-12-07T21:32:49Z",
   "sources": [
+    {
+      "id": "youtube-club",
+      "name": "RC Deportivo (YouTube)",
+      "group": "club",
+      "kind": "video",
+      "homepage": "https://www.youtube.com/@rcdeportivo",
+      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -19,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "441c9cf6244ba9e8",
+      "title": "Así fueron las victorias ante Portugalete y Real Racing Club desde dentro | INSIDE DÉPOR",
+      "url": "https://youtube.com/watch?v=H-sXH9OcZw4",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-07T21:14:37Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/656c24522b55b6a2.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "85a3eb9b247b6265",
       "title": "Galería de imágenes del Racing – Deportivo: El Dépor resucita en el ‘infierno’",
@@ -88,20 +110,6 @@
       "tags": [
         "lesiones",
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "69fb0feb052b7dbd",
-      "title": "Iago Aspas se lesiona y puede perderse su último derbi con el Dépor en Balaídos",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-07/iago-aspas-se-lesiona-y-puede-perderse-su-ultimo-derbi-con-el-depor-en-balaidos-895440.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-07T15:09:08Z",
-      "kind": "article",
-      "summary": "El capitán del Celta sufre una lesión muscular y se someterá a pruebas médicas a menos de un mes para el encuentro",
-      "thumbnailUrl": "img/news/c5327e9d41abdcb0.webp",
-      "tags": [
-        "lesiones"
       ],
       "alsoIn": []
     }
