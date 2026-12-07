@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:05:33Z",
+  "updatedAt": "2026-12-07T13:32:49Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -24,9 +24,44 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+    },
+    {
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "e4a1e5437ac6cc79",
+      "title": "Acuerdo cerrado entre Concello y Dépor: concesión de Riazor y de la Torre de Marathón durante 50 años",
+      "url": "https://riazor.org/acuerdo-cerrado-concello-depor-concesion-riazor",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-07T13:31:39Z",
+      "kind": "article",
+      "summary": "El Concello de A Coruña y el Deportivo han llegado a un acuerdo para ampliar la concesión de Riazor hasta los 50 años e incluir también la…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "430dac9c4b732074",
+      "title": "A Coruña aprueba las bases para la cesión del uso Riazor y de la torre de Maratón al Dépor por 50 años",
+      "url": "https://lavozdegalicia.es/noticia/coruna/2026/12/07/corunaaprueba-bases-cesion-uso-riazor-torre-maraton-deportivo-50-anos/00031796648373452813206.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-07T13:16:00Z",
+      "kind": "article",
+      "summary": "El club asume un compromiso económico en el entorno de los 40 millones de euros en beneficio de la ciudad y de la modernización del…",
+      "thumbnailUrl": "img/news/f3b28e97771afa6f.webp",
+      "tags": [
+        "fichajes",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "a9c86efbdd54787f",
       "title": "Directo | Orden y Talento #58: Así vimos el Racing 1-2 Dépor",
@@ -80,35 +115,6 @@
       "summary": "La muestra, que ya puede visitarse desde este lunes, se inspira en los gabinetes de curiosidades a través de 120 objetos de los más…",
       "thumbnailUrl": "img/news/0ace59db413fbb7e.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "e6bf4eebc4802630",
-      "title": "Cedidos del Dépor: Así fue el golazo de falta de Diego Gómez para la victoria del Huesca",
-      "url": "https://riazor.org/cedidos-depor-golazo-falta-diego-gomez-huesca",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-07T10:00:16Z",
-      "kind": "article",
-      "summary": "Repasamos la jornada de los cedidos del Deportivo: Diego Gómez anotó un golazo de falta para sentenciar el Huesca - Real Murcia. La…",
-      "thumbnailUrl": "img/news/25bf23dc016b198e.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "99040e71253a8e4c",
-      "title": "«Prescindir de Yeremay es sinónimo de restar talento, aunque el resultado avala la decisión»: las claves de Manu Sánchez tras el Racing – Deportivo",
-      "url": "https://riazor.org/yeremay-talento-claves-manu-sanchez-racing-deportivo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-07T06:00:27Z",
-      "kind": "article",
-      "summary": "El extécnico del Dépor ABANCA analiza las claves de la importante victoria del Deportivo ante el Racing de Santander en El Sardinero. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera",
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
