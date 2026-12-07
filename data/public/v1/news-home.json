@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T19:03:38Z",
+  "updatedAt": "2026-12-07T06:09:57Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "99040e71253a8e4c",
+      "title": "«Prescindir de Yeremay es sinónimo de restar talento, aunque el resultado avala la decisión»: las claves de Manu Sánchez tras el Racing – Deportivo",
+      "url": "https://riazor.org/yeremay-talento-claves-manu-sanchez-racing-deportivo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-07T06:00:27Z",
+      "kind": "article",
+      "summary": "El extécnico del Dépor ABANCA analiza las claves de la importante victoria del Deportivo ante el Racing de Santander en El Sardinero. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "56007fe7e928c36a",
       "title": "Resumen del Fabril 1 - 2 Real Avilés Industrial",
@@ -115,18 +130,6 @@
         "cantera",
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "0035403116a5770e",
-      "title": "De Manuel Pablo a Quagliata: los laterales del Deportivo limpian las telarañas del Sardinero",
-      "url": "https://riazor.org/manuel-pablo-quagliata-laterales-deportivo-sardinero",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-06T11:45:28Z",
-      "kind": "article",
-      "summary": "Quagliata marcó este sábado en El Sardinero un golazo muy similar a otro de Manuel Pablo en ese mismo campo, pero hace 26 años. La entrada…",
-      "thumbnailUrl": "img/news/8e6ae3114c783a61.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
