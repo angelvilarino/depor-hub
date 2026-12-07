@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:37:25Z",
+  "updatedAt": "2026-12-07T13:05:33Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -28,6 +28,34 @@
   ],
   "stories": [
     {
+      "id": "a9c86efbdd54787f",
+      "title": "Directo | Orden y Talento #58: Así vimos el Racing 1-2 Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/podcast/2026-12-07/directo-orden-y-talento-58-asi-vimos-el-racing-1-2-depor-895407.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-07T12:53:52Z",
+      "kind": "article",
+      "summary": "Lucía Dávila, Bea Arrizado, Xurxo Gómez y Jorge Lema analizan desde las 14.00 horas la victoria blanquiazul en El Sardinero",
+      "thumbnailUrl": "img/news/f35f44aa073b62bd.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "2ef09dd5eb558d89",
+      "title": "Ayuntamiento y Deportivo acuerdan un nuevo convenio por 50 años y un canon de 650.000 euros anuales por la concesión de Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-07/ayuntamiento-y-deportivo-acuerdan-un-nuevo-convenio-por-50-anos-y-un-canon-de-650-000-euros-anuales-por-la-concesion-de-riazor-895408.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-07T12:37:16Z",
+      "kind": "article",
+      "summary": "El pago por el uso del estadio se rebajará en función de la inversión del club en mejorar las instalaciones",
+      "thumbnailUrl": "img/news/f1ba773ba25fabf8.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "75da755612793ef4",
       "title": "Rueda de prensa de Alberto Rodríguez previa al Dépor ABANCA - Real Sociedad",
       "url": "https://youtube.com/watch?v=DFZLtk5f3QQ",
@@ -40,6 +68,18 @@
         "cantera",
         "partido"
       ],
+      "alsoIn": []
+    },
+    {
+      "id": "1ec06c235ef87e8a",
+      "title": "Una exposición temporal en el museo del Dépor para soplar las 120 velas",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-07/una-exposicion-temporal-en-el-museo-del-depor-para-soplar-las-120-velas-895414.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-07T12:23:00Z",
+      "kind": "article",
+      "summary": "La muestra, que ya puede visitarse desde este lunes, se inspira en los gabinetes de curiosidades a través de 120 objetos de los más…",
+      "thumbnailUrl": "img/news/0ace59db413fbb7e.webp",
+      "tags": [],
       "alsoIn": []
     },
     {
@@ -65,48 +105,6 @@
       "kind": "article",
       "summary": "El extécnico del Dépor ABANCA analiza las claves de la importante victoria del Deportivo ante el Racing de Santander en El Sardinero. La…",
       "thumbnailUrl": null,
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "df31e783e475fb42",
-      "title": "Quagliata despega a 117 kilómetros por hora con el Dépor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-07/quagliata-despega-a-117-kilometros-por-hora-con-el-depor-895308.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-07T03:00:00Z",
-      "kind": "article",
-      "summary": "El lateral italiano xxxx",
-      "thumbnailUrl": "img/news/134f630a1e75f0ca.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "75820a9083f8559f",
-      "title": "El 1x1 del Fabril-Real Avilés: Un Hugo Ríos de sobresaliente y dos fallos de suspenso",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-06/el-1x1-del-fabril-real-aviles-un-hugo-rios-de-sobresaliente-y-dos-fallos-de-suspenso-895297.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-06T17:54:55Z",
-      "kind": "article",
-      "summary": "El guardameta de Ordes protagonizó una actuación soberbia que terminó eclipsada por los errores de sus compañeros",
-      "thumbnailUrl": "img/news/72c86e343ad8d522.webp",
-      "tags": [
-        "cantera",
-        "opinion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "88e4fdd5e9b640b1",
-      "title": "Crónica | El Fabril continúa atrapado en un déjà vu (1-2)",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-06/cronica-el-fabril-continua-atrapado-en-un-deja-vu-1-895273.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-06T17:20:14Z",
-      "kind": "article",
-      "summary": "CC",
-      "thumbnailUrl": "img/news/c3f01b19313d5e5a.webp",
       "tags": [
         "cantera",
         "partido"
