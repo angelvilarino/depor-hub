@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:32:40Z",
+  "updatedAt": "2026-12-07T17:32:46Z",
   "sources": [
     {
       "id": "riazor",
@@ -16,17 +16,23 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
-    },
-    {
-      "id": "la-voz",
-      "name": "La Voz de Galicia",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
-      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "85a3eb9b247b6265",
+      "title": "Galería de imágenes del Racing – Deportivo: El Dépor resucita en el ‘infierno’",
+      "url": "https://riazor.org/galeria-de-imagenes-del-racing-deportivo-el-depor-resucita-en-el-infierno",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-07T17:30:08Z",
+      "kind": "article",
+      "summary": "Repasamos en imágenes la victoria del Deportivo en El Sardinero. Los blanquiazules remontaron ante el Racing y volvieron a ganar en Liga…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "217a8000078d46dd",
       "title": "‘Los Apuntes’ de Borja Guerreiro, en directo: la remontada del Dépor en El Sardinero, desde la pizarra",
@@ -94,21 +100,6 @@
       "summary": "El Concello de A Coruña y el Deportivo han llegado a un acuerdo para ampliar la concesión de Riazor hasta los 50 años e incluir también la…",
       "thumbnailUrl": null,
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "430dac9c4b732074",
-      "title": "A Coruña aprueba las bases para la cesión del uso Riazor y de la Torre de Marathón al Dépor por 50 años",
-      "url": "https://lavozdegalicia.es/noticia/coruna/2026/12/07/corunaaprueba-bases-cesion-uso-riazor-torre-maraton-deportivo-50-anos/00031796648373452813206.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-07T13:16:00Z",
-      "kind": "article",
-      "summary": "El club asume el pago de 650.000 euros anuales, que se pueden rebajar en función de variables, y la explotación comercial bajo el nombre…",
-      "thumbnailUrl": "img/news/f3b28e97771afa6f.webp",
-      "tags": [
-        "fichajes",
-        "club"
-      ],
       "alsoIn": []
     }
   ]
