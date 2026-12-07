@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T15:04:18Z",
+  "updatedAt": "2026-12-07T15:32:54Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "69fb0feb052b7dbd",
+      "title": "Iago Aspas se lesiona y puede perderse su último derbi con el Dépor en Balaídos",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-07/iago-aspas-se-lesiona-y-puede-perderse-su-ultimo-derbi-con-el-depor-en-balaidos-895440.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-07T15:09:08Z",
+      "kind": "article",
+      "summary": "El capitán del Celta sufre una lesión muscular y se someterá a pruebas médicas a menos de un mes para el encuentro",
+      "thumbnailUrl": "img/news/c5327e9d41abdcb0.webp",
+      "tags": [
+        "lesiones"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "e4a1e5437ac6cc79",
       "title": "Acuerdo cerrado entre Concello y Dépor: concesión de Riazor y de la Torre de Marathón durante 50 años",
@@ -103,18 +117,6 @@
         "cantera",
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "1ec06c235ef87e8a",
-      "title": "Una exposición temporal en el museo del Dépor para soplar las 120 velas",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-07/una-exposicion-temporal-en-el-museo-del-depor-para-soplar-las-120-velas-895414.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-07T12:23:00Z",
-      "kind": "article",
-      "summary": "La muestra, que ya puede visitarse desde este lunes, se inspira en los gabinetes de curiosidades a través de 120 objetos de los más…",
-      "thumbnailUrl": "img/news/0ace59db413fbb7e.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
