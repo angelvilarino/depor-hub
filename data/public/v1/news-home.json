@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-07T15:32:54Z",
+  "updatedAt": "2026-12-07T16:05:02Z",
   "sources": [
-    {
-      "id": "youtube-club",
-      "name": "RC Deportivo (YouTube)",
-      "group": "club",
-      "kind": "video",
-      "homepage": "https://www.youtube.com/@rcdeportivo",
-      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -35,6 +27,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "e2dd067ff98a4179",
+      "title": "Iago Aspas sufre una posible rotura fibrilar a 27 días del Celta-Dépor",
+      "url": "https://riazor.org/iago-aspas-sufre-posible-rotura-fibrilar-celta-depor",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-07T15:51:05Z",
+      "kind": "article",
+      "summary": "Iago Aspas sufre una posible rotura fibrilar en los isquiotibiales a 27 días del Celta-Dépor. Qué dice el parte, qué partidos hay antes y…",
+      "thumbnailUrl": null,
+      "tags": [
+        "lesiones",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "69fb0feb052b7dbd",
       "title": "Iago Aspas se lesiona y puede perderse su último derbi con el Dépor en Balaídos",
@@ -68,7 +75,7 @@
       "sourceId": "la-voz",
       "publishedAt": "2026-12-07T13:16:00Z",
       "kind": "article",
-      "summary": "El club asume un compromiso económico con el pago de 650.000 euros anuales durante la vigencia de la concesión, que se pueden rebajar en…",
+      "summary": "El club asume el pago de 650.000 euros anuales, que se pueden rebajar en función de variables, y la explotación comercial bajo el nombre…",
       "thumbnailUrl": "img/news/f3b28e97771afa6f.webp",
       "tags": [
         "fichajes",
@@ -101,21 +108,6 @@
       "thumbnailUrl": "img/news/f1ba773ba25fabf8.webp",
       "tags": [
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "75da755612793ef4",
-      "title": "Rueda de prensa de Alberto Rodríguez previa al Dépor ABANCA - Real Sociedad",
-      "url": "https://youtube.com/watch?v=DFZLtk5f3QQ",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-07T12:23:59Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/d620c68b335ad99b.webp",
-      "tags": [
-        "cantera",
-        "partido"
       ],
       "alsoIn": []
     }
