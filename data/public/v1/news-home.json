@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:05:02Z",
+  "updatedAt": "2026-12-07T16:32:40Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,34 @@
     }
   ],
   "stories": [
+    {
+      "id": "217a8000078d46dd",
+      "title": "‘Los Apuntes’ de Borja Guerreiro, en directo: la remontada del Dépor en El Sardinero, desde la pizarra",
+      "url": "https://riazor.org/apuntes-borja-guerreiro-analisis-racing-santander-deportivo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-07T16:25:37Z",
+      "kind": "article",
+      "summary": "Borja Guerreiro analiza en directo el Racing de Santander 1-2 Deportivo en 'Los Apuntes': la remontada en El Sardinero, vista desde la…",
+      "thumbnailUrl": "img/news/35f87dfc2e5c45d4.webp",
+      "tags": [
+        "opinion"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "675d012f5af7ca79",
+      "title": "Lendoiro rechaza la invitación a la fiesta del 120 aniversario del Dépor: \"Es evidente que es un acto en el que no eres bien recibido\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-07/lendoiro-rechaza-la-invitacion-a-la-fiesta-del-120-aniversario-del-depor-es-evidente-que-es-un-acto-en-el-que-no-eres-bien-recibido-895448.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-07T16:00:06Z",
+      "kind": "article",
+      "summary": "El expresidente del club coruñés explicó en un comunicado los motivos que le han llevado a no acudir este martes a Riazor",
+      "thumbnailUrl": "img/news/a4262eb8857b8c45.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "e2dd067ff98a4179",
       "title": "Iago Aspas sufre una posible rotura fibrilar a 27 días del Celta-Dépor",
@@ -79,34 +107,6 @@
       "thumbnailUrl": "img/news/f3b28e97771afa6f.webp",
       "tags": [
         "fichajes",
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a9c86efbdd54787f",
-      "title": "Directo | Orden y Talento #58: Así vimos el Racing 1-2 Dépor",
-      "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/podcast/2026-12-07/directo-orden-y-talento-58-asi-vimos-el-racing-1-2-depor-895407.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-07T12:53:52Z",
-      "kind": "article",
-      "summary": "Lucía Dávila, Bea Arrizado, Xurxo Gómez y Jorge Lema analizan desde las 14.00 horas la victoria blanquiazul en El Sardinero",
-      "thumbnailUrl": "img/news/f35f44aa073b62bd.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "2ef09dd5eb558d89",
-      "title": "Ayuntamiento y Deportivo acuerdan un nuevo convenio por 50 años y un canon de 650.000 euros anuales por la concesión de Riazor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-07/ayuntamiento-y-deportivo-acuerdan-un-nuevo-convenio-por-50-anos-y-un-canon-de-650-000-euros-anuales-por-la-concesion-de-riazor-895408.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-07T12:37:16Z",
-      "kind": "article",
-      "summary": "El pago por el uso del estadio se rebajará en función de la inversión del club en mejorar las instalaciones",
-      "thumbnailUrl": "img/news/f1ba773ba25fabf8.webp",
-      "tags": [
         "club"
       ],
       "alsoIn": []
