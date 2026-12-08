@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:03:47Z",
+  "updatedAt": "2026-12-08T21:32:59Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "7b735d2027997fbb",
+      "title": "La original felicitación que recuerda una hazaña única del Dépor en sus 120 años",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-08/la-original-felicitacion-que-recuerda-una-hazana-unica-del-depor-en-sus-120-anos-895710.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-08T21:26:20Z",
+      "kind": "article",
+      "summary": "MisterChip felicita al club coruñés destacando que es el único de la historia que ha ganado en los estadios de nueve gigantes del fútbol…",
+      "thumbnailUrl": "img/news/ef4909494592ee1c.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "289b375c4fb64930",
       "title": "Comparecencia de Juan Carlos Valerón tras el Dépor Lendas vs Real Madrid Veteranos",
@@ -104,20 +118,6 @@
       "thumbnailUrl": "img/news/e90407bf97b08ae1.webp",
       "tags": [
         "partido",
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "b0a87499e083ed8b",
-      "title": "La familia Escotet acuerda con ABANCA la compra del Dépor",
-      "url": "https://riazor.org/la-familia-escotet-acuerda-con-abanca-la-compra-del-depor",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-08T12:29:35Z",
-      "kind": "article",
-      "summary": "Juan Carlos Escotet ha anunciado en el 120 aniversario del club que su familia y ABANCA han acordado la adquisición de la participación…",
-      "thumbnailUrl": null,
-      "tags": [
         "club"
       ],
       "alsoIn": []

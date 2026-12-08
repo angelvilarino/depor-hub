@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:03:47Z",
+  "updatedAt": "2026-12-08T21:32:59Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "7b735d2027997fbb",
+      "title": "La original felicitación que recuerda una hazaña única del Dépor en sus 120 años",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-08/la-original-felicitacion-que-recuerda-una-hazana-unica-del-depor-en-sus-120-anos-895710.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-08T21:26:20Z",
+      "kind": "article",
+      "summary": "MisterChip felicita al club coruñés destacando que es el único de la historia que ha ganado en los estadios de nueve gigantes del fútbol…",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/08/6b18723741f11.jpg",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "289b375c4fb64930",
       "title": "Comparecencia de Juan Carlos Valerón tras el Dépor Lendas vs Real Madrid Veteranos",
