@@ -273,7 +273,9 @@ describe('secciones del Club', () => {
     expect(screen.getAllByText('1906-1908').length).toBeGreaterThan(0);
     expect(screen.getByText('Década destacada · 1900s')).toBeTruthy();
     expect(
-      screen.queryAllByLabelText('Crédito de imagen: Fuente: 1000logos.net · Licencia no verificada'),
+      screen.queryAllByLabelText(
+        'Crédito de imagen: Fuente: 1000logos.net · Licencia no verificada',
+      ),
     ).toHaveLength(0);
 
     fireEvent.press(screen.getByLabelText('Escudo siguiente'));
