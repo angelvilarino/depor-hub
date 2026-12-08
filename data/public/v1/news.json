@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:03:38Z",
+  "updatedAt": "2026-12-08T19:32:49Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "f036a1140c512733",
+      "title": "Scaloni abre la puerta a su regreso al Dépor: «Sería un sueño el día de mañana»",
+      "url": "https://riazor.org/scaloni-abre-puerta-regreso-depor-sueno-manana",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-08T19:08:35Z",
+      "kind": "article",
+      "summary": "Scaloni, en la zona mixta posterior a la celebración del 120 aniversario del Deportivo, calificó como un sueño el poder entrenar en el…",
+      "thumbnailUrl": null,
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "c54a7aab418a0274",
       "title": "Acto conmemorativo 120 años del RC Deportivo",
@@ -101,6 +115,12 @@
           "title": "Riazor desempolva viejos recuerdos para celebrar el 120 aniversario del Dépor",
           "url": "https://riazor.org/riazor-viejos-recuerdos-120-aniversario-depor",
           "publishedAt": "2026-12-08T17:24:40Z"
+        },
+        {
+          "sourceId": "dxt-campeon",
+          "title": "El Dépor convierte la Torre de Marathón en el faro de Riazor por su 120 aniversario",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-08/el-depor-convierte-la-torre-de-marathon-en-el-faro-de-riazor-por-su-120-aniversario-895671.html",
+          "publishedAt": "2026-12-08T19:03:31Z"
         }
       ]
     },

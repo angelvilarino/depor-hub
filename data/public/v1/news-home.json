@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:03:38Z",
+  "updatedAt": "2026-12-08T19:32:49Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "f036a1140c512733",
+      "title": "Scaloni abre la puerta a su regreso al Dépor: «Sería un sueño el día de mañana»",
+      "url": "https://riazor.org/scaloni-abre-puerta-regreso-depor-sueno-manana",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-08T19:08:35Z",
+      "kind": "article",
+      "summary": "Scaloni, en la zona mixta posterior a la celebración del 120 aniversario del Deportivo, calificó como un sueño el poder entrenar en el…",
+      "thumbnailUrl": null,
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "c54a7aab418a0274",
       "title": "Acto conmemorativo 120 años del RC Deportivo",
@@ -95,21 +109,6 @@
       "tags": [
         "partido",
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "c908af949fcd8ecf",
-      "title": "Felices 120, Dépor… y gracias",
-      "url": "https://riazor.org/felices-120-depor-y-gracias",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-08T09:00:03Z",
-      "kind": "article",
-      "summary": "El Deportivo cumple 120 años. Una reflexión personal sobre lo que supone ser del Dépor, de la radio del ascenso de 1991 al camino a Riazor…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido",
-        "opinion"
       ],
       "alsoIn": []
     }
