@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:32:49Z",
+  "updatedAt": "2026-12-08T20:04:18Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -24,9 +24,32 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+    },
+    {
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "53d662cede6dd423",
+      "title": "Riazor brinda con el deportivismo por otros 120 años más de ilusión",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/08/riazor-brinda-deportivismo-120-anos-ilusion/00031796758524079104873.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-08T19:46:01Z",
+      "kind": "article",
+      "summary": "La afición se congregó para celebrar el aniversario del Dépor en una jornada cargada de emociones y con la visita de Scaloni o Valerón",
+      "thumbnailUrl": "img/news/161358194b15ddf0.webp",
+      "tags": [
+        "partido",
+        "aficion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "f036a1140c512733",
       "title": "Scaloni abre la puerta a su regreso al Dépor: «Sería un sueño el día de mañana»",
@@ -93,21 +116,6 @@
       "summary": "Juan Carlos Escotet ha anunciado en el 120 aniversario del club que su familia y ABANCA han acordado la adquisición de la participación…",
       "thumbnailUrl": null,
       "tags": [
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "3b2e3d63e9892ef7",
-      "title": "Fran vuelve a Riazor para jugar el partido de leyendas",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-08/fran-vuelve-a-riazor-para-jugar-el-partido-de-leyendas-895582.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-08T11:53:36Z",
-      "kind": "article",
-      "summary": "El futbolista que más veces vistió la camiseta del Deportivo se suma a la convocatoria para el acto central que conmemora los 120 años del…",
-      "thumbnailUrl": "img/news/4c45e4039cd30990.webp",
-      "tags": [
-        "partido",
         "club"
       ],
       "alsoIn": []

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:32:49Z",
+  "updatedAt": "2026-12-08T20:04:18Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "53d662cede6dd423",
+      "title": "Riazor brinda con el deportivismo por otros 120 años más de ilusión",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/08/riazor-brinda-deportivismo-120-anos-ilusion/00031796758524079104873.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-08T19:46:01Z",
+      "kind": "article",
+      "summary": "La afición se congregó para celebrar el aniversario del Dépor en una jornada cargada de emociones y con la visita de Scaloni o Valerón",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/4x5C09a3XbuzbkKL6iyGPsLyaEM=/768x/2026/12/08/00121796759102400752156/Foto/HD9P36F1_204317.jpg",
+      "tags": [
+        "partido",
+        "aficion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "f036a1140c512733",
       "title": "Scaloni abre la puerta a su regreso al Dépor: «Sería un sueño el día de mañana»",
