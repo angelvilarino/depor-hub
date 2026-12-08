@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:33:33Z",
+  "updatedAt": "2026-12-08T17:32:48Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -28,15 +28,46 @@
   ],
   "stories": [
     {
-      "id": "c54a7aab418a0274",
-      "title": "Acto conmemorativo 120 años del RC Deportivo",
-      "url": "https://youtube.com/watch?v=FhB-VfKVoFw",
+      "id": "dfef54e985a5a5e6",
+      "title": "Dépor Lendas vs Real Madrid Veteranos | Partido 120 aniversario RC Deportivo",
+      "url": "https://youtube.com/watch?v=x0GNrxyh2yE",
       "sourceId": "youtube-club",
-      "publishedAt": "2026-12-08T13:21:13Z",
+      "publishedAt": "2026-12-08T17:10:08Z",
       "kind": "video",
-      "summary": "Vive en directo el acto de los 120 años del Dépor",
-      "thumbnailUrl": "img/news/41f63ebfa87dc4c0.webp",
-      "tags": [],
+      "summary": "Vive en directo el partido de leyendas del Dépor y el Real Madrid de Veteranos",
+      "thumbnailUrl": "img/news/a95653845a3fa0bb.webp",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "Valerón, Djalminha y Scaloni vuelven a Riazor: sigue en directo y en vídeo el Dépor Lendas – Real Madrid Veteranos",
+          "url": "https://riazor.org/leyendas-deportivo-real-madrid-directo-video",
+          "publishedAt": "2026-12-08T15:00:14Z"
+        },
+        {
+          "sourceId": "riazor",
+          "title": "Riazor desempolva viejos recuerdos para celebrar el 120 aniversario del Dépor",
+          "url": "https://riazor.org/riazor-viejos-recuerdos-120-aniversario-depor",
+          "publishedAt": "2026-12-08T17:24:40Z"
+        }
+      ]
+    },
+    {
+      "id": "fdcbe3f7cffa7490",
+      "title": "Crónica | Las leyendas del Dépor hacen vibrar a casi 28.000 personas en Riazor por el 120 aniversario",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-08/cronica-las-leyendas-del-depor-hacen-vibrar-a-casi-28-000-personas-en-riazor-por-el-120-aniversario-895616.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-08T17:07:01Z",
+      "kind": "article",
+      "summary": "Scaloni y Djalminha fueron los más aclamados en un encuentro terminó con victoria de los veteranos del Madrid por 2-4",
+      "thumbnailUrl": "img/news/e90407bf97b08ae1.webp",
+      "tags": [
+        "partido",
+        "club"
+      ],
       "alsoIn": []
     },
     {
@@ -94,20 +125,6 @@
       "thumbnailUrl": null,
       "tags": [
         "club",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "85a3eb9b247b6265",
-      "title": "Galería de imágenes del Racing – Deportivo: El Dépor resucita en el ‘infierno’",
-      "url": "https://riazor.org/galeria-de-imagenes-del-racing-deportivo-el-depor-resucita-en-el-infierno",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-07T17:30:08Z",
-      "kind": "article",
-      "summary": "Repasamos en imágenes la victoria del Deportivo en El Sardinero. Los blanquiazules remontaron ante el Racing y volvieron a ganar en Liga…",
-      "thumbnailUrl": null,
-      "tags": [
         "partido"
       ],
       "alsoIn": []
