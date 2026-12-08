@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T06:07:09Z",
+  "updatedAt": "2026-12-08T09:04:59Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -28,6 +28,35 @@
   ],
   "stories": [
     {
+      "id": "c908af949fcd8ecf",
+      "title": "Felices 120, Dépor… y gracias",
+      "url": "https://riazor.org/felices-120-depor-y-gracias",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-08T09:00:03Z",
+      "kind": "article",
+      "summary": "El Deportivo cumple 120 años. Una reflexión personal sobre lo que supone ser del Dépor, de la radio del ascenso de 1991 al camino a Riazor…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido",
+        "opinion"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "cf066086433969cd",
+      "title": "Gran final del torneo Deportivista en DIRECTO",
+      "url": "https://youtube.com/watch?v=zOR_wbp46oQ",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-08T08:49:41Z",
+      "kind": "video",
+      "summary": "Vive en directo la final del torneo de aficionados del RC Deportivo",
+      "thumbnailUrl": "img/news/763c568ce18ba9e6.webp",
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "ee596b1bf3b38f61",
       "title": "De las 10:30 a las 19:06: la guía para no perderse nada del 120 aniversario del Dépor",
       "url": "https://riazor.org/120-aniversario-depor-horario-entradas-programa",
@@ -39,20 +68,6 @@
       "tags": [
         "club",
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "441c9cf6244ba9e8",
-      "title": "Así fueron las victorias ante Portugalete y Real Racing Club desde dentro | INSIDE DÉPOR",
-      "url": "https://youtube.com/watch?v=H-sXH9OcZw4",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-07T21:14:37Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/656c24522b55b6a2.webp",
-      "tags": [
-        "club"
       ],
       "alsoIn": []
     },
@@ -96,20 +111,6 @@
       "thumbnailUrl": "img/news/35f87dfc2e5c45d4.webp",
       "tags": [
         "opinion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "675d012f5af7ca79",
-      "title": "Lendoiro rechaza la invitación a la fiesta del 120 aniversario del Dépor: \"Es evidente que es un acto en el que no eres bien recibido\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-07/lendoiro-rechaza-la-invitacion-a-la-fiesta-del-120-aniversario-del-depor-es-evidente-que-es-un-acto-en-el-que-no-eres-bien-recibido-895448.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-07T16:00:06Z",
-      "kind": "article",
-      "summary": "El expresidente del club coruñés explicó en un comunicado los motivos que le han llevado a no acudir este martes a Riazor",
-      "thumbnailUrl": "img/news/a4262eb8857b8c45.webp",
-      "tags": [
-        "club"
       ],
       "alsoIn": []
     }
