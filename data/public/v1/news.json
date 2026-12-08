@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:32:44Z",
+  "updatedAt": "2026-12-08T15:33:33Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -68,7 +68,14 @@
         "partido",
         "club"
       ],
-      "alsoIn": []
+      "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "Valerón, Djalminha y Scaloni vuelven a Riazor: sigue en directo y en vídeo el Dépor Lendas – Real Madrid Veteranos",
+          "url": "https://riazor.org/leyendas-deportivo-real-madrid-directo-video",
+          "publishedAt": "2026-12-08T15:00:14Z"
+        }
+      ]
     },
     {
       "id": "b0a87499e083ed8b",
