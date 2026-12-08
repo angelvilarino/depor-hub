@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:03:49Z",
+  "updatedAt": "2026-12-08T12:05:47Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -27,6 +27,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "3b2e3d63e9892ef7",
+      "title": "Fran vuelve a Riazor para jugar el partido de leyendas",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-08/fran-vuelve-a-riazor-para-jugar-el-partido-de-leyendas-895582.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-08T11:53:36Z",
+      "kind": "article",
+      "summary": "El futbolista que más veces vistió la camiseta del Deportivo se suma a la convocatoria para el acto central que conmemora los 120 años del…",
+      "thumbnailUrl": "img/news/4c45e4039cd30990.webp",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "cf066086433969cd",
       "title": "Gran final del torneo Deportivista en DIRECTO",
@@ -97,20 +112,6 @@
       "tags": [
         "cantera",
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "217a8000078d46dd",
-      "title": "‘Los Apuntes’ de Borja Guerreiro, en directo: la remontada del Dépor en El Sardinero, desde la pizarra",
-      "url": "https://riazor.org/apuntes-borja-guerreiro-analisis-racing-santander-deportivo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-07T16:25:37Z",
-      "kind": "article",
-      "summary": "Borja Guerreiro analiza en directo el Racing de Santander 1-2 Deportivo en 'Los Apuntes': la remontada en El Sardinero, vista desde la…",
-      "thumbnailUrl": "img/news/35f87dfc2e5c45d4.webp",
-      "tags": [
-        "opinion"
       ],
       "alsoIn": []
     }
