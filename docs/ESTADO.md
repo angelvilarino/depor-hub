@@ -588,6 +588,33 @@ data-v14` se actualizan juntos. `byDecade` y los extremos se calculan con las
   dibuja su propio cristal de barra en los botones de navegación; no es un
   relleno de la app.
 
+### Salud de workflows (08-dic-2026)
+
+Diagnóstico de los runs rojos y correcciones para que no se repitan:
+
+- **`Data refresh` (06:17 UTC del 07 y 08-dic).** El paso `match-details` recibía
+  un 403 de BDFutbol al pedir el calendario y `--strict` devolvía 2; el job
+  `bdfutbol-alert` convertía ese bloqueo externo en run rojo todos los días.
+  Ahora `SourceBlocked` (403/429) se trata como warning y se conserva lo
+  publicado; solo un HTML roto, un partido sin emparejar pasado el margen o un
+  marcador distinto siguen marcando el run en rojo. Pruebas nuevas en
+  `scripts/tests/test_match_details.py`.
+- **`Smoke Pages` (04 y 07-dic).** Fallos intermitentes por propagación del CDN:
+  el smoke se lanzaba justo después del deploy. Ahora reintenta 4 veces con
+  espera creciente antes de fallar.
+- **`News refresh` y `Rivals refresh` (30-nov).** El deploy no encontraba el
+  artefacto `github-pages` por la carrera entre `upload-pages-artifact` y
+  `deploy-pages`. `publish.yml` ya reintentaba una vez desde el 01-dic; se añade
+  un segundo reintento tras 45 s.
+- **CI de Dependabot (08-dic, PRs 25 y 27).** El check de licencias comparaba el
+  fichero byte a byte y cualquier subida de versión lo cambiaba. Ahora
+  `npm run licenses:check` compara la cobertura (paquetes y licencias) e ignora
+  las versiones; solo falla si aparece/desaparece un paquete o cambia su
+  licencia, que sí exige `npm run licenses`.
+- **`Health`.** Estaba rojo por arrastre del `Data refresh` fallido, no por un
+  problema propio: su último éxito quedaba fuera de la ventana de 30 h. Al
+  publicar un `Data refresh` verde, el siguiente Health recupera `ok=true`.
+
 ### Verificación H7
 
 ```bash

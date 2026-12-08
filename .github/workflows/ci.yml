@@ -20,7 +20,9 @@ jobs:
       - run: npm test -- --ci
       - run: npm run format:check
       - name: Licencias de terceros al día
-        run: npm run licenses && git diff --exit-code apps/mobile/src/data/licenses.json
+        # Las versiones cambian con cada PR de Dependabot; el check solo exige
+        # que la cobertura (paquetes y licencias) siga siendo la publicada.
+        run: npm run licenses:check
       - name: Auditoría de dependencias (bloqueante)
         run: npm run audit
       - name: Expo doctor (informativo)

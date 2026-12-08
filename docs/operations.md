@@ -154,9 +154,15 @@ python -m depor_hub.cli match-details --force    # reescribe todos y revisa el d
   termina con código 2. El paso tiene `continue-on-error` y el job
   `bdfutbol-alert` marca el run en rojo **después** de publicar fixtures y
   snapshots; un día sin partidos pendientes sigue en verde (PIPE-04).
-  Excepción: durante las primeras 24 h desde el inicio del partido, una ficha que
-  BDFutbol aún no ha publicado se aplaza con `::warning::` y se reintenta en la
-  pasada siguiente, sin run rojo. Pasada esa ventana, la ausencia sí falla.
+  Excepción 1: durante las primeras 24 h desde el inicio del partido, una ficha
+  que BDFutbol aún no ha publicado se aplaza con `::warning::` y se reintenta en
+  la pasada siguiente, sin run rojo. Pasada esa ventana, la ausencia sí falla.
+- **403/429 (`SourceBlocked`) no pone el run en rojo.** Es un bloqueo externo
+  (por ejemplo, BDFutbol rechazando la IP de GitHub Actions), no una degradación
+  de nuestros datos. Se emite `::warning::`, se conserva lo publicado y se
+  reintenta en la próxima pasada. Los fallos reales de HTML, emparejamiento o
+  marcador siguen entrando en `bdfutbol-alert`. Así el semáforo diario no se
+  queda rojo para siempre por una fuente que no nos deja leer.
   Tampoco se publica si el marcador de BDFutbol difiere del publicado.
 - Corregir un detalle publicado requiere `--force`, revisar el diff y commitear.
 - El riesgo legal asumido y sus límites están en

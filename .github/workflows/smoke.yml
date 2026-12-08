@@ -30,4 +30,16 @@ jobs:
           cache-dependency-path: scripts/pyproject.toml
       - run: pip install -e scripts
       - name: Comprobar los documentos publicados
-        run: python -m depor_hub.cli smoke --base-url https://angelvilarino.github.io/depor-hub
+        # Pages puede tardar unos segundos en propagar el último despliegue.
+        # Un fallo inmediato no siempre significa que el contrato esté roto:
+        # se reintenta con espera creciente antes de dar el run por fallido.
+        run: |
+          for attempt in 1 2 3 4; do
+            if python -m depor_hub.cli smoke --base-url https://angelvilarino.github.io/depor-hub; then
+              exit 0
+            fi
+            echo "::warning::Smoke falló en el intento $attempt; puede ser propagación de Pages."
+            sleep "$((attempt * 15))"
+          done
+          echo "::error::Smoke falló tras 4 intentos contra Pages."
+          exit 1

@@ -64,7 +64,45 @@ const output = {
 const text = `${JSON.stringify(output, null, 2)}\n`;
 const previous = fs.existsSync(TARGET) ? fs.readFileSync(TARGET, 'utf8') : null;
 
-if (previous === text) {
+/**
+ * Compara la cobertura de licencias sin mirar las versiones.
+ *
+ * Dependabot sube versiones cada semana: eso no cambia la licencia de un
+ * paquete. Si el check comparase el fichero byte a byte, cada PR de Dependabot
+ * quedaría en rojo por algo que no requiere revisión humana. Solo debe fallar
+ * cuando aparece un paquete, desaparece o cambia de licencia; en ese caso hay
+ * que ejecutar `npm run licenses` y revisar el diff.
+ */
+function coverage(value) {
+  return {
+    count: value.count,
+    licenses: [...(value.licenses ?? [])]
+      .map((group) => ({
+        license: group.license,
+        packages: [...(group.packages ?? [])].map((pkg) => pkg.name).sort(),
+      }))
+      .sort((a, b) => a.license.localeCompare(b.license)),
+  };
+}
+
+if (process.argv.includes('--check')) {
+  let current = null;
+  try {
+    current = previous ? JSON.parse(previous) : null;
+  } catch {
+    current = null;
+  }
+  const same = current && JSON.stringify(coverage(current)) === JSON.stringify(coverage(output));
+  if (!same) {
+    console.error(
+      'Las licencias de terceros han cambiado. Ejecuta `npm run licenses` y revisa el diff de apps/mobile/src/data/licenses.json.',
+    );
+    process.exit(1);
+  }
+  console.log(
+    `Licencias al día: ${output.count} paquetes en ${licenses.length} licencias (las versiones no bloquean el check)`,
+  );
+} else if (previous === text) {
   console.log(`Licencias sin cambios: ${output.count} paquetes en ${licenses.length} licencias`);
 } else {
   fs.mkdirSync(path.dirname(TARGET), { recursive: true });

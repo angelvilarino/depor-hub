@@ -12,7 +12,7 @@ from depor_hub import cli
 from depor_hub import models as m
 from depor_hub import transform as t
 from depor_hub.enrich import bdfutbol
-from depor_hub.enrich.http import SourceError
+from depor_hub.enrich.http import SourceBlocked, SourceError
 
 NOW = "2026-11-04T10:00:00Z"
 
@@ -326,8 +326,7 @@ def test_cmd_match_details_writes_once_and_not_for_upcoming(monkeypatch, tmp_pat
     assert again.captured_at == first.captured_at
 
 
-def test_cmd_match_details_strict_fails_when_bdfutbol_is_unavailable(monkeypatch, tmp_path):
-    """PIPE-04: un 403/429 con partidos pendientes no puede quedar en verde."""
+def _write_single_match_fixtures(tmp_path):
     fixtures_path = tmp_path / "fixtures.json"
     fixtures_path.write_text(
         json.dumps(
@@ -336,13 +335,19 @@ def test_cmd_match_details_strict_fails_when_bdfutbol_is_unavailable(monkeypatch
         ),
         encoding="utf-8",
     )
+    return fixtures_path
+
+
+def test_cmd_match_details_strict_fails_when_bdfutbol_html_is_broken(monkeypatch, tmp_path):
+    """PIPE-04: un fallo real de la fuente con partidos pendientes sigue en rojo."""
+    fixtures_path = _write_single_match_fixtures(tmp_path)
 
     class FailingClient:
         def __init__(self, http):
             pass
 
         def schedule(self, season):
-            raise SourceError("403 Forbidden", status=403)
+            raise SourceError("no se pudo interpretar el calendario")
 
     monkeypatch.setattr(bdfutbol, "BDFutbolClient", FailingClient)
     args = argparse.Namespace(
@@ -356,6 +361,67 @@ def test_cmd_match_details_strict_fails_when_bdfutbol_is_unavailable(monkeypatch
     )
 
     assert cli.cmd_match_details(args) == 2
+
+
+def test_cmd_match_details_blocked_calendar_stays_green(monkeypatch, tmp_path, capsys):
+    """Un 403/429 de BDFutbol es externo: warning y se conserva lo publicado."""
+    fixtures_path = _write_single_match_fixtures(tmp_path)
+
+    class BlockedClient:
+        def __init__(self, http):
+            pass
+
+        def schedule(self, season):
+            raise SourceBlocked("403 Forbidden", status=403)
+
+    monkeypatch.setattr(bdfutbol, "BDFutbolClient", BlockedClient)
+    args = argparse.Namespace(
+        fixtures=str(fixtures_path),
+        out=str(tmp_path / "match-details"),
+        raw=str(tmp_path / "raw"),
+        interval=0,
+        offline=True,
+        force=False,
+        strict=True,
+    )
+
+    assert cli.cmd_match_details(args) == 0
+    assert "bloqueó el calendario" in capsys.readouterr().err
+    assert not (tmp_path / "match-details" / "2026-27" / "564635.json").exists()
+
+
+def test_cmd_match_details_blocked_detail_does_not_count_as_unresolved(
+    monkeypatch, tmp_path, capsys
+):
+    """Si BDFutbol bloquea una ficha concreta, se reintenta sin poner el run en rojo."""
+    fixtures_path = _write_single_match_fixtures(tmp_path)
+
+    class BlockedClient:
+        def __init__(self, http):
+            pass
+
+        def schedule(self, season):
+            return bdfutbol.parse_schedule(SCHEDULE)
+
+        def match_detail(self, bdf_id):
+            raise SourceBlocked("429 Too Many Requests", status=429)
+
+    monkeypatch.setattr(bdfutbol, "BDFutbolClient", BlockedClient)
+    args = argparse.Namespace(
+        fixtures=str(fixtures_path),
+        out=str(tmp_path / "match-details"),
+        raw=str(tmp_path / "raw"),
+        interval=0,
+        offline=True,
+        force=False,
+        strict=True,
+    )
+
+    assert cli.cmd_match_details(args) == 0
+    captured = capsys.readouterr()
+    assert "bloqueó la ficha" in captured.err
+    assert "blocked=1" in captured.out
+    assert not (tmp_path / "match-details" / "2026-27" / "564635.json").exists()
 
 
 def test_cmd_match_details_without_pending_matches_stays_green(monkeypatch, tmp_path):

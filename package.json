@@ -17,7 +17,8 @@
     "test": "npm run test -w apps/mobile",
     "audit": "node scripts/audit.mjs",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "licenses:check": "node scripts/licenses.mjs --check"
   },
   "devDependencies": {
     "@testing-library/react-native": "^14.1.0",

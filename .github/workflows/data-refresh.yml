@@ -65,9 +65,11 @@ jobs:
       - id: match-details
         name: Publicar alineaciones y eventos de partidos terminados
         if: steps.ingest.outputs.refreshed == 'true'
-        # PIPE-04: un 403/429 o un partido terminado sin emparejar deja el paso
-        # en rojo y una anotación, pero no bloquea la publicación del resto.
-        # El job bdfutbol-alert convierte ese rojo en run no-verde al final.
+        # PIPE-04: un partido terminado sin emparejar deja el paso en rojo y una
+        # anotación, pero no bloquea la publicación del resto. El job
+        # bdfutbol-alert convierte ese rojo en run no-verde al final. Un
+        # 403/429 de BDFutbol es distinto: el CLI lo degrada a warning y
+        # conserva lo publicado para no dejar el run rojo de forma permanente.
         continue-on-error: true
         env:
           CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}

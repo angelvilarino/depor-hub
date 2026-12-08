@@ -539,16 +539,26 @@ def cmd_match_details(args: argparse.Namespace) -> int:
         interval=args.interval,
         offline=args.offline,
     )
-    created = unresolved = deferred = 0
+    created = unresolved = deferred = blocked = 0
     # PIPE-04: distinguir «no había partido pendiente» de «había partido y la
     # fuente falló». Lo segundo se anota en el run; con --strict, además, el
     # comando sale en rojo. El workflow usa continue-on-error para que el rojo
     # sea visible sin bloquear fixtures, snapshots, club ni la publicación.
+    # Un 403/429 (SourceBlocked) es distinto: la fuente nos está bloqueando y no
+    # hay nada que arreglar en el repo. Se conserva lo publicado y se emite un
+    # warning para no dejar el run en rojo de forma permanente.
     strict = bool(getattr(args, "strict", False))
     try:
         client = bdfutbol.BDFutbolClient(http)
         try:
             schedule = client.schedule(season)
+        except SourceBlocked as exc:
+            print(
+                f"::warning::BDFutbol bloqueó el calendario {season}: {exc}; "
+                "se conserva lo publicado",
+                file=sys.stderr,
+            )
+            return 0
         except SourceError as exc:
             print(
                 f"::error::BDFutbol no devolvió el calendario {season}: {exc}",
@@ -580,6 +590,14 @@ def cmd_match_details(args: argparse.Namespace) -> int:
                 continue
             try:
                 data = client.match_detail(row.bdf_id)
+            except SourceBlocked as exc:
+                blocked += 1
+                print(
+                    f"::warning::BDFutbol bloqueó la ficha {row.bdf_id}: {exc}; "
+                    "se reintentará en la próxima pasada",
+                    file=sys.stderr,
+                )
+                continue
             except SourceError as exc:
                 unresolved += 1
                 print(
@@ -624,12 +642,13 @@ def cmd_match_details(args: argparse.Namespace) -> int:
 
     print(
         f"season={season} created={created} skipped={skipped} "
-        f"unresolved={unresolved} deferred={deferred} out={out_dir}"
+        f"unresolved={unresolved} deferred={deferred} blocked={blocked} out={out_dir}"
     )
     # El detalle es opcional: no debe impedir que se publiquen fixtures, snapshots
     # o el club si BDFutbol no tiene todavía la ficha de un partido (ADR 0031).
     # Pero un fallo con partidos pendientes no puede quedar en verde silencioso
     # (PIPE-04): --strict devuelve 2 y el workflow lo muestra con continue-on-error.
+    # Los 403/429 ya se han contado como `blocked` y no entran aquí.
     if unresolved and strict:
         return 2
     return 0
