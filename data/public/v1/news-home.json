@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T09:04:59Z",
+  "updatedAt": "2026-12-08T11:03:49Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -28,6 +28,20 @@
   ],
   "stories": [
     {
+      "id": "cf066086433969cd",
+      "title": "Gran final del torneo Deportivista en DIRECTO",
+      "url": "https://youtube.com/watch?v=zOR_wbp46oQ",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-08T10:57:19Z",
+      "kind": "video",
+      "summary": "Vive en directo la final del torneo de aficionados del RC Deportivo",
+      "thumbnailUrl": "img/news/763c568ce18ba9e6.webp",
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "c908af949fcd8ecf",
       "title": "Felices 120, Dépor… y gracias",
       "url": "https://riazor.org/felices-120-depor-y-gracias",
@@ -39,20 +53,6 @@
       "tags": [
         "partido",
         "opinion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "cf066086433969cd",
-      "title": "Gran final del torneo Deportivista en DIRECTO",
-      "url": "https://youtube.com/watch?v=zOR_wbp46oQ",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-08T08:49:41Z",
-      "kind": "video",
-      "summary": "Vive en directo la final del torneo de aficionados del RC Deportivo",
-      "thumbnailUrl": "img/news/763c568ce18ba9e6.webp",
-      "tags": [
-        "aficion"
       ],
       "alsoIn": []
     },
