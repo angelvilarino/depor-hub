@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T12:05:47Z",
+  "updatedAt": "2026-12-08T12:37:07Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "b0a87499e083ed8b",
+      "title": "La familia Escotet acuerda con ABANCA la compra del Dépor",
+      "url": "https://riazor.org/la-familia-escotet-acuerda-con-abanca-la-compra-del-depor",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-08T12:29:35Z",
+      "kind": "article",
+      "summary": "Juan Carlos Escotet ha anunciado en el 120 aniversario del club que su familia y ABANCA han acordado la adquisición de la participación…",
+      "thumbnailUrl": null,
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "3b2e3d63e9892ef7",
       "title": "Fran vuelve a Riazor para jugar el partido de leyendas",

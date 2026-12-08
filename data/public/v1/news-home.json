@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T12:05:47Z",
+  "updatedAt": "2026-12-08T12:37:07Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "b0a87499e083ed8b",
+      "title": "La familia Escotet acuerda con ABANCA la compra del Dépor",
+      "url": "https://riazor.org/la-familia-escotet-acuerda-con-abanca-la-compra-del-depor",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-08T12:29:35Z",
+      "kind": "article",
+      "summary": "Juan Carlos Escotet ha anunciado en el 120 aniversario del club que su familia y ABANCA han acordado la adquisición de la participación…",
+      "thumbnailUrl": null,
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "3b2e3d63e9892ef7",
       "title": "Fran vuelve a Riazor para jugar el partido de leyendas",
@@ -96,21 +110,6 @@
       "summary": "Repasamos en imágenes la victoria del Deportivo en El Sardinero. Los blanquiazules remontaron ante el Racing y volvieron a ganar en Liga…",
       "thumbnailUrl": null,
       "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "894cd1ee9c0e3dee",
-      "title": "El regreso de Dipanda, un hilo de esperanza para el Fabril",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-07/el-regreso-de-dipanda-un-hilo-de-esperanza-para-el-fabril-895356.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-07T17:19:04Z",
-      "kind": "article",
-      "summary": "El delantero camerunés reapareció en la derrota ante el Real Avilés",
-      "thumbnailUrl": "img/news/3a3498fc82c1684e.webp",
-      "tags": [
-        "cantera",
         "partido"
       ],
       "alsoIn": []
