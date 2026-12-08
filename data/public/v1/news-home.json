@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:32:49Z",
+  "updatedAt": "2026-12-08T06:07:09Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -27,6 +27,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "ee596b1bf3b38f61",
+      "title": "De las 10:30 a las 19:06: la guía para no perderse nada del 120 aniversario del Dépor",
+      "url": "https://riazor.org/120-aniversario-depor-horario-entradas-programa",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-08T06:00:36Z",
+      "kind": "article",
+      "summary": "Horarios, entradas, puertas y convocados del partido de leyendas ante el Real Madrid. Todo el programa del 8 de diciembre en Riazor, hasta…",
+      "thumbnailUrl": null,
+      "tags": [
+        "club",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "441c9cf6244ba9e8",
       "title": "Así fueron las victorias ante Portugalete y Real Racing Club desde dentro | INSIDE DÉPOR",
@@ -95,21 +110,6 @@
       "thumbnailUrl": "img/news/a4262eb8857b8c45.webp",
       "tags": [
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "e2dd067ff98a4179",
-      "title": "Iago Aspas sufre una posible rotura fibrilar a 27 días del Celta-Dépor",
-      "url": "https://riazor.org/iago-aspas-sufre-posible-rotura-fibrilar-celta-depor",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-07T15:51:05Z",
-      "kind": "article",
-      "summary": "Iago Aspas sufre una posible rotura fibrilar en los isquiotibiales a 27 días del Celta-Dépor. Qué dice el parte, qué partidos hay antes y…",
-      "thumbnailUrl": null,
-      "tags": [
-        "lesiones",
-        "partido"
       ],
       "alsoIn": []
     }
