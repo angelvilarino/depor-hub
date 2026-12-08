@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:05:21Z",
+  "updatedAt": "2026-12-08T19:03:38Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,33 @@
     }
   ],
   "stories": [
+    {
+      "id": "c54a7aab418a0274",
+      "title": "Acto conmemorativo 120 años del RC Deportivo",
+      "url": "https://youtube.com/watch?v=FhB-VfKVoFw",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-08T18:44:26Z",
+      "kind": "video",
+      "summary": "Vive en directo el acto de los 120 años del Dépor",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/FhB-VfKVoFw/hqdefault.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "675558d5362662e0",
+      "title": "Y tú, ¿por qué eres del Dépor? Cuéntanos tu historia",
+      "url": "https://riazor.org/y-tu-por-que-eres-del-depor-cuentanos-tu-historia",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-08T18:06:29Z",
+      "kind": "article",
+      "summary": "El Deportivo cumple 120 años y Riazor.org quiere publicar las historias de su afición. Cuéntanos tu primer recuerdo del Dépor y por qué…",
+      "thumbnailUrl": null,
+      "tags": [
+        "club",
+        "aficion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "dfef54e985a5a5e6",
       "title": "Dépor Lendas vs Real Madrid Veteranos | Partido 120 aniversario RC Deportivo",
@@ -90,18 +117,6 @@
         "partido",
         "club"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "c54a7aab418a0274",
-      "title": "Acto conmemorativo 120 años del RC Deportivo",
-      "url": "https://youtube.com/watch?v=FhB-VfKVoFw",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-08T13:21:13Z",
-      "kind": "video",
-      "summary": "Vive en directo el acto de los 120 años del Dépor",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/FhB-VfKVoFw/hqdefault.jpg",
-      "tags": [],
       "alsoIn": []
     },
     {

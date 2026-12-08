@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:05:21Z",
+  "updatedAt": "2026-12-08T19:03:38Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -28,38 +28,31 @@
   ],
   "stories": [
     {
-      "id": "dfef54e985a5a5e6",
-      "title": "Dépor Lendas vs Real Madrid Veteranos | Partido 120 aniversario RC Deportivo",
-      "url": "https://youtube.com/watch?v=x0GNrxyh2yE",
+      "id": "c54a7aab418a0274",
+      "title": "Acto conmemorativo 120 años del RC Deportivo",
+      "url": "https://youtube.com/watch?v=FhB-VfKVoFw",
       "sourceId": "youtube-club",
-      "publishedAt": "2026-12-08T17:10:08Z",
+      "publishedAt": "2026-12-08T18:44:26Z",
       "kind": "video",
-      "summary": "Vive en directo el partido de leyendas del Dépor y el Real Madrid de Veteranos",
-      "thumbnailUrl": "img/news/a95653845a3fa0bb.webp",
+      "summary": "Vive en directo el acto de los 120 años del Dépor",
+      "thumbnailUrl": "img/news/41f63ebfa87dc4c0.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "675558d5362662e0",
+      "title": "Y tú, ¿por qué eres del Dépor? Cuéntanos tu historia",
+      "url": "https://riazor.org/y-tu-por-que-eres-del-depor-cuentanos-tu-historia",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-08T18:06:29Z",
+      "kind": "article",
+      "summary": "El Deportivo cumple 120 años y Riazor.org quiere publicar las historias de su afición. Cuéntanos tu primer recuerdo del Dépor y por qué…",
+      "thumbnailUrl": null,
       "tags": [
-        "partido",
-        "club"
+        "club",
+        "aficion"
       ],
-      "alsoIn": [
-        {
-          "sourceId": "riazor",
-          "title": "Valerón, Djalminha y Scaloni vuelven a Riazor: sigue en directo y en vídeo el Dépor Lendas – Real Madrid Veteranos",
-          "url": "https://riazor.org/leyendas-deportivo-real-madrid-directo-video",
-          "publishedAt": "2026-12-08T15:00:14Z"
-        },
-        {
-          "sourceId": "riazor",
-          "title": "El mensaje de Bebeto y Mauro Silva en el 120 aniversario: «El Dépor y A Coruña siempre serán mi casa»",
-          "url": "https://riazor.org/el-mensaje-de-bebeto-y-mauro-silva-en-el-120-aniversario-el-depor-y-a-coruna-siempre-seran-mi-casa",
-          "publishedAt": "2026-12-08T17:20:06Z"
-        },
-        {
-          "sourceId": "riazor",
-          "title": "Riazor desempolva viejos recuerdos para celebrar el 120 aniversario del Dépor",
-          "url": "https://riazor.org/riazor-viejos-recuerdos-120-aniversario-depor",
-          "publishedAt": "2026-12-08T17:24:40Z"
-        }
-      ]
+      "alsoIn": []
     },
     {
       "id": "fdcbe3f7cffa7490",
@@ -117,21 +110,6 @@
       "tags": [
         "partido",
         "opinion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "ee596b1bf3b38f61",
-      "title": "De las 10:30 a las 19:06: la guía para no perderse nada del 120 aniversario del Dépor",
-      "url": "https://riazor.org/120-aniversario-depor-horario-entradas-programa",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-08T06:00:36Z",
-      "kind": "article",
-      "summary": "Horarios, entradas, puertas y convocados del partido de leyendas ante el Real Madrid. Todo el programa del 8 de diciembre en Riazor, hasta…",
-      "thumbnailUrl": null,
-      "tags": [
-        "club",
-        "partido"
       ],
       "alsoIn": []
     }
