@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T20:33:05Z",
+  "updatedAt": "2026-12-08T21:03:47Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,76 @@
     }
   ],
   "stories": [
+    {
+      "id": "289b375c4fb64930",
+      "title": "Comparecencia de Juan Carlos Valerón tras el Dépor Lendas vs Real Madrid Veteranos",
+      "url": "https://youtube.com/watch?v=QDTwiXV_qKw",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-08T20:27:53Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i2.ytimg.com/vi/QDTwiXV_qKw/hqdefault.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "6b9403d72e692bcc",
+      "title": "Comparecencia de Joan Capdevila tras el Dépor Lendas vs Real Madrid Veteranos",
+      "url": "https://youtube.com/watch?v=oWiLHkrBGg0",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-08T20:27:42Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i4.ytimg.com/vi/oWiLHkrBGg0/hqdefault.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "70dc968d26697ce0",
+      "title": "Comparecencia de Fran tras el Dépor Lendas vs Real Madrid Veteranos",
+      "url": "https://youtube.com/watch?v=A2q_KiUpdI8",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-08T20:27:27Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i2.ytimg.com/vi/A2q_KiUpdI8/hqdefault.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "92bc779982570ff8",
+      "title": "Comparecencia de Pandiani tras el Dépor Lendas vs Real Madrid Veteranos",
+      "url": "https://youtube.com/watch?v=Ce_ERwSkHRk",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-08T20:27:15Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i4.ytimg.com/vi/Ce_ERwSkHRk/hqdefault.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "a6078e6afe8134d4",
+      "title": "Comparecencia de Scaloni tras el Dépor Lendas vs Real Madrid Veteranos",
+      "url": "https://youtube.com/watch?v=5nJT8X_u15c",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-08T20:26:35Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i2.ytimg.com/vi/5nJT8X_u15c/hqdefault.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "53d662cede6dd423",
       "title": "Riazor brinda con el deportivismo por otros 120 años más de ilusión",

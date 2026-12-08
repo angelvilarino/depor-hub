@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T20:33:05Z",
+  "updatedAt": "2026-12-08T21:03:47Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -36,6 +36,20 @@
   ],
   "stories": [
     {
+      "id": "289b375c4fb64930",
+      "title": "Comparecencia de Juan Carlos Valerón tras el Dépor Lendas vs Real Madrid Veteranos",
+      "url": "https://youtube.com/watch?v=QDTwiXV_qKw",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-08T20:27:53Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/135a6cd432816177.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "53d662cede6dd423",
       "title": "Riazor brinda con el deportivismo por otros 120 años más de ilusión",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/08/riazor-brinda-deportivismo-120-anos-ilusion/00031796758524079104873.htm",
@@ -62,18 +76,6 @@
       "tags": [
         "club"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "c54a7aab418a0274",
-      "title": "Acto conmemorativo 120 años del RC Deportivo",
-      "url": "https://youtube.com/watch?v=FhB-VfKVoFw",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-08T18:44:26Z",
-      "kind": "video",
-      "summary": "Vive en directo el acto de los 120 años del Dépor",
-      "thumbnailUrl": "img/news/41f63ebfa87dc4c0.webp",
-      "tags": [],
       "alsoIn": []
     },
     {
