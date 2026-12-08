@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T12:37:07Z",
+  "updatedAt": "2026-12-08T13:32:44Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -28,6 +28,18 @@
   ],
   "stories": [
     {
+      "id": "c54a7aab418a0274",
+      "title": "Acto conmemorativo 120 años del RC Deportivo",
+      "url": "https://youtube.com/watch?v=FhB-VfKVoFw",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-08T13:21:13Z",
+      "kind": "video",
+      "summary": "Vive en directo el acto de los 120 años del Dépor",
+      "thumbnailUrl": "img/news/41f63ebfa87dc4c0.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
       "id": "b0a87499e083ed8b",
       "title": "La familia Escotet acuerda con ABANCA la compra del Dépor",
       "url": "https://riazor.org/la-familia-escotet-acuerda-con-abanca-la-compra-del-depor",
@@ -53,20 +65,6 @@
       "tags": [
         "partido",
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "cf066086433969cd",
-      "title": "Gran final del torneo Deportivista en DIRECTO",
-      "url": "https://youtube.com/watch?v=zOR_wbp46oQ",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-08T10:57:19Z",
-      "kind": "video",
-      "summary": "Vive en directo la final del torneo de aficionados del RC Deportivo",
-      "thumbnailUrl": "img/news/763c568ce18ba9e6.webp",
-      "tags": [
-        "aficion"
       ],
       "alsoIn": []
     },
