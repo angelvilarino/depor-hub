@@ -36,6 +36,10 @@ jobs:
         # semáforo en rojo para siempre (PIPE-05). Cada workflow se consulta
         # por separado para que tenga su propia ventana. Solo cuenta `main`:
         # un CI rojo en una rama de Dependabot no describe lo publicado.
+        # No se filtra por status=completed: la API de GitHub puede omitir
+        # runs recién terminados con ese filtro (pasó el 08-dic-2026 con un
+        # workflow_dispatch correcto). El CLI ya descarta los que no tienen
+        # conclusión, así que se piden los últimos 20 y se filtra en Python.
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -44,7 +48,7 @@ jobs:
             curl --fail --silent --show-error \
               -H "Authorization: Bearer $GITHUB_TOKEN" \
               -H "Accept: application/vnd.github+json" \
-              "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/workflows/$workflow/runs?branch=main&per_page=20&status=completed" \
+              "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/workflows/$workflow/runs?branch=main&per_page=20" \
               -o "$RUNNER_TEMP/runs/$workflow.json"
           done
       - name: Construir status.json

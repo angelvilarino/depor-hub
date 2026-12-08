@@ -613,7 +613,10 @@ Diagnóstico de los runs rojos y correcciones para que no se repitan:
   licencia, que sí exige `npm run licenses`.
 - **`Health`.** Estaba rojo por arrastre del `Data refresh` fallido, no por un
   problema propio: su último éxito quedaba fuera de la ventana de 30 h. Al
-  publicar un `Data refresh` verde, el siguiente Health recupera `ok=true`.
+  publicar un `Data refresh` verde debería recuperar `ok=true`, pero el primer
+  intento siguió viendo el fallo: la API de GitHub omitía el run manual recién
+  terminado al filtrar por `status=completed`. Health ya no usa ese filtro;
+  pide los últimos 20 runs y descarta en Python los que no tienen conclusión.
 
 ### Verificación H7
 
