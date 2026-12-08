@@ -38,15 +38,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       contractUntil:
         source: https://www.rcdeportivo.es/es/noticias/lucas-noubi-nuevo-jugador-del-rc-deportivo-hasta-2029
         confidence: verified
@@ -714,7 +714,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
   226242:
     name: Dani Barcia
     contract_until: '2028'
@@ -751,15 +751,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       contractUntil:
         source: https://www.rcdeportivo.es/es/noticias/dani-barcia-renueva-por-el-depor-hasta-2028
         confidence: verified
@@ -1731,7 +1731,7 @@ players:
       yellow_cards: 1
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
   289952:
     name: Noé Carrillo
     contract_until: '2029'
@@ -1768,15 +1768,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       contractUntil:
         source: https://www.rcdeportivo.es/es/noticias/noe-carrillo-renueva-por-el-depor-hasta-2029
         confidence: verified
@@ -2014,7 +2014,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
   245913:
     name: Teun Gijselhart
     contract_until: '2030'
@@ -2046,15 +2046,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       contractUntil:
         source: https://www.rcdeportivo.es/es/noticias/teun-gijselhart-nuevo-jugador-del-depor
         confidence: verified
@@ -2137,7 +2137,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
   79533:
     name: Álvaro Fernández
     social:
@@ -2177,15 +2177,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       social:
         source: https://www.instagram.com/alvaroferllo + https://x.com/alvaroferllo98
         confidence: single_source
@@ -2752,7 +2752,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
   172628:
     name: Leo Román
     social:
@@ -2792,15 +2792,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       social:
         source: https://www.instagram.com/leo_rr0
         confidence: single_source
@@ -2925,28 +2925,42 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 14
+      appearances: 15
       goals: 0
       assists: null
-      minutes: 1260
+      minutes: 1350
       yellow_cards: 0
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 14
+        appearances: 15
         goals: 0
         assists: null
-        minutes: 1260
+        minutes: 1350
         yellow_cards: 0
         red_cards: 0
     career_totals:
-      appearances: 105
+      appearances: 106
       goals: 0
       assists: null
-      minutes: 9450
+      minutes: 9540
       yellow_cards: 9
       red_cards: 0
     depor_matches:
+    - date: '2026-12-05'
+      opponent: Racing de Santander
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-11-29'
       opponent: Barcelona
       opponent_crest_url: null
@@ -3144,7 +3158,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
   185093:
     name: Adrià Altimira
     social:
@@ -3184,15 +3198,15 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       social:
         source: https://www.instagram.com/adrialti_ + https://x.com/adrialti72
         confidence: single_source
@@ -3350,28 +3364,42 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 10
+      appearances: 11
       goals: 0
       assists: null
-      minutes: 661
+      minutes: 751
       yellow_cards: 3
       red_cards: 1
       seasons:
       - season: 2026-27
-        appearances: 10
+        appearances: 11
         goals: 0
         assists: null
-        minutes: 661
+        minutes: 751
         yellow_cards: 3
         red_cards: 1
     career_totals:
-      appearances: 179
+      appearances: 180
       goals: 3
       assists: null
-      minutes: 12523
+      minutes: 12613
       yellow_cards: 30
       red_cards: 2
     depor_matches:
+    - date: '2026-12-05'
+      opponent: Racing de Santander
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-11-29'
       opponent: Barcelona
       opponent_crest_url: null
@@ -3835,7 +3863,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
   213277:
     name: José Giménez
     social:
@@ -3879,15 +3907,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       social:
         source: https://www.instagram.com/josemariagimenez + https://x.com/josemagimenez13
         confidence: single_source
@@ -4022,28 +4050,42 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 11
+      appearances: 12
       goals: 0
       assists: null
-      minutes: 913
-      yellow_cards: 2
+      minutes: 1003
+      yellow_cards: 3
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 11
+        appearances: 12
         goals: 0
         assists: null
-        minutes: 913
-        yellow_cards: 2
+        minutes: 1003
+        yellow_cards: 3
         red_cards: 0
     career_totals:
-      appearances: 281
+      appearances: 282
       goals: 6
       assists: null
-      minutes: 22177
-      yellow_cards: 68
+      minutes: 22267
+      yellow_cards: 69
       red_cards: 0
     depor_matches:
+    - date: '2026-12-05'
+      opponent: Racing de Santander
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 1
+      red_cards: 0
     - date: '2026-11-29'
       opponent: Barcelona
       opponent_crest_url: null
@@ -4199,7 +4241,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
   298636:
     name: Ede Bright
     social:
@@ -4235,15 +4277,15 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       social:
         source: https://www.instagram.com/bright_ede
         confidence: single_source
@@ -4374,7 +4416,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
   98199:
     name: Riki Rodríguez
     social:
@@ -4414,15 +4456,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       social:
         source: https://www.instagram.com/rikirgc6
         confidence: single_source
@@ -4619,28 +4661,42 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 10
+      appearances: 11
       goals: 0
       assists: null
-      minutes: 418
+      minutes: 419
       yellow_cards: 0
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 10
+        appearances: 11
         goals: 0
         assists: null
-        minutes: 418
+        minutes: 419
         yellow_cards: 0
         red_cards: 0
     career_totals:
-      appearances: 258
+      appearances: 259
       goals: 10
       assists: null
-      minutes: 18611
+      minutes: 18612
       yellow_cards: 43
       red_cards: 2
     depor_matches:
+    - date: '2026-12-05'
+      opponent: Racing de Santander
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: false
+      minutes: 1
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-12-02'
       opponent: Portugalete
       opponent_crest_url: null
@@ -5020,7 +5076,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
   190825:
     name: Lorenzo Amatucci
     social:
@@ -5060,15 +5116,15 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       social:
         source: https://www.instagram.com/lorenzo.amatucci
         confidence: single_source
@@ -5136,28 +5192,42 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 12
+      appearances: 13
       goals: 0
       assists: null
-      minutes: 937
+      minutes: 1026
       yellow_cards: 4
       red_cards: 1
       seasons:
       - season: 2026-27
-        appearances: 12
+        appearances: 13
         goals: 0
         assists: null
-        minutes: 937
+        minutes: 1026
         yellow_cards: 4
         red_cards: 1
     career_totals:
-      appearances: 54
+      appearances: 55
       goals: 0
       assists: null
-      minutes: 4296
+      minutes: 4385
       yellow_cards: 9
       red_cards: 1
     depor_matches:
+    - date: '2026-12-05'
+      opponent: Racing de Santander
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: true
+      minutes: 89
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-11-29'
       opponent: Barcelona
       opponent_crest_url: null
@@ -5327,7 +5397,7 @@ players:
       yellow_cards: 1
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
   246474:
     name: Jonathan Asp-Jensen
     social:
@@ -5363,15 +5433,15 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       social:
         source: https://www.instagram.com/jonathan_asp1
         confidence: single_source
@@ -5615,7 +5685,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
   171678:
     shirt_number: 1
     contract_until: '2028'
@@ -6693,7 +6763,7 @@ players:
     name: German Parreno
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -6730,15 +6800,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
   3134:
     shirt_number: 23
     contract_until: '2027'
@@ -7008,28 +7078,42 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 10
+      appearances: 11
       goals: 0
       assists: null
-      minutes: 699
+      minutes: 700
       yellow_cards: 3
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 10
+        appearances: 11
         goals: 0
         assists: null
-        minutes: 699
+        minutes: 700
         yellow_cards: 3
         red_cards: 0
     career_totals:
-      appearances: 466
+      appearances: 467
       goals: 11
       assists: null
-      minutes: 37659
+      minutes: 37660
       yellow_cards: 121
       red_cards: 6
     depor_matches:
+    - date: '2026-12-05'
+      opponent: Racing de Santander
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: false
+      minutes: 1
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-12-02'
       opponent: Portugalete
       opponent_crest_url: null
@@ -8293,7 +8377,7 @@ players:
     name: Ximo Navarro
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -8330,15 +8414,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
   7646:
     shirt_number: 17
     contract_until: '2027'
@@ -8669,7 +8753,7 @@ players:
     name: Angeliño
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -8710,15 +8794,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
   124711:
     shirt_number: 12
     contract_until: '2028'
@@ -8813,28 +8897,42 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 14
-      goals: 0
+      appearances: 15
+      goals: 1
       assists: null
-      minutes: 1110
+      minutes: 1200
       yellow_cards: 4
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 14
-        goals: 0
+        appearances: 15
+        goals: 1
         assists: null
-        minutes: 1110
+        minutes: 1200
         yellow_cards: 4
         red_cards: 0
     career_totals:
-      appearances: 126
-      goals: 3
+      appearances: 127
+      goals: 4
       assists: null
-      minutes: 9284
+      minutes: 9374
       yellow_cards: 29
       red_cards: 1
     depor_matches:
+    - date: '2026-12-05'
+      opponent: Racing de Santander
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: true
+      minutes: 90
+      goals: 1
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-12-02'
       opponent: Portugalete
       opponent_crest_url: null
@@ -9608,7 +9706,7 @@ players:
     name: Giacomo Quagliata
     source: BDFutbol
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -9645,15 +9743,15 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
   145500:
     shirt_number: 3
     contract_until: '2028'
@@ -10226,7 +10324,7 @@ players:
     name: Arnau Comas
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -10263,15 +10361,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
   186699:
     shirt_number: 15
     contract_until: '2028'
@@ -10452,28 +10550,42 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 10
+      appearances: 11
       goals: 0
       assists: null
-      minutes: 650
+      minutes: 740
       yellow_cards: 1
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 10
+        appearances: 11
         goals: 0
         assists: null
-        minutes: 650
+        minutes: 740
         yellow_cards: 1
         red_cards: 0
     career_totals:
-      appearances: 313
+      appearances: 314
       goals: 8
       assists: null
-      minutes: 26387
+      minutes: 26477
       yellow_cards: 81
       red_cards: 5
     depor_matches:
+    - date: '2026-12-05'
+      opponent: Racing de Santander
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: true
+      minutes: 90
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-11-29'
       opponent: Barcelona
       opponent_crest_url: null
@@ -11177,7 +11289,7 @@ players:
     name: Miguel Loureiro
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -11214,15 +11326,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
   69837:
     shirt_number: 21
     contract_until: '2028'
@@ -11360,28 +11472,42 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 14
+      appearances: 15
       goals: 2
       assists: null
-      minutes: 1034
+      minutes: 1123
       yellow_cards: 1
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 14
+        appearances: 15
         goals: 2
         assists: null
-        minutes: 1034
+        minutes: 1123
         yellow_cards: 1
         red_cards: 0
     career_totals:
-      appearances: 227
+      appearances: 228
       goals: 28
       assists: null
-      minutes: 17152
+      minutes: 17241
       yellow_cards: 21
       red_cards: 1
     depor_matches:
+    - date: '2026-12-05'
+      opponent: Racing de Santander
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: true
+      minutes: 89
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-12-02'
       opponent: Portugalete
       opponent_crest_url: null
@@ -13821,7 +13947,7 @@ players:
     name: Mario Soriano
     source: BDFutbol
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -13858,15 +13984,15 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
   188817:
     shirt_number: 6
     contract_until: '2027'
@@ -13998,28 +14124,42 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 6
+      appearances: 7
       goals: 0
       assists: null
-      minutes: 298
+      minutes: 374
       yellow_cards: 0
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 6
+        appearances: 7
         goals: 0
         assists: null
-        minutes: 298
+        minutes: 374
         yellow_cards: 0
         red_cards: 0
     career_totals:
-      appearances: 116
+      appearances: 117
       goals: 1
       assists: null
-      minutes: 7985
+      minutes: 8061
       yellow_cards: 24
       red_cards: 1
     depor_matches:
+    - date: '2026-12-05'
+      opponent: Racing de Santander
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: true
+      minutes: 76
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-12-02'
       opponent: Portugalete
       opponent_crest_url: null
@@ -14121,7 +14261,7 @@ players:
     name: Marc Casado
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -14162,15 +14302,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
   226170:
     shirt_number: 8
     contract_until: '2028'
@@ -14268,28 +14408,42 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 8
+      appearances: 9
       goals: 1
       assists: null
-      minutes: 382
+      minutes: 396
       yellow_cards: 1
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 8
+        appearances: 9
         goals: 1
         assists: null
-        minutes: 382
+        minutes: 396
         yellow_cards: 1
         red_cards: 0
     career_totals:
-      appearances: 209
+      appearances: 210
       goals: 17
       assists: null
-      minutes: 15500
+      minutes: 15514
       yellow_cards: 25
       red_cards: 1
     depor_matches:
+    - date: '2026-12-05'
+      opponent: Racing de Santander
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: false
+      minutes: 14
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-12-02'
       opponent: Portugalete
       opponent_crest_url: null
@@ -17275,7 +17429,7 @@ players:
     name: Diego Villares
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -17312,15 +17466,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
   4221:
     shirt_number: 24
     contract_until: '2028'
@@ -17794,7 +17948,7 @@ players:
     name: Adama Traoré
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -17831,15 +17985,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
   7801:
     shirt_number: 7
     contract_until: '2028'
@@ -18094,28 +18248,42 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 11
-      goals: 6
+      appearances: 12
+      goals: 7
       assists: null
-      minutes: 805
+      minutes: 895
       yellow_cards: 1
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 11
-        goals: 6
+        appearances: 12
+        goals: 7
         assists: null
-        minutes: 805
+        minutes: 895
         yellow_cards: 1
         red_cards: 0
     career_totals:
-      appearances: 500
-      goals: 252
+      appearances: 501
+      goals: 253
       assists: null
-      minutes: 37863
+      minutes: 37953
       yellow_cards: 34
       red_cards: 2
     depor_matches:
+    - date: '2026-12-05'
+      opponent: Racing de Santander
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: true
+      minutes: 90
+      goals: 1
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-11-29'
       opponent: Barcelona
       opponent_crest_url: null
@@ -18273,7 +18441,7 @@ players:
     name: Pierre-Emerick Aubameyang
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -18310,15 +18478,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
   114100:
     shirt_number: 9
     contract_until: '2028'
@@ -19267,7 +19435,7 @@ players:
     name: Zakaria Eddahchouri
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -19304,15 +19472,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
   176255:
     shirt_number: 19
     contract_until: '2029'
@@ -19457,28 +19625,42 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 14
+      appearances: 15
       goals: 1
       assists: null
-      minutes: 751
+      minutes: 765
       yellow_cards: 2
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 14
+        appearances: 15
         goals: 1
         assists: null
-        minutes: 751
+        minutes: 765
         yellow_cards: 2
         red_cards: 0
     career_totals:
-      appearances: 215
+      appearances: 216
       goals: 23
       assists: null
-      minutes: 14090
+      minutes: 14104
       yellow_cards: 28
       red_cards: 3
     depor_matches:
+    - date: '2026-12-05'
+      opponent: Racing de Santander
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: false
+      minutes: 14
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-12-02'
       opponent: Portugalete
       opponent_crest_url: null
@@ -20308,7 +20490,7 @@ players:
     name: Luismi Cruz
     source: BDFutbol
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -20345,15 +20527,15 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
   225956:
     shirt_number: 11
     contract_until: '2029'
@@ -20448,28 +20630,42 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 8
+      appearances: 9
       goals: 0
       assists: null
-      minutes: 467
+      minutes: 543
       yellow_cards: 1
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 8
+        appearances: 9
         goals: 0
         assists: null
-        minutes: 467
+        minutes: 543
         yellow_cards: 1
         red_cards: 0
     career_totals:
-      appearances: 99
+      appearances: 100
       goals: 17
       assists: null
-      minutes: 6586
+      minutes: 6662
       yellow_cards: 6
       red_cards: 1
     depor_matches:
+    - date: '2026-12-05'
+      opponent: Racing de Santander
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: true
+      minutes: 76
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-12-02'
       opponent: Portugalete
       opponent_crest_url: null
@@ -21999,7 +22195,7 @@ players:
     name: David Mella
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -22036,15 +22232,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
   227683:
     shirt_number: 10
     contract_until: '2030'
@@ -22124,28 +22320,42 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 13
+      appearances: 14
       goals: 1
       assists: null
-      minutes: 679
-      yellow_cards: 2
+      minutes: 688
+      yellow_cards: 3
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 13
+        appearances: 14
         goals: 1
         assists: null
-        minutes: 679
-        yellow_cards: 2
+        minutes: 688
+        yellow_cards: 3
         red_cards: 0
     career_totals:
-      appearances: 144
+      appearances: 145
       goals: 33
       assists: null
-      minutes: 9337
-      yellow_cards: 20
+      minutes: 9346
+      yellow_cards: 21
       red_cards: 1
     depor_matches:
+    - date: '2026-12-05'
+      opponent: Racing de Santander
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: false
+      minutes: 9
+      goals: 0
+      assists: null
+      yellow_cards: 1
+      red_cards: 0
     - date: '2026-11-29'
       opponent: Barcelona
       opponent_crest_url: null
@@ -24249,7 +24459,7 @@ players:
     name: Peke
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -24286,15 +24496,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
   288836:
     shirt_number: 32
     contract_until: '2030'
@@ -24364,28 +24574,42 @@ players:
       crest_url: https://crests.football-data.org/560.png
       from: '2026'
       to: null
-      appearances: 14
+      appearances: 15
       goals: 2
       assists: null
-      minutes: 951
+      minutes: 1032
       yellow_cards: 1
       red_cards: 0
       seasons:
       - season: 2026-27
-        appearances: 14
+        appearances: 15
         goals: 2
         assists: null
-        minutes: 951
+        minutes: 1032
         yellow_cards: 1
         red_cards: 0
     career_totals:
-      appearances: 81
+      appearances: 82
       goals: 25
       assists: null
-      minutes: 4566
+      minutes: 4647
       yellow_cards: 10
       red_cards: 0
     depor_matches:
+    - date: '2026-12-05'
+      opponent: Racing de Santander
+      opponent_crest_url: null
+      competition: LaLiga
+      home: false
+      team_goals: 2
+      opponent_goals: 1
+      result: W
+      started: true
+      minutes: 81
+      goals: 0
+      assists: null
+      yellow_cards: 0
+      red_cards: 0
     - date: '2026-12-02'
       opponent: Portugalete
       opponent_crest_url: null
@@ -24879,7 +25103,7 @@ players:
     name: Nsongo Tonfack
     source: BDFutbol
     confidence: single_source
-    captured_at: '2026-12-05'
+    captured_at: '2026-12-08'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -24916,12 +25140,12 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-05'
+        captured_at: '2026-12-08'

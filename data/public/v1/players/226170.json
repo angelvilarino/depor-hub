@@ -130,19 +130,19 @@
       "role": "player",
       "from": "2026",
       "to": null,
-      "appearances": 8,
+      "appearances": 9,
       "goals": 1,
       "assists": null,
-      "minutes": 382,
+      "minutes": 396,
       "yellowCards": 1,
       "redCards": 0,
       "seasons": [
         {
           "season": "2026-27",
-          "appearances": 8,
+          "appearances": 9,
           "goals": 1,
           "assists": null,
-          "minutes": 382,
+          "minutes": 396,
           "yellowCards": 1,
           "redCards": 0
         }
@@ -150,14 +150,30 @@
     }
   ],
   "careerTotals": {
-    "appearances": 209,
+    "appearances": 210,
     "goals": 17,
     "assists": null,
-    "minutes": 15500,
+    "minutes": 15514,
     "yellowCards": 25,
     "redCards": 1
   },
   "deporMatches": [
+    {
+      "date": "2026-12-05",
+      "opponent": "Racing de Santander",
+      "opponentCrestUrl": null,
+      "competition": "LaLiga",
+      "home": false,
+      "teamGoals": 2,
+      "opponentGoals": 1,
+      "result": "W",
+      "started": false,
+      "minutes": 14,
+      "goals": 0,
+      "assists": null,
+      "yellowCards": 0,
+      "redCards": 0
+    },
     {
       "date": "2026-12-02",
       "opponent": "Portugalete",
@@ -3619,19 +3635,19 @@
     "career": {
       "source": "BDFutbol + Wikidata",
       "confidence": "cross_checked",
-      "capturedAt": "2026-12-05",
+      "capturedAt": "2026-12-08",
       "url": null
     },
     "careerTotals": {
       "source": "BDFutbol",
       "confidence": "single_source",
-      "capturedAt": "2026-12-05",
+      "capturedAt": "2026-12-08",
       "url": null
     },
     "deporMatches": {
       "source": "BDFutbol",
       "confidence": "single_source",
-      "capturedAt": "2026-12-05",
+      "capturedAt": "2026-12-08",
       "url": null
     }
   }
