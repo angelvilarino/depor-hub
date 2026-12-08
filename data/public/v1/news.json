@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:32:48Z",
+  "updatedAt": "2026-12-08T18:05:21Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -62,6 +62,12 @@
           "title": "Valerón, Djalminha y Scaloni vuelven a Riazor: sigue en directo y en vídeo el Dépor Lendas – Real Madrid Veteranos",
           "url": "https://riazor.org/leyendas-deportivo-real-madrid-directo-video",
           "publishedAt": "2026-12-08T15:00:14Z"
+        },
+        {
+          "sourceId": "riazor",
+          "title": "El mensaje de Bebeto y Mauro Silva en el 120 aniversario: «El Dépor y A Coruña siempre serán mi casa»",
+          "url": "https://riazor.org/el-mensaje-de-bebeto-y-mauro-silva-en-el-120-aniversario-el-depor-y-a-coruna-siempre-seran-mi-casa",
+          "publishedAt": "2026-12-08T17:20:06Z"
         },
         {
           "sourceId": "riazor",
