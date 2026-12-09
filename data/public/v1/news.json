@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T20:34:20Z",
+  "updatedAt": "2026-12-09T23:33:31Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -49,6 +49,21 @@
       "url": "https://riazor.org/real-amarga-vuelta-depor-abanca-abegondo",
       "sourceId": "riazor",
       "publishedAt": "2026-12-09T20:25:20Z",
+      "kind": "article",
+      "summary": "Crónica y resultado del Dépor ABANCA - Real Sociedad de la jornada 13 de LaLiga EA Sports que finalizó con empate entre gallegas y vascas…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "fe606490a886e196",
+      "title": "La Real amarga la vuelta del Dépor ABANCA a Abegondo (2-2)",
+      "url": "https://riazor.org/real-amarga-vuelta-depor-abanca-abegondo-2",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-09T20:15:15Z",
       "kind": "article",
       "summary": "Crónica y resultado del Dépor ABANCA - Real Sociedad de la jornada 13 de LaLiga EA Sports que finalizó con empate entre gallegas y vascas…",
       "thumbnailUrl": null,
