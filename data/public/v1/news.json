@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:33:24Z",
+  "updatedAt": "2026-12-09T20:04:50Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,36 @@
     }
   ],
   "stories": [
+    {
+      "id": "8a87920fc481fdef",
+      "title": "Rueda de prensa de Alberto Rodríguez tras el Dépor ABANCA 2 - 2 Real Sociedad",
+      "url": "https://youtube.com/watch?v=X4hPbGyeOsI",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-09T19:43:43Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i1.ytimg.com/vi/X4hPbGyeOsI/hqdefault.jpg",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "c7b4803d20474c05",
+      "title": "Resumen del Dépor ABANCA 2 - 2 Real Sociedad",
+      "url": "https://youtube.com/watch?v=ucZkO5B0Fm8",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-09T19:32:48Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i2.ytimg.com/vi/ucZkO5B0Fm8/hqdefault.jpg",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "d4e281ce827f8688",
       "title": "Crónica | La reacción de la Real Sociedad le niega la victoria al Dépor (2-2)",
@@ -342,15 +372,15 @@
         },
         {
           "sourceId": "dxt-campeon",
-          "title": "El Dépor convierte la Torre de Marathón en el faro de Riazor por su 120 aniversario",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-08/el-depor-convierte-la-torre-de-marathon-en-el-faro-de-riazor-por-su-120-aniversario-895671.html",
-          "publishedAt": "2026-12-08T19:03:31Z"
-        },
-        {
-          "sourceId": "dxt-campeon",
           "title": "Galería | La afición blanquiazul disfrutó en Riazor de la fiesta del 120 aniversario del Deportivo",
           "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-12-08/galeria-la-aficion-blanquiazul-disfruto-en-riazor-de-la-fiesta-del-120-aniversario-del-deportivo-895692.html",
           "publishedAt": "2026-12-08T20:07:24Z"
+        },
+        {
+          "sourceId": "dxt-campeon",
+          "title": "El Dépor convierte la Torre de Marathón en el faro de Riazor por su 120 aniversario",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-08/el-depor-convierte-la-torre-de-marathon-en-el-faro-de-riazor-por-su-120-aniversario-895671.html",
+          "publishedAt": "2026-12-08T19:03:31Z"
         }
       ]
     },

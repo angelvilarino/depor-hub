@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-09T19:33:24Z",
+  "updatedAt": "2026-12-09T20:04:50Z",
   "sources": [
+    {
+      "id": "youtube-club",
+      "name": "RC Deportivo (YouTube)",
+      "group": "club",
+      "kind": "video",
+      "homepage": "https://www.youtube.com/@rcdeportivo",
+      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -19,6 +27,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "8a87920fc481fdef",
+      "title": "Rueda de prensa de Alberto Rodríguez tras el Dépor ABANCA 2 - 2 Real Sociedad",
+      "url": "https://youtube.com/watch?v=X4hPbGyeOsI",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-09T19:43:43Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/5a165179177a7572.webp",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "d4e281ce827f8688",
       "title": "Crónica | La reacción de la Real Sociedad le niega la victoria al Dépor (2-2)",
@@ -86,20 +109,6 @@
       "summary": "El alumnado del Rafael Dieste promotor de la iniciativa \"O Dépor é da Coruña\" será homenajeado este miércoles (19:00 horas) frente a la…",
       "thumbnailUrl": null,
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "8ddb9049c0c122fe",
-      "title": "Al Athletic le quedan 66 minutos en Vallecas antes de visitar Riazor",
-      "url": "https://riazor.org/athletic-rayo-vallecas-partido-suspendido-antes-riazor",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-09T09:16:38Z",
-      "kind": "article",
-      "summary": "El rival del Dépor completa este miércoles en Vallecas, a puerta cerrada, el partido suspendido en octubre. Terzic ve a Vivian como…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
