@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:33:23Z",
+  "updatedAt": "2026-12-09T19:33:24Z",
   "sources": [
     {
       "id": "riazor",
@@ -19,6 +19,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "d4e281ce827f8688",
+      "title": "Crónica | La reacción de la Real Sociedad le niega la victoria al Dépor (2-2)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor-femenino/2026-12-09/cronica-la-reaccion-de-la-real-sociedad-le-niega-la-victoria-al-depor-2-895814.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-09T19:05:55Z",
+      "kind": "article",
+      "summary": "El conjunto coruñés se adelantó en la primera mitad con goles de Marisa y Ainoa, pero el equipo donostiarra logró empatar a tiempo",
+      "thumbnailUrl": "img/news/0f4e7161cabd0223.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "122598641de8510b",
       "title": "Lucas Pérez y Pedro Mosquera encabezan las felicitaciones de exblanquiazules por los 120 años del Dépor: \"Orgullo\"",
@@ -85,20 +99,6 @@
       "thumbnailUrl": null,
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "345a8e900c2b2a27",
-      "title": "La reflexión de Fran, Valerón, Pandiani y Capdevila: ¿qué significa ser del Dépor?",
-      "url": "https://riazor.org/reflexion-fran-valeron-que-significa-ser-depor",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-09T06:00:02Z",
-      "kind": "article",
-      "summary": "Cuatro de las leyendas del Dépor explicaron cómo se sienten identificados ellos mismos con el Deportivo, al que ayudaron a ser grande. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "opinion"
       ],
       "alsoIn": []
     }
