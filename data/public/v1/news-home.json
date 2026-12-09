@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T16:36:52Z",
+  "updatedAt": "2026-12-09T17:04:39Z",
   "sources": [
     {
       "id": "riazor",
@@ -19,6 +19,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "122598641de8510b",
+      "title": "Lucas Pérez y Pedro Mosquera encabezan las felicitaciones de exblanquiazules por los 120 años del Dépor: \"Orgullo\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-09/lucas-perez-y-pedro-mosquera-encabezan-las-felicitaciones-de-exblanquiazules-por-los-120-anos-del-depor-orgullo-895815.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-09T17:01:21Z",
+      "kind": "article",
+      "summary": "Numerosos futbolistas con pasado en el club coruñés quisieron sumarse a la celebración a través de sus redes sociales",
+      "thumbnailUrl": "img/news/3937b6f1845458ae.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "a0157fc0e4a413a7",
       "title": "Dépor ABANCA – Real Sociedad: Tarde de reencuentros en Abegondo",
@@ -85,20 +99,6 @@
       "thumbnailUrl": null,
       "tags": [
         "opinion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "67633154cc9216df",
-      "title": "Ainhoa Marín y los motivos de su salida: \"Sé que el Dépor va a crecer, pero en unos tiempos que mi carrera no tiene\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor-femenino/2026-12-09/ainhoa-marin-y-los-motivos-de-su-salida-se-que-el-depor-va-a-crecer-pero-en-unos-tiempos-que-mi-carrera-no-tiene-895469.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-09T04:00:00Z",
-      "kind": "article",
-      "summary": "La jugadora de la Real Sociedad, que regresa hoy a Abegondo, explica cómo está viviendo sus convocatorias con la selección española y…",
-      "thumbnailUrl": "img/news/9286704703ba33c1.webp",
-      "tags": [
-        "cantera"
       ],
       "alsoIn": []
     }
