@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T20:04:50Z",
+  "updatedAt": "2026-12-09T20:34:20Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "994ce522a856faeb",
+      "title": "La Real amarga la vuelta del Dépor ABANCA a Abegondo (2-2)",
+      "url": "https://riazor.org/real-amarga-vuelta-depor-abanca-abegondo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-09T20:25:20Z",
+      "kind": "article",
+      "summary": "Crónica y resultado del Dépor ABANCA - Real Sociedad de la jornada 13 de LaLiga EA Sports que finalizó con empate entre gallegas y vascas…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "8a87920fc481fdef",
       "title": "Rueda de prensa de Alberto Rodríguez tras el Dépor ABANCA 2 - 2 Real Sociedad",
