@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-09T13:05:15Z",
+  "updatedAt": "2026-12-09T14:05:15Z",
   "sources": [
-    {
-      "id": "youtube-club",
-      "name": "RC Deportivo (YouTube)",
-      "group": "club",
-      "kind": "video",
-      "homepage": "https://www.youtube.com/@rcdeportivo",
-      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -27,6 +19,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "9bf55a138acbfac0",
+      "title": "Las entradas para el Mirandés-Dépor de Copa costarán 40 euros para la afición visitante",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-09/las-entradas-para-el-mirandes-depor-de-copa-costaran-40-euros-para-la-aficion-visitante-895777.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-09T13:55:19Z",
+      "kind": "article",
+      "summary": "El encuentro se disputará el próximo 16 de diciembre a las 21.00 horas en Anduva",
+      "thumbnailUrl": "img/news/7268466f8a61a33c.webp",
+      "tags": [
+        "partido",
+        "aficion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "5134571ddb41a6f5",
       "title": "Federación de Peñas, Riazor Blues y Old Faces homenajearán al alumnado del Rafael Dieste por su campaña «O Dépor é da Coruña»",
@@ -92,20 +99,6 @@
       "thumbnailUrl": "img/news/ef4909494592ee1c.webp",
       "tags": [
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "289b375c4fb64930",
-      "title": "Comparecencia de Juan Carlos Valerón tras el Dépor Lendas vs Real Madrid Veteranos",
-      "url": "https://youtube.com/watch?v=QDTwiXV_qKw",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-08T20:27:53Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/135a6cd432816177.webp",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
