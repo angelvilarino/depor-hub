@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:06:20Z",
+  "updatedAt": "2026-12-09T08:07:04Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -213,57 +213,35 @@
     },
     {
       "id": "c068dc41bb40f979",
-      "title": "Riazor desempolva viejos recuerdos para celebrar el 120 aniversario del Dépor",
-      "url": "https://riazor.org/riazor-viejos-recuerdos-120-aniversario-depor",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-08T17:24:40Z",
-      "kind": "article",
-      "summary": "Riazor volvió a ver a sus leyendas vestidas de corto. El Deportivo celebró su 120 aniversario con un partido de veteranos ante el Real…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/08/6b185301a0087.r_d.1500-1000-0.jpeg",
+      "title": "Dépor Lendas vs Real Madrid Veteranos | Partido 120 aniversario RC Deportivo",
+      "url": "https://youtube.com/watch?v=x0GNrxyh2yE",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-08T17:10:08Z",
+      "kind": "video",
+      "summary": "Vive en directo el partido de leyendas del Dépor y el Real Madrid de Veteranos",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/x0GNrxyh2yE/hqdefault.jpg",
       "tags": [
-        "club",
-        "partido"
+        "partido",
+        "club"
       ],
       "alsoIn": [
         {
-          "sourceId": "dxt-campeon",
-          "title": "El Dépor convierte la Torre de Marathón en el faro de Riazor por su 120 aniversario",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-08/el-depor-convierte-la-torre-de-marathon-en-el-faro-de-riazor-por-su-120-aniversario-895671.html",
-          "publishedAt": "2026-12-08T19:03:31Z"
+          "sourceId": "riazor",
+          "title": "Valerón, Djalminha y Scaloni vuelven a Riazor: sigue en directo y en vídeo el Dépor Lendas – Real Madrid Veteranos",
+          "url": "https://riazor.org/leyendas-deportivo-real-madrid-directo-video",
+          "publishedAt": "2026-12-08T15:00:14Z"
         },
         {
-          "sourceId": "dxt-campeon",
-          "title": "Galería | La afición blanquiazul disfrutó en Riazor de la fiesta del 120 aniversario del Deportivo",
-          "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-12-08/galeria-la-aficion-blanquiazul-disfruto-en-riazor-de-la-fiesta-del-120-aniversario-del-deportivo-895692.html",
-          "publishedAt": "2026-12-08T20:07:24Z"
+          "sourceId": "riazor",
+          "title": "El mensaje de Bebeto y Mauro Silva en el 120 aniversario: «El Dépor y A Coruña siempre serán mi casa»",
+          "url": "https://riazor.org/el-mensaje-de-bebeto-y-mauro-silva-en-el-120-aniversario-el-depor-y-a-coruna-siempre-seran-mi-casa",
+          "publishedAt": "2026-12-08T17:20:06Z"
         },
         {
-          "sourceId": "youtube-club",
-          "title": "Dépor Lendas vs Real Madrid Veteranos | Partido 120 aniversario RC Deportivo",
-          "url": "https://youtube.com/watch?v=x0GNrxyh2yE",
-          "publishedAt": "2026-12-08T17:10:08Z"
-        }
-      ]
-    },
-    {
-      "id": "12d7d91196ef56ea",
-      "title": "El mensaje de Bebeto y Mauro Silva en el 120 aniversario: «El Dépor y A Coruña siempre serán mi casa»",
-      "url": "https://riazor.org/el-mensaje-de-bebeto-y-mauro-silva-en-el-120-aniversario-el-depor-y-a-coruna-siempre-seran-mi-casa",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-08T17:20:06Z",
-      "kind": "article",
-      "summary": "Las dos leyendas del Deportivo quisieron aportar su granito de arena a la celebración del 120 aniversario con dos mensajes a la afición…",
-      "thumbnailUrl": null,
-      "tags": [
-        "club",
-        "aficion"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "youtube-club",
-          "title": "Dépor Lendas vs Real Madrid Veteranos | Partido 120 aniversario RC Deportivo",
-          "url": "https://youtube.com/watch?v=x0GNrxyh2yE",
-          "publishedAt": "2026-12-08T17:10:08Z"
+          "sourceId": "riazor",
+          "title": "Riazor desempolva viejos recuerdos para celebrar el 120 aniversario del Dépor",
+          "url": "https://riazor.org/riazor-viejos-recuerdos-120-aniversario-depor",
+          "publishedAt": "2026-12-08T17:24:40Z"
         },
         {
           "sourceId": "dxt-campeon",
@@ -293,39 +271,6 @@
         "club"
       ],
       "alsoIn": []
-    },
-    {
-      "id": "dfef54e985a5a5e6",
-      "title": "Valerón, Djalminha y Scaloni vuelven a Riazor: sigue en directo y en vídeo el Dépor Lendas – Real Madrid Veteranos",
-      "url": "https://riazor.org/leyendas-deportivo-real-madrid-directo-video",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-08T15:00:14Z",
-      "kind": "article",
-      "summary": "El Deportivo emite por YouTube su 120 aniversario: Dépor Lendas - Real Madrid Veteranos a las 16:30 y fiesta en Riazor desde las 18:00…",
-      "thumbnailUrl": "https://www.riazor.org/wp-content/uploads/2011/11/scaloni_capdevila.jpg",
-      "tags": [
-        "club"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "youtube-club",
-          "title": "Dépor Lendas vs Real Madrid Veteranos | Partido 120 aniversario RC Deportivo",
-          "url": "https://youtube.com/watch?v=x0GNrxyh2yE",
-          "publishedAt": "2026-12-08T17:10:08Z"
-        },
-        {
-          "sourceId": "dxt-campeon",
-          "title": "El Dépor convierte la Torre de Marathón en el faro de Riazor por su 120 aniversario",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-08/el-depor-convierte-la-torre-de-marathon-en-el-faro-de-riazor-por-su-120-aniversario-895671.html",
-          "publishedAt": "2026-12-08T19:03:31Z"
-        },
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Galería | La afición blanquiazul disfrutó en Riazor de la fiesta del 120 aniversario del Deportivo",
-          "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-12-08/galeria-la-aficion-blanquiazul-disfruto-en-riazor-de-la-fiesta-del-120-aniversario-del-deportivo-895692.html",
-          "publishedAt": "2026-12-08T20:07:24Z"
-        }
-      ]
     },
     {
       "id": "b0a87499e083ed8b",
