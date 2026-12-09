@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T08:07:04Z",
+  "updatedAt": "2026-12-09T09:37:11Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "8ddb9049c0c122fe",
+      "title": "Al Athletic le quedan 66 minutos en Vallecas antes de visitar Riazor",
+      "url": "https://riazor.org/athletic-rayo-vallecas-partido-suspendido-antes-riazor",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-09T09:16:38Z",
+      "kind": "article",
+      "summary": "El rival del Dépor completa este miércoles en Vallecas, a puerta cerrada, el partido suspendido en octubre. Terzic ve a Vivian como…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "345a8e900c2b2a27",
       "title": "La reflexión de Fran, Valerón, Pandiani y Capdevila: ¿qué significa ser del Dépor?",
