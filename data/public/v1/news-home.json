@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T04:39:01Z",
+  "updatedAt": "2026-12-09T06:08:40Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "345a8e900c2b2a27",
+      "title": "La reflexión de Fran, Valerón, Pandiani y Capdevila: ¿qué significa ser del Dépor?",
+      "url": "https://riazor.org/reflexion-fran-valeron-que-significa-ser-depor",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-09T06:00:02Z",
+      "kind": "article",
+      "summary": "Cuatro de las leyendas del Dépor explicaron cómo se sienten identificados ellos mismos con el Deportivo, al que ayudaron a ser grande. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "opinion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "67633154cc9216df",
       "title": "Ainhoa Marín y los motivos de su salida: \"Sé que el Dépor va a crecer, pero en unos tiempos que mi carrera no tiene\"",
@@ -103,21 +117,6 @@
       "thumbnailUrl": null,
       "tags": [
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "675558d5362662e0",
-      "title": "Y tú, ¿por qué eres del Dépor? Cuéntanos tu historia",
-      "url": "https://riazor.org/y-tu-por-que-eres-del-depor-cuentanos-tu-historia",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-08T18:06:29Z",
-      "kind": "article",
-      "summary": "El Deportivo cumple 120 años y Riazor.org quiere publicar las historias de su afición. Cuéntanos tu primer recuerdo del Dépor y por qué…",
-      "thumbnailUrl": null,
-      "tags": [
-        "club",
-        "aficion"
       ],
       "alsoIn": []
     }
