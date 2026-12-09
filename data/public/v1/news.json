@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T09:37:11Z",
+  "updatedAt": "2026-12-09T10:35:26Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -181,6 +181,20 @@
       "tags": [
         "partido",
         "aficion"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "c1489a73755839ad",
+      "title": "Las leyendas del Dépor reviven los años dorados y Scaloni reitera su promesa: “Sería un sueño entrenar aquí”",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-08/las-leyendas-del-depor-reviven-los-anos-dorados-y-scaloni-reitera-su-promesa-seria-un-sueno-entrenar-aqui-895681.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-08T19:29:11Z",
+      "kind": "article",
+      "summary": "El argentino reconoce que le gustaría regresar algún día para devolverle al club lo que le dio como jugador, mientras que Fran, Valerón…",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/08/6b18564a3b3ff.jpg",
+      "tags": [
+        "club"
       ],
       "alsoIn": []
     },
