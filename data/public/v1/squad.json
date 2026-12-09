@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:56:20Z",
+  "updatedAt": "2026-12-09T06:21:47Z",
   "coach": {
     "name": "Antonio Hidalgo",
     "nationality": "Spain",
@@ -760,28 +760,6 @@
           "author": "RC Deportivo de La Coruña",
           "credit": "© RC Deportivo de La Coruña",
           "sourceUrl": "https://www.rcdeportivo.es/es/jugadores/depor/diego-villares"
-        }
-      ]
-    },
-    {
-      "id": 245913,
-      "name": "Teun Gijselhart",
-      "position": "Midfield",
-      "dateOfBirth": "2005-04-06",
-      "nationality": "Netherlands",
-      "shirtNumber": 34,
-      "loanTo": "Al Ain (Emiratos Árabes Unidos)",
-      "photos": [
-        {
-          "url": "https://scdn.ovixia.app/images/scn1tr4b/production/b85c03080c2957fe63d1e2651440aea5443ec981-2161x3841.png?w=800&auto=format",
-          "role": "portrait",
-          "width": 2161,
-          "height": 3841,
-          "license": "Uso editorial del club (sin licencia de reutilización)",
-          "licenseUrl": null,
-          "author": "RC Deportivo de La Coruña",
-          "credit": "© RC Deportivo de La Coruña",
-          "sourceUrl": "https://www.rcdeportivo.es/es/noticias/teun-gijselhart-nuevo-jugador-del-depor"
         }
       ]
     },
