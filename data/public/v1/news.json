@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T10:35:26Z",
+  "updatedAt": "2026-12-09T13:05:15Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "5134571ddb41a6f5",
+      "title": "Federación de Peñas, Riazor Blues y Old Faces homenajearán al alumnado del Rafael Dieste por su campaña «O Dépor é da Coruña»",
+      "url": "https://riazor.org/homenaje-rafael-dieste-campana-depor-da-coruna",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-09T13:00:22Z",
+      "kind": "article",
+      "summary": "El alumnado del Rafael Dieste promotor de la iniciativa \"O Dépor é da Coruña\" será homenajeado este miércoles (19:00 horas) frente a la…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "8ddb9049c0c122fe",
       "title": "Al Athletic le quedan 66 minutos en Vallecas antes de visitar Riazor",

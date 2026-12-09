@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T10:35:26Z",
+  "updatedAt": "2026-12-09T13:05:15Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -24,17 +24,21 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
-    },
-    {
-      "id": "la-voz",
-      "name": "La Voz de Galicia",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
-      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "5134571ddb41a6f5",
+      "title": "Federación de Peñas, Riazor Blues y Old Faces homenajearán al alumnado del Rafael Dieste por su campaña «O Dépor é da Coruña»",
+      "url": "https://riazor.org/homenaje-rafael-dieste-campana-depor-da-coruna",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-09T13:00:22Z",
+      "kind": "article",
+      "summary": "El alumnado del Rafael Dieste promotor de la iniciativa \"O Dépor é da Coruña\" será homenajeado este miércoles (19:00 horas) frente a la…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "8ddb9049c0c122fe",
       "title": "Al Athletic le quedan 66 minutos en Vallecas antes de visitar Riazor",
@@ -102,21 +106,6 @@
       "thumbnailUrl": "img/news/135a6cd432816177.webp",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "53d662cede6dd423",
-      "title": "Riazor brinda con el deportivismo por otros 120 años más de ilusión",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/08/riazor-brinda-deportivismo-120-anos-ilusion/00031796758524079104873.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-08T19:46:01Z",
-      "kind": "article",
-      "summary": "La afición se congregó para celebrar el aniversario del Dépor en una jornada cargada de emociones y con la visita de Scaloni o Valerón",
-      "thumbnailUrl": "img/news/161358194b15ddf0.webp",
-      "tags": [
-        "partido",
-        "aficion"
       ],
       "alsoIn": []
     }
