@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T14:05:15Z",
+  "updatedAt": "2026-12-09T15:35:09Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "a0157fc0e4a413a7",
+      "title": "Dépor ABANCA – Real Sociedad: Tarde de reencuentros en Abegondo",
+      "url": "https://riazor.org/depor-abanca-real-sociedad-reencuentros-abegondo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-09T15:15:07Z",
+      "kind": "article",
+      "summary": "El Dépor ABANCA recibe este miércoles (18:00 h, Teledeporte) a la Real Sociedad en Abegondo. Ainhoa Marín y Lucía Pardo se verán las caras…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "9bf55a138acbfac0",
       "title": "Las entradas para el Mirandés-Dépor de Copa costarán 40 euros para la afición visitante",

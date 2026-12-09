@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T14:05:15Z",
+  "updatedAt": "2026-12-09T15:35:09Z",
   "sources": [
     {
       "id": "riazor",
@@ -19,6 +19,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "a0157fc0e4a413a7",
+      "title": "Dépor ABANCA – Real Sociedad: Tarde de reencuentros en Abegondo",
+      "url": "https://riazor.org/depor-abanca-real-sociedad-reencuentros-abegondo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-09T15:15:07Z",
+      "kind": "article",
+      "summary": "El Dépor ABANCA recibe este miércoles (18:00 h, Teledeporte) a la Real Sociedad en Abegondo. Ainhoa Marín y Lucía Pardo se verán las caras…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "9bf55a138acbfac0",
       "title": "Las entradas para el Mirandés-Dépor de Copa costarán 40 euros para la afición visitante",
@@ -85,20 +99,6 @@
       "thumbnailUrl": "img/news/9286704703ba33c1.webp",
       "tags": [
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "7b735d2027997fbb",
-      "title": "La original felicitación que recuerda una hazaña única del Dépor en sus 120 años",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-08/la-original-felicitacion-que-recuerda-una-hazana-unica-del-depor-en-sus-120-anos-895710.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-08T21:26:20Z",
-      "kind": "article",
-      "summary": "MisterChip felicita al club coruñés destacando que es el único de la historia que ha ganado en los estadios de nueve gigantes del fútbol…",
-      "thumbnailUrl": "img/news/ef4909494592ee1c.webp",
-      "tags": [
-        "club"
       ],
       "alsoIn": []
     }
