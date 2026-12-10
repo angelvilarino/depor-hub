@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:05:06Z",
+  "updatedAt": "2026-12-10T11:34:20Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -36,6 +36,30 @@
   ],
   "stories": [
     {
+      "id": "29912efc06096f14",
+      "title": "La temporada de Miguel Loureiro explicada en datos, uno de los mejores ‘stoppers’ de LaLiga",
+      "url": "https://riazor.org/temporada-loureiro-datos-mejores-stoppers-laliga",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-10T11:30:23Z",
+      "kind": "article",
+      "summary": "Miguel Loureiro se ha ganado un sitio en la titularidad del Deportivo en base a buenas actuaciones que lo sitúan como uno de los mejores…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "8b2ddea72fb38115",
+      "title": "El Deportivo vuelve a ser de sus medios: menos balón pero más control",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-10/el-deportivo-vuelve-a-ser-de-sus-medios-menos-balon-pero-mas-control-895475.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-10T11:29:39Z",
+      "kind": "article",
+      "summary": "El Dépor recuperó su identidad en El Sardinero, impulsado por un centro del campo más poblado, con Amatucci, Casadó y Soriano",
+      "thumbnailUrl": "img/news/25994723cc4f11f5.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
       "id": "c90cc40a629a27e6",
       "title": "La Liga pone al Dépor como ejemplo de gestión económica",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/09/laliga-pone-depor-ejemplo-gestion-economica/00031796845022288802575.htm",
@@ -47,6 +71,20 @@
       "tags": [
         "partido",
         "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "dc1e6e77b71147fc",
+      "title": "Manuel Sánchez, el aficionado que celebró el gol con Quagliata: \"Los jugadores nos decían: 'Lo remontamos'\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-10/manuel-sanchez-el-aficionado-que-celebro-el-gol-con-quagliata-los-jugadores-nos-decian-lo-remontamos-y-casado-que-gracias-por-todo-895822.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-10T03:30:00Z",
+      "kind": "article",
+      "summary": "El italiano corrió hacia el deportivista tras empatar el partido: \"Viajo mucho con el Dépor, pero son de las que se te quedan en el…",
+      "thumbnailUrl": "img/news/385389afa623ddc8.webp",
+      "tags": [
+        "partido"
       ],
       "alsoIn": []
     },
@@ -77,48 +115,6 @@
       "tags": [
         "cantera",
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "d4e281ce827f8688",
-      "title": "Crónica | La reacción de la Real Sociedad le niega la victoria al Dépor (2-2)",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor-femenino/2026-12-09/cronica-la-reaccion-de-la-real-sociedad-le-niega-la-victoria-al-depor-2-895814.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-09T19:05:55Z",
-      "kind": "article",
-      "summary": "El conjunto coruñés se adelantó en la primera mitad con goles de Marisa y Ainoa, pero el equipo donostiarra logró empatar a tiempo",
-      "thumbnailUrl": "img/news/0f4e7161cabd0223.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "122598641de8510b",
-      "title": "Lucas Pérez y Pedro Mosquera encabezan las felicitaciones de exblanquiazules por los 120 años del Dépor: \"Orgullo\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-09/lucas-perez-y-pedro-mosquera-encabezan-las-felicitaciones-de-exblanquiazules-por-los-120-anos-del-depor-orgullo-895815.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-09T17:01:21Z",
-      "kind": "article",
-      "summary": "Numerosos futbolistas con pasado en el club coruñés quisieron sumarse a la celebración a través de sus redes sociales",
-      "thumbnailUrl": "img/news/3937b6f1845458ae.webp",
-      "tags": [
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a0157fc0e4a413a7",
-      "title": "Dépor ABANCA – Real Sociedad: Tarde de reencuentros en Abegondo",
-      "url": "https://riazor.org/depor-abanca-real-sociedad-reencuentros-abegondo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-09T15:15:07Z",
-      "kind": "article",
-      "summary": "El Dépor ABANCA recibe este miércoles (18:00 h, Teledeporte) a la Real Sociedad en Abegondo. Ainhoa Marín y Lucía Pardo se verán las caras…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera"
       ],
       "alsoIn": []
     }

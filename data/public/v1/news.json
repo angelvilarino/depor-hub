@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:05:06Z",
+  "updatedAt": "2026-12-10T11:34:20Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -44,6 +44,30 @@
   ],
   "stories": [
     {
+      "id": "29912efc06096f14",
+      "title": "La temporada de Miguel Loureiro explicada en datos, uno de los mejores ‘stoppers’ de LaLiga",
+      "url": "https://riazor.org/temporada-loureiro-datos-mejores-stoppers-laliga",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-10T11:30:23Z",
+      "kind": "article",
+      "summary": "Miguel Loureiro se ha ganado un sitio en la titularidad del Deportivo en base a buenas actuaciones que lo sitúan como uno de los mejores…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "8b2ddea72fb38115",
+      "title": "El Deportivo vuelve a ser de sus medios: menos balón pero más control",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-10/el-deportivo-vuelve-a-ser-de-sus-medios-menos-balon-pero-mas-control-895475.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-10T11:29:39Z",
+      "kind": "article",
+      "summary": "El Dépor recuperó su identidad en El Sardinero, impulsado por un centro del campo más poblado, con Amatucci, Casadó y Soriano",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/07/6b16cc9e49a26.r_d.1381-878-0.JPG",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
       "id": "c90cc40a629a27e6",
       "title": "La Liga pone al Dépor como ejemplo de gestión económica",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/09/laliga-pone-depor-ejemplo-gestion-economica/00031796845022288802575.htm",
@@ -55,6 +79,20 @@
       "tags": [
         "partido",
         "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "dc1e6e77b71147fc",
+      "title": "Manuel Sánchez, el aficionado que celebró el gol con Quagliata: \"Los jugadores nos decían: 'Lo remontamos'\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-10/manuel-sanchez-el-aficionado-que-celebro-el-gol-con-quagliata-los-jugadores-nos-decian-lo-remontamos-y-casado-que-gracias-por-todo-895822.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-10T03:30:00Z",
+      "kind": "article",
+      "summary": "El italiano corrió hacia el deportivista tras empatar el partido: \"Viajo mucho con el Dépor, pero son de las que se te quedan en el…",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b141971dc08f.r_d.1660-795-0.JPG",
+      "tags": [
+        "partido"
       ],
       "alsoIn": []
     },
