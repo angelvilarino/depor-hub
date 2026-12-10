@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T15:04:48Z",
+  "updatedAt": "2026-12-10T16:05:18Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "067699debfdc13be",
+      "title": "A la venta las entradas para el Dépor-Real Madrid desde 130 euros",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-10/a-la-venta-las-entradas-para-el-deportivo-real-madrid-con-precios-entre-los-130-y-los-200-euros-895983.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-10T15:31:30Z",
+      "kind": "article",
+      "summary": "La venta se ha abierto de forma exclusiva para abonados con asiento, Deportivista y Deportivista+",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/08/12/6a7cec1332b25.r_d.1512-1089-0.jpg",
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "5de99c432a30e8fc",
       "title": "El Deportivo, en busca de la fórmula para retener a Aubameyang",

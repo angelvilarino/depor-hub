@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T15:04:48Z",
+  "updatedAt": "2026-12-10T16:05:18Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "067699debfdc13be",
+      "title": "A la venta las entradas para el Dépor-Real Madrid desde 130 euros",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-10/a-la-venta-las-entradas-para-el-deportivo-real-madrid-con-precios-entre-los-130-y-los-200-euros-895983.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-10T15:31:30Z",
+      "kind": "article",
+      "summary": "La venta se ha abierto de forma exclusiva para abonados con asiento, Deportivista y Deportivista+",
+      "thumbnailUrl": "img/news/b20fa6b4cbce45d3.webp",
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "5de99c432a30e8fc",
       "title": "El Deportivo, en busca de la fórmula para retener a Aubameyang",
@@ -92,18 +106,6 @@
       "kind": "article",
       "summary": "Miguel Loureiro se ha ganado un sitio en la titularidad del Deportivo en base a buenas actuaciones que lo sitúan como uno de los mejores…",
       "thumbnailUrl": null,
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "8b2ddea72fb38115",
-      "title": "El Deportivo vuelve a ser de sus medios: menos balón pero más control",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-10/el-deportivo-vuelve-a-ser-de-sus-medios-menos-balon-pero-mas-control-895475.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-10T11:29:39Z",
-      "kind": "article",
-      "summary": "El Dépor recuperó su identidad en El Sardinero, impulsado por un centro del campo más poblado, con Amatucci, Casadó y Soriano",
-      "thumbnailUrl": "img/news/25994723cc4f11f5.webp",
       "tags": [],
       "alsoIn": []
     }
