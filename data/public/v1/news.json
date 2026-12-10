@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:33:31Z",
+  "updatedAt": "2026-12-10T10:05:06Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "c90cc40a629a27e6",
+      "title": "La Liga pone al Dépor como ejemplo de gestión económica",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/09/laliga-pone-depor-ejemplo-gestion-economica/00031796845022288802575.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-10T09:43:00Z",
+      "kind": "article",
+      "summary": "«Juega con las mismas reglas que todos y a día de hoy es un club modelo», destaca Marta Alonso,",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/qwX_-9_g6aOVGjed4Kk5U1vrlfk=/768x/2026/12/09/00121796846342580490815/Foto/efe_20261205_154904862.jpg",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "994ce522a856faeb",
       "title": "La Real amarga la vuelta del Dépor ABANCA a Abegondo (2-2)",

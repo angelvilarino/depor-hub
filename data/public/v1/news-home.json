@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:33:31Z",
+  "updatedAt": "2026-12-10T10:05:06Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -24,9 +24,32 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+    },
+    {
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "c90cc40a629a27e6",
+      "title": "La Liga pone al Dépor como ejemplo de gestión económica",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/09/laliga-pone-depor-ejemplo-gestion-economica/00031796845022288802575.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-10T09:43:00Z",
+      "kind": "article",
+      "summary": "«Juega con las mismas reglas que todos y a día de hoy es un club modelo», destaca Marta Alonso,",
+      "thumbnailUrl": "img/news/1fa5e65f66e61f08.webp",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "994ce522a856faeb",
       "title": "La Real amarga la vuelta del Dépor ABANCA a Abegondo (2-2)",
@@ -96,21 +119,6 @@
       "thumbnailUrl": null,
       "tags": [
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "9bf55a138acbfac0",
-      "title": "Ya a la venta las entradas para el Mirandés-Dépor de Copa a un precio de 40 euros para la afición visitante",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-09/las-entradas-para-el-mirandes-depor-de-copa-costaran-40-euros-para-la-aficion-visitante-895777.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-09T13:55:19Z",
-      "kind": "article",
-      "summary": "El encuentro se disputará el próximo 16 de diciembre a las 21.00 horas en Anduva",
-      "thumbnailUrl": "img/news/7268466f8a61a33c.webp",
-      "tags": [
-        "partido",
-        "aficion"
       ],
       "alsoIn": []
     }
