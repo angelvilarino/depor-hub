@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-10T11:34:20Z",
+  "updatedAt": "2026-12-10T13:36:03Z",
   "sources": [
-    {
-      "id": "youtube-club",
-      "name": "RC Deportivo (YouTube)",
-      "group": "club",
-      "kind": "video",
-      "homepage": "https://www.youtube.com/@rcdeportivo",
-      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -32,9 +24,45 @@
       "kind": "article",
       "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
       "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
+    },
+    {
+      "id": "marca",
+      "name": "Marca",
+      "group": "nacional",
+      "kind": "article",
+      "homepage": "https://www.marca.com/futbol/deportivo.html",
+      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
     }
   ],
   "stories": [
+    {
+      "id": "70bd57b325dc8ad5",
+      "title": "El derbi entre Fabril y Pontevedra tampoco se jugará en Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-10/el-derbi-entre-fabril-y-pontevedra-tampoco-se-jugara-en-riazor-895962.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-10T13:30:01Z",
+      "kind": "article",
+      "summary": "El derbi se disputará en el Campo Arsenio Iglesias, cuya capacidad es actualmente de 500 espectadores",
+      "thumbnailUrl": "img/news/935fe96d8aafda17.webp",
+      "tags": [
+        "cantera"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "07ff9e937a1a1d64",
+      "title": "Aubameyang, a punto de firmar una ampliación de contrato con el Dépor",
+      "url": "https://marca.com/futbol/deportivo/2026/12/10/aubameyang-punto-firmar-ampliacion-contrato-depor.html",
+      "sourceId": "marca",
+      "publishedAt": "2026-12-10T13:15:19Z",
+      "kind": "article",
+      "summary": "El Dépor tiene muy avanzada la renovación del delantero gabonés",
+      "thumbnailUrl": "img/news/af2abfcd17eea2ff.webp",
+      "tags": [
+        "fichajes"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "29912efc06096f14",
       "title": "La temporada de Miguel Loureiro explicada en datos, uno de los mejores ‘stoppers’ de LaLiga",
@@ -84,36 +112,6 @@
       "summary": "El italiano corrió hacia el deportivista tras empatar el partido: \"Viajo mucho con el Dépor, pero son de las que se te quedan en el…",
       "thumbnailUrl": "img/news/385389afa623ddc8.webp",
       "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "994ce522a856faeb",
-      "title": "La Real amarga la vuelta del Dépor ABANCA a Abegondo (2-2)",
-      "url": "https://riazor.org/real-amarga-vuelta-depor-abanca-abegondo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-09T20:25:20Z",
-      "kind": "article",
-      "summary": "Crónica y resultado del Dépor ABANCA - Real Sociedad de la jornada 13 de LaLiga EA Sports que finalizó con empate entre gallegas y vascas…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "8a87920fc481fdef",
-      "title": "Rueda de prensa de Alberto Rodríguez tras el Dépor ABANCA 2 - 2 Real Sociedad",
-      "url": "https://youtube.com/watch?v=X4hPbGyeOsI",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-09T19:43:43Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/5a165179177a7572.webp",
-      "tags": [
-        "cantera",
         "partido"
       ],
       "alsoIn": []

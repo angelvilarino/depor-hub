@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:34:20Z",
+  "updatedAt": "2026-12-10T13:36:03Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,34 @@
     }
   ],
   "stories": [
+    {
+      "id": "70bd57b325dc8ad5",
+      "title": "El derbi entre Fabril y Pontevedra tampoco se jugará en Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-10/el-derbi-entre-fabril-y-pontevedra-tampoco-se-jugara-en-riazor-895962.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-10T13:30:01Z",
+      "kind": "article",
+      "summary": "El derbi se disputará en el Campo Arsenio Iglesias, cuya capacidad es actualmente de 500 espectadores",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/10/6b1aa0a321b5c.r_d.1443-1020-0.jpg",
+      "tags": [
+        "cantera"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "07ff9e937a1a1d64",
+      "title": "Aubameyang, a punto de firmar una ampliación de contrato con el Dépor",
+      "url": "https://marca.com/futbol/deportivo/2026/12/10/aubameyang-punto-firmar-ampliacion-contrato-depor.html",
+      "sourceId": "marca",
+      "publishedAt": "2026-12-10T13:15:19Z",
+      "kind": "article",
+      "summary": "El Dépor tiene muy avanzada la renovación del delantero gabonés",
+      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/10/6b1aa5b33d519.jpeg",
+      "tags": [
+        "fichajes"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "29912efc06096f14",
       "title": "La temporada de Miguel Loureiro explicada en datos, uno de los mejores ‘stoppers’ de LaLiga",
