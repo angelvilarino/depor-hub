@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T13:36:03Z",
+  "updatedAt": "2026-12-10T14:05:14Z",
   "sources": [
     {
       "id": "riazor",
@@ -35,6 +35,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "dcacac0f6651a74f",
+      "title": "Una amarilla en la jornada 8 deja a Gerenabarrena sin volver a Riazor",
+      "url": "https://riazor.org/una-amarilla-en-la-jornada-8-deja-a-gerenabarrena-sin-volver-a-riazor",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-10T14:00:01Z",
+      "kind": "article",
+      "summary": "Beñat Gerenabarrena vio su quinta amarilla de la temporada en el partido aplazado ante el Rayo y será baja por sanción en la visita del…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "70bd57b325dc8ad5",
       "title": "El derbi entre Fabril y Pontevedra tampoco se jugará en Riazor",
@@ -99,20 +113,6 @@
       "tags": [
         "partido",
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "dc1e6e77b71147fc",
-      "title": "Manuel Sánchez, el aficionado que celebró el gol con Quagliata: \"Los jugadores nos decían: 'Lo remontamos'\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-10/manuel-sanchez-el-aficionado-que-celebro-el-gol-con-quagliata-los-jugadores-nos-decian-lo-remontamos-y-casado-que-gracias-por-todo-895822.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-10T03:30:00Z",
-      "kind": "article",
-      "summary": "El italiano corrió hacia el deportivista tras empatar el partido: \"Viajo mucho con el Dépor, pero son de las que se te quedan en el…",
-      "thumbnailUrl": "img/news/385389afa623ddc8.webp",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }

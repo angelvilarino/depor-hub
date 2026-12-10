@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T13:36:03Z",
+  "updatedAt": "2026-12-10T14:05:14Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "dcacac0f6651a74f",
+      "title": "Una amarilla en la jornada 8 deja a Gerenabarrena sin volver a Riazor",
+      "url": "https://riazor.org/una-amarilla-en-la-jornada-8-deja-a-gerenabarrena-sin-volver-a-riazor",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-10T14:00:01Z",
+      "kind": "article",
+      "summary": "Beñat Gerenabarrena vio su quinta amarilla de la temporada en el partido aplazado ante el Rayo y será baja por sanción en la visita del…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "70bd57b325dc8ad5",
       "title": "El derbi entre Fabril y Pontevedra tampoco se jugará en Riazor",
