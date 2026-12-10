@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T16:05:18Z",
+  "updatedAt": "2026-12-10T17:34:55Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "e52e8f006309383c",
+      "title": "Ainoa Gómez se hace mayor en el Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor-femenino/2026-12-10/ainoa-gomez-se-hace-mayor-en-el-depor-895992.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-10T17:24:31Z",
+      "kind": "article",
+      "summary": "La jugadora cedida por el Barça fue MVP en el partido ante la Real, en el que estrenó su cuenta goleadora",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/10/6b1ad2f6e69d5.r_d.1656-673-0.jpg",
+      "tags": [
+        "fichajes",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "067699debfdc13be",
       "title": "A la venta las entradas para el Dépor-Real Madrid desde 130 euros",

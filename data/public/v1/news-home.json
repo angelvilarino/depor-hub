@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T16:05:18Z",
+  "updatedAt": "2026-12-10T17:34:55Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "e52e8f006309383c",
+      "title": "Ainoa Gómez se hace mayor en el Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor-femenino/2026-12-10/ainoa-gomez-se-hace-mayor-en-el-depor-895992.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-10T17:24:31Z",
+      "kind": "article",
+      "summary": "La jugadora cedida por el Barça fue MVP en el partido ante la Real, en el que estrenó su cuenta goleadora",
+      "thumbnailUrl": "img/news/48e1dcd80143447c.webp",
+      "tags": [
+        "fichajes",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "067699debfdc13be",
       "title": "A la venta las entradas para el Dépor-Real Madrid desde 130 euros",
@@ -95,18 +110,6 @@
       "tags": [
         "fichajes"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "29912efc06096f14",
-      "title": "La temporada de Miguel Loureiro explicada en datos, uno de los mejores ‘stoppers’ de LaLiga",
-      "url": "https://riazor.org/temporada-loureiro-datos-mejores-stoppers-laliga",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-10T11:30:23Z",
-      "kind": "article",
-      "summary": "Miguel Loureiro se ha ganado un sitio en la titularidad del Deportivo en base a buenas actuaciones que lo sitúan como uno de los mejores…",
-      "thumbnailUrl": null,
-      "tags": [],
       "alsoIn": []
     }
   ]
