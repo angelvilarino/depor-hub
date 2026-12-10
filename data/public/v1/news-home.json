@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:33:09Z",
+  "updatedAt": "2026-12-10T21:04:44Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "b4c60aa3c0fd223b",
+      "title": "El Deportivo y Aubameyang trabajan para ampliar el contrato del delantero",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/10/deportivo-aubameyang-trabajan-ampliar-contrato-delantero/00031796932460097160416.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-10T20:16:00Z",
+      "kind": "article",
+      "summary": "El club y el futbolista perfilan un acuerdo para aumentar, por un año y en función de una serie de objetivos, el vínculo que los une hasta…",
+      "thumbnailUrl": "img/news/db6ba026a612908b.webp",
+      "tags": [
+        "fichajes",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "dc0f7f3cf1cebf39",
       "title": "Lotina: «El Dépor puede volver a ser súper»",
@@ -93,20 +108,6 @@
       "thumbnailUrl": null,
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "70bd57b325dc8ad5",
-      "title": "El derbi entre Fabril y Pontevedra tampoco se jugará en Riazor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-10/el-derbi-entre-fabril-y-pontevedra-tampoco-se-jugara-en-riazor-895962.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-10T13:30:01Z",
-      "kind": "article",
-      "summary": "El derbi se disputará en el Campo Arsenio Iglesias, cuya capacidad es actualmente de 500 espectadores",
-      "thumbnailUrl": "img/news/935fe96d8aafda17.webp",
-      "tags": [
-        "cantera"
       ],
       "alsoIn": []
     }
