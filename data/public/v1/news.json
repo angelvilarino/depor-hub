@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T14:05:14Z",
+  "updatedAt": "2026-12-10T15:04:48Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "5de99c432a30e8fc",
+      "title": "El Deportivo, en busca de la fórmula para retener a Aubameyang",
+      "url": "https://riazor.org/deportivo-busca-formula-retener-aubameyang",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-10T15:00:08Z",
+      "kind": "article",
+      "summary": "El periodista Matteo Moretto explica en DAZN que el club blanquiazul ultima los detalles para renovar a su gran estrella: Aubameyang. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "dcacac0f6651a74f",
       "title": "Una amarilla en la jornada 8 deja a Gerenabarrena sin volver a Riazor",

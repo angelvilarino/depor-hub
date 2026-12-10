@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T14:05:14Z",
+  "updatedAt": "2026-12-10T15:04:48Z",
   "sources": [
     {
       "id": "riazor",
@@ -18,14 +18,6 @@
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
     },
     {
-      "id": "la-voz",
-      "name": "La Voz de Galicia",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
-      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
-    },
-    {
       "id": "marca",
       "name": "Marca",
       "group": "nacional",
@@ -35,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "5de99c432a30e8fc",
+      "title": "El Deportivo, en busca de la fórmula para retener a Aubameyang",
+      "url": "https://riazor.org/deportivo-busca-formula-retener-aubameyang",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-10T15:00:08Z",
+      "kind": "article",
+      "summary": "El periodista Matteo Moretto explica en DAZN que el club blanquiazul ultima los detalles para renovar a su gran estrella: Aubameyang. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "dcacac0f6651a74f",
       "title": "Una amarilla en la jornada 8 deja a Gerenabarrena sin volver a Riazor",
@@ -99,21 +105,6 @@
       "summary": "El Dépor recuperó su identidad en El Sardinero, impulsado por un centro del campo más poblado, con Amatucci, Casadó y Soriano",
       "thumbnailUrl": "img/news/25994723cc4f11f5.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "c90cc40a629a27e6",
-      "title": "La Liga pone al Dépor como ejemplo de gestión económica",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/09/laliga-pone-depor-ejemplo-gestion-economica/00031796845022288802575.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-10T09:43:00Z",
-      "kind": "article",
-      "summary": "«Juega con las mismas reglas que todos y a día de hoy es un club modelo», destaca Marta Alonso,",
-      "thumbnailUrl": "img/news/1fa5e65f66e61f08.webp",
-      "tags": [
-        "partido",
-        "club"
-      ],
       "alsoIn": []
     }
   ]
