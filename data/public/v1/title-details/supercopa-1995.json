@@ -1,0 +1,156 @@
+{
+  "slug": "supercopa-1995",
+  "competition": "Supercopa de España",
+  "year": 1995,
+  "season": "1995-96",
+  "status": "verified",
+  "headline": "La primera Supercopa",
+  "summary": "El Deportivo ganó la ida 3-0 en Riazor y sentenció la eliminatoria en el Bernabéu con dos goles de Manjarín y Begiristain en los últimos diez minutos. Fue la primera Supercopa de España de su historia.",
+  "hero": {
+    "url": "https://scdn.ovixia.app/images/scn1tr4b/production/99e08771396350c5f71e972b75576ff2e88230f7-662x441.png",
+    "kind": "photo",
+    "width": null,
+    "height": null,
+    "caption": "El Deportivo, campeón de la Supercopa de 1995.",
+    "license": "Todos los derechos reservados (RC Deportivo)",
+    "licenseUrl": null,
+    "author": "RC Deportivo",
+    "credit": "RC Deportivo",
+    "sourceUrl": "https://www.rcdeportivo.es/es/trofeos",
+    "origin": "club_official",
+    "verifiedAt": "2026-12-09",
+    "status": "verified",
+    "youtubeId": null,
+    "channel": null,
+    "title": null,
+    "durationSeconds": null,
+    "thumbnailUrl": null
+  },
+  "records": [],
+  "matches": [
+    {
+      "date": "1995-08-24",
+      "competition": "Supercopa de España 1995",
+      "round": "Ida",
+      "home": "RC Deportivo de La Coruña",
+      "away": "Real Madrid CF",
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "aggregate": null,
+      "venue": "Estadio de Riazor, A Coruña",
+      "referee": "Ansuátegui Roca",
+      "goalScorers": [
+        {
+          "player": "Donato",
+          "goals": 1,
+          "minute": 55,
+          "team": "RC Deportivo de La Coruña",
+          "note": "De penalti."
+        },
+        {
+          "player": "Fran",
+          "goals": 1,
+          "minute": 60,
+          "team": "RC Deportivo de La Coruña",
+          "note": null
+        },
+        {
+          "player": "Bebeto",
+          "goals": 1,
+          "minute": 65,
+          "team": "RC Deportivo de La Coruña",
+          "note": null
+        }
+      ],
+      "note": null,
+      "sourceUrl": "https://en.wikipedia.org/wiki/1995_Supercopa_de_Espa%C3%B1a",
+      "lineups": []
+    },
+    {
+      "date": "1995-08-27",
+      "competition": "Supercopa de España 1995",
+      "round": "Vuelta",
+      "home": "Real Madrid CF",
+      "away": "RC Deportivo de La Coruña",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "aggregate": null,
+      "venue": "Estadio Santiago Bernabéu, Madrid",
+      "referee": "López Nieto",
+      "goalScorers": [
+        {
+          "player": "Fernando Hierro",
+          "goals": 1,
+          "minute": 30,
+          "team": "Real Madrid CF",
+          "note": null
+        },
+        {
+          "player": "Javier Manjarín",
+          "goals": 1,
+          "minute": 81,
+          "team": "RC Deportivo de La Coruña",
+          "note": null
+        },
+        {
+          "player": "Txiki Begiristain",
+          "goals": 1,
+          "minute": 87,
+          "team": "RC Deportivo de La Coruña",
+          "note": null
+        }
+      ],
+      "note": "5-1 global para el Deportivo.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/1995_Supercopa_de_Espa%C3%B1a",
+      "lineups": []
+    }
+  ],
+  "seasonSummary": null,
+  "videos": [
+    {
+      "provider": "youtube",
+      "videoId": "BWaT0XxEJkY",
+      "title": "R. Madrid 1-2 Deportivo | Supercopa 1995 | Mejores jugadas partido vuelta",
+      "channel": "Alberto Amorín",
+      "durationSeconds": null,
+      "thumbnailUrl": "https://i.ytimg.com/vi/BWaT0XxEJkY/hqdefault.jpg",
+      "publishedAt": null,
+      "official": false,
+      "sourceUrl": "https://www.youtube.com/watch?v=BWaT0XxEJkY",
+      "status": "verified",
+      "capturedAt": "2026-12-09"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://scdn.ovixia.app/images/scn1tr4b/production/99e08771396350c5f71e972b75576ff2e88230f7-662x441.png",
+      "kind": "photo",
+      "width": null,
+      "height": null,
+      "caption": "El Deportivo, campeón de la Supercopa de 1995.",
+      "license": "Todos los derechos reservados (RC Deportivo)",
+      "licenseUrl": null,
+      "author": "RC Deportivo",
+      "credit": "RC Deportivo",
+      "sourceUrl": "https://www.rcdeportivo.es/es/trofeos",
+      "origin": "club_official",
+      "verifiedAt": "2026-12-09",
+      "status": "verified",
+      "youtubeId": null,
+      "channel": null,
+      "title": null,
+      "durationSeconds": null,
+      "thumbnailUrl": null
+    }
+  ],
+  "press": [],
+  "curiosities": [],
+  "quotes": [],
+  "provenance": {
+    "source": "RC Deportivo (trofeos) contrastado con Wikipedia",
+    "confidence": "verified",
+    "capturedAt": "2026-12-09",
+    "url": null
+  },
+  "updatedAt": "2026-12-09T16:11:43Z"
+}

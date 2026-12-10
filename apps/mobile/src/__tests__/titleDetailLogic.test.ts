@@ -15,7 +15,7 @@ const load = (slug: string) =>
 describe('secciones de la ficha de título', () => {
   it('oculta las secciones sin contenido documentado', () => {
     const liga = load('liga-1999-2000');
-    expect(availableSections(liga)).toEqual(['resumen', 'partido', 'temporada']);
+    expect(availableSections(liga)).toEqual(['resumen', 'partido', 'temporada', 'multimedia']);
 
     const copa2002 = load('copa-del-rey-2002');
     expect(availableSections(copa2002)).toEqual(['resumen', 'partido', 'temporada', 'multimedia']);
@@ -33,6 +33,9 @@ describe('secciones de la ficha de título', () => {
       curiosities: [],
       quotes: [],
       matches: [],
+      videos: [],
+      photos: [],
+      press: [],
       seasonSummary: null,
     };
     expect(availableSections(soloResumen)).toEqual(['resumen']);

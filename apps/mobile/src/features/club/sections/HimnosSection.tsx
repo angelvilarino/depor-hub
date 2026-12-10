@@ -3,21 +3,15 @@ import { Image } from 'expo-image';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useState } from 'react';
 import { router } from 'expo-router';
-import { StyleSheet, Text, View } from 'react-native';
+import { Modal, StyleSheet, Text, View } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { useTranslation } from 'react-i18next';
 import { Pressable } from '@/components/Pressable';
-import { Card } from '@/components/Screen';
+import { VideoPlayer } from '@/components/VideoPlayer';
 import { EmptyState } from '@/components/StateViews';
-import { PosterCard } from '@/components/design/DesignSystem';
 import type { AnthemT, ClubT } from '@/data/schemas';
-import {
-  anthemGradient,
-  anthemKindKey,
-  parseVideoId,
-  plainLyrics,
-  youtubeThumbnailUrl,
-} from '@/features/club/logic';
-import { imageTokens, radius, spacing, text, typography } from '@/theme/tokens';
+import { anthemGradient, anthemKindKey, parseVideoId } from '@/features/club/logic';
+import { imageTokens, minTouch, radius, spacing, text, typography } from '@/theme/tokens';
 import { useReducedMotion } from '@/theme/useReducedMotion';
 import { useTheme } from '@/theme/useTheme';
 import { SectionTitle } from './ui';
@@ -30,47 +24,82 @@ function isOfficialVideo(anthem: AnthemT): boolean {
   );
 }
 
-function hasVideo(anthem: AnthemT): boolean {
-  return anthem.media?.kind === 'video';
+function videoIdOf(anthem: AnthemT): string | null {
+  if (anthem.media?.kind !== 'video') return null;
+  return anthem.media.youtubeId ?? parseVideoId(anthem.media.url);
 }
 
-function AnthemCover({ anthem, compact = false }: { anthem: AnthemT; compact?: boolean }) {
+function AnthemBadge({ anthem }: { anthem: AnthemT }) {
   const { t } = useTranslation();
-  const reduceMotion = useReducedMotion();
-  const [failed, setFailed] = useState(false);
-  const videoId = parseVideoId(anthem.media?.url ?? '');
-  const thumbnail = youtubeThumbnailUrl(videoId);
+  const { colors } = useTheme();
+  const official = isOfficialVideo(anthem);
+  return (
+    <View style={[styles.badge, { borderColor: official ? colors.win : colors.draw }]}>
+      <Ionicons
+        name={official ? 'checkmark-circle' : 'alert-circle'}
+        size={14}
+        color={official ? colors.win : colors.draw}
+      />
+      <Text style={[styles.badgeLabel, { color: official ? colors.win : colors.draw }]}>
+        {t(official ? 'club.himnos.videoOfficial' : 'club.himnos.videoOther')}
+      </Text>
+    </View>
+  );
+}
+
+function AnthemThumb({ anthem }: { anthem: AnthemT }) {
+  const { t } = useTranslation();
+  const reduced = useReducedMotion();
+  const id = videoIdOf(anthem);
+  const [index, setIndex] = useState(0);
   const gradient = anthemGradient(anthem.id);
+  const thumbnails = id
+    ? [
+        `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`,
+        `https://i.ytimg.com/vi/${id}/hqdefault.jpg`,
+      ]
+    : [];
+  const thumb = thumbnails[index];
 
   return (
-    <View style={[styles.cover, compact ? styles.coverCompact : styles.coverWide]}>
+    <View style={styles.cardImage}>
       <LinearGradient
         colors={[...gradient]}
         start={{ x: 0, y: 0 }}
         end={{ x: 1, y: 1 }}
         style={StyleSheet.absoluteFill}
       />
-      {thumbnail && !failed ? (
+      {thumb ? (
         <Image
           accessibilityLabel={t('club.himnos.videoCover', { title: anthem.title })}
           contentFit="cover"
-          onError={() => setFailed(true)}
-          source={{ uri: thumbnail }}
+          onError={() => setIndex((current) => current + 1)}
+          source={{ uri: thumb }}
           style={StyleSheet.absoluteFill}
-          transition={reduceMotion ? 0 : 220}
+          transition={reduced ? 0 : 200}
         />
       ) : null}
       <LinearGradient
-        colors={[imageTokens.heroFrom, imageTokens.heroTo]}
+        colors={[imageTokens.heroFrom, 'rgba(4,19,36,0.2)', imageTokens.heroTo]}
+        locations={[0, 0.5, 1]}
         style={StyleSheet.absoluteFill}
       />
+      <View style={styles.cardPlay}>
+        <Ionicons name="play" size={22} color={imageTokens.text} />
+      </View>
     </View>
   );
 }
 
+/**
+ * Lista de himnos como reproductor (ADR 0048): héroe con el vídeo oficial y
+ * tarjetas grandes para el resto. La letra y sus metadatos no se pintan.
+ */
 export function HimnosSection({ club }: { club: ClubT }) {
   const { t } = useTranslation();
   const { colors } = useTheme();
+  const reduced = useReducedMotion();
+  const [active, setActive] = useState<AnthemT | null>(null);
 
   if (club.anthems.length === 0) {
     return <EmptyState message={t('club.himnos.empty')} />;
@@ -81,239 +110,205 @@ export function HimnosSection({ club }: { club: ClubT }) {
   const featuredMeta = [featured.year?.toString(), featured.authors.join(', ')]
     .filter(Boolean)
     .join(' · ');
-  const featuredVideo = hasVideo(featured);
+  const featuredVideoId = videoIdOf(featured);
+  const activeVideoId = active ? videoIdOf(active) : null;
 
-  const openDetail = (anthem: AnthemT, play = false) => {
-    if (play && hasVideo(anthem)) {
-      router.push({
-        pathname: '/club/himno/[id]',
-        params: { id: anthem.id, play: '1' },
-      });
+  const open = (anthem: AnthemT) => {
+    if (videoIdOf(anthem)) {
+      setActive(anthem);
       return;
     }
     router.push({ pathname: '/club/himno/[id]', params: { id: anthem.id } });
   };
 
   return (
-    <View style={{ gap: spacing.md }}>
-      <PosterCard style={styles.featured}>
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel={
-            featuredVideo
-              ? `${t('club.himnos.videoPlay')}: ${featured.title}`
-              : `${t('club.himnos.openDetail')}: ${featured.title}`
-          }
-          onPress={() => openDetail(featured, featuredVideo)}
-          style={styles.featuredCoverButton}
-        >
-          <AnthemCover anthem={featured} />
-          {featuredVideo ? (
-            <View style={styles.playCircle}>
-              <Ionicons name="play" size={30} color={imageTokens.text} />
-            </View>
-          ) : null}
-        </Pressable>
+    <View style={{ gap: spacing.lg }}>
+      <View style={[styles.hero, { backgroundColor: colors.surface, borderColor: colors.border }]}>
+        {featuredVideoId ? (
+          <VideoPlayer
+            borderless
+            gradient={anthemGradient(featured.id)}
+            title={featured.title}
+            url={featured.media?.url}
+            videoId={featuredVideoId}
+          />
+        ) : (
+          <LinearGradient
+            colors={[...anthemGradient(featured.id)]}
+            start={{ x: 0, y: 0 }}
+            end={{ x: 1, y: 1 }}
+            style={[styles.fallbackCover, styles.heroFallback]}
+          >
+            <Ionicons name="musical-notes-outline" size={40} color={imageTokens.text} />
+            <Text style={styles.fallbackTitle}>{featured.title}</Text>
+            <Text style={styles.fallbackHint}>{t('club.himnos.noVideo')}</Text>
+          </LinearGradient>
+        )}
 
-        <View style={styles.featuredBody}>
-          <View style={styles.badges}>
-            <Text style={[styles.eyebrow, { color: colors.poster.accent }]}>
+        <View style={styles.heroBody}>
+          <View style={styles.heroChips}>
+            <Text style={[styles.eyebrow, { color: colors.primary }]}>
               {t(anthemKindKey(featured.kind))}
             </Text>
-            {featuredVideo ? (
-              <Text style={[styles.badge, { color: colors.poster.muted }]}>
-                {t(
-                  isOfficialVideo(featured)
-                    ? 'club.himnos.videoOfficial'
-                    : 'club.himnos.videoOther',
-                )}
-              </Text>
-            ) : null}
-            {plainLyrics(featured) ? (
-              <Text style={[styles.badge, { color: colors.poster.muted }]}>
-                {t('club.himnos.lyricsBadge')}
-              </Text>
-            ) : null}
+            {featuredVideoId ? <AnthemBadge anthem={featured} /> : null}
           </View>
           <Text
             accessibilityRole="header"
-            style={[styles.featuredTitle, { color: colors.poster.text }]}
+            style={{ color: colors.text, fontFamily: typography.display, ...text.hero }}
           >
             {featured.title}
           </Text>
           {featuredMeta ? (
-            <Text style={[styles.featuredMeta, { color: colors.poster.muted }]}>
+            <Text style={{ color: colors.textMuted, ...text.bodyLarge, fontWeight: '600' }}>
               {featuredMeta}
             </Text>
           ) : null}
           {featured.description ? (
-            <Text
-              numberOfLines={3}
-              style={[styles.featuredDescription, { color: colors.poster.muted }]}
-            >
-              {featured.description}
-            </Text>
+            <Text style={{ color: colors.text, ...text.body }}>{featured.description}</Text>
           ) : null}
-
-          <View style={styles.featuredActions}>
-            <Pressable
-              accessibilityRole="button"
-              accessibilityLabel={`${t('club.himnos.openDetail')}: ${featured.title}`}
-              onPress={() => openDetail(featured)}
-              style={styles.detailHint}
-            >
-              <Text style={[styles.detailLabel, { color: colors.poster.accent }]}>
-                {t('club.himnos.openDetail')}
-              </Text>
-              <Ionicons name="chevron-forward" size={18} color={colors.poster.accent} />
-            </Pressable>
-            {plainLyrics(featured) ? (
-              <Pressable
-                accessibilityRole="button"
-                accessibilityLabel={`${t('club.himnos.openLyrics')}: ${featured.title}`}
-                onPress={() =>
-                  router.push({
-                    pathname: '/club/himno/[id]',
-                    params: { id: featured.id, focus: 'lyrics' },
-                  })
-                }
-                style={styles.detailHint}
-              >
-                <Text style={[styles.detailLabel, { color: colors.poster.muted }]}>
-                  {t('club.himnos.openLyrics')}
-                </Text>
-                <Ionicons name="chevron-forward" size={18} color={colors.poster.muted} />
-              </Pressable>
-            ) : null}
-          </View>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={`${t('club.himnos.openDetail')}: ${featured.title}`}
+            onPress={() =>
+              router.push({ pathname: '/club/himno/[id]', params: { id: featured.id } })
+            }
+            style={styles.detailHint}
+          >
+            <Text style={{ color: colors.primary, ...text.body, fontWeight: '800' }}>
+              {t('club.himnos.openDetail')}
+            </Text>
+            <Ionicons name="chevron-forward" size={18} color={colors.primary} />
+          </Pressable>
         </View>
-      </PosterCard>
+      </View>
 
       {rest.length > 0 ? (
-        <Card>
+        <View style={{ gap: spacing.md }}>
           <SectionTitle>{t('club.himnos.other')}</SectionTitle>
-          {rest.map((anthem, index) => {
-            const meta = [
-              t(anthemKindKey(anthem.kind)),
-              anthem.year?.toString(),
-              anthem.authors.join(', '),
-            ]
+          {rest.map((anthem) => {
+            const meta = [anthem.year?.toString(), anthem.authors.join(', ')]
               .filter(Boolean)
               .join(' · ');
             return (
               <Pressable
                 key={anthem.id}
                 accessibilityRole="button"
-                accessibilityLabel={`${anthem.title} · ${meta}`}
-                onPress={() => openDetail(anthem)}
+                accessibilityLabel={`${t('club.himnos.videoPlay')}: ${anthem.title}`}
+                onPress={() => open(anthem)}
                 style={[
-                  styles.row,
-                  index > 0 && {
-                    borderTopWidth: StyleSheet.hairlineWidth,
-                    borderTopColor: colors.border,
-                  },
+                  styles.card,
+                  { backgroundColor: colors.surface, borderColor: colors.border },
                 ]}
               >
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel={`${t('club.himnos.videoPlay')}: ${anthem.title}`}
-                  disabled={!hasVideo(anthem)}
-                  onPress={(event) => {
-                    event.stopPropagation();
-                    openDetail(anthem, true);
-                  }}
-                  style={styles.thumbButton}
-                >
-                  <AnthemCover anthem={anthem} compact />
-                  {hasVideo(anthem) ? (
-                    <View style={styles.thumbPlay}>
-                      <Ionicons name="play" size={16} color={imageTokens.text} />
-                    </View>
-                  ) : null}
-                </Pressable>
-
-                <View style={styles.rowText}>
-                  <Text style={{ color: colors.text, ...text.subtitle, fontWeight: '800' }}>
-                    {anthem.title}
-                  </Text>
-                  <Text style={{ color: colors.textMuted, ...text.body }}>{meta}</Text>
-                  <View style={styles.rowBadges}>
-                    {hasVideo(anthem) ? (
-                      <Text
-                        style={[
-                          styles.rowBadge,
-                          {
-                            color: isOfficialVideo(anthem) ? colors.win : colors.draw,
-                            borderColor: isOfficialVideo(anthem) ? colors.win : colors.draw,
-                          },
-                        ]}
-                      >
-                        {t(
-                          isOfficialVideo(anthem)
-                            ? 'club.himnos.videoOfficial'
-                            : 'club.himnos.videoOther',
-                        )}
-                      </Text>
-                    ) : null}
-                    {plainLyrics(anthem) ? (
-                      <Text
-                        style={[
-                          styles.rowBadge,
-                          { color: colors.textMuted, borderColor: colors.border },
-                        ]}
-                      >
-                        {t('club.himnos.lyricsBadge')}
-                      </Text>
-                    ) : null}
+                <AnthemThumb anthem={anthem} />
+                <View style={styles.cardBody}>
+                  <View style={styles.cardTitleRow}>
+                    <Text
+                      numberOfLines={2}
+                      style={{
+                        color: colors.text,
+                        fontFamily: typography.headline,
+                        ...text.title,
+                        flex: 1,
+                      }}
+                    >
+                      {anthem.title}
+                    </Text>
+                    <Ionicons name="play-circle-outline" size={28} color={colors.primary} />
                   </View>
+                  {meta ? (
+                    <Text style={{ color: colors.textMuted, ...text.body }}>{meta}</Text>
+                  ) : null}
+                  {videoIdOf(anthem) ? <AnthemBadge anthem={anthem} /> : null}
                 </View>
-
-                <Ionicons name="chevron-forward" size={20} color={colors.textMuted} />
               </Pressable>
             );
           })}
-        </Card>
+        </View>
       ) : null}
+
+      <Modal
+        animationType={reduced ? 'none' : 'fade'}
+        onRequestClose={() => setActive(null)}
+        statusBarTranslucent
+        transparent
+        visible={active !== null}
+      >
+        <View style={styles.modal}>
+          <SafeAreaView edges={['top', 'bottom']} style={styles.modalSafe}>
+            <View style={styles.modalHeader}>
+              <Text
+                numberOfLines={1}
+                style={{ color: imageTokens.text, ...text.subtitle, fontWeight: '800', flex: 1 }}
+              >
+                {active?.title ?? ''}
+              </Text>
+              <Pressable
+                accessibilityLabel={t('common.close')}
+                accessibilityRole="button"
+                onPress={() => setActive(null)}
+                style={styles.modalClose}
+              >
+                <Ionicons name="close" size={26} color={imageTokens.text} />
+              </Pressable>
+            </View>
+            <View style={styles.modalBody}>
+              {active && activeVideoId ? (
+                <VideoPlayer
+                  autoStart
+                  title={active.title}
+                  url={active.media?.url}
+                  videoId={activeVideoId}
+                />
+              ) : (
+                <EmptyState message={t('club.himnos.noVideo')} />
+              )}
+            </View>
+          </SafeAreaView>
+        </View>
+      </Modal>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  featured: { gap: spacing.sm },
-  featuredCoverButton: {
-    aspectRatio: 16 / 9,
-    borderRadius: radius.md,
+  hero: {
+    marginHorizontal: -spacing.md,
+    borderTopWidth: StyleSheet.hairlineWidth,
+    borderBottomWidth: StyleSheet.hairlineWidth,
     overflow: 'hidden',
-    justifyContent: 'center',
-    alignItems: 'center',
+    gap: spacing.md,
   },
-  featuredBody: { gap: spacing.sm },
-  badges: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: spacing.sm },
+  heroBody: { gap: spacing.sm, padding: spacing.md, paddingTop: 0 },
+  heroChips: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: spacing.sm },
   eyebrow: { ...text.caption, fontWeight: '800', letterSpacing: 1.2, textTransform: 'uppercase' },
-  badge: { ...text.caption, fontWeight: '700' },
-  featuredTitle: { fontFamily: typography.display, ...text.hero },
-  featuredMeta: { ...text.body, fontWeight: '600' },
-  featuredDescription: { ...text.body },
-  featuredActions: {
+  badge: {
+    minHeight: 28,
     flexDirection: 'row',
     alignItems: 'center',
-    justifyContent: 'space-between',
-    gap: spacing.sm,
-    flexWrap: 'wrap',
+    alignSelf: 'flex-start',
+    gap: spacing.xs,
+    paddingHorizontal: spacing.sm,
+    borderRadius: radius.pill,
+    borderWidth: StyleSheet.hairlineWidth,
   },
-  detailHint: { minHeight: 44, flexDirection: 'row', alignItems: 'center', gap: spacing.xs },
-  detailLabel: { ...text.body, fontWeight: '700' },
-  cover: {
-    width: '100%',
-    height: '100%',
+  badgeLabel: { ...text.caption, fontWeight: '800' },
+  detailHint: { minHeight: minTouch, flexDirection: 'row', alignItems: 'center', gap: spacing.xs },
+  card: {
+    borderRadius: radius.lg,
+    borderWidth: StyleSheet.hairlineWidth,
     overflow: 'hidden',
+  },
+  cardImage: {
+    width: '100%',
+    aspectRatio: 16 / 9,
+    alignItems: 'center',
+    justifyContent: 'center',
     backgroundColor: imageTokens.videoBackground,
   },
-  coverWide: { borderRadius: radius.md },
-  coverCompact: { borderRadius: radius.sm },
-  playCircle: {
-    width: 64,
-    height: 64,
+  cardPlay: {
+    width: 52,
+    height: 52,
     borderRadius: radius.pill,
     alignItems: 'center',
     justifyContent: 'center',
@@ -321,38 +316,39 @@ const styles = StyleSheet.create({
     borderWidth: 2,
     borderColor: imageTokens.text,
   },
-  row: {
-    minHeight: 64,
+  cardBody: { padding: spacing.md, gap: spacing.xs },
+  cardTitleRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
+  fallbackCover: {
+    aspectRatio: 16 / 9,
+    width: '100%',
+    borderRadius: radius.md,
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: spacing.sm,
+    padding: spacing.lg,
+  },
+  heroFallback: { borderRadius: 0 },
+  fallbackTitle: {
+    color: imageTokens.text,
+    fontFamily: typography.headline,
+    ...text.title,
+    textAlign: 'center',
+  },
+  fallbackHint: { color: imageTokens.muted, ...text.body, textAlign: 'center' },
+  modal: { flex: 1, backgroundColor: 'rgba(0,0,0,0.94)' },
+  modalSafe: { flex: 1 },
+  modalHeader: {
+    minHeight: minTouch,
     flexDirection: 'row',
     alignItems: 'center',
     gap: spacing.sm,
-    paddingVertical: spacing.sm,
+    paddingHorizontal: spacing.md,
   },
-  thumbButton: {
-    width: 96,
-    aspectRatio: 16 / 9,
-    borderRadius: radius.sm,
-    overflow: 'hidden',
+  modalClose: {
+    width: minTouch,
+    height: minTouch,
     alignItems: 'center',
     justifyContent: 'center',
   },
-  thumbPlay: {
-    position: 'absolute',
-    width: 28,
-    height: 28,
-    borderRadius: radius.pill,
-    alignItems: 'center',
-    justifyContent: 'center',
-    backgroundColor: imageTokens.scrim,
-  },
-  rowText: { flex: 1, gap: spacing.xs },
-  rowBadges: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.xs },
-  rowBadge: {
-    ...text.caption,
-    fontWeight: '700',
-    paddingHorizontal: spacing.sm,
-    paddingVertical: 0,
-    borderRadius: radius.pill,
-    borderWidth: StyleSheet.hairlineWidth,
-  },
+  modalBody: { flex: 1, justifyContent: 'center', padding: spacing.md },
 });

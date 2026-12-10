@@ -2,19 +2,33 @@ import { Ionicons } from '@expo/vector-icons';
 import { StyleSheet, Text, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 import { PaperCard, SectionHeader } from '@/components/design/DesignSystem';
-import type { TitleDetailT, TitleLineupT, TitleMatchT } from '@/data/schemas';
+import type {
+  TitleDetailT,
+  TitleEditionT,
+  TitleLineupT,
+  TitleMatchT,
+} from '@/data/schemas';
 import { formatDate } from '@/features/club/logic';
 import { scoreOf } from '@/features/club/title/logic';
 import { minTouch, spacing, text, typography } from '@/theme/tokens';
 import { useTheme } from '@/theme/useTheme';
-import { SourceLink } from './parts';
+import { PlayerAvatar, SourceLink } from './parts';
 
-/** Partido(s) de la edición, con alineaciones solo si están completas. */
-export function MatchSection({ detail, locale }: { detail: TitleDetailT; locale: string }) {
+/** Partido(s) de la edición y el once documentado del título. */
+export function MatchSection({
+  detail,
+  edition,
+  locale,
+}: {
+  detail: TitleDetailT;
+  edition: TitleEditionT | null;
+  locale: string;
+}) {
   const multiple = detail.matches.length > 1;
 
   return (
     <View style={{ gap: spacing.md }}>
+      {edition && edition.lineup.length > 0 ? <EditionLineup edition={edition} /> : null}
       {detail.matches.map((match, index) => (
         <MatchCard
           key={`${match.date}-${match.home}-${index}`}
@@ -25,6 +39,57 @@ export function MatchSection({ detail, locale }: { detail: TitleDetailT; locale:
         />
       ))}
     </View>
+  );
+}
+
+function EditionLineup({ edition }: { edition: TitleEditionT }) {
+  const { t } = useTranslation();
+  const { colors } = useTheme();
+  return (
+    <PaperCard>
+      <SectionHeader
+        icon="people-outline"
+        subtitle={t('titleDetail.starters')}
+        title={t('titleDetail.lineup')}
+      />
+      {edition.coach ? (
+        <Text style={{ color: colors.paper.muted, ...text.body }}>
+          {t('titleDetail.coachValue', { coach: edition.coach })}
+        </Text>
+      ) : null}
+      <View style={styles.grid}>
+        {edition.lineup.map((player, index) => (
+          <View
+            accessible
+            accessibilityLabel={
+              player.shirtNumber !== null
+                ? `${t('titleDetail.shirtNumber', { number: player.shirtNumber })} · ${player.name}`
+                : player.name
+            }
+            key={`${player.name}-${index}`}
+            style={[styles.player, { borderColor: colors.paper.border }]}
+          >
+            <PlayerAvatar
+              name={player.name}
+              photoUrl={player.photoUrl ?? player.photo?.url ?? null}
+            />
+            <View style={styles.playerCopy}>
+              <Text
+                numberOfLines={1}
+                style={{ color: colors.paper.text, ...text.body, fontWeight: '700' }}
+              >
+                {player.name}
+              </Text>
+              <Text style={{ color: colors.paper.muted, ...text.caption }}>
+                {[player.shirtNumber !== null ? `#${player.shirtNumber}` : null, player.role]
+                  .filter(Boolean)
+                  .join(' · ')}
+              </Text>
+            </View>
+          </View>
+        ))}
+      </View>
+    </PaperCard>
   );
 }
 
@@ -227,6 +292,23 @@ const styles = StyleSheet.create({
     minHeight: minTouch,
   },
   meta: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs, minHeight: 24 },
+  grid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: spacing.sm,
+  },
+  player: {
+    flexBasis: '45%',
+    flexGrow: 1,
+    minWidth: 140,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.sm,
+    paddingVertical: spacing.xs,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+    minHeight: minTouch,
+  },
+  playerCopy: { flex: 1, minWidth: 0, gap: spacing.xs },
   lineup: {
     gap: spacing.sm,
     borderTopWidth: StyleSheet.hairlineWidth,

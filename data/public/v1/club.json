@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T17:12:25Z",
+  "updatedAt": "2026-12-08T11:59:07Z",
   "identity": {
     "officialName": "Real Club Deportivo de La Coruña, S.A.D.",
     "shortName": "RC Deportivo",
@@ -92,6 +92,7 @@
         "kind": "video",
         "width": null,
         "height": null,
+        "caption": null,
         "license": null,
         "licenseUrl": null,
         "author": null,
@@ -99,7 +100,12 @@
         "sourceUrl": "https://www.youtube.com/watch?v=mM8hILp6G8c",
         "origin": "club_official",
         "verifiedAt": "2026-11-19",
-        "status": "verified"
+        "status": "verified",
+        "youtubeId": "mM8hILp6G8c",
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       },
       "lyricsRights": {
         "status": "unknown",
@@ -137,6 +143,7 @@
         "kind": "video",
         "width": null,
         "height": null,
+        "caption": null,
         "license": null,
         "licenseUrl": null,
         "author": null,
@@ -144,7 +151,12 @@
         "sourceUrl": "https://www.youtube.com/watch?v=75fs6Wh-mk0",
         "origin": "other",
         "verifiedAt": "2026-11-19",
-        "status": "pending_verification"
+        "status": "pending_verification",
+        "youtubeId": "75fs6Wh-mk0",
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       },
       "lyricsRights": {
         "status": "unknown",
@@ -174,6 +186,7 @@
         "kind": "video",
         "width": null,
         "height": null,
+        "caption": null,
         "license": null,
         "licenseUrl": null,
         "author": null,
@@ -181,7 +194,12 @@
         "sourceUrl": "https://www.youtube.com/watch?v=TDuYKsOZ-x4",
         "origin": "other",
         "verifiedAt": "2026-11-19",
-        "status": "pending_verification"
+        "status": "pending_verification",
+        "youtubeId": "TDuYKsOZ-x4",
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       },
       "lyricsRights": {
         "status": "unknown",
@@ -207,6 +225,7 @@
         "kind": "photo",
         "width": null,
         "height": null,
+        "caption": null,
         "license": "Licencia no verificada",
         "licenseUrl": null,
         "author": null,
@@ -214,7 +233,12 @@
         "sourceUrl": "https://1000logos.net/deportivo-la-coruna-logo/",
         "origin": "other",
         "verifiedAt": "2026-11-08",
-        "status": "pending_verification"
+        "status": "pending_verification",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       }
     },
     {
@@ -229,6 +253,7 @@
         "kind": "photo",
         "width": null,
         "height": null,
+        "caption": null,
         "license": "Licencia no verificada",
         "licenseUrl": null,
         "author": null,
@@ -236,7 +261,12 @@
         "sourceUrl": "https://1000logos.net/deportivo-la-coruna-logo/",
         "origin": "other",
         "verifiedAt": "2026-11-08",
-        "status": "pending_verification"
+        "status": "pending_verification",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       }
     },
     {
@@ -251,6 +281,7 @@
         "kind": "photo",
         "width": null,
         "height": null,
+        "caption": null,
         "license": "Licencia no verificada",
         "licenseUrl": null,
         "author": null,
@@ -258,7 +289,12 @@
         "sourceUrl": "https://1000logos.net/deportivo-la-coruna-logo/",
         "origin": "other",
         "verifiedAt": "2026-11-08",
-        "status": "pending_verification"
+        "status": "pending_verification",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       }
     },
     {
@@ -273,6 +309,7 @@
         "kind": "photo",
         "width": null,
         "height": null,
+        "caption": null,
         "license": "Licencia no verificada",
         "licenseUrl": null,
         "author": null,
@@ -280,7 +317,12 @@
         "sourceUrl": "https://1000logos.net/deportivo-la-coruna-logo/",
         "origin": "other",
         "verifiedAt": "2026-11-08",
-        "status": "pending_verification"
+        "status": "pending_verification",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       }
     },
     {
@@ -295,6 +337,7 @@
         "kind": "photo",
         "width": null,
         "height": null,
+        "caption": null,
         "license": "Licencia no verificada",
         "licenseUrl": null,
         "author": null,
@@ -302,7 +345,12 @@
         "sourceUrl": "https://1000logos.net/deportivo-la-coruna-logo/",
         "origin": "other",
         "verifiedAt": "2026-11-08",
-        "status": "pending_verification"
+        "status": "pending_verification",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       }
     },
     {
@@ -317,6 +365,7 @@
         "kind": "photo",
         "width": null,
         "height": null,
+        "caption": null,
         "license": "Licencia no verificada",
         "licenseUrl": null,
         "author": null,
@@ -324,7 +373,12 @@
         "sourceUrl": "https://1000logos.net/deportivo-la-coruna-logo/",
         "origin": "other",
         "verifiedAt": "2026-11-08",
-        "status": "pending_verification"
+        "status": "pending_verification",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       }
     },
     {
@@ -339,6 +393,7 @@
         "kind": "photo",
         "width": null,
         "height": null,
+        "caption": null,
         "license": "Licencia no verificada",
         "licenseUrl": null,
         "author": null,
@@ -346,7 +401,12 @@
         "sourceUrl": "https://1000logos.net/deportivo-la-coruna-logo/",
         "origin": "other",
         "verifiedAt": "2026-11-08",
-        "status": "pending_verification"
+        "status": "pending_verification",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       }
     },
     {
@@ -361,6 +421,7 @@
         "kind": "photo",
         "width": null,
         "height": null,
+        "caption": null,
         "license": "Licencia no verificada",
         "licenseUrl": null,
         "author": null,
@@ -368,7 +429,12 @@
         "sourceUrl": "https://1000logos.net/deportivo-la-coruna-logo/",
         "origin": "other",
         "verifiedAt": "2026-11-08",
-        "status": "pending_verification"
+        "status": "pending_verification",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       }
     },
     {
@@ -383,6 +449,7 @@
         "kind": "photo",
         "width": null,
         "height": null,
+        "caption": null,
         "license": "Licencia no verificada",
         "licenseUrl": null,
         "author": null,
@@ -390,7 +457,12 @@
         "sourceUrl": "https://1000logos.net/deportivo-la-coruna-logo/",
         "origin": "other",
         "verifiedAt": "2026-11-08",
-        "status": "pending_verification"
+        "status": "pending_verification",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       }
     },
     {
@@ -405,6 +477,7 @@
         "kind": "photo",
         "width": null,
         "height": null,
+        "caption": null,
         "license": "Licencia no verificada",
         "licenseUrl": null,
         "author": null,
@@ -412,7 +485,12 @@
         "sourceUrl": "https://1000logos.net/deportivo-la-coruna-logo/",
         "origin": "other",
         "verifiedAt": "2026-11-08",
-        "status": "pending_verification"
+        "status": "pending_verification",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       }
     },
     {
@@ -427,6 +505,7 @@
         "kind": "photo",
         "width": null,
         "height": null,
+        "caption": null,
         "license": "Licencia no verificada",
         "licenseUrl": null,
         "author": null,
@@ -434,7 +513,12 @@
         "sourceUrl": "https://1000logos.net/deportivo-la-coruna-logo/",
         "origin": "other",
         "verifiedAt": "2026-11-08",
-        "status": "pending_verification"
+        "status": "pending_verification",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       }
     },
     {
@@ -449,6 +533,7 @@
         "kind": "photo",
         "width": null,
         "height": null,
+        "caption": null,
         "license": "Licencia no verificada",
         "licenseUrl": null,
         "author": null,
@@ -456,7 +541,12 @@
         "sourceUrl": "https://1000logos.net/deportivo-la-coruna-logo/",
         "origin": "other",
         "verifiedAt": "2026-11-08",
-        "status": "pending_verification"
+        "status": "pending_verification",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       }
     },
     {
@@ -471,6 +561,7 @@
         "kind": "photo",
         "width": null,
         "height": null,
+        "caption": null,
         "license": "Licencia no verificada",
         "licenseUrl": null,
         "author": null,
@@ -478,7 +569,12 @@
         "sourceUrl": "https://1000logos.net/deportivo-la-coruna-logo/",
         "origin": "other",
         "verifiedAt": "2026-11-08",
-        "status": "pending_verification"
+        "status": "pending_verification",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       }
     },
     {
@@ -493,6 +589,7 @@
         "kind": "photo",
         "width": null,
         "height": null,
+        "caption": null,
         "license": "Licencia no verificada",
         "licenseUrl": null,
         "author": null,
@@ -500,7 +597,12 @@
         "sourceUrl": "https://www.rcdeportivo.es/es/identidad-corporativa",
         "origin": "club_official",
         "verifiedAt": "2026-11-08",
-        "status": "pending_verification"
+        "status": "pending_verification",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       }
     }
   ],
@@ -563,6 +665,7 @@
             "kind": "photo",
             "width": 800,
             "height": 1067,
+            "caption": null,
             "license": "CC0",
             "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
             "author": "Magno2002",
@@ -570,7 +673,12 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camisetavicenteceleiro.jpg",
             "origin": "commons",
             "verifiedAt": "2026-11-08",
-            "status": "verified"
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
           }
         }
       ]
@@ -804,6 +912,7 @@
             "kind": "photo",
             "width": 800,
             "height": 1067,
+            "caption": null,
             "license": "CC0",
             "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
             "author": "Magno2002",
@@ -811,7 +920,12 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camisetadjalminhaliga9900.jpg",
             "origin": "commons",
             "verifiedAt": "2026-11-08",
-            "status": "verified"
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
           }
         }
       ]
@@ -1330,6 +1444,7 @@
             "kind": "photo",
             "width": null,
             "height": null,
+            "caption": null,
             "license": "Derechos reservados",
             "licenseUrl": null,
             "author": null,
@@ -1337,7 +1452,12 @@
             "sourceUrl": "https://deportienda.es/products/camiseta-primera-equipacion-2026-2027",
             "origin": "club_official",
             "verifiedAt": "2026-11-08",
-            "status": "verified"
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
           }
         },
         {
@@ -1633,6 +1753,7 @@
         "kind": "photo",
         "width": 1000,
         "height": 562,
+        "caption": "Vista aérea del estadio, la playa de Riazor y la Torre de Hércules.",
         "license": "Uso editorial del club (sin licencia de reutilización)",
         "licenseUrl": null,
         "author": null,
@@ -1641,8 +1762,12 @@
         "origin": "club_official",
         "verifiedAt": "2026-11-24",
         "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null,
         "id": "vista-aerea",
-        "caption": "Vista aérea del estadio, la playa de Riazor y la Torre de Hércules.",
         "category": "exterior",
         "featured": true
       },
@@ -1651,6 +1776,7 @@
         "kind": "photo",
         "width": 1000,
         "height": 562,
+        "caption": "Gradas y césped de Abanca-Riazor en un día de sol.",
         "license": "Uso editorial del club (sin licencia de reutilización)",
         "licenseUrl": null,
         "author": null,
@@ -1659,8 +1785,12 @@
         "origin": "club_official",
         "verifiedAt": "2026-11-24",
         "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null,
         "id": "gradas-sol",
-        "caption": "Gradas y césped de Abanca-Riazor en un día de sol.",
         "category": "stands",
         "featured": false
       },
@@ -1669,6 +1799,7 @@
         "kind": "photo",
         "width": 1280,
         "height": 960,
+        "caption": "El estadio desde el paseo marítimo y la playa de Riazor.",
         "license": "CC BY-SA 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
         "author": "sporras",
@@ -1677,8 +1808,12 @@
         "origin": "commons",
         "verifiedAt": "2026-11-24",
         "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null,
         "id": "paseo-maritimo",
-        "caption": "El estadio desde el paseo marítimo y la playa de Riazor.",
         "category": "exterior",
         "featured": false
       },
@@ -1687,6 +1822,7 @@
         "kind": "photo",
         "width": 1280,
         "height": 960,
+        "caption": "El estadio en la década de 2000, antes de la reforma de la cubierta.",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "author": "Albert galiza",
@@ -1695,8 +1831,12 @@
         "origin": "commons",
         "verifiedAt": "2026-11-24",
         "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null,
         "id": "interior-anterior",
-        "caption": "El estadio en la década de 2000, antes de la reforma de la cubierta.",
         "category": "stands",
         "featured": false
       },
@@ -1705,6 +1845,7 @@
         "kind": "photo",
         "width": 1280,
         "height": 720,
+        "caption": "Panorámica del estadio con la Torre de Hércules al fondo.",
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
         "author": "HausOf_Diegoo",
@@ -1713,8 +1854,12 @@
         "origin": "commons",
         "verifiedAt": "2026-11-24",
         "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null,
         "id": "panoramica-nublada",
-        "caption": "Panorámica del estadio con la Torre de Hércules al fondo.",
         "category": "exterior",
         "featured": false
       },
@@ -1723,6 +1868,7 @@
         "kind": "photo",
         "width": 1000,
         "height": 666,
+        "caption": "Interior del estadio con la cubierta renovada.",
         "license": "Uso editorial del club (sin licencia de reutilización)",
         "licenseUrl": null,
         "author": null,
@@ -1731,8 +1877,12 @@
         "origin": "club_official",
         "verifiedAt": "2026-11-24",
         "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null,
         "id": "cubierta-renovada",
-        "caption": "Interior del estadio con la cubierta renovada.",
         "category": "interior",
         "featured": false
       },
@@ -1741,6 +1891,7 @@
         "kind": "photo",
         "width": 1280,
         "height": 960,
+        "caption": "Partido nocturno en Riazor.",
         "license": "CC BY-SA 2.5 es",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/es/deed.en",
         "author": "Beninho",
@@ -1749,8 +1900,12 @@
         "origin": "commons",
         "verifiedAt": "2026-11-24",
         "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null,
         "id": "partido-nocturno",
-        "caption": "Partido nocturno en Riazor.",
         "category": "pitch",
         "featured": false
       },
@@ -1759,6 +1914,7 @@
         "kind": "photo",
         "width": 1000,
         "height": 1250,
+        "caption": "Vestuario del primer equipo.",
         "license": "Uso editorial del club (sin licencia de reutilización)",
         "licenseUrl": null,
         "author": null,
@@ -1767,8 +1923,12 @@
         "origin": "club_official",
         "verifiedAt": "2026-11-24",
         "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null,
         "id": "vestuario",
-        "caption": "Vestuario del primer equipo.",
         "category": "facilities",
         "featured": false
       },
@@ -1777,6 +1937,7 @@
         "kind": "photo",
         "width": 1000,
         "height": 666,
+        "caption": "Sala de prensa.",
         "license": "Uso editorial del club (sin licencia de reutilización)",
         "licenseUrl": null,
         "author": null,
@@ -1785,8 +1946,12 @@
         "origin": "club_official",
         "verifiedAt": "2026-11-24",
         "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null,
         "id": "sala-prensa-foto",
-        "caption": "Sala de prensa.",
         "category": "facilities",
         "featured": false
       },
@@ -1795,6 +1960,7 @@
         "kind": "photo",
         "width": 1000,
         "height": 666,
+        "caption": "Palco VIP con vistas al terreno de juego.",
         "license": "Uso editorial del club (sin licencia de reutilización)",
         "licenseUrl": null,
         "author": null,
@@ -1803,8 +1969,12 @@
         "origin": "club_official",
         "verifiedAt": "2026-11-24",
         "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null,
         "id": "palco-vip",
-        "caption": "Palco VIP con vistas al terreno de juego.",
         "category": "facilities",
         "featured": false
       },
@@ -1813,6 +1983,7 @@
         "kind": "photo",
         "width": 1280,
         "height": 1920,
+        "caption": "Monumento a la Copa del Mundo de 1982.",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "author": "Spirovski",
@@ -1821,8 +1992,12 @@
         "origin": "commons",
         "verifiedAt": "2026-11-24",
         "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null,
         "id": "monumento-mundial-82",
-        "caption": "Monumento a la Copa del Mundo de 1982.",
         "category": "history",
         "featured": false
       },
@@ -1831,6 +2006,7 @@
         "kind": "photo",
         "width": 1280,
         "height": 720,
+        "caption": "Placa conmemorativa de la construcción y ampliaciones del estadio.",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "author": "Jglamela",
@@ -1839,8 +2015,12 @@
         "origin": "commons",
         "verifiedAt": "2026-11-24",
         "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null,
         "id": "placa-conmemorativa",
-        "caption": "Placa conmemorativa de la construcción y ampliaciones del estadio.",
         "category": "history",
         "featured": false
       },
@@ -1849,6 +2029,7 @@
         "kind": "photo",
         "width": 1000,
         "height": 666,
+        "caption": "Trofeos del club expuestos en la tienda oficial.",
         "license": "Uso editorial del club (sin licencia de reutilización)",
         "licenseUrl": null,
         "author": null,
@@ -1857,8 +2038,12 @@
         "origin": "club_official",
         "verifiedAt": "2026-11-24",
         "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null,
         "id": "trofeos",
-        "caption": "Trofeos del club expuestos en la tienda oficial.",
         "category": "history",
         "featured": false
       }
@@ -1882,6 +2067,7 @@
         "kind": "photo",
         "width": 5294,
         "height": 3529,
+        "caption": null,
         "license": "Uso editorial del club (sin licencia de reutilización)",
         "licenseUrl": null,
         "author": null,
@@ -1889,13 +2075,19 @@
         "sourceUrl": "https://www.rcdeportivo.es/es/museo-and-tour",
         "origin": "club_official",
         "verifiedAt": "2026-11-26",
-        "status": "verified"
+        "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       },
       {
         "url": "https://scdn.ovixia.app/images/scn1tr4b/production/58b99edb86e77dc75fb30fa2c983a97865c5674d-4096x2732.jpg?w=800&auto=format",
         "kind": "photo",
         "width": 4096,
         "height": 2732,
+        "caption": null,
         "license": "Uso editorial del club (sin licencia de reutilización)",
         "licenseUrl": null,
         "author": null,
@@ -1903,13 +2095,19 @@
         "sourceUrl": "https://www.rcdeportivo.es/es/museo-and-tour",
         "origin": "club_official",
         "verifiedAt": "2026-11-26",
-        "status": "verified"
+        "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       },
       {
         "url": "https://scdn.ovixia.app/images/scn1tr4b/production/360482badead38267b1da7e0351837bd17563287-7319x3947.jpg?rect=276,0,4620,3947&w=800&auto=format",
         "kind": "photo",
         "width": 4620,
         "height": 3947,
+        "caption": null,
         "license": "Uso editorial del club (sin licencia de reutilización)",
         "licenseUrl": null,
         "author": null,
@@ -1917,13 +2115,19 @@
         "sourceUrl": "https://www.rcdeportivo.es/es/museo-and-tour",
         "origin": "club_official",
         "verifiedAt": "2026-11-26",
-        "status": "verified"
+        "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       },
       {
         "url": "https://scdn.ovixia.app/images/scn1tr4b/production/7ec015704ca58f7b7f42cfab0152cdc2bc422dba-6530x4355.jpg?rect=1020,390,3646,3965&w=800&auto=format",
         "kind": "photo",
         "width": 3646,
         "height": 3965,
+        "caption": null,
         "license": "Uso editorial del club (sin licencia de reutilización)",
         "licenseUrl": null,
         "author": null,
@@ -1931,13 +2135,19 @@
         "sourceUrl": "https://www.rcdeportivo.es/es/museo-and-tour",
         "origin": "club_official",
         "verifiedAt": "2026-11-26",
-        "status": "verified"
+        "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       },
       {
         "url": "https://scdn.ovixia.app/images/scn1tr4b/production/571bbd75c6d7b089840f799a221f28c648ec22ea-5819x3273.jpg?w=800&auto=format",
         "kind": "photo",
         "width": 5819,
         "height": 3273,
+        "caption": null,
         "license": "Uso editorial del club (sin licencia de reutilización)",
         "licenseUrl": null,
         "author": null,
@@ -1945,13 +2155,19 @@
         "sourceUrl": "https://www.rcdeportivo.es/es/museo-and-tour",
         "origin": "club_official",
         "verifiedAt": "2026-11-26",
-        "status": "verified"
+        "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       },
       {
         "url": "https://scdn.ovixia.app/images/scn1tr4b/production/0bb14af1-b571-4472-afb9-6e96f3b25071-4929x6161.jpg?rect=168,0,4570,6161&w=800&auto=format",
         "kind": "photo",
         "width": 4570,
         "height": 6161,
+        "caption": null,
         "license": "Uso editorial del club (sin licencia de reutilización)",
         "licenseUrl": null,
         "author": null,
@@ -1959,7 +2175,12 @@
         "sourceUrl": "https://www.rcdeportivo.es/es/museo-and-tour",
         "origin": "club_official",
         "verifiedAt": "2026-11-26",
-        "status": "verified"
+        "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       }
     ],
     "prices": [
@@ -2004,6 +2225,7 @@
             "kind": "photo",
             "width": 4620,
             "height": 3947,
+            "caption": null,
             "license": "Uso editorial del club (sin licencia de reutilización)",
             "licenseUrl": null,
             "author": null,
@@ -2011,7 +2233,12 @@
             "sourceUrl": "https://www.rcdeportivo.es/es/museo-and-tour",
             "origin": "club_official",
             "verifiedAt": "2026-11-26",
-            "status": "verified"
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
           }
         ],
         "sourceUrl": "https://www.rcdeportivo.es/es/noticias/inaugurado-el-depor-museo-and-tour-primer-museo-deportivo-de-galicia",
@@ -2037,6 +2264,7 @@
             "kind": "photo",
             "width": 4096,
             "height": 2732,
+            "caption": null,
             "license": "Uso editorial del club (sin licencia de reutilización)",
             "licenseUrl": null,
             "author": null,
@@ -2044,7 +2272,12 @@
             "sourceUrl": "https://www.rcdeportivo.es/es/museo-and-tour",
             "origin": "club_official",
             "verifiedAt": "2026-11-26",
-            "status": "verified"
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
           }
         ],
         "sourceUrl": "https://www.rcdeportivo.es/es/noticias/inaugurado-el-depor-museo-and-tour-primer-museo-deportivo-de-galicia",
@@ -2126,6 +2359,7 @@
         "kind": "photo",
         "width": 6000,
         "height": 4000,
+        "caption": "Campo de entrenamiento al atardecer",
         "license": "Uso editorial del club (sin licencia de reutilización)",
         "licenseUrl": null,
         "author": null,
@@ -2134,8 +2368,12 @@
         "origin": "club_official",
         "verifiedAt": "2026-11-26",
         "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null,
         "id": "abegondo-campo-atardecer",
-        "caption": "Campo de entrenamiento al atardecer",
         "category": "pitches"
       },
       {
@@ -2143,6 +2381,7 @@
         "kind": "photo",
         "width": 5917,
         "height": 3945,
+        "caption": "Campo con grada",
         "license": "Uso editorial del club (sin licencia de reutilización)",
         "licenseUrl": null,
         "author": null,
@@ -2151,8 +2390,12 @@
         "origin": "club_official",
         "verifiedAt": "2026-11-26",
         "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null,
         "id": "abegondo-campo-grada",
-        "caption": "Campo con grada",
         "category": "pitches"
       },
       {
@@ -2160,6 +2403,7 @@
         "kind": "photo",
         "width": 12407,
         "height": 8271,
+        "caption": "Panorámica del campo al atardecer",
         "license": "Uso editorial del club (sin licencia de reutilización)",
         "licenseUrl": null,
         "author": null,
@@ -2168,8 +2412,12 @@
         "origin": "club_official",
         "verifiedAt": "2026-11-26",
         "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null,
         "id": "abegondo-panoramica",
-        "caption": "Panorámica del campo al atardecer",
         "category": "pitches"
       },
       {
@@ -2177,6 +2425,7 @@
         "kind": "photo",
         "width": 2048,
         "height": 1365,
+        "caption": "Gimnasio del Dépor Training Center",
         "license": "Uso editorial del club (sin licencia de reutilización)",
         "licenseUrl": null,
         "author": null,
@@ -2185,8 +2434,12 @@
         "origin": "club_official",
         "verifiedAt": "2026-11-26",
         "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null,
         "id": "abegondo-gimnasio",
-        "caption": "Gimnasio del Dépor Training Center",
         "category": "facilities"
       },
       {
@@ -2194,6 +2447,7 @@
         "kind": "photo",
         "width": 8192,
         "height": 5464,
+        "caption": "Placas solares en la cubierta",
         "license": "Uso editorial del club (sin licencia de reutilización)",
         "licenseUrl": null,
         "author": null,
@@ -2202,8 +2456,12 @@
         "origin": "club_official",
         "verifiedAt": "2026-11-26",
         "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null,
         "id": "abegondo-sostenibilidad",
-        "caption": "Placas solares en la cubierta",
         "category": "facilities"
       },
       {
@@ -2211,6 +2469,7 @@
         "kind": "photo",
         "width": 2048,
         "height": 1366,
+        "caption": "Vestuario del primer equipo",
         "license": "Uso editorial del club (sin licencia de reutilización)",
         "licenseUrl": null,
         "author": null,
@@ -2219,8 +2478,12 @@
         "origin": "club_official",
         "verifiedAt": "2026-11-26",
         "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null,
         "id": "abegondo-vestuario",
-        "caption": "Vestuario del primer equipo",
         "category": "buildings"
       },
       {
@@ -2228,6 +2491,7 @@
         "kind": "photo",
         "width": 2048,
         "height": 1366,
+        "caption": "Interior de las instalaciones",
         "license": "Uso editorial del club (sin licencia de reutilización)",
         "licenseUrl": null,
         "author": null,
@@ -2236,8 +2500,12 @@
         "origin": "club_official",
         "verifiedAt": "2026-11-26",
         "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null,
         "id": "abegondo-pasillo",
-        "caption": "Interior de las instalaciones",
         "category": "buildings"
       },
       {
@@ -2245,6 +2513,7 @@
         "kind": "photo",
         "width": 1024,
         "height": 665,
+        "caption": "Entrenamiento en la Cidade Deportiva de Abegondo",
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
         "author": "Borja Vilas",
@@ -2253,8 +2522,12 @@
         "origin": "commons",
         "verifiedAt": "2026-11-26",
         "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null,
         "id": "abegondo-entrenamiento",
-        "caption": "Entrenamiento en la Cidade Deportiva de Abegondo",
         "category": "pitches"
       }
     ],
@@ -2304,6 +2577,7 @@
           "kind": "photo",
           "width": 5917,
           "height": 3945,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2311,7 +2585,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/depor-training-center",
           "origin": "club_official",
           "verifiedAt": "2026-11-26",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "sourceUrl": "https://www.rcdeportivo.es/es/noticias/el-depor-presenta-el-depor-training-center-en-abegondo-un-lugar-donde-naceran-vidas-suenos-y-futuro",
         "status": "verified"
@@ -2335,6 +2614,7 @@
           "kind": "photo",
           "width": 2048,
           "height": 1365,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2342,7 +2622,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/depor-training-center",
           "origin": "club_official",
           "verifiedAt": "2026-11-26",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "sourceUrl": "https://populous.com/article/real-deportivo-de-la-coruna-unveils-new-populous-designed-training-center",
         "status": "verified"
@@ -2384,6 +2669,7 @@
           "kind": "photo",
           "width": 8192,
           "height": 5464,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2391,7 +2677,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/depor-training-center",
           "origin": "club_official",
           "verifiedAt": "2026-11-26",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "sourceUrl": "https://www.rcdeportivo.es/es/depor-training-center",
         "status": "verified"
@@ -2417,6 +2708,7 @@
         "kind": "photo",
         "width": 401,
         "height": 600,
+        "caption": null,
         "license": "Uso editorial del club (sin licencia de reutilización)",
         "licenseUrl": null,
         "author": null,
@@ -2424,7 +2716,12 @@
         "sourceUrl": "https://www.rcdeportivo.es/es/consejo-de-administracion",
         "origin": "club_official",
         "verifiedAt": "2026-11-22",
-        "status": "verified"
+        "status": "verified",
+        "youtubeId": null,
+        "channel": null,
+        "title": null,
+        "durationSeconds": null,
+        "thumbnailUrl": null
       },
       "responsibilities": [],
       "since": "2024",
@@ -2443,6 +2740,7 @@
           "kind": "photo",
           "width": 401,
           "height": 600,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2450,7 +2748,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/consejo-de-administracion",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "responsibilities": [],
         "since": "2023",
@@ -2468,6 +2771,7 @@
           "kind": "photo",
           "width": 401,
           "height": 600,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2475,7 +2779,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/consejo-de-administracion",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "responsibilities": [],
         "since": "2022",
@@ -2493,6 +2802,7 @@
           "kind": "photo",
           "width": 401,
           "height": 600,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2500,7 +2810,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/consejo-de-administracion",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "responsibilities": [],
         "since": "2023-07-17",
@@ -2518,6 +2833,7 @@
           "kind": "photo",
           "width": 401,
           "height": 600,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2525,7 +2841,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/consejo-de-administracion",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "responsibilities": [],
         "since": "2024-10-11",
@@ -2543,6 +2864,7 @@
           "kind": "photo",
           "width": 401,
           "height": 600,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2550,7 +2872,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/consejo-de-administracion",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "responsibilities": [],
         "since": "2024-10",
@@ -2602,6 +2929,7 @@
           "kind": "logo",
           "width": 159,
           "height": 27,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2609,7 +2937,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
         "verifiedAt": "2026-11-22",
@@ -2628,6 +2961,7 @@
           "kind": "logo",
           "width": 842,
           "height": 596,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2635,7 +2969,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
         "verifiedAt": "2026-11-22",
@@ -2654,6 +2993,7 @@
           "kind": "logo",
           "width": 1024,
           "height": 581,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2661,7 +3001,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
         "verifiedAt": "2026-11-22",
@@ -2680,6 +3025,7 @@
           "kind": "logo",
           "width": 736,
           "height": 343,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2687,7 +3033,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
         "verifiedAt": "2026-11-22",
@@ -2706,6 +3057,7 @@
           "kind": "logo",
           "width": 529,
           "height": 215,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2713,7 +3065,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
         "verifiedAt": "2026-11-22",
@@ -2732,6 +3089,7 @@
           "kind": "logo",
           "width": 1279,
           "height": 303,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2739,7 +3097,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
         "verifiedAt": "2026-11-22",
@@ -2758,6 +3121,7 @@
           "kind": "logo",
           "width": 427,
           "height": 116,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2765,7 +3129,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
         "verifiedAt": "2026-11-22",
@@ -2784,6 +3153,7 @@
           "kind": "logo",
           "width": 729,
           "height": 280,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2791,7 +3161,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
         "verifiedAt": "2026-11-22",
@@ -2810,6 +3185,7 @@
           "kind": "logo",
           "width": 802,
           "height": 150,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2817,7 +3193,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
         "verifiedAt": "2026-11-22",
@@ -2836,6 +3217,7 @@
           "kind": "logo",
           "width": 691,
           "height": 202,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2843,7 +3225,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
         "verifiedAt": "2026-11-22",
@@ -2862,6 +3249,7 @@
           "kind": "logo",
           "width": 504,
           "height": 214,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2869,7 +3257,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
         "verifiedAt": "2026-11-22",
@@ -2888,6 +3281,7 @@
           "kind": "logo",
           "width": 527,
           "height": 128,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2895,7 +3289,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
         "verifiedAt": "2026-11-22",
@@ -2914,6 +3313,7 @@
           "kind": "logo",
           "width": 400,
           "height": 126,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2921,7 +3321,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
         "verifiedAt": "2026-11-22",
@@ -2940,6 +3345,7 @@
           "kind": "logo",
           "width": 302,
           "height": 148,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2947,7 +3353,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
         "verifiedAt": "2026-11-22",
@@ -2966,6 +3377,7 @@
           "kind": "logo",
           "width": 426,
           "height": 179,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2973,7 +3385,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
         "verifiedAt": "2026-11-22",
@@ -2992,6 +3409,7 @@
           "kind": "logo",
           "width": 528,
           "height": 88,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -2999,7 +3417,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
         "verifiedAt": "2026-11-22",
@@ -3018,6 +3441,7 @@
           "kind": "logo",
           "width": 703,
           "height": 169,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -3025,7 +3449,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
         "verifiedAt": "2026-11-22",
@@ -3044,6 +3473,7 @@
           "kind": "logo",
           "width": 814,
           "height": 233,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -3051,7 +3481,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
         "verifiedAt": "2026-11-22",
@@ -3070,6 +3505,7 @@
           "kind": "logo",
           "width": 460,
           "height": 218,
+          "caption": null,
           "license": "Uso editorial del club (sin licencia de reutilización)",
           "licenseUrl": null,
           "author": null,
@@ -3077,7 +3513,12 @@
           "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
           "origin": "club_official",
           "verifiedAt": "2026-11-22",
-          "status": "verified"
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
         },
         "sourceUrl": "https://www.rcdeportivo.es/es/sponsors",
         "verifiedAt": "2026-11-22",
@@ -3156,33 +3597,33 @@
   "rivalries": [
     {
       "rival": "RC Celta de Vigo",
-      "description": "El derbi gallego. Primer enfrentamiento en el campeonato gallego de 1923; es el partido más repetido y tenso del fútbol gallego.",
+      "description": "El derbi gallego. BDFutbol documenta 133 enfrentamientos oficiales, el cruce más repetido de esta selección, desde el campeonato gallego de 1923 hasta el último duelo en Primera División en 2018.",
       "sinceYear": 1923
     },
     {
       "rival": "SD Compostela",
-      "description": "Rivalidad gallega de los años noventa; ambos clubes coincidieron en Primera División en la temporada 1994-95.",
-      "sinceYear": null
+      "description": "Rivalidad gallega de los años noventa. Ambos clubes coincidieron en Primera División en la temporada 1994-95 y BDFutbol recoge 11 enfrentamientos oficiales.",
+      "sinceYear": 1980
     },
     {
       "rival": "Real Oviedo",
-      "description": "Enfrentamientos históricos en Primera y Segunda División.",
-      "sinceYear": null
+      "description": "Rivalidad histórica entre dos clubes con pasado en Primera División. BDFutbol recoge 99 enfrentamientos oficiales en Primera, Segunda y Copa.",
+      "sinceYear": 1928
     },
     {
       "rival": "Real Sporting de Gijón",
-      "description": "Rivalidad deportiva del norte; enfrentamientos históricos en Primera y Segunda División.",
-      "sinceYear": null
+      "description": "Rivalidad deportiva del norte. Los 96 enfrentamientos oficiales incluyen la semifinal de Copa de 1995 que el Deportivo acabaría ganando por 2-1 global.",
+      "sinceYear": 1927
     },
     {
       "rival": "Racing Club de Ferrol",
-      "description": "Derbi gallego; enfrentamientos en Segunda y Segunda División B.",
-      "sinceYear": null
+      "description": "Derbi gallego. Racing y Deportivo se han enfrentado 41 veces en Segunda, Segunda B, 1ª RFEF y Copa, con una eliminatoria de 1985 que el Deportivo remontó tras perder 2-0 la ida.",
+      "sinceYear": 1934
     },
     {
       "rival": "CD Lugo",
-      "description": "Rival gallego; enfrentamientos en Segunda y Segunda División B.",
-      "sinceYear": null
+      "description": "Rival gallego. Los 18 enfrentamientos oficiales incluyen el 8-1 de 1981, la mayor goleada del Deportivo en esta rivalidad, y los reencuentros en 1ª RFEF.",
+      "sinceYear": 1976
     }
   ],
   "facts": [

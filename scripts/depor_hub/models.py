@@ -696,7 +696,7 @@ class ClubIdentity(Public):
     contact: ClubContact = Field(default_factory=ClubContact)
 
 
-MediaKind = Literal["photo", "logo", "video", "audio", "document"]
+MediaKind = Literal["photo", "logo", "video", "audio", "document", "newspaper"]
 MediaOrigin = Literal["commons", "club_official", "press", "other"]
 # H2: un dato manual sin contraste suficiente se publica, pero marcado. La UI
 # futura puede ocultarlo o enseñarlo como «pendiente de verificar».
@@ -1275,6 +1275,9 @@ class FinalMatch(Public):
     away: Optional[str] = None
     home_goals: Optional[int] = Field(default=None, ge=0)
     away_goals: Optional[int] = Field(default=None, ge=0)
+    # Marcador global de una eliminatoria a doble partido (por ejemplo, «5–1»).
+    # Para una final única queda null.
+    aggregate: Optional[str] = None
     venue: Optional[str] = None
     referee: Optional[str] = None
     goal_scorers: list[GoalScorer] = Field(default_factory=list)
@@ -1294,6 +1297,11 @@ class TitleSquadMember(Public):
     role: Optional[str] = None
     appearances: Optional[int] = Field(default=None, ge=0)
     goals: Optional[int] = Field(default=None, ge=0)
+    shirt_number: Optional[int] = Field(default=None, ge=0)
+    # Foto del jugador: URL externa (Wikimedia Commons o medio) o `photo` con
+    # licencia y atribución. Si no hay ninguna verificada, la app pinta iniciales.
+    photo_url: Optional[str] = None
+    photo: Optional[MediaRef] = None
 
 
 class TitleEdition(Public):
@@ -1303,21 +1311,35 @@ class TitleEdition(Public):
     contrato añade la edición individual sin romper el bloque legado.
     """
 
+    # Identificador estable para enlazar desde otras pantallas (por ejemplo,
+    # `titulos/copa-del-rey-1995`). No depende de la ficha rica.
+    slug: Optional[str] = Field(default=None, pattern=r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
     competition: str
     year: int = Field(ge=1800, le=2100)
     season: Optional[str] = None
     scope: Optional[TitleScope] = None
     status: DataStatus = "pending_verification"
+    # Solo los títulos reconocidos oficialmente por la RFEF; el resto se agrupa
+    # bajo «Otros títulos» en la app.
+    official: bool = False
+    headline: Optional[str] = None
     # Enlace explícito a `title-details/<slug>.json` cuando la edición tiene
     # ficha rica publicada. Null = la lista muestra la tarjeta compacta.
     detail_slug: Optional[str] = Field(
         default=None, pattern=r"^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    )
+    # Identificador de YouTube del resumen oficial. Null = el bloque se oculta.
+    highlights_video_id: Optional[str] = Field(
+        default=None, pattern=r"^[A-Za-z0-9_-]{11}$"
     )
     coach: Optional[str] = None
     coach_provenance: Optional[Provenance] = None
     final_match: Optional[FinalMatch] = None
     top_scorers: list[GoalScorer] = Field(default_factory=list)
     squad: list[TitleSquadMember] = Field(default_factory=list)
+    # Once inicial documentado de la final o del partido decisivo. Cada jugador
+    # puede llevar dorsal y foto; sin foto se muestran sus iniciales.
+    lineup: list[TitleSquadMember] = Field(default_factory=list)
     squad_provenance: Optional[Provenance] = None
     media: list[MediaRef] = Field(default_factory=list)
     note: Optional[str] = None

@@ -6,7 +6,26 @@
   "status": "verified",
   "headline": "El partido que cerró el primer título de Liga",
   "summary": "El Deportivo llegó a la última jornada como líder y dependía de sí mismo. Ganó al Espanyol en Riazor con dos goles en la primera media hora, de Donato y Makaay, y cerró el primer campeonato de Liga de su historia.",
-  "hero": null,
+  "hero": {
+    "url": "https://scdn.ovixia.app/images/scn1tr4b/production/e5a76abf5dd7843253571e3d7de610a1519af98d-662x441.png",
+    "kind": "photo",
+    "width": null,
+    "height": null,
+    "caption": "El Deportivo, campeón de Liga, ante el Espanyol en Riazor.",
+    "license": "Todos los derechos reservados (RC Deportivo)",
+    "licenseUrl": null,
+    "author": "RC Deportivo",
+    "credit": "RC Deportivo",
+    "sourceUrl": "https://www.rcdeportivo.es/es/trofeos",
+    "origin": "club_official",
+    "verifiedAt": "2026-12-09",
+    "status": "verified",
+    "youtubeId": null,
+    "channel": null,
+    "title": null,
+    "durationSeconds": null,
+    "thumbnailUrl": null
+  },
   "records": [
     {
       "label": "Puntos",
@@ -36,6 +55,7 @@
       "away": "RCD Espanyol",
       "homeGoals": 2,
       "awayGoals": 0,
+      "aggregate": null,
       "venue": "Estadio de Riazor, A Coruña",
       "referee": "José María García-Aranda",
       "goalScorers": [
@@ -277,11 +297,47 @@
     "provenance": {
       "source": "Wikipedia (temporada 1999-2000) contrastado con BDFutbol",
       "confidence": "verified",
-      "capturedAt": "2026-11-29"
+      "capturedAt": "2026-11-29",
+      "url": null
     }
   },
-  "videos": [],
-  "photos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "videoId": "qWn-5i3JRJs",
+      "title": "Deportivo 2-0 Espanyol | Goles | El Depor, campeón de Liga 99/00",
+      "channel": "Alberto Amorín",
+      "durationSeconds": null,
+      "thumbnailUrl": "https://i.ytimg.com/vi/qWn-5i3JRJs/hqdefault.jpg",
+      "publishedAt": null,
+      "official": false,
+      "sourceUrl": "https://www.youtube.com/watch?v=qWn-5i3JRJs",
+      "status": "verified",
+      "capturedAt": "2026-12-09"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://scdn.ovixia.app/images/scn1tr4b/production/e5a76abf5dd7843253571e3d7de610a1519af98d-662x441.png",
+      "kind": "photo",
+      "width": null,
+      "height": null,
+      "caption": "El Deportivo, campeón de Liga, ante el Espanyol en Riazor.",
+      "license": "Todos los derechos reservados (RC Deportivo)",
+      "licenseUrl": null,
+      "author": "RC Deportivo",
+      "credit": "RC Deportivo",
+      "sourceUrl": "https://www.rcdeportivo.es/es/trofeos",
+      "origin": "club_official",
+      "verifiedAt": "2026-12-09",
+      "status": "verified",
+      "youtubeId": null,
+      "channel": null,
+      "title": null,
+      "durationSeconds": null,
+      "thumbnailUrl": null
+    }
+  ],
   "press": [],
   "curiosities": [
     {
@@ -294,7 +350,8 @@
   "provenance": {
     "source": "BDFutbol (acta, alineaciones y goleadores) y Wikipedia (temporada)",
     "confidence": "verified",
-    "capturedAt": "2026-11-29"
+    "capturedAt": "2026-11-29",
+    "url": null
   },
-  "updatedAt": "2026-11-30T16:02:31Z"
+  "updatedAt": "2026-12-09T16:11:43Z"
 }

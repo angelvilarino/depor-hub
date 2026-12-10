@@ -52,6 +52,7 @@ anthems:
     audio_url: null
     media:
       url: https://www.youtube.com/watch?v=mM8hILp6G8c
+      youtube_id: mM8hILp6G8c
       kind: video
       origin: club_official
       status: verified
@@ -114,6 +115,7 @@ anthems:
     audio_url: null
     media:
       url: https://www.youtube.com/watch?v=75fs6Wh-mk0
+      youtube_id: 75fs6Wh-mk0
       kind: video
       origin: other
       status: pending_verification
@@ -147,6 +149,7 @@ anthems:
     audio_url: null
     media:
       url: https://www.youtube.com/watch?v=TDuYKsOZ-x4
+      youtube_id: TDuYKsOZ-x4
       kind: video
       origin: other
       status: pending_verification

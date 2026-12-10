@@ -12,7 +12,7 @@ Depor Hub es un proyecto de aficionados sin vinculación oficial con el Real Clu
 | `react-native-gesture-handler` | 3.3.0 | MIT | Gesto táctil del gráfico; versión recomendada por el mapa local del SDK 58 |
 | `react-native-reanimated` / `react-native-worklets` | 4.7.1 / 0.13.0 | MIT | Movimiento reducible y guía animada |
 | `expo-font`, `expo-linear-gradient`, `expo-image` | SDK 58 | MIT | Fuentes, tarjetas Cartel y miniaturas con caché |
-| `react-native-webview` | 14.0.1 | MIT | Reproductor de YouTube embebido y perezoso de himnos, fichas de título y partidos míticos de rivalidades (ADR 0037, 0041 y 0044) |
+| `react-native-webview` | 14.0.1 | MIT | Reproductor de YouTube embebido y perezoso de himnos, fichas de título y partidos míticos de rivalidades (ADR 0048, 0041 y 0044) |
 | `@react-native-community/netinfo` | 12.0.1 | MIT | Estado de conexión |
 | Resto de dependencias npm | según `package-lock.json` | MIT / Apache-2.0 / BSD | Se consultan en su paquete |
 
@@ -27,17 +27,17 @@ El texto completo de la licencia MIT de la plantilla está en `apps/mobile/LICEN
 | **football-data.org** | Términos del plan gratuito; datos de terceros | Pie de Home y `meta.json` (`source`) |
 | **BDFutbol** | HTML público; reutilización pendiente de revisión. Solo se guardan hechos (balance y cruces), no se redistribuye el HTML | «Histórico · BDFutbol» con enlace a `vs.php` |
 | **Open-Meteo** | **CC BY 4.0** | «Datos: Open-Meteo» junto a la previsión |
-| **Wikipedia / Wikidata / Commons** | CC BY-SA / CC0 según la ficha | Fichas de jugador, entrenador y escudos (ADR 0008, 0009, 0012) |
+| **Wikipedia / Wikidata / Commons** | CC BY-SA / CC0 según la ficha | Fichas de jugador, entrenador, escudos y retratos del once de los títulos (ADR 0049) |
 | **Web oficial del club** | Uso editorial; sin licencia de reutilización | Crédito «© RC Deportivo de La Coruña» en las fotos |
 | **RSS/Atom de medios y YouTube** | Solo titular, enlace, fecha, miniatura y resumen tal como los publica el feed | Nombre del medio y enlace al original |
-| **Letras de himnos** | Uso editorial; `lyricsRights.status = unknown` hasta permiso expreso | Autoría, titulares y nota en `club.json` (`lyricsRights`) y en la ficha |
+| **Letras de himnos** | Datos conservados en el contrato por compatibilidad; desde la ADR 0048 la app no las muestra ni las comparte | Autoría, titulares y nota en `club.json` (`lyricsRights`) y en la ficha del himno |
 | **Vídeos de YouTube** | Reproducción embebida desde `youtube-nocookie.com`; solo se carga tras consentimiento explícito y un toque. No se descargan ni copian los vídeos | `credit` del canal y enlace «Abrir en YouTube» |
 | **Miniaturas de YouTube** | Se enlazan desde `i.ytimg.com`; no se copian al repositorio | Portada de la ficha y de la lista |
 | **Medios externos nuevos** | Solo URL, licencia y crédito; no se copian binarios | `credit` + enlace a `sourceUrl` |
 
 No se copian binarios de imágenes ni HTML de terceros al repositorio. Las fotos y escudos se enlazan por URL y conservan su crédito. Los datos desconocidos se publican como `null`; no se completan por deducción.
 
-Las tres letras publicadas (`Voa`, `Fillos de Breogán` y `El Rock del Deportivo`) se muestran completas dentro de la app por decisión editorial del responsable del proyecto con fecha **19-nov-2026** (ADR 0037). `club.json` las acompaña de `lyricsRights` con estado `unknown`, titular, nota de uso editorial y `verifiedAt`; la app no las presenta como reutilizables y muestra la atribución y el aviso de riesgo asumido. Si se obtiene permiso, se actualiza el estado y la licencia en `data/manual/club.yml`.
+Las tres letras publicadas (`Voa`, `Fillos de Breogán` y `El Rock del Deportivo`) se conservan en `club.json` con `lyricsRights` y estado `unknown`, titular, nota de uso editorial y `verifiedAt`, pero desde la ADR 0048 la app no las muestra ni las comparte. Si se obtiene permiso, se actualiza el estado y la licencia en `data/manual/club.yml`.
 
 Los tres himnos se reproducen con el reproductor de YouTube sin cookies y solo después de una pulsación. El vídeo de la ficha de la Copa 2002 usa el dominio sin cookies y no se monta hasta aceptar el consentimiento revocable de Ajustes › Vídeos (ADR 0041). Los partidos míticos de rivalidades siguen la misma regla y, además, no piden ni la miniatura remota antes del gesto (ADR 0044); hoy no hay ningún vídeo oficial localizado, así que el bloque no se muestra. Los dos himnos que no proceden del canal oficial se etiquetan como «Vídeo no oficial»; la etiqueta no afirma titularidad ni permiso. La hemeroteca de las fichas solo enlaza al medio y no aloja copias (ADR 0042). La nota de privacidad de YouTube está en «Acerca de».
 

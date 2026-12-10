@@ -2,11 +2,12 @@ import { Stack } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { Animated, StyleSheet, Text, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { ConfidenceBadge } from '@/components/club/Editorial';
-import { PosterCard } from '@/components/design/DesignSystem';
 import { SegmentedControl } from '@/components/SegmentedControl';
+import { Card } from '@/components/Screen';
 import { EmptyState, ErrorState, LoadingState } from '@/components/StateViews';
-import { useTitleDetail } from '@/data/queries';
+import { HeroCard } from '@/components/ui';
+import { useTitleDetail, useTitles } from '@/data/queries';
+import type { TitleEditionT } from '@/data/schemas';
 import {
   availableSections,
   compactHeading,
@@ -16,15 +17,39 @@ import { MatchSection } from '@/features/club/title/MatchSection';
 import { MultimediaSection } from '@/features/club/title/MultimediaSection';
 import { SeasonSection } from '@/features/club/title/SeasonSection';
 import { SummarySection } from '@/features/club/title/SummarySection';
-import { spacing, text, typography } from '@/theme/tokens';
+import { spacing, text } from '@/theme/tokens';
 import { useReducedMotion } from '@/theme/useReducedMotion';
 import { useTheme } from '@/theme/useTheme';
+
+const DEPOR_NAME = /deportivo/i;
+
+/** Marcador editorial: global en eliminatorias a doble partido. */
+function scoreChips(
+  edition: TitleEditionT | null,
+  t: (key: string, values?: Record<string, unknown>) => string,
+): string[] {
+  const match = edition?.finalMatch;
+  if (!match) return [];
+  if (match.aggregate) return [t('club.titulos.aggregateScore', { score: match.aggregate })];
+  if (match.homeGoals !== null && match.awayGoals !== null) {
+    return [`${match.homeGoals}–${match.awayGoals}`];
+  }
+  return [];
+}
+
+function rivalOf(edition: TitleEditionT | null): string | null {
+  const match = edition?.finalMatch;
+  if (!match) return null;
+  if (match.home && DEPOR_NAME.test(match.home)) return match.away;
+  if (match.away && DEPOR_NAME.test(match.away)) return match.home;
+  return null;
+}
 
 /**
  * Ficha rica de una edición del palmarés.
  *
- * - Hero colapsable: la cabecera grande se va con el scroll y una barra
- *   compacta (año · competición) aparece bajo el control segmentado.
+ * - Hero con la mejor foto disponible (la del club o la del trofeo) y el
+ *   marcador de la final como chips.
  * - Las pestañas solo existen para secciones con contenido; con una sola
  *   sección, el control desaparece.
  * - Montaje perezoso: solo se monta la sección activa.
@@ -34,6 +59,11 @@ export function TitleDetailScreen({ slug }: { slug: string | null }) {
   const { colors } = useTheme();
   const reducedMotion = useReducedMotion();
   const query = useTitleDetail(slug);
+  const titles = useTitles();
+  const edition =
+    titles.data?.editions.find(
+      (item) => item.detailSlug === slug || item.slug === slug,
+    ) ?? null;
   // La pestaña se reinicia cuando cambia el slug sin un efecto: se guarda el
   // slug junto a la sección y se deriva `resumen` si ya no coincide.
   const [tab, setTab] = useState<{ slug: string | null; id: TitleSectionId }>({
@@ -120,6 +150,14 @@ export function TitleDetailScreen({ slug }: { slug: string | null }) {
     );
   }
 
+  const heroImage =
+    detail.hero?.url ??
+    edition?.media.find((media) => media.kind === 'photo')?.url ??
+    edition?.media[0]?.url ??
+    null;
+  const chips = scoreChips(edition, t);
+  const rival = rivalOf(edition);
+
   return (
     <View style={styles.root} testID="title-detail-screen">
       {screenOptions}
@@ -127,56 +165,41 @@ export function TitleDetailScreen({ slug }: { slug: string | null }) {
         contentContainerStyle={styles.content}
         onScroll={onScroll}
         scrollEventThrottle={16}
-        stickyHeaderIndices={single ? undefined : [1]}
         style={{ backgroundColor: colors.background }}
         testID="title-detail-scroll"
       >
-        <PosterCard style={styles.hero}>
-          <View style={styles.heroTop}>
-            <Text
-              accessibilityLabel={String(detail.year)}
-              adjustsFontSizeToFit
-              numberOfLines={1}
-              style={{
-                color: colors.poster.accent,
-                fontFamily: typography.numeric,
-                ...text.display,
-              }}
-            >
-              {detail.year}
-            </Text>
-            <ConfidenceBadge status={detail.status} />
-          </View>
-          <Text
-            accessibilityRole="header"
-            style={{
-              color: colors.poster.text,
-              fontFamily: typography.headline,
-              ...text.heading,
-            }}
-          >
-            {detail.competition}
-          </Text>
-          {detail.season ? (
-            <Text style={{ color: colors.poster.muted, ...text.body }}>
-              {t('titleDetail.season')} {detail.season}
-            </Text>
-          ) : null}
-          {detail.headline ? (
-            <Text
-              style={{
-                color: colors.poster.text,
-                fontFamily: typography.headline,
-                ...text.subtitle,
-              }}
-            >
-              {detail.headline}
-            </Text>
-          ) : null}
-          {detail.summary ? (
-            <Text style={{ color: colors.poster.muted, ...text.body }}>{detail.summary}</Text>
-          ) : null}
-        </PosterCard>
+        <HeroCard
+          chips={chips}
+          height={252}
+          image={heroImage}
+          overline={detail.season ? `${detail.year} · ${detail.season}` : String(detail.year)}
+          style={styles.hero}
+          subtitle={detail.headline}
+          testID="title-detail-hero"
+          title={detail.competition}
+        />
+
+        {detail.summary || rival ? (
+          <Card>
+            <View style={styles.summary}>
+              {rival ? (
+                <Text
+                  style={{
+                    color: colors.primary,
+                    ...text.caption,
+                    fontWeight: '800',
+                    letterSpacing: 0.6,
+                  }}
+                >
+                  {t('club.titulos.finalAgainst', { rival }).toUpperCase()}
+                </Text>
+              ) : null}
+              {detail.summary ? (
+                <Text style={{ color: colors.text, ...text.body }}>{detail.summary}</Text>
+              ) : null}
+            </View>
+          </Card>
+        ) : null}
 
         {single ? null : (
           <View
@@ -212,10 +235,12 @@ export function TitleDetailScreen({ slug }: { slug: string | null }) {
 
         <View style={styles.section} testID={`title-detail-section-${current}`}>
           {current === 'resumen' ? <SummarySection detail={detail} /> : null}
-          {current === 'partido' ? <MatchSection detail={detail} locale={i18n.language} /> : null}
+          {current === 'partido' ? (
+            <MatchSection detail={detail} edition={edition} locale={i18n.language} />
+          ) : null}
           {current === 'temporada' ? <SeasonSection detail={detail} /> : null}
           {current === 'multimedia' ? (
-            <MultimediaSection detail={detail} locale={i18n.language} />
+            <MultimediaSection detail={detail} edition={edition} locale={i18n.language} />
           ) : null}
         </View>
       </Animated.ScrollView>
@@ -225,19 +250,14 @@ export function TitleDetailScreen({ slug }: { slug: string | null }) {
 
 const styles = StyleSheet.create({
   root: { flex: 1 },
-  content: { paddingHorizontal: spacing.md, paddingBottom: spacing.lg },
-  hero: { marginTop: spacing.md, marginBottom: spacing.md },
-  heroTop: {
-    flexDirection: 'row',
-    alignItems: 'flex-start',
-    justifyContent: 'space-between',
-    gap: spacing.sm,
-  },
+  content: { paddingHorizontal: spacing.md, paddingBottom: spacing.lg, gap: spacing.md },
+  hero: { marginTop: spacing.md },
+  summary: { gap: spacing.xs },
   sticky: {
     paddingVertical: spacing.sm,
     gap: spacing.xs,
     borderBottomWidth: StyleSheet.hairlineWidth,
   },
-  section: { marginTop: spacing.md },
+  section: {},
   state: { flex: 1, padding: spacing.md },
 });

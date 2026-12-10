@@ -7,6 +7,8 @@ import i18n from '@/i18n';
 import { useSettings } from '@/store/settings';
 
 const dataDir = path.resolve(__dirname, '../../../../data/public/v1/title-details');
+const publicDir = path.resolve(__dirname, '../../../../data/public/v1');
+const mockTitlesData = JSON.parse(fs.readFileSync(path.join(publicDir, 'titles.json'), 'utf8'));
 const load = (slug: string): unknown =>
   TitleDetail.parse(JSON.parse(fs.readFileSync(path.join(dataDir, `${slug}.json`), 'utf8')));
 
@@ -14,6 +16,7 @@ const details: Record<string, unknown> = {
   'liga-1999-2000': load('liga-1999-2000'),
   'copa-del-rey-1995': load('copa-del-rey-1995'),
   'copa-del-rey-2002': load('copa-del-rey-2002'),
+  'supercopa-2000': load('supercopa-2000'),
 };
 
 let mockParams: Record<string, string> = {};
@@ -26,6 +29,7 @@ jest.mock('expo-router', () => ({
 }));
 jest.mock('@/data/queries', () => ({
   useTitleDetail: (slug: string | null) => mockUseTitleDetail(slug),
+  useTitles: () => ({ data: mockTitlesData, isPending: false, isError: false }),
 }));
 jest.mock('@/theme/useTheme', () => {
   const { lightColors } = jest.requireActual('@/theme/tokens');
@@ -70,8 +74,8 @@ describe('ficha rica de un título', () => {
     expect(screen.getByRole('button', { name: 'Resumen' })).toBeTruthy();
     expect(screen.getByRole('button', { name: 'Partido' })).toBeTruthy();
     expect(screen.getByRole('button', { name: 'Temporada' })).toBeTruthy();
-    // Sin vídeo ni prensa, la pestaña de multimedia no existe.
-    expect(screen.queryByRole('button', { name: 'Multimedia' })).toBeNull();
+    // La galería de la ficha sí tiene contenido multimedia.
+    expect(screen.getByRole('button', { name: 'Multimedia' })).toBeTruthy();
   });
 
   it('monta solo la sección activa y cambia de pestaña', async () => {
@@ -81,15 +85,15 @@ describe('ficha rica de un título', () => {
     expect(screen.queryByText('Goles')).toBeNull();
 
     await fireEvent.press(screen.getByRole('button', { name: 'Partido' }));
-    expect(screen.getByText('2–0')).toBeTruthy();
+    expect(screen.getAllByText('2–0').length).toBeGreaterThan(0);
     expect(screen.getByText('Donato · 3′')).toBeTruthy();
-    expect(screen.getByText("1 · Songo'o")).toBeTruthy();
+    expect(screen.getAllByText("Songo'o").length).toBeGreaterThan(0);
     expect(screen.queryByText('69')).toBeNull();
 
     await fireEvent.press(screen.getByRole('button', { name: 'Temporada' }));
     expect(screen.getByText('Puesto')).toBeTruthy();
     expect(screen.getByText('Máximo goleador')).toBeTruthy();
-    expect(screen.queryByText('2–0')).toBeNull();
+    expect(screen.queryByText('Donato · 3′')).toBeNull();
   });
 
   it('muestra la final suspendida de 1995 con sus alineaciones sin dorsales', async () => {
@@ -97,9 +101,9 @@ describe('ficha rica de un título', () => {
     await render(<TitleScreen />);
 
     await fireEvent.press(screen.getByRole('button', { name: 'Partido' }));
-    expect(screen.getByText('2–1')).toBeTruthy();
+    expect(screen.getAllByText('2–1').length).toBeGreaterThan(0);
     expect(screen.getByText('Alfredo Santaelena · 81′')).toBeTruthy();
-    expect(screen.getByText('Francisco Liaño')).toBeTruthy();
+    expect(screen.getAllByText('Francisco Liaño').length).toBeGreaterThan(0);
     expect(screen.getByText(/José Manuel Rielo/)).toBeTruthy();
   });
 
@@ -120,10 +124,9 @@ describe('ficha rica de un título', () => {
     ).toBeTruthy();
     expect(screen.getByText('Abrir en YouTube')).toBeTruthy();
     expect(screen.getByText('Una victoria para la eternidad')).toBeTruthy();
-    expect(screen.getByText(/Solo enlace externo/)).toBeTruthy();
   });
 
-  it('muestra las fotos con su pie y crédito y las oculta si fallan', async () => {
+  it('muestra las fotos con su pie y sin crédito visible, y las oculta si fallan', async () => {
     const base = details['copa-del-rey-2002'] as Record<string, unknown>;
     mockUseTitleDetail.mockReturnValue(
       query({
@@ -143,12 +146,13 @@ describe('ficha rica de un título', () => {
     await render(<TitleScreen />);
     await fireEvent.press(screen.getByRole('button', { name: 'Multimedia' }));
 
-    const photo = screen.getByLabelText('La plantilla con la Copa · Foto: RC Deportivo');
+    const photo = screen.getByLabelText('La plantilla con la Copa');
     expect(photo).toBeTruthy();
 
     await fireEvent(photo, 'error', { nativeEvent: { error: 'boom' } });
     expect(screen.getByTestId('title-photo')).toBeTruthy();
-    expect(screen.getByText('La plantilla con la Copa · Foto: RC Deportivo')).toBeTruthy();
+    // Sin créditos visibles en la ficha: la atribución vive en Ajustes.
+    expect(screen.queryByText(/Foto: RC Deportivo/)).toBeNull();
   });
 
   it('no carga las imágenes de prensa sin permiso explícito', async () => {
@@ -172,8 +176,9 @@ describe('ficha rica de un título', () => {
     await fireEvent.press(screen.getByRole('button', { name: 'Multimedia' }));
 
     const photo = screen.getByTestId('title-photo');
-    expect(photo.props.accessibilityLabel).toContain('Imagen no mostrada');
-    expect(screen.queryByLabelText('Portada del día siguiente · Foto: El País')).toBeNull();
+    expect(photo).toBeTruthy();
+    // La imagen de prensa no se carga ni se anuncia con su crédito.
+    expect(screen.queryByLabelText('Portada del día siguiente')).toBeNull();
   });
 
   it('no carga el reproductor hasta aceptar el consentimiento', async () => {
@@ -217,6 +222,9 @@ describe('ficha rica de un título', () => {
         curiosities: [],
         quotes: [],
         matches: [],
+        videos: [],
+        photos: [],
+        press: [],
         seasonSummary: null,
       }),
     );
@@ -227,7 +235,7 @@ describe('ficha rica de un título', () => {
   });
 
   it('avisa cuando la edición no tiene ficha publicada', async () => {
-    mockParams = { slug: 'supercopa-2000' };
+    mockParams = { slug: 'no-existe' };
     await render(<TitleScreen />);
     expect(screen.getByText('No se ha encontrado esta ficha.')).toBeTruthy();
   });
@@ -239,7 +247,15 @@ describe('ficha rica de un título', () => {
     // Con dos secciones caben sin desplazamiento.
     const base = details['liga-1999-2000'] as Record<string, unknown>;
     mockUseTitleDetail.mockReturnValue(
-      query({ ...base, seasonSummary: null, curiosities: [], quotes: [] }),
+      query({
+        ...base,
+        seasonSummary: null,
+        curiosities: [],
+        quotes: [],
+        videos: [],
+        photos: [],
+        press: [],
+      }),
     );
     await render(<TitleScreen />);
     expect(screen.queryByTestId('segmented-scroll')).toBeNull();

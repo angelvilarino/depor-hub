@@ -431,7 +431,14 @@ export const ClubIdentity = z.object({
 
 export const AnthemKind = z.enum(['oficial', 'no_oficial', 'popular']);
 
-export const MediaKind = z.enum(['photo', 'logo', 'video', 'audio', 'document']);
+export const MediaKind = z.enum([
+  'photo',
+  'logo',
+  'video',
+  'audio',
+  'document',
+  'newspaper',
+]);
 export const MediaOrigin = z.enum(['commons', 'club_official', 'press', 'other']);
 export const DataStatus = z.enum(['verified', 'pending_verification']);
 
@@ -883,6 +890,7 @@ export const FinalMatch = z.object({
   away: optionalNull(),
   homeGoals: z.number().int().nonnegative().nullable().default(null),
   awayGoals: z.number().int().nonnegative().nullable().default(null),
+  aggregate: optionalNull(),
   venue: optionalNull(),
   referee: optionalNull(),
   goalScorers: z.array(GoalScorer).default([]),
@@ -895,18 +903,35 @@ export const TitleSquadMember = z.object({
   role: optionalNull(),
   appearances: z.number().int().nonnegative().nullable().default(null),
   goals: z.number().int().nonnegative().nullable().default(null),
+  shirtNumber: z.number().int().nonnegative().nullable().default(null),
+  photoUrl: optionalNull(),
+  photo: MediaRef.nullable().default(null),
 });
 
 export const TitleEdition = z.object({
+  // Identificador estable de la edición (independiente de la ficha rica).
+  slug: z
+    .string()
+    .regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/)
+    .nullable()
+    .default(null),
   competition: z.string(),
   year: z.number().int().min(1800).max(2100),
   season: optionalNull(),
   scope: TitleScope.nullable().default(null),
   status: DataStatus.default('pending_verification'),
+  // Solo los siete títulos reconocidos oficialmente por la RFEF.
+  official: z.boolean().default(false),
+  headline: optionalNull(),
   // Slug de `title-details/<slug>.json`; null = solo tarjeta compacta.
   detailSlug: z
     .string()
     .regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/)
+    .nullable()
+    .default(null),
+  highlightsVideoId: z
+    .string()
+    .regex(/^[A-Za-z0-9_-]{11}$/)
     .nullable()
     .default(null),
   coach: optionalNull(),
@@ -914,6 +939,7 @@ export const TitleEdition = z.object({
   finalMatch: FinalMatch.nullable().default(null),
   topScorers: z.array(GoalScorer).default([]),
   squad: z.array(TitleSquadMember).default([]),
+  lineup: z.array(TitleSquadMember).default([]),
   squadProvenance: Provenance.nullable().default(null),
   media: z.array(MediaRef).default([]),
   note: optionalNull(),

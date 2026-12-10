@@ -34,7 +34,17 @@ details:
     El Deportivo llegó a la última jornada como líder y dependía de sí mismo.
     Ganó al Espanyol en Riazor con dos goles en la primera media hora, de
     Donato y Makaay, y cerró el primer campeonato de Liga de su historia.
-  hero: null
+  hero:
+    url: https://scdn.ovixia.app/images/scn1tr4b/production/e5a76abf5dd7843253571e3d7de610a1519af98d-662x441.png
+    kind: photo
+    caption: El Deportivo, campeón de Liga, ante el Espanyol en Riazor.
+    license: Todos los derechos reservados (RC Deportivo)
+    author: RC Deportivo
+    credit: RC Deportivo
+    source_url: https://www.rcdeportivo.es/es/trofeos
+    origin: club_official
+    verified_at: '2026-12-09'
+    status: verified
   records:
   - label: Puntos
     value: '69'
@@ -174,8 +184,27 @@ details:
       source: Wikipedia (temporada 1999-2000) contrastado con BDFutbol
       confidence: verified
       captured_at: '2026-11-29'
-  videos: []
-  photos: []
+  videos:
+  - provider: youtube
+    video_id: qWn-5i3JRJs
+    title: Deportivo 2-0 Espanyol | Goles | El Depor, campeón de Liga 99/00
+    channel: Alberto Amorín
+    thumbnail_url: https://i.ytimg.com/vi/qWn-5i3JRJs/hqdefault.jpg
+    official: false
+    source_url: https://www.youtube.com/watch?v=qWn-5i3JRJs
+    status: verified
+    captured_at: '2026-12-09'
+  photos:
+  - url: https://scdn.ovixia.app/images/scn1tr4b/production/e5a76abf5dd7843253571e3d7de610a1519af98d-662x441.png
+    kind: photo
+    caption: El Deportivo, campeón de Liga, ante el Espanyol en Riazor.
+    license: Todos los derechos reservados (RC Deportivo)
+    author: RC Deportivo
+    credit: RC Deportivo
+    source_url: https://www.rcdeportivo.es/es/trofeos
+    origin: club_official
+    verified_at: '2026-12-09'
+    status: verified
   press: []
   curiosities:
   - title: Un campeón con once derrotas
@@ -205,7 +234,17 @@ details:
     La final se suspendió el 24 de junio por una tromba de agua y granizo con
     1-1 y se reanudó tres días después. Alfredo Santaelena marcó nada más
     volver al campo y dio al Deportivo su primer título de Copa.
-  hero: null
+  hero:
+    url: https://scdn.ovixia.app/images/scn1tr4b/production/19b0457ffe7c7525acd9a60d9acd7c55cecc4e1d-662x441.jpg
+    kind: photo
+    caption: El Deportivo, campeón de la Copa del Rey de 1995.
+    license: Todos los derechos reservados (RC Deportivo)
+    author: RC Deportivo
+    credit: RC Deportivo
+    source_url: https://www.rcdeportivo.es/es/trofeos
+    origin: club_official
+    verified_at: '2026-12-09'
+    status: verified
   records:
   - label: Títulos de Copa
     value: '1.º'
@@ -288,8 +327,27 @@ details:
       - name: José Gálvez
       source_url: https://www.ciberche.net/historia/la-historia-del-valencia-cf/1994-1995
   season_summary: null
-  videos: []
-  photos: []
+  videos:
+  - provider: youtube
+    video_id: 560qIJMDx3Y
+    title: '(Temporada 1994-1995) P. Completo Final Copa del Rey: Deportivo 2 - Valencia 1'
+    channel: Archivo Deportivo de La Coruña
+    thumbnail_url: https://i.ytimg.com/vi/560qIJMDx3Y/hqdefault.jpg
+    official: false
+    source_url: https://www.youtube.com/watch?v=560qIJMDx3Y
+    status: verified
+    captured_at: '2026-12-09'
+  photos:
+  - url: https://scdn.ovixia.app/images/scn1tr4b/production/19b0457ffe7c7525acd9a60d9acd7c55cecc4e1d-662x441.jpg
+    kind: photo
+    caption: El Deportivo, campeón de la Copa del Rey de 1995.
+    license: Todos los derechos reservados (RC Deportivo)
+    author: RC Deportivo
+    credit: RC Deportivo
+    source_url: https://www.rcdeportivo.es/es/trofeos
+    origin: club_official
+    verified_at: '2026-12-09'
+    status: verified
   press:
   - outlet: El País
     headline: Un diluvio aplaza el título
@@ -338,7 +396,17 @@ details:
     El Deportivo ganó la Copa en el Bernabéu el día del centenario del Real
     Madrid. Sergio y Tristán marcaron antes del descanso y Raúl recortó en la
     segunda parte sin poder evitar la derrota local.
-  hero: null
+  hero:
+    url: https://scdn.ovixia.app/images/scn1tr4b/production/9a9da83663a4c3524eb778f74dec423468c621bc-662x441.jpg
+    kind: photo
+    caption: El Deportivo celebra la Copa del Rey de 2002 en el Bernabéu.
+    license: Todos los derechos reservados (RC Deportivo)
+    author: RC Deportivo
+    credit: RC Deportivo
+    source_url: https://www.rcdeportivo.es/es/trofeos
+    origin: club_official
+    verified_at: '2026-12-09'
+    status: verified
   records:
   - label: Títulos de Copa
     value: '2.º'
@@ -442,7 +510,17 @@ details:
     source_url: https://www.youtube.com/watch?v=RLWE2_mZbY8
     status: verified
     captured_at: '2026-11-29'
-  photos: []
+  photos:
+  - url: https://scdn.ovixia.app/images/scn1tr4b/production/9a9da83663a4c3524eb778f74dec423468c621bc-662x441.jpg
+    kind: photo
+    caption: El Deportivo celebra la Copa del Rey de 2002 en el Bernabéu.
+    license: Todos los derechos reservados (RC Deportivo)
+    author: RC Deportivo
+    credit: RC Deportivo
+    source_url: https://www.rcdeportivo.es/es/trofeos
+    origin: club_official
+    verified_at: '2026-12-09'
+    status: verified
   press:
   - outlet: El País
     headline: Una victoria para la eternidad
@@ -491,3 +569,347 @@ details:
       Wikipedia; vídeo comprobado con oEmbed
     confidence: verified
     captured_at: '2026-11-29'
+# ---------------------------------------------------------------------------
+# Supercopa 1995: ida 3-0 en Riazor y vuelta 1-2 en el Bernabéu (5-1 global).
+# Contraste: RC Deportivo (trofeos) y Wikipedia (acta y goleadores).
+# ---------------------------------------------------------------------------
+- slug: supercopa-1995
+  competition: Supercopa de España
+  year: 1995
+  season: 1995-96
+  status: verified
+  headline: La primera Supercopa
+  summary: >-
+    El Deportivo ganó la ida 3-0 en Riazor y sentenció la eliminatoria en el
+    Bernabéu con dos goles de Manjarín y Begiristain en los últimos diez
+    minutos. Fue la primera Supercopa de España de su historia.
+  hero:
+    url: https://scdn.ovixia.app/images/scn1tr4b/production/99e08771396350c5f71e972b75576ff2e88230f7-662x441.png
+    kind: photo
+    caption: El Deportivo, campeón de la Supercopa de 1995.
+    license: Todos los derechos reservados (RC Deportivo)
+    author: RC Deportivo
+    credit: RC Deportivo
+    source_url: https://www.rcdeportivo.es/es/trofeos
+    origin: club_official
+    verified_at: '2026-12-09'
+    status: verified
+  matches:
+  - date: '1995-08-24'
+    competition: Supercopa de España 1995
+    round: Ida
+    home: RC Deportivo de La Coruña
+    away: Real Madrid CF
+    home_goals: 3
+    away_goals: 0
+    venue: Estadio de Riazor, A Coruña
+    referee: Ansuátegui Roca
+    goal_scorers:
+    - player: Donato
+      goals: 1
+      minute: 55
+      team: RC Deportivo de La Coruña
+      note: De penalti.
+    - player: Fran
+      goals: 1
+      minute: 60
+      team: RC Deportivo de La Coruña
+    - player: Bebeto
+      goals: 1
+      minute: 65
+      team: RC Deportivo de La Coruña
+    source_url: https://en.wikipedia.org/wiki/1995_Supercopa_de_Espa%C3%B1a
+  - date: '1995-08-27'
+    competition: Supercopa de España 1995
+    round: Vuelta
+    home: Real Madrid CF
+    away: RC Deportivo de La Coruña
+    home_goals: 1
+    away_goals: 2
+    venue: Estadio Santiago Bernabéu, Madrid
+    referee: López Nieto
+    goal_scorers:
+    - player: Fernando Hierro
+      goals: 1
+      minute: 30
+      team: Real Madrid CF
+    - player: Javier Manjarín
+      goals: 1
+      minute: 81
+      team: RC Deportivo de La Coruña
+    - player: Txiki Begiristain
+      goals: 1
+      minute: 87
+      team: RC Deportivo de La Coruña
+    note: 5-1 global para el Deportivo.
+    source_url: https://en.wikipedia.org/wiki/1995_Supercopa_de_Espa%C3%B1a
+  videos:
+  - provider: youtube
+    video_id: BWaT0XxEJkY
+    title: R. Madrid 1-2 Deportivo | Supercopa 1995 | Mejores jugadas partido vuelta
+    channel: Alberto Amorín
+    thumbnail_url: https://i.ytimg.com/vi/BWaT0XxEJkY/hqdefault.jpg
+    official: false
+    source_url: https://www.youtube.com/watch?v=BWaT0XxEJkY
+    status: verified
+    captured_at: '2026-12-09'
+  photos:
+  - url: https://scdn.ovixia.app/images/scn1tr4b/production/99e08771396350c5f71e972b75576ff2e88230f7-662x441.png
+    kind: photo
+    caption: El Deportivo, campeón de la Supercopa de 1995.
+    license: Todos los derechos reservados (RC Deportivo)
+    author: RC Deportivo
+    credit: RC Deportivo
+    source_url: https://www.rcdeportivo.es/es/trofeos
+    origin: club_official
+    verified_at: '2026-12-09'
+    status: verified
+  provenance:
+    source: RC Deportivo (trofeos) contrastado con Wikipedia
+    confidence: verified
+    captured_at: '2026-12-09'
+# ---------------------------------------------------------------------------
+# Supercopa 2000: ida 0-0 en Montjuïc y vuelta 2-0 en Riazor (2-0 global).
+# Contraste: RC Deportivo (trofeos) y Wikipedia (acta, alineaciones y técnico).
+# ---------------------------------------------------------------------------
+- slug: supercopa-2000
+  competition: Supercopa de España
+  year: 2000
+  season: 2000-01
+  status: verified
+  headline: La Supercopa de Riazor
+  summary: >-
+    La eliminatoria llegó viva a Riazor después del 0-0 de Montjuïc. Djalminha
+    y Tristán marcaron en la vuelta y dieron al Deportivo su segunda Supercopa.
+  hero:
+    url: https://scdn.ovixia.app/images/scn1tr4b/production/dde43baed3a3fae40137b83df80de5ca99846c80-662x441.png
+    kind: photo
+    caption: El Deportivo, campeón de la Supercopa de 2000.
+    license: Todos los derechos reservados (RC Deportivo)
+    author: RC Deportivo
+    credit: RC Deportivo
+    source_url: https://www.rcdeportivo.es/es/trofeos
+    origin: club_official
+    verified_at: '2026-12-09'
+    status: verified
+  matches:
+  - date: '2000-08-20'
+    competition: Supercopa de España 2000
+    round: Ida
+    home: RCD Espanyol
+    away: RC Deportivo de La Coruña
+    home_goals: 0
+    away_goals: 0
+    venue: Estadio Olímpico Lluís Companys, Barcelona
+    referee: Ansuátegui Roca
+    source_url: https://en.wikipedia.org/wiki/2000_Supercopa_de_Espa%C3%B1a
+  - date: '2000-08-27'
+    competition: Supercopa de España 2000
+    round: Vuelta
+    home: RC Deportivo de La Coruña
+    away: RCD Espanyol
+    home_goals: 2
+    away_goals: 0
+    venue: Estadio de Riazor, A Coruña
+    goal_scorers:
+    - player: Djalminha
+      goals: 1
+      team: RC Deportivo de La Coruña
+    - player: Diego Tristán
+      goals: 1
+      team: RC Deportivo de La Coruña
+    note: 2-0 global para el Deportivo.
+    source_url: https://en.wikipedia.org/wiki/2000_Supercopa_de_Espa%C3%B1a
+  videos:
+  - provider: youtube
+    video_id: svUgBQzrtuk
+    title: Deportivo 2-0 Espanyol | Supercopa 2000 (vuelta) | Resumen
+    channel: Alberto Amorín
+    thumbnail_url: https://i.ytimg.com/vi/svUgBQzrtuk/hqdefault.jpg
+    official: false
+    source_url: https://www.youtube.com/watch?v=svUgBQzrtuk
+    status: verified
+    captured_at: '2026-12-09'
+  photos:
+  - url: https://scdn.ovixia.app/images/scn1tr4b/production/dde43baed3a3fae40137b83df80de5ca99846c80-662x441.png
+    kind: photo
+    caption: El Deportivo, campeón de la Supercopa de 2000.
+    license: Todos los derechos reservados (RC Deportivo)
+    author: RC Deportivo
+    credit: RC Deportivo
+    source_url: https://www.rcdeportivo.es/es/trofeos
+    origin: club_official
+    verified_at: '2026-12-09'
+    status: verified
+  provenance:
+    source: RC Deportivo (trofeos) contrastado con Wikipedia
+    confidence: verified
+    captured_at: '2026-12-09'
+# ---------------------------------------------------------------------------
+# Supercopa 2002: ida 3-0 en Riazor y vuelta 0-1 en Mestalla (4-0 global).
+# Contraste: RC Deportivo (trofeos) y Wikipedia (acta, goleadores y técnico).
+# ---------------------------------------------------------------------------
+- slug: supercopa-2002
+  competition: Supercopa de España
+  year: 2002
+  season: 2002-03
+  status: verified
+  headline: La Supercopa de Mestalla
+  summary: >-
+    Tres goles en la primera media hora de la ida dejaron la Supercopa casi
+    sentenciada. Víctor cerró la eliminatoria en Mestalla y el Deportivo sumó
+    su tercera Supercopa.
+  hero:
+    url: https://scdn.ovixia.app/images/scn1tr4b/production/5f09058f897297504a230c935667d907f6f3f09a-662x441.jpg
+    kind: photo
+    caption: El Deportivo, campeón de la Supercopa de 2002.
+    license: Todos los derechos reservados (RC Deportivo)
+    author: RC Deportivo
+    credit: RC Deportivo
+    source_url: https://www.rcdeportivo.es/es/trofeos
+    origin: club_official
+    verified_at: '2026-12-09'
+    status: verified
+  matches:
+  - date: '2002-08-18'
+    competition: Supercopa de España 2002
+    round: Ida
+    home: RC Deportivo de La Coruña
+    away: Valencia CF
+    home_goals: 3
+    away_goals: 0
+    venue: Estadio de Riazor, A Coruña
+    referee: Mejuto González
+    goal_scorers:
+    - player: Juan Carlos Valerón
+      goals: 1
+      minute: 12
+      team: RC Deportivo de La Coruña
+    - player: Víctor
+      goals: 1
+      minute: 21
+      team: RC Deportivo de La Coruña
+    - player: Naybet
+      goals: 1
+      minute: 31
+      team: RC Deportivo de La Coruña
+    source_url: https://en.wikipedia.org/wiki/2002_Supercopa_de_Espa%C3%B1a
+  - date: '2002-08-25'
+    competition: Supercopa de España 2002
+    round: Vuelta
+    home: Valencia CF
+    away: RC Deportivo de La Coruña
+    home_goals: 0
+    away_goals: 1
+    venue: Estadio de Mestalla, Valencia
+    goal_scorers:
+    - player: Víctor
+      goals: 1
+      team: RC Deportivo de La Coruña
+    note: 4-0 global para el Deportivo.
+    source_url: https://en.wikipedia.org/wiki/2002_Supercopa_de_Espa%C3%B1a
+  videos:
+  - provider: youtube
+    video_id: 6PJAmHqFEns
+    title: Valencia 0-1 Deportivo | Supercopa 2002 (vuelta) | 6º título para el Depor
+    channel: Alberto Amorín
+    thumbnail_url: https://i.ytimg.com/vi/6PJAmHqFEns/hqdefault.jpg
+    official: false
+    source_url: https://www.youtube.com/watch?v=6PJAmHqFEns
+    status: verified
+    captured_at: '2026-12-09'
+  photos:
+  - url: https://scdn.ovixia.app/images/scn1tr4b/production/5f09058f897297504a230c935667d907f6f3f09a-662x441.jpg
+    kind: photo
+    caption: El Deportivo, campeón de la Supercopa de 2002.
+    license: Todos los derechos reservados (RC Deportivo)
+    author: RC Deportivo
+    credit: RC Deportivo
+    source_url: https://www.rcdeportivo.es/es/trofeos
+    origin: club_official
+    verified_at: '2026-12-09'
+    status: verified
+  provenance:
+    source: RC Deportivo (trofeos) contrastado con Wikipedia
+    confidence: verified
+    captured_at: '2026-12-09'
+# ---------------------------------------------------------------------------
+# Concurso España 1912: final ganada 4-3 al Vigo FC los días 7 y 8 de
+# septiembre. Título reconocido por la RFEF el 25 de marzo de 2023.
+# ---------------------------------------------------------------------------
+- slug: concurso-espana-1912
+  competition: Concurso España
+  year: 1912
+  season: null
+  status: verified
+  headline: El título olvidado de 1912
+  summary: >-
+    El Deportivo ganó al Vigo FC por 4-3 en el Parque de Riazor los días 7 y 8
+    de septiembre de 1912. La RFEF reconoció oficialmente aquel Concurso España
+    el 25 de marzo de 2023 y entregó el trofeo al club.
+  hero:
+    url: https://scdn.ovixia.app/images/scn1tr4b/production/ce3e9e17f141e332d57386903eba52568c0d964f-4096x1365.jpg
+    kind: photo
+    caption: El trofeo del Concurso España de 1912.
+    license: Todos los derechos reservados (RC Deportivo)
+    author: RC Deportivo
+    credit: RC Deportivo
+    source_url: https://www.rcdeportivo.es/es/trofeos
+    origin: club_official
+    verified_at: '2026-12-09'
+    status: verified
+  matches:
+  - date: null
+    competition: Concurso España 1912
+    round: Final
+    home: RC Deportivo de La Coruña
+    away: Vigo FC
+    home_goals: 4
+    away_goals: 3
+    venue: Parque de Riazor, A Coruña
+    goal_scorers:
+    - player: Virgilio
+      goals: 2
+      team: RC Deportivo de La Coruña
+    - player: Barreiro
+      goals: 1
+      team: RC Deportivo de La Coruña
+    - player: Parra
+      goals: 1
+      team: RC Deportivo de La Coruña
+    note: Disputado los días 7 y 8 de septiembre de 1912.
+    source_url: https://www.rcdeportivo.es/es/trofeos
+  videos:
+  - provider: youtube
+    video_id: dl1qM221XoA
+    title: Campións da Copa España 1912!
+    channel: RC Deportivo
+    thumbnail_url: https://i.ytimg.com/vi/dl1qM221XoA/hqdefault.jpg
+    official: true
+    source_url: https://www.youtube.com/watch?v=dl1qM221XoA
+    status: verified
+    captured_at: '2026-12-09'
+  photos:
+  - url: https://scdn.ovixia.app/images/scn1tr4b/production/ce3e9e17f141e332d57386903eba52568c0d964f-4096x1365.jpg
+    kind: photo
+    caption: El trofeo del Concurso España de 1912.
+    license: Todos los derechos reservados (RC Deportivo)
+    author: RC Deportivo
+    credit: RC Deportivo
+    source_url: https://www.rcdeportivo.es/es/trofeos
+    origin: club_official
+    verified_at: '2026-12-09'
+    status: verified
+  press:
+  - outlet: RFEF
+    headline: La RFEF entrega al RC Deportivo el trofeo del Concurso España de 1912
+    date: '2023-03-25'
+    url: https://rfef.es/es/noticias/la-rfef-entrega-al-rc-deportivo-el-trofeo-del-concurso-espana-de-1912
+    excerpt: >-
+      La RFEF ofreció al club coruñés el trofeo del Concurso España de 1912 en
+      el descanso del partido ante el CF Fuenlabrada.
+    status: verified
+  provenance:
+    source: RC Deportivo (trofeos) y RFEF (reconocimiento oficial)
+    confidence: verified
+    captured_at: '2026-12-09'

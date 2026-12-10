@@ -3,6 +3,18 @@
     "FinalMatch": {
       "additionalProperties": false,
       "properties": {
+        "aggregate": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Aggregate"
+        },
         "away": {
           "anyOf": [
             {
@@ -291,7 +303,8 @@
             "logo",
             "video",
             "audio",
-            "document"
+            "document",
+            "newspaper"
           ],
           "title": "Kind",
           "type": "string"
@@ -530,6 +543,38 @@
           ],
           "default": null
         },
+        "headline": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Headline"
+        },
+        "highlightsVideoId": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z0-9_-]{11}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Highlightsvideoid"
+        },
+        "lineup": {
+          "items": {
+            "$ref": "#/$defs/TitleSquadMember"
+          },
+          "title": "Lineup",
+          "type": "array"
+        },
         "media": {
           "items": {
             "$ref": "#/$defs/MediaRef"
@@ -548,6 +593,11 @@
           ],
           "default": null,
           "title": "Note"
+        },
+        "official": {
+          "default": false,
+          "title": "Official",
+          "type": "boolean"
         },
         "provenance": {
           "$ref": "#/$defs/Provenance"
@@ -581,6 +631,19 @@
           ],
           "default": null,
           "title": "Season"
+        },
+        "slug": {
+          "anyOf": [
+            {
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Slug"
         },
         "squad": {
           "items": {
@@ -664,6 +727,29 @@
           "title": "Name",
           "type": "string"
         },
+        "photo": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MediaRef"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "photoUrl": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Photourl"
+        },
         "role": {
           "anyOf": [
             {
@@ -675,6 +761,19 @@
           ],
           "default": null,
           "title": "Role"
+        },
+        "shirtNumber": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Shirtnumber"
         }
       },
       "required": [

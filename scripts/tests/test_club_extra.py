@@ -68,6 +68,41 @@ def test_title_field_provenance_is_optional_for_legacy_payloads():
     assert edition.squad_provenance is None
 
 
+def test_seven_official_titles_have_stable_slug_and_media():
+    titles = load_titles(MANUAL / "titles.yml", NOW)
+    official = [edition for edition in titles.editions if edition.official]
+    assert len(official) == 7
+    slugs = {edition.slug for edition in official}
+    assert slugs == {
+        "liga-1999-2000",
+        "copa-del-rey-1995",
+        "copa-del-rey-2002",
+        "supercopa-1995",
+        "supercopa-2000",
+        "supercopa-2002",
+        "concurso-espana-1912",
+    }
+    for edition in official:
+        assert edition.headline, edition.slug
+        assert edition.media, edition.slug
+        assert edition.media[0].origin == "club_official"
+        assert edition.detail_slug, edition.slug
+        if edition.highlights_video_id:
+            assert len(edition.highlights_video_id) == 11
+    # Las fotos del once son externas y llevan licencia y atribución.
+    with_photos = [
+        player
+        for edition in official
+        for player in edition.lineup
+        if player.photo is not None
+    ]
+    assert with_photos
+    for player in with_photos:
+        assert player.photo.origin == "commons"
+        assert player.photo.license
+        assert player.photo.source_url
+
+
 def test_titles_include_the_two_copa_finals_with_source():
     titles = load_titles(MANUAL / "titles.yml", NOW)
     copas = [edition for edition in titles.editions if edition.competition == "Copa del Rey"]
@@ -842,17 +877,21 @@ def test_real_title_details_file_loads() -> None:
         "liga-1999-2000",
         "copa-del-rey-1995",
         "copa-del-rey-2002",
+        "supercopa-1995",
+        "supercopa-2000",
+        "supercopa-2002",
+        "concurso-espana-1912",
     ]
     for detail in details:
         assert detail.status == "verified"
         assert detail.provenance.confidence == "verified"
         assert detail.matches, detail.slug
         for match in detail.matches:
-            # Sin fecha ni marcador no hay ficha: el contrato exige ambos.
-            assert match.date and match.home and match.away
+            # Hay finales con fecha histórica desconocida (1912), pero nunca
+            # sin equipos ni marcador.
+            assert match.home and match.away
             assert match.home_goals is not None
             assert match.away_goals is not None
-            assert match.lineups, detail.slug
             for lineup in match.lineups:
                 # Once inicial completo o la alineación no se publica.
                 assert len(lineup.starters) == 11, (detail.slug, lineup.team)

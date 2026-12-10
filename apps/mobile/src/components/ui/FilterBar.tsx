@@ -22,6 +22,7 @@ export function FilterBar({
   clearLabel,
   accessibilityLabel,
   testID,
+  showClear = true,
 }: {
   options: readonly FilterOption[];
   value: string | null;
@@ -30,6 +31,7 @@ export function FilterBar({
   clearLabel: string;
   accessibilityLabel?: string;
   testID?: string;
+  showClear?: boolean;
 }) {
   const { colors } = useTheme();
   return (
@@ -88,7 +90,14 @@ export function FilterBar({
         accessibilityState={{ disabled: value === null }}
         disabled={value === null}
         onPress={() => onChange(null)}
-        style={[styles.clear, { borderColor: colors.border, opacity: value === null ? 0.45 : 1 }]}
+        style={[
+          styles.clear,
+          {
+            borderColor: colors.border,
+            opacity: value === null ? 0.45 : 1,
+            display: showClear ? 'flex' : 'none',
+          },
+        ]}
       >
         <Ionicons color={colors.textMuted} name="close-circle-outline" size={18} />
         <Text style={{ color: colors.textMuted, ...text.caption, fontWeight: '700' }}>

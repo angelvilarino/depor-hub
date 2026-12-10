@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
-import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react-native';
-import { Linking, Share, StyleSheet } from 'react-native';
+import { fireEvent, render, screen, waitFor, within } from '@testing-library/react-native';
+import { Linking, StyleSheet } from 'react-native';
 import ClubScreen from '../../app/(tabs)/club';
 import ClubSectionScreen from '../../app/club/[section]';
 import { ClubHero } from '@/components/club/ClubHero';
@@ -237,16 +237,17 @@ describe('pestaña Club', () => {
 });
 
 describe('secciones del Club', () => {
-  it('lista los himnos y enlaza al detalle', async () => {
+  it('lista los himnos como reproductor, sin letra y con modal', async () => {
     mockParams = { section: 'himnos' };
     await render(<ClubSectionScreen />);
 
-    expect(screen.getByText('Voa')).toBeTruthy();
+    expect(screen.getAllByText('Voa').length).toBeGreaterThan(0);
     expect(screen.getByText('Fillos de Breogán')).toBeTruthy();
     expect(screen.getByText('El Rock del Deportivo')).toBeTruthy();
     expect(screen.getAllByText('Vídeo oficial')).toHaveLength(1);
     expect(screen.getAllByText('Vídeo no oficial')).toHaveLength(2);
-    expect(screen.getAllByText('Letra')).toHaveLength(3);
+    expect(screen.queryByText('Letra')).toBeNull();
+    expect(screen.queryByText('Leer la letra')).toBeNull();
 
     fireEvent.press(screen.getByRole('button', { name: 'Leer la ficha: Voa' }));
     await waitFor(() =>
@@ -256,13 +257,15 @@ describe('secciones del Club', () => {
       }),
     );
 
+    // El héroe reproduce en la propia pantalla, no navega.
+    expect(screen.queryByTestId('video-player-webview')).toBeNull();
     fireEvent.press(screen.getByRole('button', { name: 'Reproducir vídeo: Voa' }));
-    await waitFor(() =>
-      expect(mockPush).toHaveBeenCalledWith({
-        pathname: '/club/himno/[id]',
-        params: { id: 'voa', play: '1' },
-      }),
-    );
+    await waitFor(() => expect(screen.getByTestId('video-player-webview')).toBeTruthy());
+
+    // Las tarjetas abren un modal a pantalla completa con el reproductor.
+    fireEvent.press(screen.getByRole('button', { name: 'Reproducir vídeo: Fillos de Breogán' }));
+    await waitFor(() => expect(screen.getAllByText('Fillos de Breogán').length).toBeGreaterThan(0));
+    expect(screen.getAllByTestId('video-player-webview').length).toBeGreaterThan(0);
   });
 
   it('recorre el carrusel del escudo y lo amplía en un modal', async () => {
@@ -610,62 +613,58 @@ describe('secciones del Club', () => {
     expect(screen.queryByText(/^Logotipo: /)).toBeNull();
   });
 
-  it('enlaza las fichas verificadas y deja las pendientes como tarjeta compacta', async () => {
+  it('abre con los siete títulos oficiales y deja el resto en «Otros títulos»', async () => {
     mockParams = { section: 'titulos' };
     await render(<ClubSectionScreen />);
 
-    // Tres ediciones verificadas abren su ficha rica…
-    expect(screen.getAllByTestId('title-edition-link')).toHaveLength(3);
-    // …y las otras 18 solo muestran la tarjeta con su aviso.
-    expect(screen.getAllByTestId('title-edition-pending')).toHaveLength(18);
-    expect(screen.queryAllByText('Pendiente de verificación')).toHaveLength(0);
-    // Los bloques ricos ya no se duplican en la lista.
-    expect(screen.queryByText('Entrenador: Arsenio Iglesias')).toBeNull();
-    expect(screen.queryByText('Plantilla de la temporada campeona')).toBeNull();
+    // Contador y carrusel de héroes: solo los siete títulos oficiales.
+    expect(screen.getByTestId('titles-official-count')).toHaveTextContent('7 títulos oficiales');
+    expect(screen.getAllByTestId(/^title-hero-/)).toHaveLength(7);
+    expect(screen.queryByTestId('titles-others-list')).toBeNull();
 
-    await fireEvent.press(
-      screen.getByRole('link', { name: 'Copa del Rey 1995: Ver la ficha completa' }),
-    );
+    // Las otras ediciones viven en un bloque colapsado.
+    const toggle = screen.getByTestId('titles-others-toggle');
+    expect(toggle.props.accessibilityState).toEqual({ expanded: false });
+    await fireEvent.press(toggle);
+    expect(screen.getByTestId('titles-others-list')).toBeTruthy();
+
+    await fireEvent.press(screen.getAllByLabelText(/^Copa del Rey 1995/)[0]!);
     expect(mockPush).toHaveBeenCalledWith({
       pathname: '/club/titulo/[slug]',
       params: { slug: 'copa-del-rey-1995' },
     });
   });
 
-  it('mantiene la cabecera de cada título en columna, sin comprimir el nombre ni el año', async () => {
+  it('muestra el marcador de la final en cada héroe oficial', async () => {
     mockParams = { section: 'titulos' };
     await render(<ClubSectionScreen />);
 
-    const headers = screen.getAllByTestId('title-edition-header');
-    expect(headers.length).toBeGreaterThan(0);
-    const headerStyle = StyleSheet.flatten(headers[0]!.props.style);
-    expect(headerStyle.flexDirection).toBeUndefined();
-    expect(headerStyle.alignItems).toBe('flex-start');
-
-    const competitionStyle = StyleSheet.flatten(
-      screen.getAllByTestId('title-edition-competition')[0]!.props.style,
-    );
-    expect(competitionStyle.minWidth).toBe(0);
-    expect(competitionStyle.flexShrink).toBe(1);
-
-    const yearStyle = StyleSheet.flatten(
-      screen.getAllByTestId('title-edition-year')[0]!.props.style,
-    );
-    expect(yearStyle.alignSelf).toBe('flex-start');
+    // Final única y eliminatoria a doble partido (global).
+    expect(screen.getAllByLabelText(/^Copa del Rey 2002/).length).toBeGreaterThan(0);
+    expect(screen.getByText('Global 5–1')).toBeTruthy();
+    expect(screen.getByText('2–0')).toBeTruthy();
   });
 
-  it('filtra el palmarés y ofrece un único control de filtros de 44 pt', async () => {
+  it('filtra el palmarés con una única barra de categorías', async () => {
     mockParams = { section: 'titulos', competition: 'Copa del Rey' };
     await render(<ClubSectionScreen />);
 
-    // El muro de chips desaparece: solo queda el control «Filtros».
-    expect(screen.queryByRole('button', { name: 'Todas' })).toBeNull();
-    const filtersButton = screen.getByTestId('titles-filter-button');
-    expect(StyleSheet.flatten(filtersButton.props.style).minHeight).toBe(44);
+    const bar = screen.getByTestId('titles-filter-bar');
+    expect(bar).toBeTruthy();
+    // «Todos» y las cuatro categorías oficiales, sin hoja de filtros.
+    expect(screen.getByRole('button', { name: 'Todos' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Liga' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Copa' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Supercopa' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Concurso España' })).toBeTruthy();
+    expect(screen.queryByTestId('titles-filter-button')).toBeNull();
 
-    expect(screen.getByText('Final ante Valencia CF')).toBeTruthy();
-    expect(screen.queryByText('Temporada 1999-2000.')).toBeNull();
-    expect(screen.getAllByTestId('title-edition-link')).toHaveLength(2);
+    expect(screen.getAllByTestId(/^title-hero-/)).toHaveLength(2);
+    expect(screen.getAllByLabelText(/^Copa del Rey 1995/).length).toBeGreaterThan(0);
+
+    await fireEvent.press(screen.getByRole('button', { name: 'Liga' }));
+    expect(screen.getAllByTestId(/^title-hero-/)).toHaveLength(1);
+    expect(screen.getAllByLabelText(/^Primera División 2000/).length).toBeGreaterThan(0);
   });
 
   it('presenta la ciudad deportiva con una cifra protagonista y sus notas', async () => {
@@ -739,7 +738,7 @@ describe('secciones del Club', () => {
     mockUseRivalries.mockReturnValue(query({ ...rivalriesData, rivalries: withoutCrests }));
     await render(<ClubSectionScreen />);
 
-    expect(screen.queryByTestId('anthem-player-webview')).toBeNull();
+    expect(screen.queryByTestId('video-player-webview')).toBeNull();
     expect(screen.queryByText('youtube-nocookie.com')).toBeNull();
     expect(screen.getAllByTestId('team-crest').length).toBeGreaterThan(0);
   });
@@ -750,46 +749,34 @@ describe('detalle de himno', () => {
     (globalThis as { __injectedScripts?: string[] }).__injectedScripts = [];
   });
 
-  it('muestra la letra completa aunque los derechos sean desconocidos', async () => {
+  it('muestra ficha y créditos pero nunca la letra', async () => {
     mockParams = { id: 'voa' };
-    mockUseClub.mockReturnValue(
-      query({
-        ...clubData,
-        anthems: clubData.anthems.map((anthem) =>
-          anthem.id === 'voa'
-            ? { ...anthem, lyricsRights: { ...anthem.lyricsRights!, status: 'unknown' as const } }
-            : anthem,
-        ),
-      }),
-    );
-    const share = jest.spyOn(Share, 'share').mockResolvedValue({ action: 'sharedAction' } as never);
     await render(<AnthemScreen />);
 
-    expect(screen.getByText(clubData.anthems[0]!.lyrics!)).toBeTruthy();
+    expect(screen.getAllByText('Voa').length).toBeGreaterThan(0);
     expect(screen.getByText('Músicos')).toBeTruthy();
     expect(screen.getByText('Xoel López')).toBeTruthy();
     expect(screen.getByText('voz principal')).toBeTruthy();
-    expect(screen.getByText('Titulares: Xoel López / RC Deportivo de La Coruña')).toBeTruthy();
-    expect(
-      screen.getByText(/Letra incluida por decisión editorial del responsable del proyecto/),
-    ).toBeTruthy();
-
-    fireEvent.press(screen.getByText('Compartir letra'));
-    await waitFor(() => expect(share).toHaveBeenCalled());
-    expect(String(share.mock.calls[0]?.[0]?.message)).toContain('Contra o vento');
-    share.mockRestore();
+    expect(screen.queryByText(clubData.anthems[0]!.lyrics!)).toBeNull();
+    expect(screen.queryByText('Letra')).toBeNull();
+    expect(screen.queryByText('Compartir letra')).toBeNull();
+    expect(screen.queryByText(/Letra incluida por decisión editorial/)).toBeNull();
+    expect(screen.queryByText(/Titulares:/)).toBeNull();
   });
 
   it('no carga YouTube antes de pulsar play y lo abre dentro de la app', async () => {
     mockParams = { id: 'voa' };
     await render(<AnthemScreen />);
 
-    expect(screen.queryByTestId('anthem-player-webview')).toBeNull();
-    fireEvent.press(screen.getByRole('button', { name: 'Reproducir vídeo' }));
-    await waitFor(() => expect(screen.getByTestId('anthem-player-webview')).toBeTruthy());
+    expect(screen.queryByTestId('video-player-webview')).toBeNull();
+    fireEvent.press(screen.getByRole('button', { name: 'Reproducir vídeo: Voa' }));
+    await waitFor(() => expect(screen.getByTestId('video-player-webview')).toBeTruthy());
+    const webview = screen.getByTestId('video-player-webview');
+    expect(webview.props.source.baseUrl).toBe('https://www.youtube.com');
+    expect(String(webview.props.source.html)).toContain('youtube-nocookie.com');
   });
 
-  it('arranca con ?play=1 y convierte la letra en karaoke al reproducir', async () => {
+  it('arranca con ?play=1 y conserva la letra fuera de la pantalla', async () => {
     mockParams = { id: 'voa', play: '1' };
     mockUseClub.mockReturnValue(
       query({
@@ -809,45 +796,30 @@ describe('detalle de himno', () => {
     );
     await render(<AnthemScreen />);
 
-    const webview = screen.getByTestId('anthem-player-webview');
-    const send = async (payload: unknown) => {
-      await act(async () => {
-        webview.props.onMessage({ nativeEvent: { data: JSON.stringify(payload) } });
-      });
-    };
-    await send({ type: 'state', state: 1 });
-    await send({ type: 'time', ms: 5_100 });
-
-    await waitFor(() => expect(screen.getByText('Primeira liña')).toBeTruthy());
-    expect(screen.getByText('Segunda liña')).toBeTruthy();
-    expect(screen.getByText('Letra sincronizada')).toBeTruthy();
-    expect(screen.queryByText(clubData.anthems[0]!.lyrics!)).toBeNull();
-
-    fireEvent.press(screen.getByLabelText('Ir a 0:00'));
-    await waitFor(() =>
-      expect(
-        (globalThis as { __injectedScripts?: string[] }).__injectedScripts?.some((script) =>
-          script.includes('__deporHubSeek(0)'),
-        ),
-      ).toBe(true),
-    );
+    expect(screen.getByTestId('video-player-webview')).toBeTruthy();
+    expect(screen.queryByText('Primeira liña')).toBeNull();
+    expect(screen.queryByText('Segunda liña')).toBeNull();
+    expect(screen.queryByText('Letra sincronizada')).toBeNull();
   });
 
-  it('muestra el aviso cuando no hay texto y enlaza a la fuente', async () => {
+  it('muestra el vídeo y los datos aunque no haya letra en el contrato', async () => {
     mockParams = { id: 'voa' };
     mockUseClub.mockReturnValue(
       query({
         ...clubData,
         anthems: clubData.anthems.map((anthem) =>
-          anthem.id === 'voa' ? { ...anthem, lyrics: null } : anthem,
+          anthem.id === 'voa'
+            ? { ...anthem, lyrics: null, lyricsTimed: null, lyricsRights: null }
+            : anthem,
         ),
       }),
     );
     await render(<AnthemScreen />);
 
-    expect(screen.getByText('La letra de este himno todavía no está disponible.')).toBeTruthy();
-    expect(screen.getByText('Ver letra en la fuente')).toBeTruthy();
-    expect(screen.queryByText('Compartir letra')).toBeNull();
+    expect(screen.getAllByText('Voa').length).toBeGreaterThan(0);
+    expect(screen.getByRole('button', { name: 'Reproducir vídeo: Voa' })).toBeTruthy();
+    expect(screen.queryByText('La letra de este himno todavía no está disponible.')).toBeNull();
+    expect(screen.queryByText('Ver letra en la fuente')).toBeNull();
   });
 
   it('avisa cuando el id no existe', async () => {

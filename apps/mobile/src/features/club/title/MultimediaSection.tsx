@@ -2,12 +2,18 @@ import { Ionicons } from '@expo/vector-icons';
 import { Image } from 'expo-image';
 import { useState } from 'react';
 import { Linking, StyleSheet, Text, View } from 'react-native';
-import { Pressable } from '@/components/Pressable';
 import { useTranslation } from 'react-i18next';
-import { MediaCredit } from '@/components/club/Editorial';
+import { Pressable } from '@/components/Pressable';
 import { PaperCard, SectionHeader } from '@/components/design/DesignSystem';
+import { HorizontalCarousel, MediaCard } from '@/components/ui';
 import { dataImageUrl, SHOW_PRESS_IMAGES } from '@/config';
-import type { MediaRefT, TitleDetailT, TitlePressItemT, TitleVideoT } from '@/data/schemas';
+import type {
+  MediaRefT,
+  TitleDetailT,
+  TitleEditionT,
+  TitlePressItemT,
+  TitleVideoT,
+} from '@/data/schemas';
 import { formatDate } from '@/features/club/logic';
 import { useSettings } from '@/store/settings';
 import { imageTokens, minTouch, radius, spacing, text } from '@/theme/tokens';
@@ -17,23 +23,34 @@ import { ConsentSheet } from './ConsentSheet';
 import { TitleVideoPlayer } from './TitleVideoPlayer';
 
 /**
- * Multimedia y hemeroteca: vídeos (enlace externo), fotos con crédito y
- * enlaces de prensa. La hemeroteca no aloja copias: abre la fuente original.
+ * Multimedia y hemeroteca: vídeos, galería de fotos y portadas, y enlaces de
+ * prensa. Las imágenes se enlazan desde su origen (nunca se copian) y los
+ * créditos viven en Ajustes › Fuentes y créditos, no en la ficha.
  */
-export function MultimediaSection({ detail, locale }: { detail: TitleDetailT; locale: string }) {
+export function MultimediaSection({
+  detail,
+  edition,
+  locale,
+}: {
+  detail: TitleDetailT;
+  edition: TitleEditionT | null;
+  locale: string;
+}) {
   const { t } = useTranslation();
-  const { colors } = useTheme();
   // Un único reproductor montado: al elegir otro vídeo (o cambiar de pestaña)
   // el WebView anterior se desmonta.
   const [activeVideo, setActiveVideo] = useState<string | null>(null);
-  const photos = detail.photos.filter((photo) => photo.kind === 'photo');
+  const photos = detail.photos.filter(
+    (photo) => photo.kind === 'photo' || photo.kind === 'newspaper',
+  );
+  const videos = withHighlights(detail, edition);
 
   return (
     <View style={{ gap: spacing.md }}>
-      {detail.videos.length > 0 ? (
+      {videos.length > 0 ? (
         <PaperCard>
           <SectionHeader icon="videocam-outline" title={t('titleDetail.videos')} />
-          {detail.videos.map((video) => (
+          {videos.map((video) => (
             <VideoRow
               key={video.videoId}
               active={activeVideo === video.videoId}
@@ -46,27 +63,71 @@ export function MultimediaSection({ detail, locale }: { detail: TitleDetailT; lo
 
       {photos.length > 0 ? (
         <PaperCard>
-          <SectionHeader icon="images-outline" title={t('titleDetail.photos')} />
-          <View style={styles.photos}>
-            {photos.map((photo) => (
-              <PhotoTile key={photo.url} photo={photo} />
-            ))}
-          </View>
+          <SectionHeader icon="images-outline" title={t('titleDetail.gallery')} />
+          <HorizontalCarousel
+            accessibilityLabel={t('titleDetail.gallery')}
+            data={photos}
+            itemWidth={240}
+            keyExtractor={(photo) => photo.url}
+            renderItem={(photo) => (
+              <GalleryCard photo={photo} />
+            )}
+          />
         </PaperCard>
       ) : null}
 
       {detail.press.length > 0 ? (
         <PaperCard>
           <SectionHeader icon="newspaper-outline" title={t('titleDetail.hemeroteca')} />
-          <Text style={{ color: colors.textMuted, ...text.caption }}>
-            {t('titleDetail.hemerotecaNote')}
-          </Text>
           {detail.press.map((item, index) => (
             <PressRow key={`${item.url}-${index}`} item={item} locale={locale} />
           ))}
         </PaperCard>
       ) : null}
     </View>
+  );
+}
+
+/**
+ * Mezcla los vídeos de la ficha con el resumen de la edición. El bloque se
+ * oculta si no hay ninguno de los dos; nunca se inventa un identificador.
+ */
+function withHighlights(detail: TitleDetailT, edition: TitleEditionT | null): TitleVideoT[] {
+  if (!edition?.highlightsVideoId) return detail.videos;
+  if (detail.videos.some((video) => video.videoId === edition.highlightsVideoId)) {
+    return detail.videos;
+  }
+  const highlight: TitleVideoT = {
+    provider: 'youtube',
+    videoId: edition.highlightsVideoId,
+    title: edition.headline ?? `${edition.competition} ${edition.year}`,
+    channel: null,
+    durationSeconds: null,
+    thumbnailUrl: `https://i.ytimg.com/vi/${edition.highlightsVideoId}/hqdefault.jpg`,
+    publishedAt: null,
+    official: false,
+    sourceUrl: `https://www.youtube.com/watch?v=${edition.highlightsVideoId}`,
+    status: 'verified',
+    capturedAt: null,
+  };
+  return [highlight, ...detail.videos];
+}
+
+function GalleryCard({ photo }: { photo: MediaRefT }) {
+  const { t } = useTranslation();
+  // Las imágenes de prensa se enlazan, no se cargan (ADR 0042) salvo permiso.
+  const hiddenPress = photo.origin === 'press' && !SHOW_PRESS_IMAGES;
+  const title =
+    photo.caption ??
+    (photo.kind === 'newspaper' ? t('titleDetail.newspaperCover') : t('titleDetail.photo'));
+  return (
+    <MediaCard
+      image={hiddenPress ? null : photo.url}
+      meta={photo.kind === 'newspaper' ? t('titleDetail.newspaperCover') : null}
+      testID="title-photo"
+      title={title}
+      width={240}
+    />
   );
 }
 
@@ -161,49 +222,6 @@ function VideoRow({
   );
 }
 
-function PhotoTile({ photo }: { photo: MediaRefT }) {
-  const { t } = useTranslation();
-  const { colors } = useTheme();
-  const [failed, setFailed] = useState(false);
-  // Las imágenes de prensa se enlazan, no se cargan (ADR 0042) salvo permiso.
-  const hiddenPress = photo.origin === 'press' && !SHOW_PRESS_IMAGES;
-  const uri = hiddenPress ? null : dataImageUrl(photo.url);
-  // Etiqueta = pie + crédito; nunca se describe lo que no se ve.
-  const label = [photo.caption, photo.credit ?? photo.author].filter(Boolean).join(' · ');
-  const showImage = uri !== null && !failed;
-
-  return (
-    <View
-      accessible={!showImage}
-      accessibilityLabel={showImage ? undefined : [label, t('titleDetail.imageHidden')].join(' · ')}
-      style={[styles.photo, { backgroundColor: colors.background }]}
-      testID="title-photo"
-    >
-      {showImage ? (
-        <Image
-          accessibilityLabel={label || t('titleDetail.photo')}
-          cachePolicy="memory-disk"
-          contentFit="cover"
-          onError={() => setFailed(true)}
-          source={{ uri }}
-          style={StyleSheet.absoluteFill}
-        />
-      ) : (
-        <View style={[styles.photoFallback, { borderColor: colors.border }]}>
-          <Ionicons name="image-outline" size={28} color={colors.textMuted} />
-          <Text numberOfLines={2} style={{ color: colors.textMuted, ...text.caption }}>
-            {[photo.caption, photo.credit].filter(Boolean).join(' · ') ||
-              t('titleDetail.imageHidden')}
-          </Text>
-        </View>
-      )}
-      <View style={styles.photoCredit}>
-        <MediaCredit inline media={photo} />
-      </View>
-    </View>
-  );
-}
-
 function PressRow({ item, locale }: { item: TitlePressItemT; locale: string }) {
   const { t } = useTranslation();
   const { colors } = useTheme();
@@ -224,9 +242,6 @@ function PressRow({ item, locale }: { item: TitlePressItemT; locale: string }) {
       {item.excerpt ? (
         <Text style={{ color: colors.paper.text, ...text.body }}>{item.excerpt}</Text>
       ) : null}
-      {item.credit ? (
-        <Text style={{ color: colors.paper.muted, ...text.caption }}>{item.credit}</Text>
-      ) : null}
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.xs }}>
         <Text style={{ color: colors.paper.accent, ...text.body, fontWeight: '700' }}>
           {t('titleDetail.openPress', { outlet: item.outlet })}
@@ -238,24 +253,6 @@ function PressRow({ item, locale }: { item: TitlePressItemT; locale: string }) {
 }
 
 const styles = StyleSheet.create({
-  photos: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
-  photo: {
-    flexBasis: '45%',
-    flexGrow: 1,
-    aspectRatio: 4 / 3,
-    borderRadius: radius.sm,
-    overflow: 'hidden',
-    justifyContent: 'flex-end',
-  },
-  photoFallback: {
-    flex: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
-    gap: spacing.xs,
-    paddingHorizontal: spacing.sm,
-    borderBottomWidth: StyleSheet.hairlineWidth,
-  },
-  photoCredit: { padding: spacing.xs },
   video: { gap: spacing.xs },
   videoCover: {
     width: '100%',

@@ -13,27 +13,187 @@
 
 editions:
 - competition: Primera División
+  slug: liga-1999-2000
   year: 2000
   season: 1999-00
   scope: national
   status: verified
+  official: true
+  headline: El primer título de Liga
   detail_slug: liga-1999-2000
+  highlights_video_id: qWn-5i3JRJs
   coach: Javier Irureta
-  final_match: null
+  final_match:
+    date: '2000-05-19'
+    competition: La Liga 1999-2000
+    round: Jornada 38
+    home: RC Deportivo de La Coruña
+    away: RCD Espanyol
+    home_goals: 2
+    away_goals: 0
+    venue: Estadio de Riazor, A Coruña
+    referee: José María García-Aranda
+    goal_scorers:
+    - player: Donato
+      team: RC Deportivo de La Coruña
+      goals: 1
+      minute: 3
+    - player: Roy Makaay
+      team: RC Deportivo de La Coruña
+      goals: 1
+      minute: 34
+    note: Última jornada. El Deportivo necesitaba ganar y ganó con dos goles en la primera media hora.
+    source_url: https://www.bdfutbol.com/en/p/p.php?id=21972
   top_scorers: []
   squad: []
-  media: []
+  lineup:
+  - name: Songo'o
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/SONGHO_JACQUES_(cropped).jpg?width=240"
+      kind: photo
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0/
+      author: Happiraphael
+      credit: "Happiraphael / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:SONGHO_JACQUES_(cropped).jpg"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Portero
+    shirt_number: 1
+  - name: Manuel Pablo
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Manuel_Pablo_2011.png?width=240"
+      kind: photo
+      license: CC BY 3.0
+      license_url: https://creativecommons.org/licenses/by/3.0/
+      author: RiazorTV
+      credit: "RiazorTV / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Manuel_Pablo_2011.png"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Lateral
+    shirt_number: 2
+  - name: Naybet
+    role: Defensa central
+    shirt_number: 4
+  - name: Donato
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/DonatoGamadaSilva.jpg?width=240"
+      kind: photo
+      license: CC0
+      license_url: https://creativecommons.org/publicdomain/zero/1.0/
+      author: Kefren2002
+      credit: "Kefren2002 / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:DonatoGamadaSilva.jpg"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Defensa central
+    shirt_number: 20
+  - name: Romero
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Quique_Romero.jpg?width=240"
+      kind: photo
+      license: CC BY 3.0
+      license_url: https://creativecommons.org/licenses/by/3.0/
+      author: Pisto norte
+      credit: "Pisto norte / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Quique_Romero.jpg"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Lateral
+    shirt_number: 3
+  - name: Fran
+    role: Centrocampista
+    shirt_number: 10
+  - name: Djalminha
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Djalminha2.jpg?width=240"
+      kind: photo
+      license: CC0
+      license_url: https://creativecommons.org/publicdomain/zero/1.0/
+      author: Cláudio Ptolomeu
+      credit: "Cláudio Ptolomeu / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Djalminha2.jpg"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Centrocampista
+    shirt_number: 8
+  - name: Víctor
+    role: Centrocampista
+    shirt_number: 18
+  - name: Mauro Silva
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Maurosilva.png?width=240"
+      kind: photo
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0/
+      author: Refivagert
+      credit: "Refivagert / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Maurosilva.png"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Centrocampista
+    shirt_number: 6
+  - name: Jokanović
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Slaviša_Jokanović_2022_(cropped).jpg?width=240"
+      kind: photo
+      license: CC BY-SA 3.0
+      license_url: https://creativecommons.org/licenses/by-sa/3.0/
+      author: Екатерина Лаут
+      credit: "Екатерина Лаут / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Slaviša_Jokanović_2022_(cropped).jpg"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Centrocampista
+    shirt_number: 24
+  - name: Makaay
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Roy_Makaay_001.jpg?width=240"
+      kind: photo
+      license: Public domain
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+      author: Knurftendans
+      credit: "Knurftendans / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Roy_Makaay_001.jpg"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Delantero
+    shirt_number: 7
+  media:
+  - url: https://scdn.ovixia.app/images/scn1tr4b/production/e5a76abf5dd7843253571e3d7de610a1519af98d-662x441.png
+    kind: photo
+    caption: El Deportivo, campeón de Liga, ante el Espanyol en Riazor (2000).
+    license: Todos los derechos reservados (RC Deportivo)
+    author: RC Deportivo
+    credit: RC Deportivo
+    source_url: https://www.rcdeportivo.es/es/trofeos
+    origin: club_official
+    verified_at: '2026-12-09'
+    status: verified
   note: Temporada 1999-2000.
   provenance:
-    source: BDFutbol (palmarés) y hemeroteca
+    source: RC Deportivo (trofeos) contrastado con BDFutbol y Wikipedia
     confidence: verified
-    captured_at: '2026-11-06'
+    captured_at: '2026-12-09'
 - competition: Copa del Rey
+  slug: copa-del-rey-1995
   year: 1995
   season: 1994-95
   scope: national
   status: verified
+  official: true
+  headline: La primera Copa, ganada en dos días
   detail_slug: copa-del-rey-1995
+  highlights_video_id: 560qIJMDx3Y
   coach: Arsenio Iglesias
   coach_provenance:
     source: https://en.wikipedia.org/wiki/1995_Copa_del_Rey_final (manager de la final)
@@ -166,18 +326,121 @@ editions:
     source: BDFutbol (1994-95) https://www.bdfutbol.com/es/t/t1994-9513.html
     confidence: single_source
     captured_at: '2026-11-08'
-  media: []
+  lineup:
+  - name: Francisco Liaño
+    role: Portero
+  - name: Luis López Rekarte
+    role: Lateral
+  - name: Voro
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Voro_González_Marco.JPG?width=240"
+      kind: photo
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0/
+      author: Werner100359
+      credit: "Werner100359 / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Voro_González_Marco.JPG"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Defensa central
+  - name: Miroslav Đukić
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Miroslav_Djukic.jpg?width=240"
+      kind: photo
+      license: CC BY-SA 3.0
+      license_url: https://creativecommons.org/licenses/by-sa/3.0/
+      author: Balcaza
+      credit: "Balcaza / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Miroslav_Djukic.jpg"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Defensa central
+  - name: José Luis Ribera
+    role: Defensa central
+  - name: Nando
+    role: Lateral
+  - name: Adolfo Aldana
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Adolfo_Aldana_Torres.jpg?width=240"
+      kind: photo
+      license: CC BY-SA 2.0
+      license_url: https://creativecommons.org/licenses/by-sa/2.0/
+      author: Pedrito Guzman
+      credit: "Pedrito Guzman / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Adolfo_Aldana_Torres.jpg"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Centrocampista
+  - name: Donato
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/DonatoGamadaSilva.jpg?width=240"
+      kind: photo
+      license: CC0
+      license_url: https://creativecommons.org/publicdomain/zero/1.0/
+      author: Kefren2002
+      credit: "Kefren2002 / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:DonatoGamadaSilva.jpg"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Centrocampista
+  - name: Fran
+    role: Centrocampista
+  - name: Javier Manjarín
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Javier_Manjarín.jpg?width=240"
+      kind: photo
+      license: CC0
+      license_url: https://creativecommons.org/publicdomain/zero/1.0/
+      author: Cláudio Ptolomeu
+      credit: "Cláudio Ptolomeu / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Javier_Manjarín.jpg"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Delantero
+  - name: Bebeto
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Bebeto_cropped.jpg?width=240"
+      kind: photo
+      license: CC BY 3.0 br
+      license_url: https://creativecommons.org/licenses/by/3.0/br/
+      author: Marcello Casal Jr./ABr
+      credit: "Marcello Casal Jr./ABr / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Bebeto_cropped.jpg"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Delantero
+  media:
+  - url: https://scdn.ovixia.app/images/scn1tr4b/production/19b0457ffe7c7525acd9a60d9acd7c55cecc4e1d-662x441.jpg
+    kind: photo
+    caption: El Deportivo, campeón de la Copa del Rey de 1995.
+    license: Todos los derechos reservados (RC Deportivo)
+    author: RC Deportivo
+    credit: RC Deportivo
+    source_url: https://www.rcdeportivo.es/es/trofeos
+    origin: club_official
+    verified_at: '2026-12-09'
+    status: verified
   note: Primera Copa del Rey del club.
   provenance:
-    source: Wikipedia (final de la Copa del Rey), contrastado con BDFutbol
+    source: RC Deportivo (trofeos) contrastado con Wikipedia y BDFutbol
     confidence: verified
-    captured_at: '2026-11-06'
+    captured_at: '2026-12-09'
 - competition: Copa del Rey
+  slug: copa-del-rey-2002
   year: 2002
   season: 2001-02
   scope: national
   status: verified
+  official: true
+  headline: El Centenariazo
   detail_slug: copa-del-rey-2002
+  highlights_video_id: RLWE2_mZbY8
   coach: Javier Irureta
   coach_provenance:
     source: https://en.wikipedia.org/wiki/2002_Copa_del_Rey_final (manager de la final)
@@ -338,73 +601,454 @@ editions:
     source: BDFutbol (2001-02) https://www.bdfutbol.com/es/t/t2001-0213.html
     confidence: single_source
     captured_at: '2026-11-08'
-  media: []
+  lineup:
+  - name: José Francisco Molina
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Jose_Francisco_Molina_29abr2007.jpg?width=240"
+      kind: photo
+      license: CC BY-SA 2.5 es
+      license_url: https://creativecommons.org/licenses/by-sa/2.5/es/
+      author: Darz Mol
+      credit: "Darz Mol / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Jose_Francisco_Molina_29abr2007.jpg"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Portero
+  - name: Lionel Scaloni
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Lionel_Scaloni_Argentina_v_Spain_19_July_2026-239_(cropped).jpg?width=240"
+      kind: photo
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0/
+      author: Bryan Berlin
+      credit: "Bryan Berlin / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Lionel_Scaloni_Argentina_v_Spain_19_July_2026-239_(cropped).jpg"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Lateral
+  - name: César Martín
+    role: Defensa central
+  - name: Noureddine Naybet
+    role: Defensa central
+  - name: Enrique Romero
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Quique_Romero.jpg?width=240"
+      kind: photo
+      license: CC BY 3.0
+      license_url: https://creativecommons.org/licenses/by/3.0/
+      author: Pisto norte
+      credit: "Pisto norte / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Quique_Romero.jpg"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Lateral
+  - name: Sergio
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Sergio_González_2.jpg?width=240"
+      kind: photo
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0/
+      author: www.realvalladolid.es
+      credit: "www.realvalladolid.es / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Sergio_González_2.jpg"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Centrocampista
+  - name: Mauro Silva
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Maurosilva.png?width=240"
+      kind: photo
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0/
+      author: Refivagert
+      credit: "Refivagert / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Maurosilva.png"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Centrocampista
+  - name: Víctor
+    role: Centrocampista
+  - name: Juan Carlos Valerón
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Carlos_Valerón_20minutos.jpg?width=240"
+      kind: photo
+      license: CC BY-SA 2.1 es
+      license_url: https://creativecommons.org/licenses/by-sa/2.1/es/
+      author: Rebeca González
+      credit: "Rebeca González / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Juan_Carlos_Valerón_20minutos.jpg"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Centrocampista
+  - name: Fran
+    role: Centrocampista
+  - name: Diego Tristán
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Diego_tristan.jpg?width=240"
+      kind: photo
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0/
+      author: DiegoPico&Pala
+      credit: "DiegoPico&Pala / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Diego_tristan.jpg"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Delantero
+  media:
+  - url: https://scdn.ovixia.app/images/scn1tr4b/production/9a9da83663a4c3524eb778f74dec423468c621bc-662x441.jpg
+    kind: photo
+    caption: El Deportivo celebra la Copa del Rey de 2002 en el Bernabéu.
+    license: Todos los derechos reservados (RC Deportivo)
+    author: RC Deportivo
+    credit: RC Deportivo
+    source_url: https://www.rcdeportivo.es/es/trofeos
+    origin: club_official
+    verified_at: '2026-12-09'
+    status: verified
   note: El Centenariazo.
   provenance:
-    source: Wikipedia (final de la Copa del Rey), contrastado con BDFutbol
+    source: RC Deportivo (trofeos) contrastado con Wikipedia y BDFutbol
     confidence: verified
-    captured_at: '2026-11-06'
+    captured_at: '2026-12-09'
 - competition: Supercopa de España
+  slug: supercopa-1995
   year: 1995
   season: 1995-96
   scope: national
-  status: pending_verification
-  coach: null
-  final_match: null
+  status: verified
+  official: true
+  headline: La primera Supercopa
+  detail_slug: supercopa-1995
+  highlights_video_id: BWaT0XxEJkY
+  coach: John Toshack
+  coach_provenance:
+    source: https://en.wikipedia.org/wiki/1995%E2%80%9396_Deportivo_de_La_Coru%C3%B1a_season (Toshack dirigió la Supercopa)
+    confidence: single_source
+    captured_at: '2026-12-09'
+  final_match:
+    date: '1995-08-27'
+    competition: Supercopa de España 1995
+    round: Vuelta
+    home: Real Madrid CF
+    away: RC Deportivo de La Coruña
+    home_goals: 1
+    away_goals: 2
+    aggregate: 5–1
+    venue: Estadio Santiago Bernabéu, Madrid
+    referee: López Nieto
+    goal_scorers:
+    - player: Fernando Hierro
+      team: Real Madrid CF
+      goals: 1
+      minute: 30
+    - player: Javier Manjarín
+      team: RC Deportivo de La Coruña
+      goals: 1
+      minute: 81
+    - player: Txiki Begiristain
+      team: RC Deportivo de La Coruña
+      goals: 1
+      minute: 87
+    note: Ida 3-0 en Riazor (Donato, Fran y Bebeto) y vuelta 1-2 en el Bernabéu; 5-1 global.
+    source_url: https://en.wikipedia.org/wiki/1995_Supercopa_de_Espa%C3%B1a
   top_scorers: []
   squad: []
-  media: []
-  note: null
+  lineup: []
+  media:
+  - url: https://scdn.ovixia.app/images/scn1tr4b/production/99e08771396350c5f71e972b75576ff2e88230f7-662x441.png
+    kind: photo
+    caption: El Deportivo, campeón de la Supercopa de 1995.
+    license: Todos los derechos reservados (RC Deportivo)
+    author: RC Deportivo
+    credit: RC Deportivo
+    source_url: https://www.rcdeportivo.es/es/trofeos
+    origin: club_official
+    verified_at: '2026-12-09'
+    status: verified
+  note: Ida 3-0 en Riazor y vuelta 1-2 en el Bernabéu; 5-1 global.
   provenance:
-    source: Palmarés curado en data/manual/club.yml
-    confidence: cross_checked
-    captured_at: '2026-11-06'
+    source: RC Deportivo (trofeos) contrastado con Wikipedia
+    confidence: verified
+    captured_at: '2026-12-09'
 - competition: Supercopa de España
+  slug: supercopa-2000
   year: 2000
   season: 2000-01
   scope: national
-  status: pending_verification
-  coach: null
-  final_match: null
+  status: verified
+  official: true
+  headline: La Supercopa de Riazor
+  detail_slug: supercopa-2000
+  highlights_video_id: svUgBQzrtuk
+  coach: Javier Irureta
+  coach_provenance:
+    source: https://en.wikipedia.org/wiki/2000_Supercopa_de_Espa%C3%B1a (manager del Deportivo)
+    confidence: single_source
+    captured_at: '2026-12-09'
+  final_match:
+    date: '2000-08-27'
+    competition: Supercopa de España 2000
+    round: Vuelta
+    home: RC Deportivo de La Coruña
+    away: RCD Espanyol
+    home_goals: 2
+    away_goals: 0
+    aggregate: 2–0
+    venue: Estadio de Riazor, A Coruña
+    goal_scorers:
+    - player: Djalminha
+      team: RC Deportivo de La Coruña
+      goals: 1
+      minute: null
+    - player: Diego Tristán
+      team: RC Deportivo de La Coruña
+      goals: 1
+      minute: null
+    note: Ida 0-0 en Montjuïc y vuelta 2-0 en Riazor; 2-0 global.
+    source_url: https://en.wikipedia.org/wiki/2000_Supercopa_de_Espa%C3%B1a
   top_scorers: []
   squad: []
-  media: []
-  note: null
+  lineup:
+  - name: Songo'o
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/SONGHO_JACQUES_(cropped).jpg?width=240"
+      kind: photo
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0/
+      author: Happiraphael
+      credit: "Happiraphael / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:SONGHO_JACQUES_(cropped).jpg"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Portero
+  - name: Manuel Pablo
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Manuel_Pablo_2011.png?width=240"
+      kind: photo
+      license: CC BY 3.0
+      license_url: https://creativecommons.org/licenses/by/3.0/
+      author: RiazorTV
+      credit: "RiazorTV / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Manuel_Pablo_2011.png"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Lateral
+  - name: Naybet
+    role: Defensa central
+  - name: Romero
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Quique_Romero.jpg?width=240"
+      kind: photo
+      license: CC BY 3.0
+      license_url: https://creativecommons.org/licenses/by/3.0/
+      author: Pisto norte
+      credit: "Pisto norte / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Quique_Romero.jpg"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Lateral
+  - name: Donato
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/DonatoGamadaSilva.jpg?width=240"
+      kind: photo
+      license: CC0
+      license_url: https://creativecommons.org/publicdomain/zero/1.0/
+      author: Kefren2002
+      credit: "Kefren2002 / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:DonatoGamadaSilva.jpg"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Centrocampista
+  - name: Mauro Silva
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Maurosilva.png?width=240"
+      kind: photo
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0/
+      author: Refivagert
+      credit: "Refivagert / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Maurosilva.png"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Centrocampista
+  - name: Jokanović
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Slaviša_Jokanović_2022_(cropped).jpg?width=240"
+      kind: photo
+      license: CC BY-SA 3.0
+      license_url: https://creativecommons.org/licenses/by-sa/3.0/
+      author: Екатерина Лаут
+      credit: "Екатерина Лаут / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Slaviša_Jokanović_2022_(cropped).jpg"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Centrocampista
+  - name: Fran
+    role: Centrocampista
+  - name: Djalminha
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Djalminha2.jpg?width=240"
+      kind: photo
+      license: CC0
+      license_url: https://creativecommons.org/publicdomain/zero/1.0/
+      author: Cláudio Ptolomeu
+      credit: "Cláudio Ptolomeu / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Djalminha2.jpg"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Centrocampista
+  - name: Víctor
+    role: Delantero
+  - name: Pauleta
+    photo:
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Pedro_Pauleta_2012.jpg?width=240"
+      kind: photo
+      license: CC BY-SA 3.0
+      license_url: https://creativecommons.org/licenses/by-sa/3.0/
+      author: Christophe95
+      credit: "Christophe95 / Wikimedia Commons"
+      source_url: "https://commons.wikimedia.org/wiki/File:Pedro_Pauleta_2012.jpg"
+      origin: commons
+      verified_at: '2026-12-09'
+      status: verified
+    role: Delantero
+  media:
+  - url: https://scdn.ovixia.app/images/scn1tr4b/production/dde43baed3a3fae40137b83df80de5ca99846c80-662x441.png
+    kind: photo
+    caption: El Deportivo, campeón de la Supercopa de 2000.
+    license: Todos los derechos reservados (RC Deportivo)
+    author: RC Deportivo
+    credit: RC Deportivo
+    source_url: https://www.rcdeportivo.es/es/trofeos
+    origin: club_official
+    verified_at: '2026-12-09'
+    status: verified
+  note: Ida 0-0 en Montjuïc y vuelta 2-0 en Riazor; 2-0 global.
   provenance:
-    source: Palmarés curado en data/manual/club.yml
-    confidence: cross_checked
-    captured_at: '2026-11-06'
+    source: RC Deportivo (trofeos) contrastado con Wikipedia
+    confidence: verified
+    captured_at: '2026-12-09'
 - competition: Supercopa de España
+  slug: supercopa-2002
   year: 2002
   season: 2002-03
   scope: national
-  status: pending_verification
-  coach: null
-  final_match: null
+  status: verified
+  official: true
+  headline: La Supercopa de Mestalla
+  detail_slug: supercopa-2002
+  highlights_video_id: 6PJAmHqFEns
+  coach: Javier Irureta
+  coach_provenance:
+    source: https://en.wikipedia.org/wiki/2002_Supercopa_de_Espa%C3%B1a (manager del Deportivo)
+    confidence: single_source
+    captured_at: '2026-12-09'
+  final_match:
+    date: '2002-08-25'
+    competition: Supercopa de España 2002
+    round: Vuelta
+    home: Valencia CF
+    away: RC Deportivo de La Coruña
+    home_goals: 0
+    away_goals: 1
+    aggregate: 4–0
+    venue: Estadio de Mestalla, Valencia
+    goal_scorers:
+    - player: Víctor
+      team: RC Deportivo de La Coruña
+      goals: 1
+      minute: null
+    note: Ida 3-0 en Riazor (Valerón, Víctor y Naybet) y vuelta 0-1 en Mestalla; 4-0 global.
+    source_url: https://en.wikipedia.org/wiki/2002_Supercopa_de_Espa%C3%B1a
   top_scorers: []
   squad: []
-  media: []
-  note: null
+  lineup: []
+  media:
+  - url: https://scdn.ovixia.app/images/scn1tr4b/production/5f09058f897297504a230c935667d907f6f3f09a-662x441.jpg
+    kind: photo
+    caption: El Deportivo, campeón de la Supercopa de 2002.
+    license: Todos los derechos reservados (RC Deportivo)
+    author: RC Deportivo
+    credit: RC Deportivo
+    source_url: https://www.rcdeportivo.es/es/trofeos
+    origin: club_official
+    verified_at: '2026-12-09'
+    status: verified
+  note: Ida 3-0 en Riazor y vuelta 0-1 en Mestalla; 4-0 global.
   provenance:
-    source: Palmarés curado en data/manual/club.yml
-    confidence: cross_checked
-    captured_at: '2026-11-06'
+    source: RC Deportivo (trofeos) contrastado con Wikipedia
+    confidence: verified
+    captured_at: '2026-12-09'
 - competition: Concurso España
+  slug: concurso-espana-1912
   year: 1912
   season: null
   scope: national
-  status: pending_verification
+  status: verified
+  official: true
+  headline: El título olvidado de 1912
+  detail_slug: concurso-espana-1912
+  highlights_video_id: dl1qM221XoA
   coach: null
-  final_match: null
+  final_match:
+    date: null
+    competition: Concurso España 1912
+    round: Final
+    home: RC Deportivo de La Coruña
+    away: Vigo FC
+    home_goals: 4
+    away_goals: 3
+    venue: Parque de Riazor, A Coruña
+    goal_scorers:
+    - player: Virgilio
+      team: RC Deportivo de La Coruña
+      goals: 2
+      minute: null
+    - player: Barreiro
+      team: RC Deportivo de La Coruña
+      goals: 1
+      minute: null
+    - player: Parra
+      team: RC Deportivo de La Coruña
+      goals: 1
+      minute: null
+    note: Disputado los días 7 y 8 de septiembre de 1912. La RFEF reconoció el título el 25 de marzo de 2023.
+    source_url: https://rfef.es/es/noticias/la-rfef-entrega-al-rc-deportivo-el-trofeo-del-concurso-espana-de-1912
   top_scorers: []
   squad: []
-  media: []
-  note: null
+  lineup: []
+  media:
+  - url: https://scdn.ovixia.app/images/scn1tr4b/production/ce3e9e17f141e332d57386903eba52568c0d964f-4096x1365.jpg
+    kind: photo
+    caption: El trofeo del Concurso España de 1912.
+    license: Todos los derechos reservados (RC Deportivo)
+    author: RC Deportivo
+    credit: RC Deportivo
+    source_url: https://www.rcdeportivo.es/es/trofeos
+    origin: club_official
+    verified_at: '2026-12-09'
+    status: verified
+  note: La RFEF reconoció el título el 25 de marzo de 2023.
   provenance:
-    source: Palmarés curado en data/manual/club.yml
-    confidence: cross_checked
-    captured_at: '2026-11-06'
+    source: RC Deportivo (trofeos) y RFEF (reconocimiento oficial)
+    confidence: verified
+    captured_at: '2026-12-09'
 - competition: Segunda División
+  slug: segunda-division-1962
   year: 1962
   season: null
   scope: national
@@ -420,6 +1064,7 @@ editions:
     confidence: cross_checked
     captured_at: '2026-11-06'
 - competition: Segunda División
+  slug: segunda-division-1964
   year: 1964
   season: null
   scope: national
@@ -435,6 +1080,7 @@ editions:
     confidence: cross_checked
     captured_at: '2026-11-06'
 - competition: Segunda División
+  slug: segunda-division-1966
   year: 1966
   season: null
   scope: national
@@ -450,6 +1096,7 @@ editions:
     confidence: cross_checked
     captured_at: '2026-11-06'
 - competition: Segunda División
+  slug: segunda-division-1968
   year: 1968
   season: null
   scope: national
@@ -465,6 +1112,7 @@ editions:
     confidence: cross_checked
     captured_at: '2026-11-06'
 - competition: Segunda División
+  slug: segunda-division-2012
   year: 2012
   season: null
   scope: national
@@ -480,6 +1128,7 @@ editions:
     confidence: cross_checked
     captured_at: '2026-11-06'
 - competition: Primera Federación
+  slug: primera-federacion-2024
   year: 2024
   season: null
   scope: national
@@ -495,6 +1144,7 @@ editions:
     confidence: cross_checked
     captured_at: '2026-11-06'
 - competition: Tercera División
+  slug: tercera-division-1975
   year: 1975
   season: null
   scope: national
@@ -510,6 +1160,7 @@ editions:
     confidence: cross_checked
     captured_at: '2026-11-06'
 - competition: Campeonato de Galicia
+  slug: campeonato-de-galicia-1927
   year: 1927
   season: null
   scope: regional
@@ -525,6 +1176,7 @@ editions:
     confidence: cross_checked
     captured_at: '2026-11-06'
 - competition: Campeonato de Galicia
+  slug: campeonato-de-galicia-1928
   year: 1928
   season: null
   scope: regional
@@ -540,6 +1192,7 @@ editions:
     confidence: cross_checked
     captured_at: '2026-11-06'
 - competition: Campeonato de Galicia
+  slug: campeonato-de-galicia-1931
   year: 1931
   season: null
   scope: regional
@@ -555,6 +1208,7 @@ editions:
     confidence: cross_checked
     captured_at: '2026-11-06'
 - competition: Campeonato de Galicia
+  slug: campeonato-de-galicia-1933
   year: 1933
   season: null
   scope: regional
@@ -570,6 +1224,7 @@ editions:
     confidence: cross_checked
     captured_at: '2026-11-06'
 - competition: Campeonato de Galicia
+  slug: campeonato-de-galicia-1937
   year: 1937
   season: null
   scope: regional
@@ -585,6 +1240,7 @@ editions:
     confidence: cross_checked
     captured_at: '2026-11-06'
 - competition: Campeonato de Galicia
+  slug: campeonato-de-galicia-1940
   year: 1940
   season: null
   scope: regional
@@ -600,6 +1256,7 @@ editions:
     confidence: cross_checked
     captured_at: '2026-11-06'
 - competition: Copa Galicia
+  slug: copa-galicia-1946
   year: 1946
   season: null
   scope: regional

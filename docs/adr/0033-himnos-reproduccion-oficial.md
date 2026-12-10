@@ -2,9 +2,11 @@
 
 ## Estado
 
-Aceptada — 2026-11-08. **Superada parcialmente por la [ADR 0037](0037-himnos-reproductor-letra-sincronizada.md)**: el reproductor embebido, la letra
-sincronizada y la publicación de letras con derechos desconocidos sustituyen
-las decisiones de esta ADR sobre reproducción externa y visibilidad de la letra.
+Aceptada — 2026-11-08. **Superada por la [ADR 0048](0048-himnos-video-sin-letra.md)**,
+que recupera el reproductor embebido perezoso y retira la letra de la interfaz.
+La [ADR 0037](0037-himnos-reproductor-letra-sincronizada.md) había sustituido
+parcialmente las decisiones sobre reproducción externa y visibilidad de la letra;
+la parte de letra también queda reemplazada por la ADR 0048.
 
 ## Contexto
 

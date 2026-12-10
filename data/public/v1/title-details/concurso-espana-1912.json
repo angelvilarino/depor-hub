@@ -1,0 +1,131 @@
+{
+  "slug": "concurso-espana-1912",
+  "competition": "Concurso España",
+  "year": 1912,
+  "season": null,
+  "status": "verified",
+  "headline": "El título olvidado de 1912",
+  "summary": "El Deportivo ganó al Vigo FC por 4-3 en el Parque de Riazor los días 7 y 8 de septiembre de 1912. La RFEF reconoció oficialmente aquel Concurso España el 25 de marzo de 2023 y entregó el trofeo al club.",
+  "hero": {
+    "url": "https://scdn.ovixia.app/images/scn1tr4b/production/ce3e9e17f141e332d57386903eba52568c0d964f-4096x1365.jpg",
+    "kind": "photo",
+    "width": null,
+    "height": null,
+    "caption": "El trofeo del Concurso España de 1912.",
+    "license": "Todos los derechos reservados (RC Deportivo)",
+    "licenseUrl": null,
+    "author": "RC Deportivo",
+    "credit": "RC Deportivo",
+    "sourceUrl": "https://www.rcdeportivo.es/es/trofeos",
+    "origin": "club_official",
+    "verifiedAt": "2026-12-09",
+    "status": "verified",
+    "youtubeId": null,
+    "channel": null,
+    "title": null,
+    "durationSeconds": null,
+    "thumbnailUrl": null
+  },
+  "records": [],
+  "matches": [
+    {
+      "date": null,
+      "competition": "Concurso España 1912",
+      "round": "Final",
+      "home": "RC Deportivo de La Coruña",
+      "away": "Vigo FC",
+      "homeGoals": 4,
+      "awayGoals": 3,
+      "aggregate": null,
+      "venue": "Parque de Riazor, A Coruña",
+      "referee": null,
+      "goalScorers": [
+        {
+          "player": "Virgilio",
+          "goals": 2,
+          "minute": null,
+          "team": "RC Deportivo de La Coruña",
+          "note": null
+        },
+        {
+          "player": "Barreiro",
+          "goals": 1,
+          "minute": null,
+          "team": "RC Deportivo de La Coruña",
+          "note": null
+        },
+        {
+          "player": "Parra",
+          "goals": 1,
+          "minute": null,
+          "team": "RC Deportivo de La Coruña",
+          "note": null
+        }
+      ],
+      "note": "Disputado los días 7 y 8 de septiembre de 1912.",
+      "sourceUrl": "https://www.rcdeportivo.es/es/trofeos",
+      "lineups": []
+    }
+  ],
+  "seasonSummary": null,
+  "videos": [
+    {
+      "provider": "youtube",
+      "videoId": "dl1qM221XoA",
+      "title": "Campións da Copa España 1912!",
+      "channel": "RC Deportivo",
+      "durationSeconds": null,
+      "thumbnailUrl": "https://i.ytimg.com/vi/dl1qM221XoA/hqdefault.jpg",
+      "publishedAt": null,
+      "official": true,
+      "sourceUrl": "https://www.youtube.com/watch?v=dl1qM221XoA",
+      "status": "verified",
+      "capturedAt": "2026-12-09"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://scdn.ovixia.app/images/scn1tr4b/production/ce3e9e17f141e332d57386903eba52568c0d964f-4096x1365.jpg",
+      "kind": "photo",
+      "width": null,
+      "height": null,
+      "caption": "El trofeo del Concurso España de 1912.",
+      "license": "Todos los derechos reservados (RC Deportivo)",
+      "licenseUrl": null,
+      "author": "RC Deportivo",
+      "credit": "RC Deportivo",
+      "sourceUrl": "https://www.rcdeportivo.es/es/trofeos",
+      "origin": "club_official",
+      "verifiedAt": "2026-12-09",
+      "status": "verified",
+      "youtubeId": null,
+      "channel": null,
+      "title": null,
+      "durationSeconds": null,
+      "thumbnailUrl": null
+    }
+  ],
+  "press": [
+    {
+      "outlet": "RFEF",
+      "headline": "La RFEF entrega al RC Deportivo el trofeo del Concurso España de 1912",
+      "date": "2023-03-25",
+      "url": "https://rfef.es/es/noticias/la-rfef-entrega-al-rc-deportivo-el-trofeo-del-concurso-espana-de-1912",
+      "page": null,
+      "excerpt": "La RFEF ofreció al club coruñés el trofeo del Concurso España de 1912 en el descanso del partido ante el CF Fuenlabrada.",
+      "credit": null,
+      "license": null,
+      "licenseUrl": null,
+      "status": "verified"
+    }
+  ],
+  "curiosities": [],
+  "quotes": [],
+  "provenance": {
+    "source": "RC Deportivo (trofeos) y RFEF (reconocimiento oficial)",
+    "confidence": "verified",
+    "capturedAt": "2026-12-09",
+    "url": null
+  },
+  "updatedAt": "2026-12-09T16:04:31Z"
+}

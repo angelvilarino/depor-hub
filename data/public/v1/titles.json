@@ -1,39 +1,352 @@
 {
-  "updatedAt": "2026-11-30T16:08:10Z",
+  "updatedAt": "2026-12-09T16:11:22Z",
   "editions": [
     {
+      "slug": "liga-1999-2000",
       "competition": "Primera División",
       "year": 2000,
       "season": "1999-00",
       "scope": "national",
       "status": "verified",
+      "official": true,
+      "headline": "El primer título de Liga",
       "detailSlug": "liga-1999-2000",
+      "highlightsVideoId": "qWn-5i3JRJs",
       "coach": "Javier Irureta",
       "coachProvenance": null,
-      "finalMatch": null,
+      "finalMatch": {
+        "date": "2000-05-19",
+        "competition": "La Liga 1999-2000",
+        "round": "Jornada 38",
+        "home": "RC Deportivo de La Coruña",
+        "away": "RCD Espanyol",
+        "homeGoals": 2,
+        "awayGoals": 0,
+        "aggregate": null,
+        "venue": "Estadio de Riazor, A Coruña",
+        "referee": "José María García-Aranda",
+        "goalScorers": [
+          {
+            "player": "Donato",
+            "goals": 1,
+            "minute": 3,
+            "team": "RC Deportivo de La Coruña",
+            "note": null
+          },
+          {
+            "player": "Roy Makaay",
+            "goals": 1,
+            "minute": 34,
+            "team": "RC Deportivo de La Coruña",
+            "note": null
+          }
+        ],
+        "note": "Última jornada. El Deportivo necesitaba ganar y ganó con dos goles en la primera media hora.",
+        "sourceUrl": "https://www.bdfutbol.com/en/p/p.php?id=21972"
+      },
       "topScorers": [],
       "squad": [],
+      "lineup": [
+        {
+          "name": "Songo'o",
+          "role": "Portero",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": 1,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SONGHO_JACQUES_(cropped).jpg?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "author": "Happiraphael",
+            "credit": "Happiraphael / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:SONGHO_JACQUES_(cropped).jpg",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "Manuel Pablo",
+          "role": "Lateral",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": 2,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manuel_Pablo_2011.png?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "author": "RiazorTV",
+            "credit": "RiazorTV / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manuel_Pablo_2011.png",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "Naybet",
+          "role": "Defensa central",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": 4,
+          "photoUrl": null,
+          "photo": null
+        },
+        {
+          "name": "Donato",
+          "role": "Defensa central",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": 20,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DonatoGamadaSilva.jpg?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "author": "Kefren2002",
+            "credit": "Kefren2002 / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:DonatoGamadaSilva.jpg",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "Romero",
+          "role": "Lateral",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": 3,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Quique_Romero.jpg?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "author": "Pisto norte",
+            "credit": "Pisto norte / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quique_Romero.jpg",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "Fran",
+          "role": "Centrocampista",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": 10,
+          "photoUrl": null,
+          "photo": null
+        },
+        {
+          "name": "Djalminha",
+          "role": "Centrocampista",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": 8,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Djalminha2.jpg?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "author": "Cláudio Ptolomeu",
+            "credit": "Cláudio Ptolomeu / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Djalminha2.jpg",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "Víctor",
+          "role": "Centrocampista",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": 18,
+          "photoUrl": null,
+          "photo": null
+        },
+        {
+          "name": "Mauro Silva",
+          "role": "Centrocampista",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": 6,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurosilva.png?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "author": "Refivagert",
+            "credit": "Refivagert / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maurosilva.png",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "Jokanović",
+          "role": "Centrocampista",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": 24,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Slaviša_Jokanović_2022_(cropped).jpg?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "author": "Екатерина Лаут",
+            "credit": "Екатерина Лаут / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slaviša_Jokanović_2022_(cropped).jpg",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "Makaay",
+          "role": "Delantero",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": 7,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Roy_Makaay_001.jpg?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "Public domain",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "author": "Knurftendans",
+            "credit": "Knurftendans / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roy_Makaay_001.jpg",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        }
+      ],
       "squadProvenance": null,
-      "media": [],
+      "media": [
+        {
+          "url": "https://scdn.ovixia.app/images/scn1tr4b/production/e5a76abf5dd7843253571e3d7de610a1519af98d-662x441.png",
+          "kind": "photo",
+          "width": null,
+          "height": null,
+          "caption": "El Deportivo, campeón de Liga, ante el Espanyol en Riazor (2000).",
+          "license": "Todos los derechos reservados (RC Deportivo)",
+          "licenseUrl": null,
+          "author": "RC Deportivo",
+          "credit": "RC Deportivo",
+          "sourceUrl": "https://www.rcdeportivo.es/es/trofeos",
+          "origin": "club_official",
+          "verifiedAt": "2026-12-09",
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
+        }
+      ],
       "note": "Temporada 1999-2000.",
       "provenance": {
-        "source": "BDFutbol (palmarés) y hemeroteca",
+        "source": "RC Deportivo (trofeos) contrastado con BDFutbol y Wikipedia",
         "confidence": "verified",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-12-09",
+        "url": null
       }
     },
     {
+      "slug": "copa-del-rey-1995",
       "competition": "Copa del Rey",
       "year": 1995,
       "season": "1994-95",
       "scope": "national",
       "status": "verified",
+      "official": true,
+      "headline": "La primera Copa, ganada en dos días",
       "detailSlug": "copa-del-rey-1995",
+      "highlightsVideoId": "560qIJMDx3Y",
       "coach": "Arsenio Iglesias",
       "coachProvenance": {
         "source": "https://en.wikipedia.org/wiki/1995_Copa_del_Rey_final (manager de la final)",
         "confidence": "single_source",
-        "capturedAt": "2026-11-08"
+        "capturedAt": "2026-11-08",
+        "url": null
       },
       "finalMatch": {
         "date": "1995-06-24",
@@ -43,6 +356,7 @@
         "away": "Valencia CF",
         "homeGoals": 2,
         "awayGoals": 1,
+        "aggregate": null,
         "venue": "Estadio Santiago Bernabéu, Madrid",
         "referee": "José María García-Aranda",
         "goalScorers": [
@@ -77,172 +391,487 @@
           "name": "Liaño",
           "role": "Portero",
           "appearances": 27,
-          "goals": null
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "López Rekarte",
           "role": "Lateral",
           "appearances": 31,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Nando",
           "role": "Lateral",
           "appearances": 31,
-          "goals": 1
+          "goals": 1,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Djukić",
           "role": "Defensa central",
           "appearances": 36,
-          "goals": 2
+          "goals": 2,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Voro",
           "role": "Defensa central",
           "appearances": 33,
-          "goals": 1
+          "goals": 1,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Ribera",
           "role": "Defensa central",
           "appearances": 33,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Donato",
           "role": "Centrocampista",
           "appearances": 37,
-          "goals": 8
+          "goals": 8,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Fran",
           "role": "Centrocampista",
           "appearances": 36,
-          "goals": 7
+          "goals": 7,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Aldana",
           "role": "Centrocampista",
           "appearances": 33,
-          "goals": 6
+          "goals": 6,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Bebeto",
           "role": "Delantero",
           "appearances": 26,
-          "goals": 16
+          "goals": 16,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Manjarín",
           "role": "Delantero",
           "appearances": 37,
-          "goals": 5
+          "goals": 5,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Canales",
           "role": "Portero",
           "appearances": 12,
-          "goals": null
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Julio Salinas",
           "role": "Delantero",
           "appearances": 24,
-          "goals": 12
+          "goals": 12,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Villarroya",
           "role": "Lateral",
           "appearances": 17,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "José Ramón",
           "role": "Centrocampista",
           "appearances": 23,
-          "goals": 3
+          "goals": 3,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Alfredo",
           "role": "Centrocampista",
           "appearances": 21,
-          "goals": 1
+          "goals": 1,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Elduayen",
           "role": "Portero",
           "appearances": 3,
-          "goals": null
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Claudio",
           "role": "Delantero",
           "appearances": 15,
-          "goals": 3
+          "goals": 3,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Kostadinov",
           "role": "Delantero",
           "appearances": 9,
-          "goals": 2
+          "goals": 2,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Paco Jémez",
           "role": "Defensa central",
           "appearances": 6,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Mauro Silva",
           "role": "Centrocampista",
           "appearances": 6,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Viqueira",
           "role": "Centrocampista",
           "appearances": 0,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "David",
           "role": "Delantero",
           "appearances": 0,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Pedro Riesco",
           "role": "Delantero",
           "appearances": 0,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
+        }
+      ],
+      "lineup": [
+        {
+          "name": "Francisco Liaño",
+          "role": "Portero",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
+        },
+        {
+          "name": "Luis López Rekarte",
+          "role": "Lateral",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
+        },
+        {
+          "name": "Voro",
+          "role": "Defensa central",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Voro_González_Marco.JPG?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "author": "Werner100359",
+            "credit": "Werner100359 / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Voro_González_Marco.JPG",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "Miroslav Đukić",
+          "role": "Defensa central",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Miroslav_Djukic.jpg?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "author": "Balcaza",
+            "credit": "Balcaza / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miroslav_Djukic.jpg",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "José Luis Ribera",
+          "role": "Defensa central",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
+        },
+        {
+          "name": "Nando",
+          "role": "Lateral",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
+        },
+        {
+          "name": "Adolfo Aldana",
+          "role": "Centrocampista",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolfo_Aldana_Torres.jpg?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "author": "Pedrito Guzman",
+            "credit": "Pedrito Guzman / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adolfo_Aldana_Torres.jpg",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "Donato",
+          "role": "Centrocampista",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DonatoGamadaSilva.jpg?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "author": "Kefren2002",
+            "credit": "Kefren2002 / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:DonatoGamadaSilva.jpg",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "Fran",
+          "role": "Centrocampista",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
+        },
+        {
+          "name": "Javier Manjarín",
+          "role": "Delantero",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Javier_Manjarín.jpg?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "author": "Cláudio Ptolomeu",
+            "credit": "Cláudio Ptolomeu / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Javier_Manjarín.jpg",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "Bebeto",
+          "role": "Delantero",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bebeto_cropped.jpg?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC BY 3.0 br",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/br/",
+            "author": "Marcello Casal Jr./ABr",
+            "credit": "Marcello Casal Jr./ABr / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bebeto_cropped.jpg",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
         }
       ],
       "squadProvenance": {
         "source": "BDFutbol (1994-95) https://www.bdfutbol.com/es/t/t1994-9513.html",
         "confidence": "single_source",
-        "capturedAt": "2026-11-08"
+        "capturedAt": "2026-11-08",
+        "url": null
       },
-      "media": [],
+      "media": [
+        {
+          "url": "https://scdn.ovixia.app/images/scn1tr4b/production/19b0457ffe7c7525acd9a60d9acd7c55cecc4e1d-662x441.jpg",
+          "kind": "photo",
+          "width": null,
+          "height": null,
+          "caption": "El Deportivo, campeón de la Copa del Rey de 1995.",
+          "license": "Todos los derechos reservados (RC Deportivo)",
+          "licenseUrl": null,
+          "author": "RC Deportivo",
+          "credit": "RC Deportivo",
+          "sourceUrl": "https://www.rcdeportivo.es/es/trofeos",
+          "origin": "club_official",
+          "verifiedAt": "2026-12-09",
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
+        }
+      ],
       "note": "Primera Copa del Rey del club.",
       "provenance": {
-        "source": "Wikipedia (final de la Copa del Rey), contrastado con BDFutbol",
+        "source": "RC Deportivo (trofeos) contrastado con Wikipedia y BDFutbol",
         "confidence": "verified",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-12-09",
+        "url": null
       }
     },
     {
+      "slug": "copa-del-rey-2002",
       "competition": "Copa del Rey",
       "year": 2002,
       "season": "2001-02",
       "scope": "national",
       "status": "verified",
+      "official": true,
+      "headline": "El Centenariazo",
       "detailSlug": "copa-del-rey-2002",
+      "highlightsVideoId": "RLWE2_mZbY8",
       "coach": "Javier Irureta",
       "coachProvenance": {
         "source": "https://en.wikipedia.org/wiki/2002_Copa_del_Rey_final (manager de la final)",
         "confidence": "single_source",
-        "capturedAt": "2026-11-08"
+        "capturedAt": "2026-11-08",
+        "url": null
       },
       "finalMatch": {
         "date": "2002-03-06",
@@ -252,6 +881,7 @@
         "away": "RC Deportivo de La Coruña",
         "homeGoals": 1,
         "awayGoals": 2,
+        "aggregate": null,
         "venue": "Estadio Santiago Bernabéu, Madrid",
         "referee": "Manuel Mejuto González",
         "goalScorers": [
@@ -286,578 +916,1510 @@
           "name": "Molina",
           "role": "Portero",
           "appearances": 36,
-          "goals": null
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Scaloni",
           "role": "Lateral",
           "appearances": 25,
-          "goals": 2
+          "goals": 2,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Romero",
           "role": "Lateral",
           "appearances": 24,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Naybet",
           "role": "Defensa central",
           "appearances": 24,
-          "goals": 2
+          "goals": 2,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Valerón",
           "role": "Centrocampista",
           "appearances": 36,
-          "goals": 3
+          "goals": 3,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Sergio",
           "role": "Centrocampista",
           "appearances": 38,
-          "goals": 4
+          "goals": 4,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Víctor",
           "role": "Centrocampista",
           "appearances": 29,
-          "goals": 3
+          "goals": 3,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Mauro Silva",
           "role": "Centrocampista",
           "appearances": 27,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Fran",
           "role": "Centrocampista",
           "appearances": 24,
-          "goals": 4
+          "goals": 4,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Tristán",
           "role": "Delantero",
           "appearances": 34,
-          "goals": 21
+          "goals": 21,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Makaay",
           "role": "Delantero",
           "appearances": 30,
-          "goals": 12
+          "goals": 12,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Nuno",
           "role": "Portero",
           "appearances": 2,
-          "goals": null
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Amavisca",
           "role": "Centrocampista",
           "appearances": 28,
-          "goals": 3
+          "goals": 3,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Capdevila",
           "role": "Lateral",
           "appearances": 20,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Héctor",
           "role": "Lateral",
           "appearances": 21,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Duscher",
           "role": "Centrocampista",
           "appearances": 21,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Dani Mallo",
           "role": "Portero",
           "appearances": 0,
-          "goals": null
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Donato",
           "role": "Defensa central",
           "appearances": 17,
-          "goals": 2
+          "goals": 2,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "César",
           "role": "Defensa central",
           "appearances": 17,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Djalminha",
           "role": "Centrocampista",
           "appearances": 18,
-          "goals": 1
+          "goals": 1,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Pandiani",
           "role": "Delantero",
           "appearances": 18,
-          "goals": 5
+          "goals": 5,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Djorović",
           "role": "Defensa central",
           "appearances": 10,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Emerson",
           "role": "Centrocampista",
           "appearances": 15,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Hélder",
           "role": "Defensa central",
           "appearances": 9,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Manuel Pablo",
           "role": "Lateral",
           "appearances": 5,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "José Manuel",
           "role": "Centrocampista",
           "appearances": 4,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Changui",
           "role": "Delantero",
           "appearances": 0,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Antonio López",
           "role": "Defensa central",
           "appearances": 0,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Merino",
           "role": "Defensa central",
           "appearances": 0,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "Javi Angeriz",
           "role": "Centrocampista",
           "appearances": 0,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
         },
         {
           "name": "David Pirri",
           "role": "Centrocampista",
           "appearances": 0,
-          "goals": 0
+          "goals": 0,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
+        }
+      ],
+      "lineup": [
+        {
+          "name": "José Francisco Molina",
+          "role": "Portero",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jose_Francisco_Molina_29abr2007.jpg?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC BY-SA 2.5 es",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/es/",
+            "author": "Darz Mol",
+            "credit": "Darz Mol / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jose_Francisco_Molina_29abr2007.jpg",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "Lionel Scaloni",
+          "role": "Lateral",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lionel_Scaloni_Argentina_v_Spain_19_July_2026-239_(cropped).jpg?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "author": "Bryan Berlin",
+            "credit": "Bryan Berlin / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lionel_Scaloni_Argentina_v_Spain_19_July_2026-239_(cropped).jpg",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "César Martín",
+          "role": "Defensa central",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
+        },
+        {
+          "name": "Noureddine Naybet",
+          "role": "Defensa central",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
+        },
+        {
+          "name": "Enrique Romero",
+          "role": "Lateral",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Quique_Romero.jpg?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "author": "Pisto norte",
+            "credit": "Pisto norte / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quique_Romero.jpg",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "Sergio",
+          "role": "Centrocampista",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sergio_González_2.jpg?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "author": "www.realvalladolid.es",
+            "credit": "www.realvalladolid.es / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sergio_González_2.jpg",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "Mauro Silva",
+          "role": "Centrocampista",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurosilva.png?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "author": "Refivagert",
+            "credit": "Refivagert / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maurosilva.png",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "Víctor",
+          "role": "Centrocampista",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
+        },
+        {
+          "name": "Juan Carlos Valerón",
+          "role": "Centrocampista",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Carlos_Valerón_20minutos.jpg?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC BY-SA 2.1 es",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/es/",
+            "author": "Rebeca González",
+            "credit": "Rebeca González / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juan_Carlos_Valerón_20minutos.jpg",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "Fran",
+          "role": "Centrocampista",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
+        },
+        {
+          "name": "Diego Tristán",
+          "role": "Delantero",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diego_tristan.jpg?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "author": "DiegoPico&Pala",
+            "credit": "DiegoPico&Pala / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diego_tristan.jpg",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
         }
       ],
       "squadProvenance": {
         "source": "BDFutbol (2001-02) https://www.bdfutbol.com/es/t/t2001-0213.html",
         "confidence": "single_source",
-        "capturedAt": "2026-11-08"
+        "capturedAt": "2026-11-08",
+        "url": null
       },
-      "media": [],
+      "media": [
+        {
+          "url": "https://scdn.ovixia.app/images/scn1tr4b/production/9a9da83663a4c3524eb778f74dec423468c621bc-662x441.jpg",
+          "kind": "photo",
+          "width": null,
+          "height": null,
+          "caption": "El Deportivo celebra la Copa del Rey de 2002 en el Bernabéu.",
+          "license": "Todos los derechos reservados (RC Deportivo)",
+          "licenseUrl": null,
+          "author": "RC Deportivo",
+          "credit": "RC Deportivo",
+          "sourceUrl": "https://www.rcdeportivo.es/es/trofeos",
+          "origin": "club_official",
+          "verifiedAt": "2026-12-09",
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
+        }
+      ],
       "note": "El Centenariazo.",
       "provenance": {
-        "source": "Wikipedia (final de la Copa del Rey), contrastado con BDFutbol",
+        "source": "RC Deportivo (trofeos) contrastado con Wikipedia y BDFutbol",
         "confidence": "verified",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-12-09",
+        "url": null
       }
     },
     {
+      "slug": "supercopa-1995",
       "competition": "Supercopa de España",
       "year": 1995,
       "season": "1995-96",
       "scope": "national",
-      "status": "pending_verification",
-      "detailSlug": null,
-      "coach": null,
-      "coachProvenance": null,
-      "finalMatch": null,
+      "status": "verified",
+      "official": true,
+      "headline": "La primera Supercopa",
+      "detailSlug": "supercopa-1995",
+      "highlightsVideoId": "BWaT0XxEJkY",
+      "coach": "John Toshack",
+      "coachProvenance": {
+        "source": "https://en.wikipedia.org/wiki/1995%E2%80%9396_Deportivo_de_La_Coru%C3%B1a_season (Toshack dirigió la Supercopa)",
+        "confidence": "single_source",
+        "capturedAt": "2026-12-09",
+        "url": null
+      },
+      "finalMatch": {
+        "date": "1995-08-27",
+        "competition": "Supercopa de España 1995",
+        "round": "Vuelta",
+        "home": "Real Madrid CF",
+        "away": "RC Deportivo de La Coruña",
+        "homeGoals": 1,
+        "awayGoals": 2,
+        "aggregate": "5–1",
+        "venue": "Estadio Santiago Bernabéu, Madrid",
+        "referee": "López Nieto",
+        "goalScorers": [
+          {
+            "player": "Fernando Hierro",
+            "goals": 1,
+            "minute": 30,
+            "team": "Real Madrid CF",
+            "note": null
+          },
+          {
+            "player": "Javier Manjarín",
+            "goals": 1,
+            "minute": 81,
+            "team": "RC Deportivo de La Coruña",
+            "note": null
+          },
+          {
+            "player": "Txiki Begiristain",
+            "goals": 1,
+            "minute": 87,
+            "team": "RC Deportivo de La Coruña",
+            "note": null
+          }
+        ],
+        "note": "Ida 3-0 en Riazor (Donato, Fran y Bebeto) y vuelta 1-2 en el Bernabéu; 5-1 global.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/1995_Supercopa_de_Espa%C3%B1a"
+      },
       "topScorers": [],
       "squad": [],
+      "lineup": [],
       "squadProvenance": null,
-      "media": [],
-      "note": null,
+      "media": [
+        {
+          "url": "https://scdn.ovixia.app/images/scn1tr4b/production/99e08771396350c5f71e972b75576ff2e88230f7-662x441.png",
+          "kind": "photo",
+          "width": null,
+          "height": null,
+          "caption": "El Deportivo, campeón de la Supercopa de 1995.",
+          "license": "Todos los derechos reservados (RC Deportivo)",
+          "licenseUrl": null,
+          "author": "RC Deportivo",
+          "credit": "RC Deportivo",
+          "sourceUrl": "https://www.rcdeportivo.es/es/trofeos",
+          "origin": "club_official",
+          "verifiedAt": "2026-12-09",
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
+        }
+      ],
+      "note": "Ida 3-0 en Riazor y vuelta 1-2 en el Bernabéu; 5-1 global.",
       "provenance": {
-        "source": "Palmarés curado en data/manual/club.yml",
-        "confidence": "cross_checked",
-        "capturedAt": "2026-11-06"
+        "source": "RC Deportivo (trofeos) contrastado con Wikipedia",
+        "confidence": "verified",
+        "capturedAt": "2026-12-09",
+        "url": null
       }
     },
     {
+      "slug": "supercopa-2000",
       "competition": "Supercopa de España",
       "year": 2000,
       "season": "2000-01",
       "scope": "national",
-      "status": "pending_verification",
-      "detailSlug": null,
-      "coach": null,
-      "coachProvenance": null,
-      "finalMatch": null,
+      "status": "verified",
+      "official": true,
+      "headline": "La Supercopa de Riazor",
+      "detailSlug": "supercopa-2000",
+      "highlightsVideoId": "svUgBQzrtuk",
+      "coach": "Javier Irureta",
+      "coachProvenance": {
+        "source": "https://en.wikipedia.org/wiki/2000_Supercopa_de_Espa%C3%B1a (manager del Deportivo)",
+        "confidence": "single_source",
+        "capturedAt": "2026-12-09",
+        "url": null
+      },
+      "finalMatch": {
+        "date": "2000-08-27",
+        "competition": "Supercopa de España 2000",
+        "round": "Vuelta",
+        "home": "RC Deportivo de La Coruña",
+        "away": "RCD Espanyol",
+        "homeGoals": 2,
+        "awayGoals": 0,
+        "aggregate": "2–0",
+        "venue": "Estadio de Riazor, A Coruña",
+        "referee": null,
+        "goalScorers": [
+          {
+            "player": "Djalminha",
+            "goals": 1,
+            "minute": null,
+            "team": "RC Deportivo de La Coruña",
+            "note": null
+          },
+          {
+            "player": "Diego Tristán",
+            "goals": 1,
+            "minute": null,
+            "team": "RC Deportivo de La Coruña",
+            "note": null
+          }
+        ],
+        "note": "Ida 0-0 en Montjuïc y vuelta 2-0 en Riazor; 2-0 global.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/2000_Supercopa_de_Espa%C3%B1a"
+      },
       "topScorers": [],
       "squad": [],
+      "lineup": [
+        {
+          "name": "Songo'o",
+          "role": "Portero",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SONGHO_JACQUES_(cropped).jpg?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "author": "Happiraphael",
+            "credit": "Happiraphael / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:SONGHO_JACQUES_(cropped).jpg",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "Manuel Pablo",
+          "role": "Lateral",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manuel_Pablo_2011.png?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "author": "RiazorTV",
+            "credit": "RiazorTV / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manuel_Pablo_2011.png",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "Naybet",
+          "role": "Defensa central",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
+        },
+        {
+          "name": "Romero",
+          "role": "Lateral",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Quique_Romero.jpg?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "author": "Pisto norte",
+            "credit": "Pisto norte / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quique_Romero.jpg",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "Donato",
+          "role": "Centrocampista",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DonatoGamadaSilva.jpg?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "author": "Kefren2002",
+            "credit": "Kefren2002 / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:DonatoGamadaSilva.jpg",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "Mauro Silva",
+          "role": "Centrocampista",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurosilva.png?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "author": "Refivagert",
+            "credit": "Refivagert / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maurosilva.png",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "Jokanović",
+          "role": "Centrocampista",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Slaviša_Jokanović_2022_(cropped).jpg?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "author": "Екатерина Лаут",
+            "credit": "Екатерина Лаут / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slaviša_Jokanović_2022_(cropped).jpg",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "Fran",
+          "role": "Centrocampista",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
+        },
+        {
+          "name": "Djalminha",
+          "role": "Centrocampista",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Djalminha2.jpg?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "author": "Cláudio Ptolomeu",
+            "credit": "Cláudio Ptolomeu / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Djalminha2.jpg",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        },
+        {
+          "name": "Víctor",
+          "role": "Delantero",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": null
+        },
+        {
+          "name": "Pauleta",
+          "role": "Delantero",
+          "appearances": null,
+          "goals": null,
+          "shirtNumber": null,
+          "photoUrl": null,
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pedro_Pauleta_2012.jpg?width=240",
+            "kind": "photo",
+            "width": null,
+            "height": null,
+            "caption": null,
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "author": "Christophe95",
+            "credit": "Christophe95 / Wikimedia Commons",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedro_Pauleta_2012.jpg",
+            "origin": "commons",
+            "verifiedAt": "2026-12-09",
+            "status": "verified",
+            "youtubeId": null,
+            "channel": null,
+            "title": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null
+          }
+        }
+      ],
       "squadProvenance": null,
-      "media": [],
-      "note": null,
+      "media": [
+        {
+          "url": "https://scdn.ovixia.app/images/scn1tr4b/production/dde43baed3a3fae40137b83df80de5ca99846c80-662x441.png",
+          "kind": "photo",
+          "width": null,
+          "height": null,
+          "caption": "El Deportivo, campeón de la Supercopa de 2000.",
+          "license": "Todos los derechos reservados (RC Deportivo)",
+          "licenseUrl": null,
+          "author": "RC Deportivo",
+          "credit": "RC Deportivo",
+          "sourceUrl": "https://www.rcdeportivo.es/es/trofeos",
+          "origin": "club_official",
+          "verifiedAt": "2026-12-09",
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
+        }
+      ],
+      "note": "Ida 0-0 en Montjuïc y vuelta 2-0 en Riazor; 2-0 global.",
       "provenance": {
-        "source": "Palmarés curado en data/manual/club.yml",
-        "confidence": "cross_checked",
-        "capturedAt": "2026-11-06"
+        "source": "RC Deportivo (trofeos) contrastado con Wikipedia",
+        "confidence": "verified",
+        "capturedAt": "2026-12-09",
+        "url": null
       }
     },
     {
+      "slug": "supercopa-2002",
       "competition": "Supercopa de España",
       "year": 2002,
       "season": "2002-03",
       "scope": "national",
-      "status": "pending_verification",
-      "detailSlug": null,
-      "coach": null,
-      "coachProvenance": null,
-      "finalMatch": null,
+      "status": "verified",
+      "official": true,
+      "headline": "La Supercopa de Mestalla",
+      "detailSlug": "supercopa-2002",
+      "highlightsVideoId": "6PJAmHqFEns",
+      "coach": "Javier Irureta",
+      "coachProvenance": {
+        "source": "https://en.wikipedia.org/wiki/2002_Supercopa_de_Espa%C3%B1a (manager del Deportivo)",
+        "confidence": "single_source",
+        "capturedAt": "2026-12-09",
+        "url": null
+      },
+      "finalMatch": {
+        "date": "2002-08-25",
+        "competition": "Supercopa de España 2002",
+        "round": "Vuelta",
+        "home": "Valencia CF",
+        "away": "RC Deportivo de La Coruña",
+        "homeGoals": 0,
+        "awayGoals": 1,
+        "aggregate": "4–0",
+        "venue": "Estadio de Mestalla, Valencia",
+        "referee": null,
+        "goalScorers": [
+          {
+            "player": "Víctor",
+            "goals": 1,
+            "minute": null,
+            "team": "RC Deportivo de La Coruña",
+            "note": null
+          }
+        ],
+        "note": "Ida 3-0 en Riazor (Valerón, Víctor y Naybet) y vuelta 0-1 en Mestalla; 4-0 global.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/2002_Supercopa_de_Espa%C3%B1a"
+      },
       "topScorers": [],
       "squad": [],
+      "lineup": [],
       "squadProvenance": null,
-      "media": [],
-      "note": null,
+      "media": [
+        {
+          "url": "https://scdn.ovixia.app/images/scn1tr4b/production/5f09058f897297504a230c935667d907f6f3f09a-662x441.jpg",
+          "kind": "photo",
+          "width": null,
+          "height": null,
+          "caption": "El Deportivo, campeón de la Supercopa de 2002.",
+          "license": "Todos los derechos reservados (RC Deportivo)",
+          "licenseUrl": null,
+          "author": "RC Deportivo",
+          "credit": "RC Deportivo",
+          "sourceUrl": "https://www.rcdeportivo.es/es/trofeos",
+          "origin": "club_official",
+          "verifiedAt": "2026-12-09",
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
+        }
+      ],
+      "note": "Ida 3-0 en Riazor y vuelta 0-1 en Mestalla; 4-0 global.",
       "provenance": {
-        "source": "Palmarés curado en data/manual/club.yml",
-        "confidence": "cross_checked",
-        "capturedAt": "2026-11-06"
+        "source": "RC Deportivo (trofeos) contrastado con Wikipedia",
+        "confidence": "verified",
+        "capturedAt": "2026-12-09",
+        "url": null
       }
     },
     {
+      "slug": "concurso-espana-1912",
       "competition": "Concurso España",
       "year": 1912,
       "season": null,
       "scope": "national",
-      "status": "pending_verification",
-      "detailSlug": null,
+      "status": "verified",
+      "official": true,
+      "headline": "El título olvidado de 1912",
+      "detailSlug": "concurso-espana-1912",
+      "highlightsVideoId": "dl1qM221XoA",
       "coach": null,
       "coachProvenance": null,
-      "finalMatch": null,
+      "finalMatch": {
+        "date": null,
+        "competition": "Concurso España 1912",
+        "round": "Final",
+        "home": "RC Deportivo de La Coruña",
+        "away": "Vigo FC",
+        "homeGoals": 4,
+        "awayGoals": 3,
+        "aggregate": null,
+        "venue": "Parque de Riazor, A Coruña",
+        "referee": null,
+        "goalScorers": [
+          {
+            "player": "Virgilio",
+            "goals": 2,
+            "minute": null,
+            "team": "RC Deportivo de La Coruña",
+            "note": null
+          },
+          {
+            "player": "Barreiro",
+            "goals": 1,
+            "minute": null,
+            "team": "RC Deportivo de La Coruña",
+            "note": null
+          },
+          {
+            "player": "Parra",
+            "goals": 1,
+            "minute": null,
+            "team": "RC Deportivo de La Coruña",
+            "note": null
+          }
+        ],
+        "note": "Disputado los días 7 y 8 de septiembre de 1912. La RFEF reconoció el título el 25 de marzo de 2023.",
+        "sourceUrl": "https://rfef.es/es/noticias/la-rfef-entrega-al-rc-deportivo-el-trofeo-del-concurso-espana-de-1912"
+      },
       "topScorers": [],
       "squad": [],
+      "lineup": [],
       "squadProvenance": null,
-      "media": [],
-      "note": null,
+      "media": [
+        {
+          "url": "https://scdn.ovixia.app/images/scn1tr4b/production/ce3e9e17f141e332d57386903eba52568c0d964f-4096x1365.jpg",
+          "kind": "photo",
+          "width": null,
+          "height": null,
+          "caption": "El trofeo del Concurso España de 1912.",
+          "license": "Todos los derechos reservados (RC Deportivo)",
+          "licenseUrl": null,
+          "author": "RC Deportivo",
+          "credit": "RC Deportivo",
+          "sourceUrl": "https://www.rcdeportivo.es/es/trofeos",
+          "origin": "club_official",
+          "verifiedAt": "2026-12-09",
+          "status": "verified",
+          "youtubeId": null,
+          "channel": null,
+          "title": null,
+          "durationSeconds": null,
+          "thumbnailUrl": null
+        }
+      ],
+      "note": "La RFEF reconoció el título el 25 de marzo de 2023.",
       "provenance": {
-        "source": "Palmarés curado en data/manual/club.yml",
-        "confidence": "cross_checked",
-        "capturedAt": "2026-11-06"
+        "source": "RC Deportivo (trofeos) y RFEF (reconocimiento oficial)",
+        "confidence": "verified",
+        "capturedAt": "2026-12-09",
+        "url": null
       }
     },
     {
+      "slug": "segunda-division-1962",
       "competition": "Segunda División",
       "year": 1962,
       "season": null,
       "scope": "national",
       "status": "pending_verification",
+      "official": false,
+      "headline": null,
       "detailSlug": null,
+      "highlightsVideoId": null,
       "coach": null,
       "coachProvenance": null,
       "finalMatch": null,
       "topScorers": [],
       "squad": [],
+      "lineup": [],
       "squadProvenance": null,
       "media": [],
       "note": null,
       "provenance": {
         "source": "Palmarés curado en data/manual/club.yml",
         "confidence": "cross_checked",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-11-06",
+        "url": null
       }
     },
     {
+      "slug": "segunda-division-1964",
       "competition": "Segunda División",
       "year": 1964,
       "season": null,
       "scope": "national",
       "status": "pending_verification",
+      "official": false,
+      "headline": null,
       "detailSlug": null,
+      "highlightsVideoId": null,
       "coach": null,
       "coachProvenance": null,
       "finalMatch": null,
       "topScorers": [],
       "squad": [],
+      "lineup": [],
       "squadProvenance": null,
       "media": [],
       "note": null,
       "provenance": {
         "source": "Palmarés curado en data/manual/club.yml",
         "confidence": "cross_checked",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-11-06",
+        "url": null
       }
     },
     {
+      "slug": "segunda-division-1966",
       "competition": "Segunda División",
       "year": 1966,
       "season": null,
       "scope": "national",
       "status": "pending_verification",
+      "official": false,
+      "headline": null,
       "detailSlug": null,
+      "highlightsVideoId": null,
       "coach": null,
       "coachProvenance": null,
       "finalMatch": null,
       "topScorers": [],
       "squad": [],
+      "lineup": [],
       "squadProvenance": null,
       "media": [],
       "note": null,
       "provenance": {
         "source": "Palmarés curado en data/manual/club.yml",
         "confidence": "cross_checked",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-11-06",
+        "url": null
       }
     },
     {
+      "slug": "segunda-division-1968",
       "competition": "Segunda División",
       "year": 1968,
       "season": null,
       "scope": "national",
       "status": "pending_verification",
+      "official": false,
+      "headline": null,
       "detailSlug": null,
+      "highlightsVideoId": null,
       "coach": null,
       "coachProvenance": null,
       "finalMatch": null,
       "topScorers": [],
       "squad": [],
+      "lineup": [],
       "squadProvenance": null,
       "media": [],
       "note": null,
       "provenance": {
         "source": "Palmarés curado en data/manual/club.yml",
         "confidence": "cross_checked",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-11-06",
+        "url": null
       }
     },
     {
+      "slug": "segunda-division-2012",
       "competition": "Segunda División",
       "year": 2012,
       "season": null,
       "scope": "national",
       "status": "pending_verification",
+      "official": false,
+      "headline": null,
       "detailSlug": null,
+      "highlightsVideoId": null,
       "coach": null,
       "coachProvenance": null,
       "finalMatch": null,
       "topScorers": [],
       "squad": [],
+      "lineup": [],
       "squadProvenance": null,
       "media": [],
       "note": null,
       "provenance": {
         "source": "Palmarés curado en data/manual/club.yml",
         "confidence": "cross_checked",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-11-06",
+        "url": null
       }
     },
     {
+      "slug": "primera-federacion-2024",
       "competition": "Primera Federación",
       "year": 2024,
       "season": null,
       "scope": "national",
       "status": "pending_verification",
+      "official": false,
+      "headline": null,
       "detailSlug": null,
+      "highlightsVideoId": null,
       "coach": null,
       "coachProvenance": null,
       "finalMatch": null,
       "topScorers": [],
       "squad": [],
+      "lineup": [],
       "squadProvenance": null,
       "media": [],
       "note": null,
       "provenance": {
         "source": "Palmarés curado en data/manual/club.yml",
         "confidence": "cross_checked",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-11-06",
+        "url": null
       }
     },
     {
+      "slug": "tercera-division-1975",
       "competition": "Tercera División",
       "year": 1975,
       "season": null,
       "scope": "national",
       "status": "pending_verification",
+      "official": false,
+      "headline": null,
       "detailSlug": null,
+      "highlightsVideoId": null,
       "coach": null,
       "coachProvenance": null,
       "finalMatch": null,
       "topScorers": [],
       "squad": [],
+      "lineup": [],
       "squadProvenance": null,
       "media": [],
       "note": null,
       "provenance": {
         "source": "Palmarés curado en data/manual/club.yml",
         "confidence": "cross_checked",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-11-06",
+        "url": null
       }
     },
     {
+      "slug": "campeonato-de-galicia-1927",
       "competition": "Campeonato de Galicia",
       "year": 1927,
       "season": null,
       "scope": "regional",
       "status": "pending_verification",
+      "official": false,
+      "headline": null,
       "detailSlug": null,
+      "highlightsVideoId": null,
       "coach": null,
       "coachProvenance": null,
       "finalMatch": null,
       "topScorers": [],
       "squad": [],
+      "lineup": [],
       "squadProvenance": null,
       "media": [],
       "note": null,
       "provenance": {
         "source": "Palmarés curado en data/manual/club.yml",
         "confidence": "cross_checked",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-11-06",
+        "url": null
       }
     },
     {
+      "slug": "campeonato-de-galicia-1928",
       "competition": "Campeonato de Galicia",
       "year": 1928,
       "season": null,
       "scope": "regional",
       "status": "pending_verification",
+      "official": false,
+      "headline": null,
       "detailSlug": null,
+      "highlightsVideoId": null,
       "coach": null,
       "coachProvenance": null,
       "finalMatch": null,
       "topScorers": [],
       "squad": [],
+      "lineup": [],
       "squadProvenance": null,
       "media": [],
       "note": null,
       "provenance": {
         "source": "Palmarés curado en data/manual/club.yml",
         "confidence": "cross_checked",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-11-06",
+        "url": null
       }
     },
     {
+      "slug": "campeonato-de-galicia-1931",
       "competition": "Campeonato de Galicia",
       "year": 1931,
       "season": null,
       "scope": "regional",
       "status": "pending_verification",
+      "official": false,
+      "headline": null,
       "detailSlug": null,
+      "highlightsVideoId": null,
       "coach": null,
       "coachProvenance": null,
       "finalMatch": null,
       "topScorers": [],
       "squad": [],
+      "lineup": [],
       "squadProvenance": null,
       "media": [],
       "note": null,
       "provenance": {
         "source": "Palmarés curado en data/manual/club.yml",
         "confidence": "cross_checked",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-11-06",
+        "url": null
       }
     },
     {
+      "slug": "campeonato-de-galicia-1933",
       "competition": "Campeonato de Galicia",
       "year": 1933,
       "season": null,
       "scope": "regional",
       "status": "pending_verification",
+      "official": false,
+      "headline": null,
       "detailSlug": null,
+      "highlightsVideoId": null,
       "coach": null,
       "coachProvenance": null,
       "finalMatch": null,
       "topScorers": [],
       "squad": [],
+      "lineup": [],
       "squadProvenance": null,
       "media": [],
       "note": null,
       "provenance": {
         "source": "Palmarés curado en data/manual/club.yml",
         "confidence": "cross_checked",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-11-06",
+        "url": null
       }
     },
     {
+      "slug": "campeonato-de-galicia-1937",
       "competition": "Campeonato de Galicia",
       "year": 1937,
       "season": null,
       "scope": "regional",
       "status": "pending_verification",
+      "official": false,
+      "headline": null,
       "detailSlug": null,
+      "highlightsVideoId": null,
       "coach": null,
       "coachProvenance": null,
       "finalMatch": null,
       "topScorers": [],
       "squad": [],
+      "lineup": [],
       "squadProvenance": null,
       "media": [],
       "note": null,
       "provenance": {
         "source": "Palmarés curado en data/manual/club.yml",
         "confidence": "cross_checked",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-11-06",
+        "url": null
       }
     },
     {
+      "slug": "campeonato-de-galicia-1940",
       "competition": "Campeonato de Galicia",
       "year": 1940,
       "season": null,
       "scope": "regional",
       "status": "pending_verification",
+      "official": false,
+      "headline": null,
       "detailSlug": null,
+      "highlightsVideoId": null,
       "coach": null,
       "coachProvenance": null,
       "finalMatch": null,
       "topScorers": [],
       "squad": [],
+      "lineup": [],
       "squadProvenance": null,
       "media": [],
       "note": null,
       "provenance": {
         "source": "Palmarés curado en data/manual/club.yml",
         "confidence": "cross_checked",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-11-06",
+        "url": null
       }
     },
     {
+      "slug": "copa-galicia-1946",
       "competition": "Copa Galicia",
       "year": 1946,
       "season": null,
       "scope": "regional",
       "status": "pending_verification",
+      "official": false,
+      "headline": null,
       "detailSlug": null,
+      "highlightsVideoId": null,
       "coach": null,
       "coachProvenance": null,
       "finalMatch": null,
       "topScorers": [],
       "squad": [],
+      "lineup": [],
       "squadProvenance": null,
       "media": [],
       "note": null,
       "provenance": {
         "source": "Palmarés curado en data/manual/club.yml",
         "confidence": "cross_checked",
-        "capturedAt": "2026-11-06"
+        "capturedAt": "2026-11-06",
+        "url": null
       }
     }
   ]

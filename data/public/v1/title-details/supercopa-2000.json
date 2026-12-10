@@ -1,0 +1,127 @@
+{
+  "slug": "supercopa-2000",
+  "competition": "Supercopa de España",
+  "year": 2000,
+  "season": "2000-01",
+  "status": "verified",
+  "headline": "La Supercopa de Riazor",
+  "summary": "La eliminatoria llegó viva a Riazor después del 0-0 de Montjuïc. Djalminha y Tristán marcaron en la vuelta y dieron al Deportivo su segunda Supercopa.",
+  "hero": {
+    "url": "https://scdn.ovixia.app/images/scn1tr4b/production/dde43baed3a3fae40137b83df80de5ca99846c80-662x441.png",
+    "kind": "photo",
+    "width": null,
+    "height": null,
+    "caption": "El Deportivo, campeón de la Supercopa de 2000.",
+    "license": "Todos los derechos reservados (RC Deportivo)",
+    "licenseUrl": null,
+    "author": "RC Deportivo",
+    "credit": "RC Deportivo",
+    "sourceUrl": "https://www.rcdeportivo.es/es/trofeos",
+    "origin": "club_official",
+    "verifiedAt": "2026-12-09",
+    "status": "verified",
+    "youtubeId": null,
+    "channel": null,
+    "title": null,
+    "durationSeconds": null,
+    "thumbnailUrl": null
+  },
+  "records": [],
+  "matches": [
+    {
+      "date": "2000-08-20",
+      "competition": "Supercopa de España 2000",
+      "round": "Ida",
+      "home": "RCD Espanyol",
+      "away": "RC Deportivo de La Coruña",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "aggregate": null,
+      "venue": "Estadio Olímpico Lluís Companys, Barcelona",
+      "referee": "Ansuátegui Roca",
+      "goalScorers": [],
+      "note": null,
+      "sourceUrl": "https://en.wikipedia.org/wiki/2000_Supercopa_de_Espa%C3%B1a",
+      "lineups": []
+    },
+    {
+      "date": "2000-08-27",
+      "competition": "Supercopa de España 2000",
+      "round": "Vuelta",
+      "home": "RC Deportivo de La Coruña",
+      "away": "RCD Espanyol",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "aggregate": null,
+      "venue": "Estadio de Riazor, A Coruña",
+      "referee": null,
+      "goalScorers": [
+        {
+          "player": "Djalminha",
+          "goals": 1,
+          "minute": null,
+          "team": "RC Deportivo de La Coruña",
+          "note": null
+        },
+        {
+          "player": "Diego Tristán",
+          "goals": 1,
+          "minute": null,
+          "team": "RC Deportivo de La Coruña",
+          "note": null
+        }
+      ],
+      "note": "2-0 global para el Deportivo.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2000_Supercopa_de_Espa%C3%B1a",
+      "lineups": []
+    }
+  ],
+  "seasonSummary": null,
+  "videos": [
+    {
+      "provider": "youtube",
+      "videoId": "svUgBQzrtuk",
+      "title": "Deportivo 2-0 Espanyol | Supercopa 2000 (vuelta) | Resumen",
+      "channel": "Alberto Amorín",
+      "durationSeconds": null,
+      "thumbnailUrl": "https://i.ytimg.com/vi/svUgBQzrtuk/hqdefault.jpg",
+      "publishedAt": null,
+      "official": false,
+      "sourceUrl": "https://www.youtube.com/watch?v=svUgBQzrtuk",
+      "status": "verified",
+      "capturedAt": "2026-12-09"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://scdn.ovixia.app/images/scn1tr4b/production/dde43baed3a3fae40137b83df80de5ca99846c80-662x441.png",
+      "kind": "photo",
+      "width": null,
+      "height": null,
+      "caption": "El Deportivo, campeón de la Supercopa de 2000.",
+      "license": "Todos los derechos reservados (RC Deportivo)",
+      "licenseUrl": null,
+      "author": "RC Deportivo",
+      "credit": "RC Deportivo",
+      "sourceUrl": "https://www.rcdeportivo.es/es/trofeos",
+      "origin": "club_official",
+      "verifiedAt": "2026-12-09",
+      "status": "verified",
+      "youtubeId": null,
+      "channel": null,
+      "title": null,
+      "durationSeconds": null,
+      "thumbnailUrl": null
+    }
+  ],
+  "press": [],
+  "curiosities": [],
+  "quotes": [],
+  "provenance": {
+    "source": "RC Deportivo (trofeos) contrastado con Wikipedia",
+    "confidence": "verified",
+    "capturedAt": "2026-12-09",
+    "url": null
+  },
+  "updatedAt": "2026-12-09T16:11:43Z"
+}

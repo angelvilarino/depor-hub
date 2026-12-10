@@ -3,10 +3,10 @@ import { useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 import { Pressable } from '@/components/Pressable';
+import { VideoPlayer } from '@/components/VideoPlayer';
 import type { MediaRefT } from '@/data/schemas';
 import { parseVideoId } from '@/features/club/logic';
 import { ConsentSheet } from '@/features/club/title/ConsentSheet';
-import { YouTubePlayer } from '@/features/club/YouTubePlayer';
 import { useSettings } from '@/store/settings';
 import { imageTokens, minTouch, radius, spacing, text } from '@/theme/tokens';
 import { useTheme } from '@/theme/useTheme';
@@ -48,7 +48,13 @@ export function RivalryVideo({
   if (active) {
     return (
       <View style={styles.wrapper}>
-        <YouTubePlayer gradient={gradient} title={title} videoId={videoId} showThumbnail={false} />
+        <VideoPlayer
+          autoStart
+          gradient={gradient}
+          showThumbnail={false}
+          title={title}
+          videoId={videoId}
+        />
       </View>
     );
   }

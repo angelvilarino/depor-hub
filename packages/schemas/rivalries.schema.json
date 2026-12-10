@@ -406,7 +406,8 @@
             "logo",
             "video",
             "audio",
-            "document"
+            "document",
+            "newspaper"
           ],
           "title": "Kind",
           "type": "string"

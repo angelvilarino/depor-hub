@@ -183,7 +183,8 @@
             "logo",
             "video",
             "audio",
-            "document"
+            "document",
+            "newspaper"
           ],
           "title": "Kind",
           "type": "string"
@@ -454,6 +455,18 @@
       "additionalProperties": false,
       "description": "Partido de la ficha: marcador y goleadores de `FinalMatch` + alineaciones.",
       "properties": {
+        "aggregate": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Aggregate"
+        },
         "away": {
           "anyOf": [
             {
@@ -1052,6 +1065,29 @@
           "title": "Name",
           "type": "string"
         },
+        "photo": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MediaRef"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "photoUrl": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Photourl"
+        },
         "role": {
           "anyOf": [
             {
@@ -1063,6 +1099,19 @@
           ],
           "default": null,
           "title": "Role"
+        },
+        "shirtNumber": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Shirtnumber"
         }
       },
       "required": [
