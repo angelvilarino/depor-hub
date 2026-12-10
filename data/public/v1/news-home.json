@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T17:34:55Z",
+  "updatedAt": "2026-12-10T19:33:09Z",
   "sources": [
     {
       "id": "riazor",
@@ -18,15 +18,27 @@
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
     },
     {
-      "id": "marca",
-      "name": "Marca",
-      "group": "nacional",
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
       "kind": "article",
-      "homepage": "https://www.marca.com/futbol/deportivo.html",
-      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "dc0f7f3cf1cebf39",
+      "title": "Lotina: «El Dépor puede volver a ser súper»",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/10/lotina-depor-puede-volver-super/00031796919829991175164.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-10T18:27:00Z",
+      "kind": "article",
+      "summary": "El veterano técnico ve florecer de nuevo el sentimiento blanquiazul, evita la presión sobre el proyecto actual y pone el foco en la…",
+      "thumbnailUrl": "img/news/d8504233e3ddc6fb.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "e52e8f006309383c",
       "title": "Ainoa Gómez se hace mayor en el Dépor",
@@ -95,20 +107,6 @@
       "thumbnailUrl": "img/news/935fe96d8aafda17.webp",
       "tags": [
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "07ff9e937a1a1d64",
-      "title": "Aubameyang, a punto de firmar una ampliación de contrato con el Dépor",
-      "url": "https://marca.com/futbol/deportivo/2026/12/10/aubameyang-punto-firmar-ampliacion-contrato-depor.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-12-10T13:15:19Z",
-      "kind": "article",
-      "summary": "El Dépor tiene muy avanzada la renovación del delantero gabonés",
-      "thumbnailUrl": "img/news/af2abfcd17eea2ff.webp",
-      "tags": [
-        "fichajes"
       ],
       "alsoIn": []
     }
