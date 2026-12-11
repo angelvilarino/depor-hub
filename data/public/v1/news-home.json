@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-10T21:04:44Z",
+  "updatedAt": "2026-12-11T04:38:22Z",
   "sources": [
-    {
-      "id": "riazor",
-      "name": "Riazor.org",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.riazor.org/",
-      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
-    },
     {
       "id": "dxt-campeon",
       "name": "DXT Campeón",
@@ -27,6 +19,49 @@
     }
   ],
   "stories": [
+    {
+      "id": "bccc664d0612671c",
+      "title": "El Dépor firma unos números de permanencia",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-11/el-depor-firma-unos-numeros-de-permanencia-896095.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-11T04:00:00Z",
+      "kind": "article",
+      "summary": "Desde que descienden tres clubes, solo 13 equipos con los mismos puntos o más que los coruñeses en esta jornada acabaron en Segunda",
+      "thumbnailUrl": "img/news/deb5786fe6fac541.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "a1305a2a3036a301",
+      "title": "Filipe Luís marca al Athletic el gol más amargo de Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/historia/2026-12-11/filipe-luis-marca-al-athletic-el-gol-mas-amargo-de-riazor-896001.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-11T04:00:00Z",
+      "kind": "article",
+      "summary": "El brasileño sufrió una rotura de peroné y luxación de tobillo al batir a Iraizoz en el 3-1 de enero de 2010 y en 2022 reconoció que…",
+      "thumbnailUrl": "img/news/2dd8c1334cb12aca.webp",
+      "tags": [
+        "partido",
+        "lesiones"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "48e9579677fe7ee2",
+      "title": "“El gol que le metí al Dépor creo que a la gente le caló mucho aquí”",
+      "url": "https://dxtcampeon.elidealgallego.com/o-noso-futbol/2026-12-11/el-gol-que-le-meti-al-depor-creo-que-a-la-gente-le-calo-mucho-aqui-896054.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-11T04:00:00Z",
+      "kind": "article",
+      "summary": "Pep Caballé, autor del tanto de la última victoria del Racing de Ferrol sobre el Deportivo, disfruta ahora del fútbol modesto en el Cedeira",
+      "thumbnailUrl": "img/news/ea7768dc10b6885e.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "b4c60aa3c0fd223b",
       "title": "El Deportivo y Aubameyang trabajan para ampliar el contrato del delantero",
@@ -65,48 +100,6 @@
       "thumbnailUrl": "img/news/48e1dcd80143447c.webp",
       "tags": [
         "fichajes",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "067699debfdc13be",
-      "title": "A la venta las entradas para el Dépor-Real Madrid desde 130 euros",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-10/a-la-venta-las-entradas-para-el-deportivo-real-madrid-con-precios-entre-los-130-y-los-200-euros-895983.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-10T15:31:30Z",
-      "kind": "article",
-      "summary": "La venta se ha abierto de forma exclusiva para abonados con asiento, Deportivista y Deportivista+",
-      "thumbnailUrl": "img/news/b20fa6b4cbce45d3.webp",
-      "tags": [
-        "aficion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "5de99c432a30e8fc",
-      "title": "El Deportivo, en busca de la fórmula para retener a Aubameyang",
-      "url": "https://riazor.org/deportivo-busca-formula-retener-aubameyang",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-10T15:00:08Z",
-      "kind": "article",
-      "summary": "El periodista Matteo Moretto explica en DAZN que el club blanquiazul ultima los detalles para renovar a su gran estrella: Aubameyang. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "dcacac0f6651a74f",
-      "title": "Una amarilla en la jornada 8 deja a Gerenabarrena sin volver a Riazor",
-      "url": "https://riazor.org/una-amarilla-en-la-jornada-8-deja-a-gerenabarrena-sin-volver-a-riazor",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-10T14:00:01Z",
-      "kind": "article",
-      "summary": "Beñat Gerenabarrena vio su quinta amarilla de la temporada en el partido aplazado ante el Rayo y será baja por sanción en la visita del…",
-      "thumbnailUrl": null,
-      "tags": [
         "partido"
       ],
       "alsoIn": []

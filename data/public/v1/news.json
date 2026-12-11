@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T21:04:44Z",
+  "updatedAt": "2026-12-11T04:38:22Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,49 @@
     }
   ],
   "stories": [
+    {
+      "id": "bccc664d0612671c",
+      "title": "El Dépor firma unos números de permanencia",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-11/el-depor-firma-unos-numeros-de-permanencia-896095.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-11T04:00:00Z",
+      "kind": "article",
+      "summary": "Desde que descienden tres clubes, solo 13 equipos con los mismos puntos o más que los coruñeses en esta jornada acabaron en Segunda",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/11/6b1b318894502.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "a1305a2a3036a301",
+      "title": "Filipe Luís marca al Athletic el gol más amargo de Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/historia/2026-12-11/filipe-luis-marca-al-athletic-el-gol-mas-amargo-de-riazor-896001.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-11T04:00:00Z",
+      "kind": "article",
+      "summary": "El brasileño sufrió una rotura de peroné y luxación de tobillo al batir a Iraizoz en el 3-1 de enero de 2010 y en 2022 reconoció que…",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/10/6b1adf6706a74.r_d.1306-769-0.jpg",
+      "tags": [
+        "partido",
+        "lesiones"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "48e9579677fe7ee2",
+      "title": "“El gol que le metí al Dépor creo que a la gente le caló mucho aquí”",
+      "url": "https://dxtcampeon.elidealgallego.com/o-noso-futbol/2026-12-11/el-gol-que-le-meti-al-depor-creo-que-a-la-gente-le-calo-mucho-aqui-896054.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-11T04:00:00Z",
+      "kind": "article",
+      "summary": "Pep Caballé, autor del tanto de la última victoria del Racing de Ferrol sobre el Deportivo, disfruta ahora del fútbol modesto en el Cedeira",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/10/6b1aff0c3bfd2.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "b4c60aa3c0fd223b",
       "title": "El Deportivo y Aubameyang trabajan para ampliar el contrato del delantero",
@@ -196,7 +239,7 @@
     },
     {
       "id": "dc1e6e77b71147fc",
-      "title": "Manuel Sánchez, el aficionado que celebró el gol con Quagliata: \"Los jugadores nos decían: 'Lo remontamos'\"",
+      "title": "Manuel Sánchez, el aficionado que celebró el gol con Quagliata: \"Los jugadores nos decían: 'Lo remontamos' y Casadó que gracias por todo\"",
       "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-10/manuel-sanchez-el-aficionado-que-celebro-el-gol-con-quagliata-los-jugadores-nos-decian-lo-remontamos-y-casado-que-gracias-por-todo-895822.html",
       "sourceId": "dxt-campeon",
       "publishedAt": "2026-12-10T03:30:00Z",
