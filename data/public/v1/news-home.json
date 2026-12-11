@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T20:33:29Z",
+  "updatedAt": "2026-12-11T21:04:22Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "e121517451d53d43",
+      "title": "Antonio Hidalgo y el papel decisivo en el ‘ascenso’ de Loureiro: «É unha figura moi importante na miña vida deportiva»",
+      "url": "https://riazor.org/antonio-hidalgo-papel-decisivo-ascenso-loureiro",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-11T20:30:57Z",
+      "kind": "article",
+      "summary": "El defensa del Deportivo destacó la influencia de Antonio Hidalgo en su carrera después de recibir el premio a mejor jugador del mes. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "dc0f7f3cf1cebf39",
       "title": "Lotina: «El Dépor puede volver a ser súper»",
@@ -102,21 +116,6 @@
       "tags": [
         "partido",
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "7096cc735a5da0b1",
-      "title": "Manuel Pablo y la visita del Fabril a Anduva antes que el Dépor: «Así tiene medio trabajo hecho del análisis»",
-      "url": "https://riazor.org/manuel-pablo-fabril-anduva-depor-analisis-hecho",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-11T11:30:40Z",
-      "kind": "article",
-      "summary": "El entrenador del Fabril hizo balance antes de visitar al Mirandés y habló también sobre el partido del 120 aniversario en Riazor. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera",
-        "opinion"
       ],
       "alsoIn": []
     }
