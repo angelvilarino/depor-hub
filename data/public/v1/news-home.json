@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T16:37:03Z",
+  "updatedAt": "2026-12-11T18:06:19Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -24,9 +24,43 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+    },
+    {
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "dc0f7f3cf1cebf39",
+      "title": "Lotina: «El Dépor puede volver a ser súper»",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/10/lotina-depor-puede-volver-super/00031796919829991175164.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-11T17:44:00Z",
+      "kind": "article",
+      "summary": "El veterano técnico ve florecer de nuevo el sentimiento blanquiazul, evita la presión sobre el proyecto actual y pone el foco en la…",
+      "thumbnailUrl": "img/news/d8504233e3ddc6fb.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "a408451c05a8e166",
+      "title": "Puerta a cero del Dépor, victoria ante el Athletic",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/11/puerta-cero-depor-victoria-ante-athletic/00031797010038810616362.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-11T17:44:00Z",
+      "kind": "article",
+      "summary": "Giménez y Loureiro brillan en despejes y tiros bloqueados, y son claves para un equipo blanquiazul que en este siglo siempre gana en casa…",
+      "thumbnailUrl": "img/news/c2e4bfdb39470d8f.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "95975dbaca1f7d34",
       "title": "Aketxe, Nolaskoain, Bóveda y Sabin Merino: ¿qué fue de la cuadrilla de leones que no logró salvar al Dépor?",
@@ -83,35 +117,6 @@
       "tags": [
         "cantera",
         "opinion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "0454f4903acea33c",
-      "title": "El Deportivo rectifica: el Fabril-Pontevedra sí será en Riazor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-11/el-deportivo-rectifica-el-fabril-pontevedra-si-sera-en-riazor-896133.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-11T11:18:05Z",
-      "kind": "article",
-      "summary": "El club coruñés cambia su decisión inicial y traslada al estadio blanquiazul el derbi gallego",
-      "thumbnailUrl": "img/news/7c8a1c9d55bff2ce.webp",
-      "tags": [
-        "cantera",
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "bccc664d0612671c",
-      "title": "El Dépor firma unos números de permanencia",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-11/el-depor-firma-unos-numeros-de-permanencia-896095.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-11T04:00:00Z",
-      "kind": "article",
-      "summary": "Desde que descienden tres clubes, solo 13 equipos con los mismos puntos o más que los coruñeses en esta jornada acabaron en Segunda",
-      "thumbnailUrl": "img/news/deb5786fe6fac541.webp",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
