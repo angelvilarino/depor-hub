@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-11T11:33:40Z",
+  "updatedAt": "2026-12-11T12:06:46Z",
   "sources": [
+    {
+      "id": "riazor",
+      "name": "Riazor.org",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.riazor.org/",
+      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
+    },
     {
       "id": "dxt-campeon",
       "name": "DXT Campeón",
@@ -19,6 +27,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "7096cc735a5da0b1",
+      "title": "Manuel Pablo y la visita del Fabril a Anduva antes que el Dépor: «Así tiene medio trabajo hecho del análisis»",
+      "url": "https://riazor.org/manuel-pablo-fabril-anduva-depor-analisis-hecho",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-11T11:30:40Z",
+      "kind": "article",
+      "summary": "El entrenador del Fabril hizo balance antes de visitar al Mirandés y habló también sobre el partido del 120 aniversario en Riazor. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "opinion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "0454f4903acea33c",
       "title": "El Deportivo rectifica: el Fabril-Pontevedra sí será en Riazor",
@@ -90,18 +113,6 @@
         "fichajes",
         "club"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "dc0f7f3cf1cebf39",
-      "title": "Lotina: «El Dépor puede volver a ser súper»",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/10/lotina-depor-puede-volver-super/00031796919829991175164.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-10T18:27:00Z",
-      "kind": "article",
-      "summary": "El veterano técnico ve florecer de nuevo el sentimiento blanquiazul, evita la presión sobre el proyecto actual y pone el foco en la…",
-      "thumbnailUrl": "img/news/d8504233e3ddc6fb.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
