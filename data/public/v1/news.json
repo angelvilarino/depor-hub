@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:36:03Z",
+  "updatedAt": "2026-12-11T11:33:40Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "0454f4903acea33c",
+      "title": "El Deportivo rectifica: el Fabril-Pontevedra sí será en Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-11/el-deportivo-rectifica-el-fabril-pontevedra-si-sera-en-riazor-896133.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-11T11:18:05Z",
+      "kind": "article",
+      "summary": "El club coruñés cambia su decisión inicial y traslada al estadio blanquiazul el derbi gallego",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/09/29/6abbb02f41bbe.r_d.1292-615-0.jpg",
+      "tags": [
+        "cantera",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "bccc664d0612671c",
       "title": "El Dépor firma unos números de permanencia",
