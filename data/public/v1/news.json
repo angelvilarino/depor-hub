@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T13:35:23Z",
+  "updatedAt": "2026-12-11T16:06:27Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,35 @@
     }
   ],
   "stories": [
+    {
+      "id": "95975dbaca1f7d34",
+      "title": "Aketxe, Nolaskoain, Bóveda y Sabin Merino: ¿qué fue de la cuadrilla de leones que no logró salvar al Dépor?",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-11/aketxe-nolaskoain-boveda-y-sabin-merino-que-fue-de-la-cuadrilla-de-leones-que-no-logro-salvar-al-depor-896185.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-11T16:01:08Z",
+      "kind": "article",
+      "summary": "El descenso a Segunda B frustró la continuidad de los canteranos del Athletic, que aspiraban a encontrar su sitio en Riazor",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/11/6b1c1d1d5a618.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "f212e29def3ad41b",
+      "title": "Rueda de prensa de Manuel Pablo previa al CD Mirandés - Fabril",
+      "url": "https://youtube.com/watch?v=HwQf9lmVlR8",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-11T15:29:01Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i1.ytimg.com/vi/HwQf9lmVlR8/hqdefault.jpg",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "36ef14573d1a882b",
       "title": "Dépor-Athletic: actos y horarios de la previa y el recibimiento en Riazor",

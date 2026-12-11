@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-11T13:35:23Z",
+  "updatedAt": "2026-12-11T16:06:27Z",
   "sources": [
+    {
+      "id": "youtube-club",
+      "name": "RC Deportivo (YouTube)",
+      "group": "club",
+      "kind": "video",
+      "homepage": "https://www.youtube.com/@rcdeportivo",
+      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -19,6 +27,35 @@
     }
   ],
   "stories": [
+    {
+      "id": "95975dbaca1f7d34",
+      "title": "Aketxe, Nolaskoain, Bóveda y Sabin Merino: ¿qué fue de la cuadrilla de leones que no logró salvar al Dépor?",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-11/aketxe-nolaskoain-boveda-y-sabin-merino-que-fue-de-la-cuadrilla-de-leones-que-no-logro-salvar-al-depor-896185.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-11T16:01:08Z",
+      "kind": "article",
+      "summary": "El descenso a Segunda B frustró la continuidad de los canteranos del Athletic, que aspiraban a encontrar su sitio en Riazor",
+      "thumbnailUrl": "img/news/f86feeb9eae38be2.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "f212e29def3ad41b",
+      "title": "Rueda de prensa de Manuel Pablo previa al CD Mirandés - Fabril",
+      "url": "https://youtube.com/watch?v=HwQf9lmVlR8",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-11T15:29:01Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/9953d27e80ab7aff.webp",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "36ef14573d1a882b",
       "title": "Dépor-Athletic: actos y horarios de la previa y el recibimiento en Riazor",
@@ -73,35 +110,6 @@
       "kind": "article",
       "summary": "Desde que descienden tres clubes, solo 13 equipos con los mismos puntos o más que los coruñeses en esta jornada acabaron en Segunda",
       "thumbnailUrl": "img/news/deb5786fe6fac541.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a1305a2a3036a301",
-      "title": "Filipe Luís marca al Athletic el gol más amargo de Riazor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/historia/2026-12-11/filipe-luis-marca-al-athletic-el-gol-mas-amargo-de-riazor-896001.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-11T04:00:00Z",
-      "kind": "article",
-      "summary": "El brasileño sufrió una rotura de peroné y luxación de tobillo al batir a Iraizoz en el 3-1 de enero de 2010 y en 2022 reconoció que…",
-      "thumbnailUrl": "img/news/2dd8c1334cb12aca.webp",
-      "tags": [
-        "partido",
-        "lesiones"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "48e9579677fe7ee2",
-      "title": "Pep Caballé. “El gol que le metí al Dépor creo que a la gente le caló mucho aquí”",
-      "url": "https://dxtcampeon.elidealgallego.com/o-noso-futbol/2026-12-11/el-gol-que-le-meti-al-depor-creo-que-a-la-gente-le-calo-mucho-aqui-896054.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-11T04:00:00Z",
-      "kind": "article",
-      "summary": "Pep Caballé, autor del tanto de la última victoria del Racing de Ferrol sobre el Deportivo, disfruta ahora del fútbol modesto en el Cedeira",
-      "thumbnailUrl": "img/news/ea7768dc10b6885e.webp",
       "tags": [
         "partido"
       ],
