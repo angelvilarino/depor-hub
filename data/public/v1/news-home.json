@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T13:05:03Z",
+  "updatedAt": "2026-12-11T13:35:23Z",
   "sources": [
     {
       "id": "riazor",
@@ -16,17 +16,24 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
-    },
-    {
-      "id": "la-voz",
-      "name": "La Voz de Galicia",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
-      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "36ef14573d1a882b",
+      "title": "Dépor-Athletic: actos y horarios de la previa y el recibimiento en Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-11/depor-athletic-actos-y-horarios-de-la-previa-y-el-recibimiento-en-riazor-896150.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-11T13:11:08Z",
+      "kind": "article",
+      "summary": "El Deportivo ha organizado una jornada festiva para cerrar la semana del 120 aniversario antes del partido ante el Athletic",
+      "thumbnailUrl": "img/news/a83f1f065b42e099.webp",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "7096cc735a5da0b1",
       "title": "Manuel Pablo y la visita del Fabril a Anduva antes que el Dépor: «Así tiene medio trabajo hecho del análisis»",
@@ -97,21 +104,6 @@
       "thumbnailUrl": "img/news/ea7768dc10b6885e.webp",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "b4c60aa3c0fd223b",
-      "title": "El Deportivo y Aubameyang trabajan para ampliar el contrato del delantero",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/10/deportivo-aubameyang-trabajan-ampliar-contrato-delantero/00031796932460097160416.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-10T20:16:00Z",
-      "kind": "article",
-      "summary": "El club y el futbolista perfilan un acuerdo para aumentar, por un año y en función de una serie de objetivos, el vínculo que los une hasta…",
-      "thumbnailUrl": "img/news/db6ba026a612908b.webp",
-      "tags": [
-        "fichajes",
-        "club"
       ],
       "alsoIn": []
     }

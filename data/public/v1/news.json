@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T13:05:03Z",
+  "updatedAt": "2026-12-11T13:35:23Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "36ef14573d1a882b",
+      "title": "Dépor-Athletic: actos y horarios de la previa y el recibimiento en Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-11/depor-athletic-actos-y-horarios-de-la-previa-y-el-recibimiento-en-riazor-896150.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-11T13:11:08Z",
+      "kind": "article",
+      "summary": "El Deportivo ha organizado una jornada festiva para cerrar la semana del 120 aniversario antes del partido ante el Athletic",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/11/6b1bf301964cf.jpg",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "7096cc735a5da0b1",
       "title": "Manuel Pablo y la visita del Fabril a Anduva antes que el Dépor: «Así tiene medio trabajo hecho del análisis»",
