@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:33:10Z",
+  "updatedAt": "2026-12-12T20:04:21Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -54,6 +54,21 @@
       "thumbnailUrl": "https://i4.ytimg.com/vi/CSEPvVZ5a_I/hqdefault.jpg",
       "tags": [
         "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "d00664e8298d656b",
+      "title": "Examen de madurez para David Mella ante el Athletic Club",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/12/examen-madurez-david-mella-ante-athletic-club/00031797099046065112637.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-12T18:50:00Z",
+      "kind": "article",
+      "summary": "«El de Santander fue su mejor partido desde que yo estoy en el Dépor», apunta Hidalgo sobre el extremo, referencia blanquiazul para…",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/-RNgIuJB6PIQIOQg13f5zlX9pLg=/768x/2026/12/12/00121797096302751431228/Foto/h_20261130_144546000.jpg",
+      "tags": [
+        "club",
         "partido"
       ],
       "alsoIn": []

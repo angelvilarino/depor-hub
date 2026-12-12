@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:33:10Z",
+  "updatedAt": "2026-12-12T20:04:21Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -24,6 +24,14 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+    },
+    {
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
@@ -38,6 +46,21 @@
       "thumbnailUrl": "img/news/9e35f83ae83c65db.webp",
       "tags": [
         "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "d00664e8298d656b",
+      "title": "Examen de madurez para David Mella ante el Athletic Club",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/12/examen-madurez-david-mella-ante-athletic-club/00031797099046065112637.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-12T18:50:00Z",
+      "kind": "article",
+      "summary": "«El de Santander fue su mejor partido desde que yo estoy en el Dépor», apunta Hidalgo sobre el extremo, referencia blanquiazul para…",
+      "thumbnailUrl": "img/news/5fcdab5fd7a3c10c.webp",
+      "tags": [
+        "club",
         "partido"
       ],
       "alsoIn": []
@@ -95,20 +118,6 @@
       "thumbnailUrl": null,
       "tags": [
         "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "3b4f66da85488e62",
-      "title": "Loureiro y Mella, dos caminos para ganarse a Hidalgo: \"Es el partido que mejor ha hecho conmigo\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-12/loureiro-y-mella-dos-caminos-para-ganarse-a-hidalgo-es-el-partido-que-mejor-ha-hecho-conmigo-896329.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-12T15:55:37Z",
-      "kind": "article",
-      "summary": "El entrenador blanquiazul elogió la capacidad del defensa para jugar \"al límite\" y destacó la versatilidad que le otorga el extremo",
-      "thumbnailUrl": "img/news/c54b2c0fe7149716.webp",
-      "tags": [
         "partido"
       ],
       "alsoIn": []
