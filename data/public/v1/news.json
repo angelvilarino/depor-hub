@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T15:32:45Z",
+  "updatedAt": "2026-12-12T16:04:38Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "3b4f66da85488e62",
+      "title": "Loureiro y Mella, dos caminos para ganarse a Hidalgo: \"Es el partido que mejor ha hecho conmigo\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-12/loureiro-y-mella-dos-caminos-para-ganarse-a-hidalgo-es-el-partido-que-mejor-ha-hecho-conmigo-896329.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-12T15:55:37Z",
+      "kind": "article",
+      "summary": "El entrenador blanquiazul elogió la capacidad del defensa para jugar \"al límite\" y destacó la versatilidad que le otorga el extremo",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/05/6b1450d82db29.JPG",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "63427e56d21f3aef",
       "title": "Mirandés – Fabril: Necesidad de victoria con la misión secundaria de hacer de ‘espía’ para el primer equipo",
