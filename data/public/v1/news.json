@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:36:50Z",
+  "updatedAt": "2026-12-12T19:04:26Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "5c5305a267bbd7ce",
+      "title": "El 1x1 del Mirandés-Fabril: Recital de Martín Ochoa",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-12/el-1x1-del-mirandes-fabril-recital-de-martin-ochoa-896356.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-12T18:36:28Z",
+      "kind": "article",
+      "summary": "El riojano dio una lección de cómo jugar de espaldas y coronó su exhibición con un remate de cabeza directo a la escuadra",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1d8594c64c0.r_d.396-396-0.jfif",
+      "tags": [
+        "cantera",
+        "opinion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "e97a3471a343fa6e",
       "title": "🔵⚪️ Los deportivistas siempre... #Dépor #RCDeportivo #LaLigaEASports #Fútbol",
