@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:32:54Z",
+  "updatedAt": "2026-12-12T15:32:45Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "63427e56d21f3aef",
+      "title": "Mirandés – Fabril: Necesidad de victoria con la misión secundaria de hacer de ‘espía’ para el primer equipo",
+      "url": "https://riazor.org/mirandes-fabril-victoria-espia-primer-equipo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-12T15:30:57Z",
+      "kind": "article",
+      "summary": "El Fabril visita al Mirandés en Anduva (sábado, 16:30 horas), donde el primer equipo hará frente a una nueva ronda copera el miércoles…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "c33c99a908f84660",
       "title": "El recuerdo ‘de museo’ de Terzic sobre el Superdépor: «Fue un partido muy emocionante»",
@@ -106,18 +121,6 @@
         "partido",
         "cantera"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "d782975bd2596fdf",
-      "title": "El reto del Dépor es volver a blindar Riazor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-12/el-reto-del-depor-es-volver-a-blindar-riazor-896200.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-12T04:00:00Z",
-      "kind": "article",
-      "summary": "Desde el regreso al fútbol profesional, el Deportivo no ha sido capaz de ser un equipo fiable como local, algo que contrasta con sus…",
-      "thumbnailUrl": "img/news/a704c3074d925217.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]

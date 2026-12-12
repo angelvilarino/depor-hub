@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:32:54Z",
+  "updatedAt": "2026-12-12T15:32:45Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "63427e56d21f3aef",
+      "title": "Mirandés – Fabril: Necesidad de victoria con la misión secundaria de hacer de ‘espía’ para el primer equipo",
+      "url": "https://riazor.org/mirandes-fabril-victoria-espia-primer-equipo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-12T15:30:57Z",
+      "kind": "article",
+      "summary": "El Fabril visita al Mirandés en Anduva (sábado, 16:30 horas), donde el primer equipo hará frente a una nueva ronda copera el miércoles…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "c33c99a908f84660",
       "title": "El recuerdo ‘de museo’ de Terzic sobre el Superdépor: «Fue un partido muy emocionante»",
