@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-11T21:04:22Z",
+  "updatedAt": "2026-12-12T04:37:20Z",
   "sources": [
-    {
-      "id": "youtube-club",
-      "name": "RC Deportivo (YouTube)",
-      "group": "club",
-      "kind": "video",
-      "homepage": "https://www.youtube.com/@rcdeportivo",
-      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -35,6 +27,45 @@
     }
   ],
   "stories": [
+    {
+      "id": "d782975bd2596fdf",
+      "title": "El reto del Dépor es volver a blindar Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-12/el-reto-del-depor-es-volver-a-blindar-riazor-896200.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-12T04:00:00Z",
+      "kind": "article",
+      "summary": "Desde el regreso al fútbol profesional, el Deportivo no ha sido capaz de ser un equipo fiable como local, algo que contrasta con sus…",
+      "thumbnailUrl": "img/news/a704c3074d925217.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "49d49f1697dc773a",
+      "title": "Previa | Primera parada blanquiazul en Anduva",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-12/previa-primera-parada-blanquiazul-en-anduva-896210.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-12T04:00:00Z",
+      "kind": "article",
+      "summary": "El Fabril abre una semana de doble visita deportivista a Miranda de Ebro | Los jabatos tienen problemas en casa",
+      "thumbnailUrl": "img/news/6cb7185aa6920908.webp",
+      "tags": [
+        "partido",
+        "cantera"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "09d1121595f2c9bd",
+      "title": "Cuatro caminos de la Hypermotion a la élite: los mediocentros que unen a Dépor y Athletic",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-12/cuatro-caminos-de-la-hypermotion-a-la-elite-los-mediocentros-que-unen-a-depor-y-athletic-895863.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-12T04:00:00Z",
+      "kind": "article",
+      "summary": "Mario Soriano, Amatucci, Canales y Gerenabarrena fueron clave en la medular de cuatro equipos diferentes en Segunda y, ahora, tres de…",
+      "thumbnailUrl": "img/news/156374f5428ef9e2.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "e121517451d53d43",
       "title": "Antonio Hidalgo y el papel decisivo en el ‘ascenso’ de Loureiro: «É unha figura moi importante na miña vida deportiva»",
@@ -72,50 +103,6 @@
       "thumbnailUrl": "img/news/c2e4bfdb39470d8f.webp",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "95975dbaca1f7d34",
-      "title": "Aketxe, Nolaskoain, Bóveda y Sabin Merino: ¿qué fue de la cuadrilla de leones que no logró salvar al Dépor?",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-11/aketxe-nolaskoain-boveda-y-sabin-merino-que-fue-de-la-cuadrilla-de-leones-que-no-logro-salvar-al-depor-896185.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-11T16:01:08Z",
-      "kind": "article",
-      "summary": "El descenso a Segunda B frustró la continuidad de los canteranos del Athletic, que aspiraban a encontrar su sitio en Riazor",
-      "thumbnailUrl": "img/news/f86feeb9eae38be2.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "f212e29def3ad41b",
-      "title": "Rueda de prensa de Manuel Pablo previa al CD Mirandés - Fabril",
-      "url": "https://youtube.com/watch?v=HwQf9lmVlR8",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-11T15:29:01Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/9953d27e80ab7aff.webp",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "36ef14573d1a882b",
-      "title": "Dépor-Athletic: actos y horarios de la previa y el recibimiento en Riazor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-11/depor-athletic-actos-y-horarios-de-la-previa-y-el-recibimiento-en-riazor-896150.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-11T13:11:08Z",
-      "kind": "article",
-      "summary": "El Deportivo ha organizado una jornada festiva para cerrar la semana del 120 aniversario antes del partido ante el Athletic",
-      "thumbnailUrl": "img/news/a83f1f065b42e099.webp",
-      "tags": [
-        "partido",
-        "club"
       ],
       "alsoIn": []
     }
