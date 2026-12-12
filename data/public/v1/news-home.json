@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-12T18:05:48Z",
+  "updatedAt": "2026-12-12T18:36:50Z",
   "sources": [
+    {
+      "id": "youtube-club",
+      "name": "RC Deportivo (YouTube)",
+      "group": "club",
+      "kind": "video",
+      "homepage": "https://www.youtube.com/@rcdeportivo",
+      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -19,6 +27,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "e97a3471a343fa6e",
+      "title": "🔵⚪️ Los deportivistas siempre... #Dépor #RCDeportivo #LaLigaEASports #Fútbol",
+      "url": "https://youtube.com/shorts/fvOYJWHMFfo",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-12T18:07:58Z",
+      "kind": "video",
+      "summary": "🔵⚪️ 𝑂𝑠 𝑑𝑒𝑝𝑜𝑟𝑡𝑖𝑣𝑖𝑠𝑡𝑎𝑠 𝑠𝑒𝑚𝑝𝑟𝑒...",
+      "thumbnailUrl": "img/news/1287801dc0b87e41.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "7c23c5b9a98e6bf7",
       "title": "Crónica | El Fabril se regala un triunfo de oro en Anduva (0-1)",
@@ -88,21 +108,6 @@
       "summary": "Edin Terzic, criado cerca de Dortmund, recordó -antes de visitar Riazor con el Athletic- una eliminatoria entre el equipo amarillo y el…",
       "thumbnailUrl": null,
       "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "90092bbeeedcac1c",
-      "title": "Terzić: \"El Dépor y la gente de la ciudad están acostumbrados a jugar en Primera, saben lo que hace falta en esta categoría\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-12/terzic-el-depor-y-la-gente-de-la-ciudad-estan-acostumbrados-a-jugar-en-primera-saben-lo-que-hace-falta-en-esta-categoria-896341.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-12T13:55:26Z",
-      "kind": "article",
-      "summary": "El técnico del Athletic Club recordó en rueda de prensa un encuentro entre el equipo coruñés y el Borussia Dortmund de 1994",
-      "thumbnailUrl": "img/news/a3dafe43eecef877.webp",
-      "tags": [
-        "club",
         "partido"
       ],
       "alsoIn": []
