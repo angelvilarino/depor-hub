@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T04:37:20Z",
+  "updatedAt": "2026-12-12T11:32:53Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "424046b364c4c45e",
+      "title": "Alberto Rodríguez: «Todos los partidos tienen la misma relevancia, poner el foco en la clasificación desvía energía»",
+      "url": "https://riazor.org/alberto-rodriguez-todos-partidos-misma-importancia",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-12T10:45:54Z",
+      "kind": "article",
+      "summary": "El entrenador del Dépor ABANCA analizó cómo llega su equipo al último encuentro del año 2026 ante el Logroño United en La Rioja. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido",
+        "cantera"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "d782975bd2596fdf",
       "title": "El reto del Dépor es volver a blindar Riazor",
@@ -90,20 +105,6 @@
       "summary": "El veterano técnico ve florecer de nuevo el sentimiento blanquiazul, evita la presión sobre el proyecto actual y pone el foco en la…",
       "thumbnailUrl": "img/news/d8504233e3ddc6fb.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "a408451c05a8e166",
-      "title": "Puerta a cero del Dépor, victoria ante el Athletic",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/11/puerta-cero-depor-victoria-ante-athletic/00031797010038810616362.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-11T17:44:00Z",
-      "kind": "article",
-      "summary": "Giménez y Loureiro brillan en despejes y tiros bloqueados, y son claves para un equipo blanquiazul que en este siglo siempre gana en casa…",
-      "thumbnailUrl": "img/news/c2e4bfdb39470d8f.webp",
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
