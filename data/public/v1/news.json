@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T17:33:31Z",
+  "updatedAt": "2026-12-12T18:05:48Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,36 @@
     }
   ],
   "stories": [
+    {
+      "id": "7c23c5b9a98e6bf7",
+      "title": "Crónica | El Fabril se regala un triunfo de oro en Anduva (0-1)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-12/cronica-el-fabril-se-regala-un-triunfo-de-oro-en-anduva-0-896355.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-12T18:00:59Z",
+      "kind": "article",
+      "summary": "El filial blanquiazul deja tocado al Mirandés antes de recibir al Deportivo en Copa del Rey",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1d8593ed7ae.r_d.475-310-0.jfif",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "e52eced2097cdc50",
+      "title": "El Fabril respira en Anduva y le muestra el camino al primer equipo (0-1)",
+      "url": "https://riazor.org/fabril-respira-anduva-muestra-camino-primer-equipo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-12T17:41:45Z",
+      "kind": "article",
+      "summary": "Crónica y resultado del Mirandés – Fabril de la jornada 16 de Primera Federación, que finalizó con victoria blanquiazul por la mínima. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "3b4f66da85488e62",
       "title": "Loureiro y Mella, dos caminos para ganarse a Hidalgo: \"Es el partido que mejor ha hecho conmigo\"",
