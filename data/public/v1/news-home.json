@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T13:04:28Z",
+  "updatedAt": "2026-12-12T14:04:44Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "90092bbeeedcac1c",
+      "title": "Terzić: \"El Dépor y la gente de la ciudad están acostumbrados a jugar en Primera, saben lo que hace falta en esta categoría\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-12/terzic-el-depor-y-la-gente-de-la-ciudad-estan-acostumbrados-a-jugar-en-primera-saben-lo-que-hace-falta-en-esta-categoria-896341.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-12T13:55:26Z",
+      "kind": "article",
+      "summary": "El técnico del Athletic Club recordó en rueda de prensa un encuentro entre el equipo coruñés y el Borussia Dortmund de 1994",
+      "thumbnailUrl": "img/news/a3dafe43eecef877.webp",
+      "tags": [
+        "club",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "996dab026fd1a133",
       "title": "Rueda de prensa de Antonio Hidalgo previa al RC Deportivo - Athletic Club",
@@ -104,18 +119,6 @@
         "partido",
         "cantera"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "09d1121595f2c9bd",
-      "title": "Cuatro caminos de la Hypermotion a la élite: los mediocentros que unen a Dépor y Athletic",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-12/cuatro-caminos-de-la-hypermotion-a-la-elite-los-mediocentros-que-unen-a-depor-y-athletic-895863.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-12T04:00:00Z",
-      "kind": "article",
-      "summary": "Mario Soriano, Amatucci, Canales y Gerenabarrena fueron clave en la medular de cuatro equipos diferentes en Segunda y, ahora, tres de…",
-      "thumbnailUrl": "img/news/156374f5428ef9e2.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]

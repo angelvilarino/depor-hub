@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T13:04:28Z",
+  "updatedAt": "2026-12-12T14:04:44Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "90092bbeeedcac1c",
+      "title": "Terzić: \"El Dépor y la gente de la ciudad están acostumbrados a jugar en Primera, saben lo que hace falta en esta categoría\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-12/terzic-el-depor-y-la-gente-de-la-ciudad-estan-acostumbrados-a-jugar-en-primera-saben-lo-que-hace-falta-en-esta-categoria-896341.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-12T13:55:26Z",
+      "kind": "article",
+      "summary": "El técnico del Athletic Club recordó en rueda de prensa un encuentro entre el equipo coruñés y el Borussia Dortmund de 1994",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1d4b4c3c31d.r_d.1516-948-0.jpg",
+      "tags": [
+        "club",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "996dab026fd1a133",
       "title": "Rueda de prensa de Antonio Hidalgo previa al RC Deportivo - Athletic Club",
