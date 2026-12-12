@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T12:06:44Z",
+  "updatedAt": "2026-12-12T13:04:28Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -36,6 +36,21 @@
   ],
   "stories": [
     {
+      "id": "996dab026fd1a133",
+      "title": "Rueda de prensa de Antonio Hidalgo previa al RC Deportivo - Athletic Club",
+      "url": "https://youtube.com/watch?v=UsFjDd7bIYk",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-12T12:42:43Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/a8d48ad6c289a0e1.webp",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "8b84a30530f724f2",
       "title": "Antonio Hidalgo, en la previa del duelo ante el Athletic: «El partido es vital para acercarnos al objetivo de los 42 puntos»",
       "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/12/12/directo-rueda-prensa-antonio-hidalgo-previa-visita-athletic-club/01071797071113455861219.htm",
@@ -45,21 +60,6 @@
       "summary": "El técnico del Dépor advierte del potencial del conjunto bilbaíno y se aferra a la unión en Abanca Riazor: «Estará nuestra gente y nos va…",
       "thumbnailUrl": "img/news/fe6cacdc9b01d48c.webp",
       "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "6a08be362d193669",
-      "title": "Rueda de prensa de Alberto Rodríguez previa al Logroño United - Dépor ABANCA",
-      "url": "https://youtube.com/watch?v=4tLiFOr_7NE",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-12T11:27:15Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/0e29a57f9515861e.webp",
-      "tags": [
-        "cantera",
         "partido"
       ],
       "alsoIn": []
