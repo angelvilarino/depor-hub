@@ -1,0 +1,129 @@
+{
+  "updatedAt": "2026-12-12T07:09:46Z",
+  "commit": "1b641ec4d04c9b71e22dc23abe24685a50d3dfa1",
+  "ok": true,
+  "files": [
+    {
+      "name": "meta.json",
+      "present": true,
+      "updatedAt": "2026-12-12T06:20:11Z",
+      "ageMinutes": 49,
+      "detail": null
+    },
+    {
+      "name": "standings.json",
+      "present": true,
+      "updatedAt": "2026-12-12T06:20:11Z",
+      "ageMinutes": 49,
+      "detail": null
+    },
+    {
+      "name": "fixtures.json",
+      "present": true,
+      "updatedAt": "2026-12-12T06:20:11Z",
+      "ageMinutes": 49,
+      "detail": "38 partidos"
+    },
+    {
+      "name": "squad.json",
+      "present": true,
+      "updatedAt": "2026-12-12T06:20:11Z",
+      "ageMinutes": 49,
+      "detail": null
+    },
+    {
+      "name": "season.json",
+      "present": true,
+      "updatedAt": "2026-12-12T06:20:11Z",
+      "ageMinutes": 49,
+      "detail": null
+    },
+    {
+      "name": "club.json",
+      "present": true,
+      "updatedAt": "2026-11-27T17:12:25Z",
+      "ageMinutes": 20997,
+      "detail": null
+    },
+    {
+      "name": "news.json",
+      "present": true,
+      "updatedAt": "2026-12-12T04:37:20Z",
+      "ageMinutes": 152,
+      "detail": "125 historias · 5 fuentes"
+    },
+    {
+      "name": "rivals.json",
+      "present": true,
+      "updatedAt": "2026-12-01T18:34:33Z",
+      "ageMinutes": 15155,
+      "detail": "19 rivales · 19 con histórico"
+    },
+    {
+      "name": "titles.json",
+      "present": true,
+      "updatedAt": "2026-11-30T16:08:10Z",
+      "ageMinutes": 16741,
+      "detail": "21 ediciones"
+    },
+    {
+      "name": "rivalries.json",
+      "present": true,
+      "updatedAt": "2026-12-01T18:01:23Z",
+      "ageMinutes": 15188,
+      "detail": "6 rivalidades · 6 con histórico"
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Data refresh",
+      "file": "data-refresh.yml",
+      "conclusion": "success",
+      "updatedAt": "2026-12-12T06:20:42Z",
+      "lastSuccessAt": "2026-12-12T06:20:42Z",
+      "expectedWithinHours": 36,
+      "stale": false,
+      "url": "https://github.com/angelvilarino/depor-hub/actions/runs/48940922834"
+    },
+    {
+      "name": "News refresh",
+      "file": "news-refresh.yml",
+      "conclusion": "success",
+      "updatedAt": "2026-12-12T07:04:59Z",
+      "lastSuccessAt": "2026-12-12T07:04:59Z",
+      "expectedWithinHours": 6,
+      "stale": false,
+      "url": "https://github.com/angelvilarino/depor-hub/actions/runs/48944967955"
+    },
+    {
+      "name": "Rivals refresh",
+      "file": "rivals-refresh.yml",
+      "conclusion": "success",
+      "updatedAt": "2026-12-07T22:03:58Z",
+      "lastSuccessAt": "2026-12-07T22:03:58Z",
+      "expectedWithinHours": 192,
+      "stale": false,
+      "url": "https://github.com/angelvilarino/depor-hub/actions/runs/47929788207"
+    },
+    {
+      "name": "Health",
+      "file": "health.yml",
+      "conclusion": "success",
+      "updatedAt": "2026-12-11T07:11:02Z",
+      "lastSuccessAt": "2026-12-11T07:11:02Z",
+      "expectedWithinHours": 30,
+      "stale": false,
+      "url": "https://github.com/angelvilarino/depor-hub/actions/runs/48734182720"
+    },
+    {
+      "name": "CI",
+      "file": "ci.yml",
+      "conclusion": "success",
+      "updatedAt": "2026-12-08T10:55:53Z",
+      "lastSuccessAt": "2026-12-08T10:55:53Z",
+      "expectedWithinHours": null,
+      "stale": null,
+      "url": "https://github.com/angelvilarino/depor-hub/actions/runs/48044324927"
+    }
+  ]
+}
