@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T21:04:16Z",
+  "updatedAt": "2026-12-12T21:33:18Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -8,14 +8,6 @@
       "kind": "video",
       "homepage": "https://www.youtube.com/@rcdeportivo",
       "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "id": "riazor",
-      "name": "Riazor.org",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.riazor.org/",
-      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
     },
     {
       "id": "dxt-campeon",
@@ -35,6 +27,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "c0a68e2e32323374",
+      "title": "El Athletic Club, a Riazor como el segundo equipo de la Liga que menos concede",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/12/athletic-club-riazor-segundo-equipo-liga-concede/00031797106654044766277.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-12T20:21:00Z",
+      "kind": "article",
+      "summary": "Lanzado tras su contundente victoria en Vallecas, este curso solo ha encajado 16 goles; únicamente el Real Madrid supera el registro",
+      "thumbnailUrl": "img/news/04a6b731ce8f903e.webp",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "90092bbeeedcac1c",
       "title": "Así se vivió el 120 aniversario del Dépor desde dentro | INSIDE DÉPOR",
@@ -113,21 +120,6 @@
       "kind": "article",
       "summary": "El filial blanquiazul deja tocado al Mirandés antes de recibir al Deportivo en Copa del Rey",
       "thumbnailUrl": "img/news/dccb1bb5f4f36afe.webp",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "e52eced2097cdc50",
-      "title": "El Fabril respira en Anduva y le muestra el camino al primer equipo (0-1)",
-      "url": "https://riazor.org/fabril-respira-anduva-muestra-camino-primer-equipo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-12T17:41:45Z",
-      "kind": "article",
-      "summary": "Crónica y resultado del Mirandés – Fabril de la jornada 16 de Primera Federación, que finalizó con victoria blanquiazul por la mínima. La…",
-      "thumbnailUrl": null,
       "tags": [
         "cantera",
         "partido"

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T21:04:16Z",
+  "updatedAt": "2026-12-12T21:33:18Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "c0a68e2e32323374",
+      "title": "El Athletic Club, a Riazor como el segundo equipo de la Liga que menos concede",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/12/athletic-club-riazor-segundo-equipo-liga-concede/00031797106654044766277.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-12T20:21:00Z",
+      "kind": "article",
+      "summary": "Lanzado tras su contundente victoria en Vallecas, este curso solo ha encajado 16 goles; únicamente el Real Madrid supera el registro",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/vZxKMaGEzthbphnaJr8n1QDkAYc=/768x/2026/12/12/00121797106742142951913/Foto/eup_20261209_203730226.jpg",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "90092bbeeedcac1c",
       "title": "Así se vivió el 120 aniversario del Dépor desde dentro | INSIDE DÉPOR",
