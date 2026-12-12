@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-12T11:32:53Z",
+  "updatedAt": "2026-12-12T12:06:44Z",
   "sources": [
+    {
+      "id": "youtube-club",
+      "name": "RC Deportivo (YouTube)",
+      "group": "club",
+      "kind": "video",
+      "homepage": "https://www.youtube.com/@rcdeportivo",
+      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -27,6 +35,35 @@
     }
   ],
   "stories": [
+    {
+      "id": "8b84a30530f724f2",
+      "title": "Antonio Hidalgo, en la previa del duelo ante el Athletic: «El partido es vital para acercarnos al objetivo de los 42 puntos»",
+      "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/12/12/directo-rueda-prensa-antonio-hidalgo-previa-visita-athletic-club/01071797071113455861219.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-12T11:29:00Z",
+      "kind": "article",
+      "summary": "El técnico del Dépor advierte del potencial del conjunto bilbaíno y se aferra a la unión en Abanca Riazor: «Estará nuestra gente y nos va…",
+      "thumbnailUrl": "img/news/fe6cacdc9b01d48c.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "6a08be362d193669",
+      "title": "Rueda de prensa de Alberto Rodríguez previa al Logroño United - Dépor ABANCA",
+      "url": "https://youtube.com/watch?v=4tLiFOr_7NE",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-12T11:27:15Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/0e29a57f9515861e.webp",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "424046b364c4c45e",
       "title": "Alberto Rodríguez: «Todos los partidos tienen la misma relevancia, poner el foco en la clasificación desvía energía»",
@@ -78,32 +115,6 @@
       "kind": "article",
       "summary": "Mario Soriano, Amatucci, Canales y Gerenabarrena fueron clave en la medular de cuatro equipos diferentes en Segunda y, ahora, tres de…",
       "thumbnailUrl": "img/news/156374f5428ef9e2.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "e121517451d53d43",
-      "title": "Antonio Hidalgo y el papel decisivo en el ‘ascenso’ de Loureiro: «É unha figura moi importante na miña vida deportiva»",
-      "url": "https://riazor.org/antonio-hidalgo-papel-decisivo-ascenso-loureiro",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-11T20:30:57Z",
-      "kind": "article",
-      "summary": "El defensa del Deportivo destacó la influencia de Antonio Hidalgo en su carrera después de recibir el premio a mejor jugador del mes. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "dc0f7f3cf1cebf39",
-      "title": "Lotina: «El Dépor puede volver a ser súper»",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/10/lotina-depor-puede-volver-super/00031796919829991175164.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-11T17:44:00Z",
-      "kind": "article",
-      "summary": "El veterano técnico ve florecer de nuevo el sentimiento blanquiazul, evita la presión sobre el proyecto actual y pone el foco en la…",
-      "thumbnailUrl": "img/news/d8504233e3ddc6fb.webp",
       "tags": [],
       "alsoIn": []
     }

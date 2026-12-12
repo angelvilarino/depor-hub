@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T11:32:53Z",
+  "updatedAt": "2026-12-12T12:06:44Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,35 @@
     }
   ],
   "stories": [
+    {
+      "id": "8b84a30530f724f2",
+      "title": "Antonio Hidalgo, en la previa del duelo ante el Athletic: «El partido es vital para acercarnos al objetivo de los 42 puntos»",
+      "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/12/12/directo-rueda-prensa-antonio-hidalgo-previa-visita-athletic-club/01071797071113455861219.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-12T11:29:00Z",
+      "kind": "article",
+      "summary": "El técnico del Dépor advierte del potencial del conjunto bilbaíno y se aferra a la unión en Abanca Riazor: «Estará nuestra gente y nos va…",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/cFsVNFfSoh_j_O0utGJsBIoRknw=/768x/2026/12/12/00121797071522556241356/Foto/h_20260707_195310000.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "6a08be362d193669",
+      "title": "Rueda de prensa de Alberto Rodríguez previa al Logroño United - Dépor ABANCA",
+      "url": "https://youtube.com/watch?v=4tLiFOr_7NE",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-12T11:27:15Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i1.ytimg.com/vi/4tLiFOr_7NE/hqdefault.jpg",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "424046b364c4c45e",
       "title": "Alberto Rodríguez: «Todos los partidos tienen la misma relevancia, poner el foco en la clasificación desvía energía»",
