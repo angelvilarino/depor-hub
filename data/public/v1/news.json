@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:04:44Z",
+  "updatedAt": "2026-12-12T14:32:54Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "c33c99a908f84660",
+      "title": "El recuerdo ‘de museo’ de Terzic sobre el Superdépor: «Fue un partido muy emocionante»",
+      "url": "https://riazor.org/recuerdo-museo-terzic-superdepor-emocionante",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-12T13:58:51Z",
+      "kind": "article",
+      "summary": "Edin Terzic, criado cerca de Dortmund, recordó -antes de visitar Riazor con el Athletic- una eliminatoria entre el equipo amarillo y el…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "90092bbeeedcac1c",
       "title": "Terzić: \"El Dépor y la gente de la ciudad están acostumbrados a jugar en Primera, saben lo que hace falta en esta categoría\"",
