@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:22:14Z",
+  "updatedAt": "2026-12-12T06:20:11Z",
   "season": "2026-27",
   "matchday": 23,
   "table": [
@@ -88,11 +88,11 @@
         "tla": "SEV",
         "crestUrl": "https://crests.football-data.org/559.png"
       },
-      "played": 15,
+      "played": 16,
       "won": 7,
-      "draw": 4,
+      "draw": 5,
       "lost": 4,
-      "points": 25,
+      "points": 26,
       "goalsFor": 28,
       "goalsAgainst": 23,
       "goalDifference": 5,
@@ -354,11 +354,11 @@
         "tla": "ELC",
         "crestUrl": "https://crests.football-data.org/285.png"
       },
-      "played": 15,
+      "played": 16,
       "won": 2,
-      "draw": 5,
+      "draw": 6,
       "lost": 8,
-      "points": 11,
+      "points": 12,
       "goalsFor": 17,
       "goalsAgainst": 26,
       "goalDifference": -9,
