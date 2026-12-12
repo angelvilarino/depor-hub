@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T20:04:21Z",
+  "updatedAt": "2026-12-12T20:33:13Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,27 @@
     }
   ],
   "stories": [
+    {
+      "id": "90092bbeeedcac1c",
+      "title": "Así se vivió el 120 aniversario del Dépor desde dentro | INSIDE DÉPOR",
+      "url": "https://youtube.com/watch?v=eoow4uWfNHA",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-12T20:00:21Z",
+      "kind": "video",
+      "summary": "El técnico del Athletic Club recordó en rueda de prensa un encuentro entre el equipo coruñés y el Borussia Dortmund de 1994",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/eoow4uWfNHA/hqdefault.jpg",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "dxt-campeon",
+          "title": "Terzić: \"El Dépor y la gente de la ciudad están acostumbrados a jugar en Primera, saben lo que hace falta en esta categoría\"",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-12/terzic-el-depor-y-la-gente-de-la-ciudad-estan-acostumbrados-a-jugar-en-primera-saben-lo-que-hace-falta-en-esta-categoria-896341.html",
+          "publishedAt": "2026-12-12T13:55:26Z"
+        }
+      ]
+    },
     {
       "id": "790f25336ea5089c",
       "title": "Rueda de prensa de Manuel Pablo tras el CD Mirandés 0 - 1 Fabril",
@@ -169,21 +190,6 @@
       "summary": "Edin Terzic, criado cerca de Dortmund, recordó -antes de visitar Riazor con el Athletic- una eliminatoria entre el equipo amarillo y el…",
       "thumbnailUrl": null,
       "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "90092bbeeedcac1c",
-      "title": "Terzić: \"El Dépor y la gente de la ciudad están acostumbrados a jugar en Primera, saben lo que hace falta en esta categoría\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-12/terzic-el-depor-y-la-gente-de-la-ciudad-estan-acostumbrados-a-jugar-en-primera-saben-lo-que-hace-falta-en-esta-categoria-896341.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-12T13:55:26Z",
-      "kind": "article",
-      "summary": "El técnico del Athletic Club recordó en rueda de prensa un encuentro entre el equipo coruñés y el Borussia Dortmund de 1994",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1d4b4c3c31d.r_d.1516-948-0.jpg",
-      "tags": [
-        "club",
         "partido"
       ],
       "alsoIn": []
