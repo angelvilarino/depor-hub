@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T17:33:22Z",
+  "updatedAt": "2026-12-13T18:06:06Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,63 @@
     }
   ],
   "stories": [
+    {
+      "id": "eeba3f655280c394",
+      "title": "El 1x1 del Dépor ante el Athletic: Para león, Bil Nsongo",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/el-1x1-del-depor-ante-el-athletic-para-leon-bil-nsongo-896505.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-13T17:49:47Z",
+      "kind": "article",
+      "summary": "Valoración uno por uno y notas de los jugadores del Dépor ante el Athletic Club",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/13/6b1ec6e436d13.jpeg",
+      "tags": [
+        "opinion",
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "e98109fb75054514",
+      "title": "Terzic, sobre el gol en propia puerta de Villares: «Nosotros somos la razón del autogol»",
+      "url": "https://riazor.org/terzic-sobre-el-gol-en-propia-puerta-de-villares-nosotros-somos-la-razon-del-autogol",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-13T17:48:42Z",
+      "kind": "article",
+      "summary": "Edin Terzic valora el 1-1 del Athletic en Riazor: «No estoy contento, merecimos más de un punto». Sus declaraciones sobre el Dépor y el…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "4d07de798459b12c",
+      "title": "Antonio Hidalgo: \"Nos sabe mal el empate al final”",
+      "url": "https://marca.com/futbol/deportivo/2026/12/13/antonio-hidalgo-mal-empate-final.html",
+      "sourceId": "marca",
+      "publishedAt": "2026-12-13T17:44:26Z",
+      "kind": "article",
+      "summary": "Valoró el buen partido de Nsongo",
+      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/13/6b1ed940f152b.jpeg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "d70683584dceed75",
+      "title": "El Dépor estrenó la camiseta conmemorativa de los 120 años",
+      "url": "https://marca.com/futbol/deportivo/2026/12/13/depor-estreno-camiseta-conmemorativa-120-anos.html",
+      "sourceId": "marca",
+      "publishedAt": "2026-12-13T17:38:37Z",
+      "kind": "article",
+      "summary": "Recupera el gris, color presente en las primeras equipaciones del club",
+      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/13/6b1ed763c444d.jpeg",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "497cf79dcbe2ee3a",
       "title": "Bil Nsongo, tras el partido: \"Tengo que dar las gracias a la afición por todo\"",
@@ -95,7 +152,7 @@
       "publishedAt": "2026-12-13T17:13:03Z",
       "kind": "article",
       "summary": "El Athletic empata cuando la hinchada de Riazor se veía ya con tres puntos más en la tabla",
-      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/13/6b1ec574a75a8.jpeg",
+      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/13/6b1ed61aa0286.jpeg",
       "tags": [],
       "alsoIn": []
     },
@@ -129,7 +186,7 @@
       "alsoIn": []
     },
     {
-      "id": "405bc777c799f237",
+      "id": "0803ad98339da81d",
       "title": "Deportivo 1-1 Athletic Club | Un gol en propia en el 86 frena al Dépor",
       "url": "https://riazor.org/deportivo-athletic-club-en-directo",
       "sourceId": "riazor",
@@ -200,7 +257,7 @@
       "alsoIn": []
     },
     {
-      "id": "0803ad98339da81d",
+      "id": "405bc777c799f237",
       "title": "DÉPOR vs Athletic Club en DIRECTO | Dépor Live by Sotelo",
       "url": "https://youtube.com/watch?v=0NQQbqNn2A0",
       "sourceId": "youtube-club",
@@ -215,7 +272,7 @@
       "alsoIn": [
         {
           "sourceId": "riazor",
-          "title": "Deportivo 1-1 Athletic Club, en directo | Villares, en propia puerta, iguala el partido",
+          "title": "Deportivo 1-1 Athletic Club | Un gol en propia en el 86 frena al Dépor",
           "url": "https://riazor.org/deportivo-athletic-club-en-directo",
           "publishedAt": "2026-12-13T14:00:54Z"
         },
@@ -2230,67 +2287,6 @@
         "partido"
       ],
       "alsoIn": []
-    },
-    {
-      "id": "839f19f471e6987d",
-      "title": "Rueda de prensa de Antonio Hidalgo previa al Club Portugalete - RC Deportivo",
-      "url": "https://youtube.com/watch?v=yT-dWrJ0E6Q",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-01T17:33:41Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i2.ytimg.com/vi/yT-dWrJ0E6Q/hqdefault.jpg",
-      "tags": [
-        "partido",
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "dff56564e358bf3b",
-      "title": "Scaloni estará presente en el partido de leyendas contra el Madrid: \"Espero disfrutar de este día histórico\"",
-      "url": "https://marca.com/futbol/deportivo/2026/12/01/scaloni-estara-presente-partido-leyendas-madrid-espero-disfrutar-dia-historico.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-12-01T15:27:08Z",
-      "kind": "article",
-      "summary": "El RC Deportivo celebrará su 120 aniversario con una gran fiesta en Abanca-Riazor el próximo 8 de diciembre",
-      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/11/16/6afb62d66b16a.jpeg",
-      "tags": [
-        "club",
-        "partido"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "dxt-campeon",
-          "title": "¿Qué hay detrás de las celebraciones de Aubameyang a lo Michael Jackson?",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-06/que-hay-detras-de-las-celebraciones-de-aubameyang-a-lo-michael-jackson-895230.html",
-          "publishedAt": "2026-12-06T08:08:22Z"
-        },
-        {
-          "sourceId": "riazor",
-          "title": "El Dépor esquiva la debacle copera de los ’Primeras’ y espera rival para los dieciseisavos este viernes",
-          "url": "https://riazor.org/depor-esquiva-debacle-copera-primeras-rival-viernes",
-          "publishedAt": "2026-12-04T10:30:39Z"
-        },
-        {
-          "sourceId": "la-voz",
-          "title": "El partido de leyendas en Abanca Riazor contará con Pandiani y Scaloni e incluirá una gran fiesta en el estadio al finalizar el encuentro",
-          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
-          "publishedAt": "2026-12-03T16:08:00Z"
-        },
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Djalminha se une a la fiesta del 120 aniversario del Dépor",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/djalminha-se-une-a-la-fiesta-del-120-aniversario-del-depor-895015.html",
-          "publishedAt": "2026-12-04T19:51:04Z"
-        },
-        {
-          "sourceId": "dxt-campeon",
-          "title": "La nueva colección del 120 aniversario del Dépor ya está a la venta en la web de Zara",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-nueva-coleccion-del-120-aniversario-del-depor-ya-esta-a-la-venta-en-la-web-de-zara-894437.html",
-          "publishedAt": "2026-12-02T23:34:12Z"
-        }
-      ]
     }
   ]
 }

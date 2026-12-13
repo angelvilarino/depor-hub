@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-13T17:33:22Z",
+  "updatedAt": "2026-12-13T18:06:06Z",
   "sources": [
+    {
+      "id": "riazor",
+      "name": "Riazor.org",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.riazor.org/",
+      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
+    },
     {
       "id": "dxt-campeon",
       "name": "DXT Campeón",
@@ -28,6 +36,63 @@
   ],
   "stories": [
     {
+      "id": "eeba3f655280c394",
+      "title": "El 1x1 del Dépor ante el Athletic: Para león, Bil Nsongo",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/el-1x1-del-depor-ante-el-athletic-para-leon-bil-nsongo-896505.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-13T17:49:47Z",
+      "kind": "article",
+      "summary": "Valoración uno por uno y notas de los jugadores del Dépor ante el Athletic Club",
+      "thumbnailUrl": "img/news/ae66ad12183491e7.webp",
+      "tags": [
+        "opinion",
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "e98109fb75054514",
+      "title": "Terzic, sobre el gol en propia puerta de Villares: «Nosotros somos la razón del autogol»",
+      "url": "https://riazor.org/terzic-sobre-el-gol-en-propia-puerta-de-villares-nosotros-somos-la-razon-del-autogol",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-13T17:48:42Z",
+      "kind": "article",
+      "summary": "Edin Terzic valora el 1-1 del Athletic en Riazor: «No estoy contento, merecimos más de un punto». Sus declaraciones sobre el Dépor y el…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "4d07de798459b12c",
+      "title": "Antonio Hidalgo: \"Nos sabe mal el empate al final”",
+      "url": "https://marca.com/futbol/deportivo/2026/12/13/antonio-hidalgo-mal-empate-final.html",
+      "sourceId": "marca",
+      "publishedAt": "2026-12-13T17:44:26Z",
+      "kind": "article",
+      "summary": "Valoró el buen partido de Nsongo",
+      "thumbnailUrl": "img/news/248a076ba0b338f5.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "d70683584dceed75",
+      "title": "El Dépor estrenó la camiseta conmemorativa de los 120 años",
+      "url": "https://marca.com/futbol/deportivo/2026/12/13/depor-estreno-camiseta-conmemorativa-120-anos.html",
+      "sourceId": "marca",
+      "publishedAt": "2026-12-13T17:38:37Z",
+      "kind": "article",
+      "summary": "Recupera el gris, color presente en las primeras equipaciones del club",
+      "thumbnailUrl": "img/news/33a9ef31330ebb05.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "497cf79dcbe2ee3a",
       "title": "Bil Nsongo, tras el partido: \"Tengo que dar las gracias a la afición por todo\"",
       "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/bil-nsongo-tras-el-partido-tengo-que-dar-las-gracias-a-la-aficion-por-todo-896520.html",
@@ -53,62 +118,6 @@
       "thumbnailUrl": "img/news/da78588cb4ebb5da.webp",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "6431eb526b1d8536",
-      "title": "Crónica | El empuje del Athletic frustra la victoria del Dépor (1-1)",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/cronica-el-empuje-del-athletic-frustra-la-victoria-del-depor-1-896504.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-13T17:18:26Z",
-      "kind": "article",
-      "summary": "Crónica y resultado del Dépor-Athletic Club de la jornada 16 de LaLiga EA Sports",
-      "thumbnailUrl": "img/news/72c978bca5ccdee6.webp",
-      "tags": [
-        "partido",
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a0dbb5f61edf6d43",
-      "title": "Un autogol arruina la tarde al Dépor",
-      "url": "https://marca.com/futbol/primera-division/cronica/2026/12/13/autogol-arruina-tarde-depor.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-12-13T17:13:03Z",
-      "kind": "article",
-      "summary": "El Athletic empata cuando la hinchada de Riazor se veía ya con tres puntos más en la tabla",
-      "thumbnailUrl": "img/news/18e6fab38cf5ba9d.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "62b7b588eb5cd5bb",
-      "title": "Así te contamos el empate del Deportivo ante el Athletic en Abanca Riazor (1-1)",
-      "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/12/13/directo-deportivo-athletic-club-aficion-blanquiazul-protagoniza-caluroso-recibimiento-equipo-llegada-abanca-riazor/01071797167601121598757.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-13T17:11:00Z",
-      "kind": "article",
-      "summary": "Los de Hidalgo pierden una trabajada ventaja en los minutos finales en un gran partido ofensivo de los vascos y defensivo de los…",
-      "thumbnailUrl": "img/news/92aa7b57214a4c94.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a274edc96b7ec5aa",
-      "title": "Galería | Así fue la llegada de los jugadores blanquiazules en la previa del Dépor-Athletic",
-      "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-12-13/galeria-asi-fue-la-llegada-de-los-jugadores-blanquiazules-en-la-previa-del-depor-athletic-896500.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-13T14:31:51Z",
-      "kind": "article",
-      "summary": "Cientos de seguidores recibieron al equipo coruñés a su llegada al estadio",
-      "thumbnailUrl": "img/news/a2c3d427ecbf7030.webp",
-      "tags": [
-        "partido",
-        "aficion"
       ],
       "alsoIn": []
     }
