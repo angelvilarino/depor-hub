@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T21:33:18Z",
+  "updatedAt": "2026-12-13T00:13:01Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -2121,18 +2121,6 @@
         "partido",
         "fichajes"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "10fe6c4705691cd1",
-      "title": "Deportivo - Barcelona: El Barça se rearma",
-      "url": "https://marca.com/futbol/barcelona/2026/11/29/deportivo-barcelona-barca-rearma.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-11-28T23:40:22Z",
-      "kind": "article",
-      "summary": "Los azulgranas se enfrentan al Dépor con el objetivo de afianzar el liderato",
-      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/11/28/6b0b0d94e3ec1.jpeg",
-      "tags": [],
       "alsoIn": []
     }
   ]
