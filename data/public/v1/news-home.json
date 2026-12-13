@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T00:58:20Z",
+  "updatedAt": "2026-12-13T06:07:38Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -8,6 +8,14 @@
       "kind": "video",
       "homepage": "https://www.youtube.com/@rcdeportivo",
       "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "riazor",
+      "name": "Riazor.org",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.riazor.org/",
+      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
     },
     {
       "id": "dxt-campeon",
@@ -27,6 +35,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "f0ed7f4688a92a15",
+      "title": "Los lectores de Riazor.org confían en que Antonio Hidalgo repita once inicial para recibir al Athletic",
+      "url": "https://riazor.org/los-lectores-de-riazor-org-confian-en-que-antonio-hidalgo-repita-once-inicial-para-recibir-al-athletic",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-13T06:00:22Z",
+      "kind": "article",
+      "summary": "El Deportivo afronta este domingo la visita de un histórico como el Athletic Club de Bilbao como una oportunidad ideal para asentarse en…",
+      "thumbnailUrl": null,
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "1cc3cac73c998e62",
       "title": "DÉPOR vs Athletic Club en DIRECTO | Dépor Live by Sotelo",
@@ -97,21 +119,6 @@
       "summary": "🔵⚪️ 𝑂𝑠 𝑑𝑒𝑝𝑜𝑟𝑡𝑖𝑣𝑖𝑠𝑡𝑎𝑠 𝑠𝑒𝑚𝑝𝑟𝑒...",
       "thumbnailUrl": "img/news/1287801dc0b87e41.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "7c23c5b9a98e6bf7",
-      "title": "Crónica | El Fabril se regala un triunfo de oro en Anduva (0-1)",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-12/cronica-el-fabril-se-regala-un-triunfo-de-oro-en-anduva-0-896355.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-12T18:00:59Z",
-      "kind": "article",
-      "summary": "El filial blanquiazul deja tocado al Mirandés antes de recibir al Deportivo en Copa del Rey",
-      "thumbnailUrl": "img/news/dccb1bb5f4f36afe.webp",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
       "alsoIn": []
     }
   ]

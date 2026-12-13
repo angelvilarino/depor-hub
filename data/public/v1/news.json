@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T00:58:20Z",
+  "updatedAt": "2026-12-13T06:07:38Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "f0ed7f4688a92a15",
+      "title": "Los lectores de Riazor.org confían en que Antonio Hidalgo repita once inicial para recibir al Athletic",
+      "url": "https://riazor.org/los-lectores-de-riazor-org-confian-en-que-antonio-hidalgo-repita-once-inicial-para-recibir-al-athletic",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-13T06:00:22Z",
+      "kind": "article",
+      "summary": "El Deportivo afronta este domingo la visita de un histórico como el Athletic Club de Bilbao como una oportunidad ideal para asentarse en…",
+      "thumbnailUrl": null,
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "1cc3cac73c998e62",
       "title": "DÉPOR vs Athletic Club en DIRECTO | Dépor Live by Sotelo",
