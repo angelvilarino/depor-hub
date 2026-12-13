@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T14:32:43Z",
+  "updatedAt": "2026-12-13T15:04:16Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "a274edc96b7ec5aa",
+      "title": "Galería | Así fue la llegada de los jugadores blanquiazules en la previa del Dépor-Athletic",
+      "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-12-13/galeria-asi-fue-la-llegada-de-los-jugadores-blanquiazules-en-la-previa-del-depor-athletic-896500.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-13T14:31:51Z",
+      "kind": "article",
+      "summary": "Cientos de seguidores recibieron al equipo coruñés a su llegada al estadio",
+      "thumbnailUrl": "img/news/a2c3d427ecbf7030.webp",
+      "tags": [
+        "partido",
+        "aficion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "00019855f15c8c8f",
       "title": "Resumen del CD Mirandes 0 - 1 Fabril",
@@ -105,21 +120,6 @@
       "tags": [
         "club",
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "5c5305a267bbd7ce",
-      "title": "El 1x1 del Mirandés-Fabril: Recital de Martín Ochoa",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-12/el-1x1-del-mirandes-fabril-recital-de-martin-ochoa-896356.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-12T18:36:28Z",
-      "kind": "article",
-      "summary": "El riojano dio una lección de cómo jugar de espaldas y coronó su exhibición con un remate de cabeza directo a la escuadra",
-      "thumbnailUrl": "img/news/7b233d0b3d1ca5b7.webp",
-      "tags": [
-        "cantera",
-        "opinion"
       ],
       "alsoIn": []
     }

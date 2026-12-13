@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T14:32:43Z",
+  "updatedAt": "2026-12-13T15:04:16Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "a274edc96b7ec5aa",
+      "title": "Galería | Así fue la llegada de los jugadores blanquiazules en la previa del Dépor-Athletic",
+      "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-12-13/galeria-asi-fue-la-llegada-de-los-jugadores-blanquiazules-en-la-previa-del-depor-athletic-896500.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-13T14:31:51Z",
+      "kind": "article",
+      "summary": "Cientos de seguidores recibieron al equipo coruñés a su llegada al estadio",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/13/6b1eaadddf63d.JPG",
+      "tags": [
+        "partido",
+        "aficion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "00019855f15c8c8f",
       "title": "Resumen del CD Mirandes 0 - 1 Fabril",
