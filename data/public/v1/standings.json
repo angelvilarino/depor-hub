@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T06:20:12Z",
+  "updatedAt": "2026-12-13T14:45:39Z",
   "season": "2026-27",
   "matchday": 23,
   "table": [
@@ -50,13 +50,13 @@
         "tla": "ATL",
         "crestUrl": "https://crests.football-data.org/78.png"
       },
-      "played": 16,
+      "played": 17,
       "won": 11,
-      "draw": 1,
+      "draw": 2,
       "lost": 4,
-      "points": 34,
-      "goalsFor": 35,
-      "goalsAgainst": 20,
+      "points": 35,
+      "goalsFor": 37,
+      "goalsAgainst": 22,
       "goalDifference": 15,
       "form": null
     },
@@ -278,13 +278,13 @@
         "tla": "VAL",
         "crestUrl": "https://crests.football-data.org/95.png"
       },
-      "played": 15,
+      "played": 16,
       "won": 4,
-      "draw": 4,
+      "draw": 5,
       "lost": 7,
-      "points": 16,
-      "goalsFor": 13,
-      "goalsAgainst": 21,
+      "points": 17,
+      "goalsFor": 15,
+      "goalsAgainst": 23,
       "goalDifference": -8,
       "form": null
     },

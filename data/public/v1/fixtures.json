@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T06:20:12Z",
+  "updatedAt": "2026-12-13T14:45:39Z",
   "season": "2026-27",
   "matches": [
     {
@@ -496,7 +496,7 @@
       },
       "deporIsHome": true,
       "venue": "Estadio Abanca-Riazor",
-      "referee": null
+      "referee": "Carlos Muñiz Muñoz"
     },
     {
       "id": 564796,
