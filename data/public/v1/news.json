@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:33:59Z",
+  "updatedAt": "2026-12-13T17:04:30Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -59,14 +59,14 @@
       "alsoIn": []
     },
     {
-      "id": "405bc777c799f237",
-      "title": "Deportivo 1-0 Athletic Club, en directo | El gol de Bil sostiene al Dépor en la segunda parte",
+      "id": "0803ad98339da81d",
+      "title": "Deportivo 1-1 Athletic Club, en directo | Villares, en propia puerta, iguala el partido",
       "url": "https://riazor.org/deportivo-athletic-club-en-directo",
       "sourceId": "riazor",
       "publishedAt": "2026-12-13T14:00:54Z",
       "kind": "article",
       "summary": "Sigue en directo el Deportivo - Athletic Club de la jornada 16 de LaLiga (13 de diciembre, 16:15, Riazor). Alineaciones, goles, resultado…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/13/6b1e93c87df88.r_d.620-349-0.png",
+      "thumbnailUrl": null,
       "tags": [
         "partido",
         "club"
@@ -130,7 +130,7 @@
       "alsoIn": []
     },
     {
-      "id": "1cc3cac73c998e62",
+      "id": "405bc777c799f237",
       "title": "DÉPOR vs Athletic Club en DIRECTO | Dépor Live by Sotelo",
       "url": "https://youtube.com/watch?v=0NQQbqNn2A0",
       "sourceId": "youtube-club",
@@ -145,13 +145,13 @@
       "alsoIn": [
         {
           "sourceId": "riazor",
-          "title": "Deportivo 1-0 Athletic Club, en directo | El Dépor gana al descanso con gol de Bil",
+          "title": "Deportivo 1-0 Athletic Club, en directo | El gol de Bil sostiene al Dépor en la segunda parte",
           "url": "https://riazor.org/deportivo-athletic-club-en-directo",
           "publishedAt": "2026-12-13T14:00:54Z"
         },
         {
           "sourceId": "dxt-campeon",
-          "title": "Deportivo-Athletic Club en directo | Bil Nsongo adelanta al Dépor (1-0)",
+          "title": "Deportivo-Athletic Club en directo | Segunda parte en juego en Riazor (1-0)",
           "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/deportivo-athletic-club-en-directo-recibimiento-previa-y-minuto-a-minuto-de-la-jornada-16-de-laliga-ea-sports-896489.html",
           "publishedAt": "2026-12-13T13:53:22Z"
         }

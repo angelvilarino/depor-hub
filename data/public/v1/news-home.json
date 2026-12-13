@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:33:59Z",
+  "updatedAt": "2026-12-13T17:04:30Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -51,14 +51,14 @@
       "alsoIn": []
     },
     {
-      "id": "405bc777c799f237",
-      "title": "Deportivo 1-0 Athletic Club, en directo | El gol de Bil sostiene al Dépor en la segunda parte",
+      "id": "0803ad98339da81d",
+      "title": "Deportivo 1-1 Athletic Club, en directo | Villares, en propia puerta, iguala el partido",
       "url": "https://riazor.org/deportivo-athletic-club-en-directo",
       "sourceId": "riazor",
       "publishedAt": "2026-12-13T14:00:54Z",
       "kind": "article",
       "summary": "Sigue en directo el Deportivo - Athletic Club de la jornada 16 de LaLiga (13 de diciembre, 16:15, Riazor). Alineaciones, goles, resultado…",
-      "thumbnailUrl": "img/news/7f81e4dadf9ebaaa.webp",
+      "thumbnailUrl": null,
       "tags": [
         "partido",
         "club"
