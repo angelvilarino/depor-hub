@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:33:30Z",
+  "updatedAt": "2026-12-13T21:33:12Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -36,6 +36,21 @@
   ],
   "stories": [
     {
+      "id": "030e4afd36649e35",
+      "title": "Rueda de prensa de Antonio Hidalgo tras el RC Deportivo 1 - 1 Athletic Club",
+      "url": "https://youtube.com/watch?v=A-AQBuBSSis",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-13T21:04:48Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/adaa5c482545d5c5.webp",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "5b16ccfc13ffbd2a",
       "title": "Búscate en nuestra galería con todas las imágenes del Dépor-Athletic en Riazor",
       "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/buscate-en-nuestra-galeria-con-todas-las-imagenes-del-depor-athletic-en-riazor-896578.html",
@@ -47,21 +62,6 @@
       "tags": [
         "partido",
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a17e260c035590b5",
-      "title": "Resumen del Logroño United 2 - 2 Dépor ABANCA",
-      "url": "https://youtube.com/watch?v=c3W2WxB4MUg",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-13T20:16:22Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/47ccb17708ef8665.webp",
-      "tags": [
-        "cantera",
-        "partido"
       ],
       "alsoIn": []
     },
