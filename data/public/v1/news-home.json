@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:04:49Z",
+  "updatedAt": "2026-12-13T16:33:59Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -49,6 +49,34 @@
         "aficion"
       ],
       "alsoIn": []
+    },
+    {
+      "id": "405bc777c799f237",
+      "title": "Deportivo 1-0 Athletic Club, en directo | El gol de Bil sostiene al Dépor en la segunda parte",
+      "url": "https://riazor.org/deportivo-athletic-club-en-directo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-13T14:00:54Z",
+      "kind": "article",
+      "summary": "Sigue en directo el Deportivo - Athletic Club de la jornada 16 de LaLiga (13 de diciembre, 16:15, Riazor). Alineaciones, goles, resultado…",
+      "thumbnailUrl": "img/news/7f81e4dadf9ebaaa.webp",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "dxt-campeon",
+          "title": "Deportivo-Athletic Club en directo | Segunda parte en juego en Riazor (1-0)",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/deportivo-athletic-club-en-directo-recibimiento-previa-y-minuto-a-minuto-de-la-jornada-16-de-laliga-ea-sports-896489.html",
+          "publishedAt": "2026-12-13T13:53:22Z"
+        },
+        {
+          "sourceId": "youtube-club",
+          "title": "DÉPOR vs Athletic Club en DIRECTO | Dépor Live by Sotelo",
+          "url": "https://youtube.com/watch?v=0NQQbqNn2A0",
+          "publishedAt": "2026-12-13T00:11:53Z"
+        }
+      ]
     },
     {
       "id": "00019855f15c8c8f",
@@ -105,21 +133,6 @@
       "tags": [
         "partido",
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "d00664e8298d656b",
-      "title": "Examen de madurez para David Mella ante el Athletic Club",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/12/examen-madurez-david-mella-ante-athletic-club/00031797099046065112637.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-12T18:50:00Z",
-      "kind": "article",
-      "summary": "«El de Santander fue su mejor partido desde que yo estoy en el Dépor», apunta Hidalgo sobre el extremo, referencia blanquiazul para…",
-      "thumbnailUrl": "img/news/5fcdab5fd7a3c10c.webp",
-      "tags": [
-        "club",
-        "partido"
       ],
       "alsoIn": []
     }
