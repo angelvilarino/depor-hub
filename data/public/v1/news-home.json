@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-13T18:06:06Z",
+  "updatedAt": "2026-12-13T18:36:52Z",
   "sources": [
+    {
+      "id": "youtube-club",
+      "name": "RC Deportivo (YouTube)",
+      "group": "club",
+      "kind": "video",
+      "homepage": "https://www.youtube.com/@rcdeportivo",
+      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -36,6 +44,35 @@
   ],
   "stories": [
     {
+      "id": "bb03756a91327757",
+      "title": "Comparecencia de Adrià Altimira tras el RC Deportivo 1 - 1 Athletic Club",
+      "url": "https://youtube.com/watch?v=TLrJNmK9YYA",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-13T18:25:20Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/208b354d9b454b35.webp",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "086779f709e2828d",
+      "title": "Hidalgo: «El equipo era débil, encajaba demasiado sencillo, lo hemos vuelto a recuperar con la implicación de todos»",
+      "url": "https://riazor.org/antonio-hidalgo-equipo-debil-encajaba-sencillo-hemos-vuelto-recuperar",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-13T18:09:06Z",
+      "kind": "article",
+      "summary": "Antonio Hidalgo analiza el 1-1 del Dépor ante el Athletic en Riazor: «Hemos estado demasiado hundidos». Sus declaraciones sobre el gol en…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "eeba3f655280c394",
       "title": "El 1x1 del Dépor ante el Athletic: Para león, Bil Nsongo",
       "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/el-1x1-del-depor-ante-el-athletic-para-leon-bil-nsongo-896505.html",
@@ -48,7 +85,14 @@
         "opinion",
         "club"
       ],
-      "alsoIn": []
+      "alsoIn": [
+        {
+          "sourceId": "la-voz",
+          "title": "El «1x1» del Deportivo en el empate ante el Athletic",
+          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/13/1x1-deportivo-empate-ante-athletic/00031797183248543664511.htm",
+          "publishedAt": "2026-12-13T17:36:00Z"
+        }
+      ]
     },
     {
       "id": "e98109fb75054514",
@@ -89,35 +133,6 @@
       "thumbnailUrl": "img/news/33a9ef31330ebb05.webp",
       "tags": [
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "497cf79dcbe2ee3a",
-      "title": "Bil Nsongo, tras el partido: \"Tengo que dar las gracias a la afición por todo\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/bil-nsongo-tras-el-partido-tengo-que-dar-las-gracias-a-la-aficion-por-todo-896520.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-13T17:24:23Z",
-      "kind": "article",
-      "summary": "El camerunés fue el protagonista del Deportivo y habló, parcamente, tras el partido",
-      "thumbnailUrl": "img/news/f39b51e0a73e4dc0.webp",
-      "tags": [
-        "partido",
-        "aficion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "5df2bd583218b136",
-      "title": "El Dépor acaricia el éxito frente al Athletic: 1-1",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/13/depor-acaricia-exito-frente-athletic-1-1/00031797182607618628850.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-13T17:24:00Z",
-      "kind": "article",
-      "summary": "El gran partido defensivo del equipo coruñés, coronado por el gol de Bil Nsongo, sumó un solo punto frente a un rival que acabó…",
-      "thumbnailUrl": "img/news/da78588cb4ebb5da.webp",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T18:06:06Z",
+  "updatedAt": "2026-12-13T18:36:52Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -44,6 +44,63 @@
   ],
   "stories": [
     {
+      "id": "bb03756a91327757",
+      "title": "Comparecencia de Adrià Altimira tras el RC Deportivo 1 - 1 Athletic Club",
+      "url": "https://youtube.com/watch?v=TLrJNmK9YYA",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-13T18:25:20Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i1.ytimg.com/vi/TLrJNmK9YYA/hqdefault.jpg",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "0803ad98339da81d",
+      "title": "DÉPOR vs Athletic Club en DIRECTO | Dépor Live by Sotelo",
+      "url": "https://youtube.com/watch?v=0NQQbqNn2A0",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-13T18:24:56Z",
+      "kind": "video",
+      "summary": "Vive en directo el partido entre el Dépor y el Athletic perteneciente a la jornada 16 de LaLiga.",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/0NQQbqNn2A0/hqdefault.jpg",
+      "tags": [
+        "club",
+        "partido"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "Deportivo 1-1 Athletic Club | Un gol en propia en el 86 frena al Dépor",
+          "url": "https://riazor.org/deportivo-athletic-club-en-directo",
+          "publishedAt": "2026-12-13T14:00:54Z"
+        },
+        {
+          "sourceId": "dxt-campeon",
+          "title": "Deportivo-Athletic Club en directo | Segunda parte en juego en Riazor (1-0)",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/deportivo-athletic-club-en-directo-recibimiento-previa-y-minuto-a-minuto-de-la-jornada-16-de-laliga-ea-sports-896489.html",
+          "publishedAt": "2026-12-13T13:53:22Z"
+        }
+      ]
+    },
+    {
+      "id": "086779f709e2828d",
+      "title": "Hidalgo: «El equipo era débil, encajaba demasiado sencillo, lo hemos vuelto a recuperar con la implicación de todos»",
+      "url": "https://riazor.org/antonio-hidalgo-equipo-debil-encajaba-sencillo-hemos-vuelto-recuperar",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-13T18:09:06Z",
+      "kind": "article",
+      "summary": "Antonio Hidalgo analiza el 1-1 del Dépor ante el Athletic en Riazor: «Hemos estado demasiado hundidos». Sus declaraciones sobre el gol en…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "eeba3f655280c394",
       "title": "El 1x1 del Dépor ante el Athletic: Para león, Bil Nsongo",
       "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/el-1x1-del-depor-ante-el-athletic-para-leon-bil-nsongo-896505.html",
@@ -56,7 +113,14 @@
         "opinion",
         "club"
       ],
-      "alsoIn": []
+      "alsoIn": [
+        {
+          "sourceId": "la-voz",
+          "title": "El «1x1» del Deportivo en el empate ante el Athletic",
+          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/13/1x1-deportivo-empate-ante-athletic/00031797183248543664511.htm",
+          "publishedAt": "2026-12-13T17:36:00Z"
+        }
+      ]
     },
     {
       "id": "e98109fb75054514",
@@ -186,7 +250,7 @@
       "alsoIn": []
     },
     {
-      "id": "0803ad98339da81d",
+      "id": "405bc777c799f237",
       "title": "Deportivo 1-1 Athletic Club | Un gol en propia en el 86 frena al Dépor",
       "url": "https://riazor.org/deportivo-athletic-club-en-directo",
       "sourceId": "riazor",
@@ -255,34 +319,6 @@
         "club"
       ],
       "alsoIn": []
-    },
-    {
-      "id": "405bc777c799f237",
-      "title": "DÉPOR vs Athletic Club en DIRECTO | Dépor Live by Sotelo",
-      "url": "https://youtube.com/watch?v=0NQQbqNn2A0",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-13T00:11:53Z",
-      "kind": "video",
-      "summary": "Vive en directo el partido entre el Dépor y el Athletic perteneciente a la jornada 16 de LaLiga.",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/0NQQbqNn2A0/hqdefault.jpg",
-      "tags": [
-        "club",
-        "partido"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "riazor",
-          "title": "Deportivo 1-1 Athletic Club | Un gol en propia en el 86 frena al Dépor",
-          "url": "https://riazor.org/deportivo-athletic-club-en-directo",
-          "publishedAt": "2026-12-13T14:00:54Z"
-        },
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Deportivo-Athletic Club en directo | Segunda parte en juego en Riazor (1-0)",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/deportivo-athletic-club-en-directo-recibimiento-previa-y-minuto-a-minuto-de-la-jornada-16-de-laliga-ea-sports-896489.html",
-          "publishedAt": "2026-12-13T13:53:22Z"
-        }
-      ]
     },
     {
       "id": "c0a68e2e32323374",
@@ -2227,64 +2263,6 @@
       "tags": [
         "partido",
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "1b1d815a4f1ab1c8",
-      "title": "El Dépor sufre ante un Portugalete que mereció más",
-      "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-12-02T20:11:12Z",
-      "kind": "article",
-      "summary": "Los vascos fueron superiores en muchas fases del encuentro y el Dépor pasa de ronda con lo mínimo y dando muestras de mucha debilidad…",
-      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/02/hRdDo1h48o6XPw9Up.jpeg",
-      "tags": [],
-      "alsoIn": [
-        {
-          "sourceId": "dxt-campeon",
-          "title": "¿Qué hay detrás de las celebraciones de Aubameyang a lo Michael Jackson?",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-06/que-hay-detras-de-las-celebraciones-de-aubameyang-a-lo-michael-jackson-895230.html",
-          "publishedAt": "2026-12-06T08:08:22Z"
-        },
-        {
-          "sourceId": "riazor",
-          "title": "El Dépor esquiva la debacle copera de los ’Primeras’ y espera rival para los dieciseisavos este viernes",
-          "url": "https://riazor.org/depor-esquiva-debacle-copera-primeras-rival-viernes",
-          "publishedAt": "2026-12-04T10:30:39Z"
-        },
-        {
-          "sourceId": "la-voz",
-          "title": "El partido de leyendas en Abanca Riazor contará con Pandiani y Scaloni e incluirá una gran fiesta en el estadio al finalizar el encuentro",
-          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/deportivo-celebrara-proximo-8-diciembre-120-anos-historia-gran-fiesta-abanca-riazor/00031796311085611183983.htm",
-          "publishedAt": "2026-12-03T16:08:00Z"
-        },
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Djalminha se une a la fiesta del 120 aniversario del Dépor",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/djalminha-se-une-a-la-fiesta-del-120-aniversario-del-depor-895015.html",
-          "publishedAt": "2026-12-04T19:51:04Z"
-        },
-        {
-          "sourceId": "dxt-campeon",
-          "title": "La nueva colección del 120 aniversario del Dépor ya está a la venta en la web de Zara",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/la-nueva-coleccion-del-120-aniversario-del-depor-ya-esta-a-la-venta-en-la-web-de-zara-894437.html",
-          "publishedAt": "2026-12-02T23:34:12Z"
-        }
-      ]
-    },
-    {
-      "id": "814a0ad8b35f7459",
-      "title": "Club Portugalete vs DÉPOR en DIRECTO | Dépor Live by Sotelo",
-      "url": "https://youtube.com/watch?v=Phdy4l9eYP0",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-02T20:10:27Z",
-      "kind": "video",
-      "summary": "Vive en directo el partido de la segunda ronda de Copa del Rey entre el Portugalete y el Dépor",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/Phdy4l9eYP0/hqdefault.jpg",
-      "tags": [
-        "club",
-        "partido"
       ],
       "alsoIn": []
     }
