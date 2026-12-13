@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T06:20:11Z",
+  "updatedAt": "2026-12-13T06:20:12Z",
   "season": "2026-27",
   "matchday": 23,
   "table": [
@@ -12,14 +12,14 @@
         "tla": "FCB",
         "crestUrl": "https://crests.football-data.org/81.png"
       },
-      "played": 16,
-      "won": 15,
+      "played": 17,
+      "won": 16,
       "draw": 0,
       "lost": 1,
-      "points": 45,
-      "goalsFor": 62,
+      "points": 48,
+      "goalsFor": 68,
       "goalsAgainst": 18,
-      "goalDifference": 44,
+      "goalDifference": 50,
       "form": null
     },
     {
@@ -69,13 +69,13 @@
         "tla": "BET",
         "crestUrl": "https://crests.football-data.org/90.png"
       },
-      "played": 15,
+      "played": 16,
       "won": 9,
-      "draw": 3,
+      "draw": 4,
       "lost": 3,
-      "points": 30,
-      "goalsFor": 27,
-      "goalsAgainst": 22,
+      "points": 31,
+      "goalsFor": 28,
+      "goalsAgainst": 23,
       "goalDifference": 5,
       "form": null
     },
@@ -101,6 +101,25 @@
     {
       "position": 6,
       "team": {
+        "id": 94,
+        "name": "Villarreal CF",
+        "shortName": "Villarreal",
+        "tla": "VIL",
+        "crestUrl": "https://crests.football-data.org/94.png"
+      },
+      "played": 16,
+      "won": 7,
+      "draw": 3,
+      "lost": 6,
+      "points": 24,
+      "goalsFor": 26,
+      "goalsAgainst": 20,
+      "goalDifference": 6,
+      "form": null
+    },
+    {
+      "position": 7,
+      "team": {
         "id": 77,
         "name": "Athletic Club",
         "shortName": "Athletic",
@@ -118,7 +137,7 @@
       "form": null
     },
     {
-      "position": 7,
+      "position": 8,
       "team": {
         "id": 92,
         "name": "Real Sociedad de Fútbol",
@@ -137,25 +156,6 @@
       "form": null
     },
     {
-      "position": 8,
-      "team": {
-        "id": 94,
-        "name": "Villarreal CF",
-        "shortName": "Villarreal",
-        "tla": "VIL",
-        "crestUrl": "https://crests.football-data.org/94.png"
-      },
-      "played": 15,
-      "won": 6,
-      "draw": 3,
-      "lost": 6,
-      "points": 21,
-      "goalsFor": 24,
-      "goalsAgainst": 20,
-      "goalDifference": 4,
-      "form": null
-    },
-    {
       "position": 9,
       "team": {
         "id": 263,
@@ -164,13 +164,13 @@
         "tla": "ALA",
         "crestUrl": "https://crests.football-data.org/263.png"
       },
-      "played": 15,
+      "played": 16,
       "won": 5,
-      "draw": 5,
+      "draw": 6,
       "lost": 5,
-      "points": 20,
-      "goalsFor": 22,
-      "goalsAgainst": 21,
+      "points": 21,
+      "goalsFor": 25,
+      "goalsAgainst": 24,
       "goalDifference": 1,
       "form": null
     },
@@ -183,13 +183,13 @@
         "tla": "SAN",
         "crestUrl": "https://crests.football-data.org/5335.png"
       },
-      "played": 15,
+      "played": 16,
       "won": 6,
-      "draw": 2,
+      "draw": 3,
       "lost": 7,
-      "points": 20,
-      "goalsFor": 24,
-      "goalsAgainst": 35,
+      "points": 21,
+      "goalsFor": 25,
+      "goalsAgainst": 36,
       "goalDifference": -11,
       "form": null
     },
@@ -240,14 +240,14 @@
         "tla": "RAY",
         "crestUrl": "https://crests.football-data.org/87.png"
       },
-      "played": 15,
+      "played": 16,
       "won": 5,
       "draw": 3,
-      "lost": 7,
+      "lost": 8,
       "points": 18,
       "goalsFor": 18,
-      "goalsAgainst": 28,
-      "goalDifference": -10,
+      "goalsAgainst": 30,
+      "goalDifference": -12,
       "form": null
     },
     {
@@ -310,6 +310,25 @@
     {
       "position": 17,
       "team": {
+        "id": 88,
+        "name": "Levante UD",
+        "shortName": "Levante",
+        "tla": "LEV",
+        "crestUrl": "https://crests.football-data.org/88.png"
+      },
+      "played": 16,
+      "won": 2,
+      "draw": 7,
+      "lost": 7,
+      "points": 13,
+      "goalsFor": 22,
+      "goalsAgainst": 30,
+      "goalDifference": -8,
+      "form": null
+    },
+    {
+      "position": 18,
+      "team": {
         "id": 82,
         "name": "Getafe CF",
         "shortName": "Getafe",
@@ -324,25 +343,6 @@
       "goalsFor": 8,
       "goalsAgainst": 24,
       "goalDifference": -16,
-      "form": null
-    },
-    {
-      "position": 18,
-      "team": {
-        "id": 88,
-        "name": "Levante UD",
-        "shortName": "Levante",
-        "tla": "LEV",
-        "crestUrl": "https://crests.football-data.org/88.png"
-      },
-      "played": 15,
-      "won": 2,
-      "draw": 6,
-      "lost": 7,
-      "points": 12,
-      "goalsFor": 19,
-      "goalsAgainst": 27,
-      "goalDifference": -8,
       "form": null
     },
     {
@@ -373,14 +373,14 @@
         "tla": "MAL",
         "crestUrl": "https://crests.football-data.org/84.png"
       },
-      "played": 15,
+      "played": 16,
       "won": 0,
       "draw": 5,
-      "lost": 10,
+      "lost": 11,
       "points": 5,
       "goalsFor": 13,
-      "goalsAgainst": 34,
-      "goalDifference": -21,
+      "goalsAgainst": 40,
+      "goalDifference": -27,
       "form": null
     }
   ]

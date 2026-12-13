@@ -1,0 +1,457 @@
+{
+  "matchId": 564772,
+  "season": "2026-27",
+  "source": "BDFutbol",
+  "sourceUrl": "https://www.bdfutbol.com/es/p/p.php?id=32528",
+  "bdfutbolId": 32528,
+  "capturedAt": "2026-12-13T06:20:18Z",
+  "competition": "Primera División",
+  "matchday": 15,
+  "date": "2026-12-05",
+  "venue": "El Sardinero (Santander)",
+  "referee": "De Burgos Bengoetxea",
+  "home": {
+    "name": "Racing de Santander",
+    "bdfutbolId": 29
+  },
+  "away": {
+    "name": "Deportivo de A Coruña",
+    "bdfutbolId": 13
+  },
+  "deporIsHome": false,
+  "score": {
+    "home": 1,
+    "away": 2,
+    "halfTimeHome": null,
+    "halfTimeAway": null,
+    "winner": "AWAY_TEAM"
+  },
+  "lineups": {
+    "home": {
+      "coach": "José Alberto",
+      "starters": [
+        {
+          "name": "Agirrezabala",
+          "shirtNumber": 13,
+          "bdfutbolId": 26897
+        },
+        {
+          "name": "Belocian",
+          "shirtNumber": 24,
+          "bdfutbolId": 41717
+        },
+        {
+          "name": "Pedro Felipe",
+          "shirtNumber": 22,
+          "bdfutbolId": 716231
+        },
+        {
+          "name": "Pablo Ramón",
+          "shirtNumber": 5,
+          "bdfutbolId": 21947
+        },
+        {
+          "name": "Salinas",
+          "shirtNumber": 17,
+          "bdfutbolId": 13682
+        },
+        {
+          "name": "Canales",
+          "shirtNumber": 20,
+          "bdfutbolId": 8496
+        },
+        {
+          "name": "Iván Martín",
+          "shirtNumber": 23,
+          "bdfutbolId": 20955
+        },
+        {
+          "name": "Prati",
+          "shirtNumber": 18,
+          "bdfutbolId": 59149
+        },
+        {
+          "name": "Zabiri",
+          "shirtNumber": 21,
+          "bdfutbolId": 706512
+        },
+        {
+          "name": "Iñigo Vicente",
+          "shirtNumber": 10,
+          "bdfutbolId": 22337
+        },
+        {
+          "name": "Iker Luque",
+          "shirtNumber": 19,
+          "bdfutbolId": 111273
+        }
+      ],
+      "substitutes": [
+        {
+          "name": "Hugo Pérez",
+          "shirtNumber": 38,
+          "bdfutbolId": 210975
+        },
+        {
+          "name": "Aarón",
+          "shirtNumber": 3,
+          "bdfutbolId": 23137
+        },
+        {
+          "name": "Villalibre",
+          "shirtNumber": 12,
+          "bdfutbolId": 22162
+        },
+        {
+          "name": "Arana",
+          "shirtNumber": 9,
+          "bdfutbolId": 43156
+        },
+        {
+          "name": "André Almeida",
+          "shirtNumber": 8,
+          "bdfutbolId": 23702
+        },
+        {
+          "name": "Eriksson",
+          "shirtNumber": 1,
+          "bdfutbolId": 211088
+        },
+        {
+          "name": "Facu González",
+          "shirtNumber": 16,
+          "bdfutbolId": 43142
+        },
+        {
+          "name": "Manu Hernando",
+          "shirtNumber": 4,
+          "bdfutbolId": 21542
+        },
+        {
+          "name": "Íñigo",
+          "shirtNumber": 6,
+          "bdfutbolId": 22620
+        },
+        {
+          "name": "Vallecillo",
+          "shirtNumber": 29,
+          "bdfutbolId": 210756
+        },
+        {
+          "name": "Guliashvili",
+          "shirtNumber": 7,
+          "bdfutbolId": 47064
+        },
+        {
+          "name": "Castellanos",
+          "shirtNumber": 33,
+          "bdfutbolId": 29319
+        }
+      ]
+    },
+    "away": {
+      "coach": "Antonio Hidalgo",
+      "starters": [
+        {
+          "name": "Leo Román",
+          "shirtNumber": 13,
+          "bdfutbolId": 23528
+        },
+        {
+          "name": "Alti",
+          "shirtNumber": 2,
+          "bdfutbolId": 43226
+        },
+        {
+          "name": "Loureiro",
+          "shirtNumber": 15,
+          "bdfutbolId": 21263
+        },
+        {
+          "name": "Giménez",
+          "shirtNumber": 20,
+          "bdfutbolId": 15204
+        },
+        {
+          "name": "Quagliata",
+          "shirtNumber": 12,
+          "bdfutbolId": 28400
+        },
+        {
+          "name": "Soriano",
+          "shirtNumber": 21,
+          "bdfutbolId": 26683
+        },
+        {
+          "name": "Casadó",
+          "shirtNumber": 6,
+          "bdfutbolId": 201571
+        },
+        {
+          "name": "Amatucci",
+          "shirtNumber": 16,
+          "bdfutbolId": 51748
+        },
+        {
+          "name": "Mella",
+          "shirtNumber": 11,
+          "bdfutbolId": 13605
+        },
+        {
+          "name": "Aubameyang",
+          "shirtNumber": 7,
+          "bdfutbolId": 98023
+        },
+        {
+          "name": "Nsongo",
+          "shirtNumber": 32,
+          "bdfutbolId": 209558
+        }
+      ],
+      "substitutes": [
+        {
+          "name": "Luismi Cruz",
+          "shirtNumber": 19,
+          "bdfutbolId": 21679
+        },
+        {
+          "name": "Riki",
+          "shirtNumber": 14,
+          "bdfutbolId": 20892
+        },
+        {
+          "name": "Villares",
+          "shirtNumber": 8,
+          "bdfutbolId": 20846
+        },
+        {
+          "name": "Ximo",
+          "shirtNumber": 23,
+          "bdfutbolId": 300415
+        },
+        {
+          "name": "Yeremay",
+          "shirtNumber": 10,
+          "bdfutbolId": 207162
+        },
+        {
+          "name": "Ferllo",
+          "shirtNumber": 25,
+          "bdfutbolId": 21334
+        },
+        {
+          "name": "Angeliño",
+          "shirtNumber": 17,
+          "bdfutbolId": 84096
+        },
+        {
+          "name": "Comas",
+          "shirtNumber": 3,
+          "bdfutbolId": 26745
+        },
+        {
+          "name": "Noubi",
+          "shirtNumber": 4,
+          "bdfutbolId": 64146
+        },
+        {
+          "name": "Jensen",
+          "shirtNumber": 18,
+          "bdfutbolId": 712787
+        },
+        {
+          "name": "Adama",
+          "shirtNumber": 24,
+          "bdfutbolId": 16329
+        },
+        {
+          "name": "Eddahchouri",
+          "shirtNumber": 9,
+          "bdfutbolId": 40919
+        }
+      ]
+    }
+  },
+  "goals": [
+    {
+      "minute": 26,
+      "minuteLabel": "26",
+      "team": "home",
+      "player": "Canales",
+      "ownGoal": false,
+      "penalty": false,
+      "scoreAfter": {
+        "home": 1,
+        "away": 0
+      }
+    },
+    {
+      "minute": 38,
+      "minuteLabel": "38",
+      "team": "away",
+      "player": "Quagliata",
+      "ownGoal": false,
+      "penalty": false,
+      "scoreAfter": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "minute": 47,
+      "minuteLabel": "47",
+      "team": "away",
+      "player": "Aubameyang",
+      "ownGoal": false,
+      "penalty": false,
+      "scoreAfter": {
+        "home": 1,
+        "away": 2
+      }
+    }
+  ],
+  "cards": [
+    {
+      "minute": 87,
+      "minuteLabel": "87",
+      "team": "away",
+      "player": "Giménez",
+      "kind": "yellow"
+    },
+    {
+      "minute": 90,
+      "minuteLabel": "90+4",
+      "team": "home",
+      "player": "Pablo Ramón",
+      "kind": "yellow"
+    },
+    {
+      "minute": 90,
+      "minuteLabel": "90+5",
+      "team": "away",
+      "player": "Yeremay",
+      "kind": "yellow"
+    }
+  ],
+  "substitutions": [
+    {
+      "minute": 59,
+      "minuteLabel": "59",
+      "team": "home",
+      "playerOut": "Pablo Ramón",
+      "playerIn": null
+    },
+    {
+      "minute": 59,
+      "minuteLabel": "59",
+      "team": "home",
+      "playerOut": "Prati",
+      "playerIn": null
+    },
+    {
+      "minute": 59,
+      "minuteLabel": "59",
+      "team": "home",
+      "playerOut": "Iker Luque",
+      "playerIn": null
+    },
+    {
+      "minute": 59,
+      "minuteLabel": "59",
+      "team": "home",
+      "playerOut": null,
+      "playerIn": "Hugo Pérez"
+    },
+    {
+      "minute": 59,
+      "minuteLabel": "59",
+      "team": "home",
+      "playerOut": null,
+      "playerIn": "Villalibre"
+    },
+    {
+      "minute": 59,
+      "minuteLabel": "59",
+      "team": "home",
+      "playerOut": null,
+      "playerIn": "André Almeida"
+    },
+    {
+      "minute": 76,
+      "minuteLabel": "76",
+      "team": "away",
+      "playerOut": "Casadó",
+      "playerIn": null
+    },
+    {
+      "minute": 76,
+      "minuteLabel": "76",
+      "team": "away",
+      "playerOut": "Mella",
+      "playerIn": null
+    },
+    {
+      "minute": 76,
+      "minuteLabel": "76",
+      "team": "away",
+      "playerOut": null,
+      "playerIn": "Luismi Cruz"
+    },
+    {
+      "minute": 76,
+      "minuteLabel": "76",
+      "team": "away",
+      "playerOut": null,
+      "playerIn": "Villares"
+    },
+    {
+      "minute": 81,
+      "minuteLabel": "81",
+      "team": "home",
+      "playerOut": "Belocian",
+      "playerIn": "Aarón"
+    },
+    {
+      "minute": 81,
+      "minuteLabel": "81",
+      "team": "away",
+      "playerOut": "Nsongo",
+      "playerIn": "Yeremay"
+    },
+    {
+      "minute": 89,
+      "minuteLabel": "89",
+      "team": "away",
+      "playerOut": "Soriano",
+      "playerIn": null
+    },
+    {
+      "minute": 89,
+      "minuteLabel": "89",
+      "team": "away",
+      "playerOut": "Amatucci",
+      "playerIn": null
+    },
+    {
+      "minute": 89,
+      "minuteLabel": "89",
+      "team": "away",
+      "playerOut": null,
+      "playerIn": "Riki"
+    },
+    {
+      "minute": 89,
+      "minuteLabel": "89",
+      "team": "away",
+      "playerOut": null,
+      "playerIn": "Ximo"
+    },
+    {
+      "minute": 90,
+      "minuteLabel": "90",
+      "team": "home",
+      "playerOut": "Iván Martín",
+      "playerIn": "Arana"
+    }
+  ]
+}
