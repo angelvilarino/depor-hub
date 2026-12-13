@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:25:42Z",
+  "updatedAt": "2026-12-13T15:45:48Z",
   "season": "2026-27",
   "matchday": 23,
   "table": [
@@ -101,25 +101,6 @@
     {
       "position": 6,
       "team": {
-        "id": 77,
-        "name": "Athletic Club",
-        "shortName": "Athletic",
-        "tla": "ATH",
-        "crestUrl": "https://crests.football-data.org/77.png"
-      },
-      "played": 16,
-      "won": 6,
-      "draw": 6,
-      "lost": 4,
-      "points": 24,
-      "goalsFor": 25,
-      "goalsAgainst": 16,
-      "goalDifference": 9,
-      "form": null
-    },
-    {
-      "position": 7,
-      "team": {
         "id": 94,
         "name": "Villarreal CF",
         "shortName": "Villarreal",
@@ -134,6 +115,25 @@
       "goalsFor": 26,
       "goalsAgainst": 20,
       "goalDifference": 6,
+      "form": null
+    },
+    {
+      "position": 7,
+      "team": {
+        "id": 77,
+        "name": "Athletic Club",
+        "shortName": "Athletic",
+        "tla": "ATH",
+        "crestUrl": "https://crests.football-data.org/77.png"
+      },
+      "played": 16,
+      "won": 6,
+      "draw": 5,
+      "lost": 5,
+      "points": 23,
+      "goalsFor": 25,
+      "goalsAgainst": 17,
+      "goalDifference": 8,
       "form": null
     },
     {
@@ -177,6 +177,25 @@
     {
       "position": 10,
       "team": {
+        "id": 560,
+        "name": "RC Deportivo La Coruña",
+        "shortName": "Deportivo",
+        "tla": "DEP",
+        "crestUrl": "https://crests.football-data.org/560.png"
+      },
+      "played": 16,
+      "won": 5,
+      "draw": 6,
+      "lost": 5,
+      "points": 21,
+      "goalsFor": 20,
+      "goalsAgainst": 23,
+      "goalDifference": -3,
+      "form": null
+    },
+    {
+      "position": 11,
+      "team": {
         "id": 5335,
         "name": "Real Racing Club de Santander",
         "shortName": "Santander",
@@ -191,25 +210,6 @@
       "goalsFor": 25,
       "goalsAgainst": 36,
       "goalDifference": -11,
-      "form": null
-    },
-    {
-      "position": 11,
-      "team": {
-        "id": 560,
-        "name": "RC Deportivo La Coruña",
-        "shortName": "Deportivo",
-        "tla": "DEP",
-        "crestUrl": "https://crests.football-data.org/560.png"
-      },
-      "played": 16,
-      "won": 4,
-      "draw": 7,
-      "lost": 5,
-      "points": 19,
-      "goalsFor": 19,
-      "goalsAgainst": 23,
-      "goalDifference": -4,
       "form": null
     },
     {
