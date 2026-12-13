@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:04:16Z",
+  "updatedAt": "2026-12-13T15:33:38Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -55,6 +55,21 @@
       "tags": [
         "partido",
         "aficion"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "7150b2fb686ea669",
+      "title": "Deportivo-Athletic Club en directo | ¡Arranca el partido en Riazor! (0-0)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/deportivo-athletic-club-en-directo-recibimiento-previa-y-minuto-a-minuto-de-la-jornada-16-de-laliga-ea-sports-896489.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-13T13:53:22Z",
+      "kind": "article",
+      "summary": "Sigue en directo todo lo que suceda en Riazor en el Deportivo-Athletic Club de la jornada 16 de LaLiga EA Sports",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/13/6b1e93c87df88.png",
+      "tags": [
+        "partido",
+        "club"
       ],
       "alsoIn": []
     },
