@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T06:07:38Z",
+  "updatedAt": "2026-12-13T06:43:49Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -65,6 +65,28 @@
       "alsoIn": []
     },
     {
+      "id": "771730d63f8a5c94",
+      "title": "Previa | Un histórico para cerrar una semana histórica",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-12/previa-un-historico-para-cerrar-una-semana-historica-896361.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-12T20:47:01Z",
+      "kind": "article",
+      "summary": "El Dépor recibe al Athletic como broche de los actos por el 120 aniversario, con la moral recuperada tras ganar en Santander",
+      "thumbnailUrl": "img/news/70921f5206900abe.webp",
+      "tags": [
+        "club",
+        "partido"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "youtube-club",
+          "title": "Así se vivió el 120 aniversario del Dépor desde dentro | INSIDE DÉPOR",
+          "url": "https://youtube.com/watch?v=eoow4uWfNHA",
+          "publishedAt": "2026-12-12T20:00:21Z"
+        }
+      ]
+    },
+    {
       "id": "c0a68e2e32323374",
       "title": "El Athletic Club, a Riazor como el segundo equipo de la Liga que menos concede",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/12/athletic-club-riazor-segundo-equipo-liga-concede/00031797106654044766277.htm",
@@ -107,18 +129,6 @@
         "cantera",
         "opinion"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "e97a3471a343fa6e",
-      "title": "🔵⚪️ Los deportivistas siempre... #Dépor #RCDeportivo #LaLigaEASports #Fútbol",
-      "url": "https://youtube.com/shorts/fvOYJWHMFfo",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-12T18:07:58Z",
-      "kind": "video",
-      "summary": "🔵⚪️ 𝑂𝑠 𝑑𝑒𝑝𝑜𝑟𝑡𝑖𝑣𝑖𝑠𝑡𝑎𝑠 𝑠𝑒𝑚𝑝𝑟𝑒...",
-      "thumbnailUrl": "img/news/1287801dc0b87e41.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]

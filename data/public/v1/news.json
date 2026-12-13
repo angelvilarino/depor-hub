@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T06:07:38Z",
+  "updatedAt": "2026-12-13T06:43:49Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -73,6 +73,28 @@
       "alsoIn": []
     },
     {
+      "id": "771730d63f8a5c94",
+      "title": "Previa | Un histórico para cerrar una semana histórica",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-12/previa-un-historico-para-cerrar-una-semana-historica-896361.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-12T20:47:01Z",
+      "kind": "article",
+      "summary": "El Dépor recibe al Athletic como broche de los actos por el 120 aniversario, con la moral recuperada tras ganar en Santander",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1d65dbe8e91.r_d.1271-911-0.jpg",
+      "tags": [
+        "club",
+        "partido"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "youtube-club",
+          "title": "Así se vivió el 120 aniversario del Dépor desde dentro | INSIDE DÉPOR",
+          "url": "https://youtube.com/watch?v=eoow4uWfNHA",
+          "publishedAt": "2026-12-12T20:00:21Z"
+        }
+      ]
+    },
+    {
       "id": "c0a68e2e32323374",
       "title": "El Athletic Club, a Riazor como el segundo equipo de la Liga que menos concede",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/12/athletic-club-riazor-segundo-equipo-liga-concede/00031797106654044766277.htm",
@@ -86,33 +108,6 @@
         "club"
       ],
       "alsoIn": []
-    },
-    {
-      "id": "90092bbeeedcac1c",
-      "title": "Así se vivió el 120 aniversario del Dépor desde dentro | INSIDE DÉPOR",
-      "url": "https://youtube.com/watch?v=eoow4uWfNHA",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-12T20:00:21Z",
-      "kind": "video",
-      "summary": "El técnico del Athletic Club recordó en rueda de prensa un encuentro entre el equipo coruñés y el Borussia Dortmund de 1994",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/eoow4uWfNHA/hqdefault.jpg",
-      "tags": [
-        "club"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Terzić: \"El Dépor y la gente de la ciudad están acostumbrados a jugar en Primera, saben lo que hace falta en esta categoría\"",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-12/terzic-el-depor-y-la-gente-de-la-ciudad-estan-acostumbrados-a-jugar-en-primera-saben-lo-que-hace-falta-en-esta-categoria-896341.html",
-          "publishedAt": "2026-12-12T13:55:26Z"
-        },
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Previa | Un histórico para cerrar una semana histórica",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-12/previa-un-historico-para-cerrar-una-semana-historica-896361.html",
-          "publishedAt": "2026-12-12T20:47:01Z"
-        }
-      ]
     },
     {
       "id": "790f25336ea5089c",
@@ -243,6 +238,28 @@
         "partido"
       ],
       "alsoIn": []
+    },
+    {
+      "id": "90092bbeeedcac1c",
+      "title": "Terzić: \"El Dépor y la gente de la ciudad están acostumbrados a jugar en Primera, saben lo que hace falta en esta categoría\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-12/terzic-el-depor-y-la-gente-de-la-ciudad-estan-acostumbrados-a-jugar-en-primera-saben-lo-que-hace-falta-en-esta-categoria-896341.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-12T13:55:26Z",
+      "kind": "article",
+      "summary": "El técnico del Athletic Club recordó en rueda de prensa un encuentro entre el equipo coruñés y el Borussia Dortmund de 1994",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1d4b4c3c31d.r_d.1516-948-0.jpg",
+      "tags": [
+        "club",
+        "partido"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "youtube-club",
+          "title": "Así se vivió el 120 aniversario del Dépor desde dentro | INSIDE DÉPOR",
+          "url": "https://youtube.com/watch?v=eoow4uWfNHA",
+          "publishedAt": "2026-12-12T20:00:21Z"
+        }
+      ]
     },
     {
       "id": "996dab026fd1a133",
@@ -2136,21 +2153,6 @@
           "publishedAt": "2026-12-02T23:34:12Z"
         }
       ]
-    },
-    {
-      "id": "ac41cd0044b3b7d6",
-      "title": "El partido más 'difícil' de Casadó",
-      "url": "https://marca.com/futbol/barcelona/2026/11/29/partido-dificil-casado.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-11-29T06:32:05Z",
-      "kind": "article",
-      "summary": "El medio, cedido al Dépor, no tiene cláusula del miedo y podrá jugar contra 'su' equipo",
-      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/11/28/6b0ab958e0c21.jpeg",
-      "tags": [
-        "partido",
-        "fichajes"
-      ],
-      "alsoIn": []
     }
   ]
 }
