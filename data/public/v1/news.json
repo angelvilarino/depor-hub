@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:04:30Z",
+  "updatedAt": "2026-12-13T20:33:30Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,63 @@
     }
   ],
   "stories": [
+    {
+      "id": "5b16ccfc13ffbd2a",
+      "title": "Búscate en nuestra galería con todas las imágenes del Dépor-Athletic en Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/buscate-en-nuestra-galeria-con-todas-las-imagenes-del-depor-athletic-en-riazor-896578.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-13T20:27:28Z",
+      "kind": "article",
+      "summary": "Más de 29.000 personas vibraron en una gran jornada de fútbol en el estadio herculino",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/13/6b1efebd05f46.jpg",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "a17e260c035590b5",
+      "title": "Resumen del Logroño United 2 - 2 Dépor ABANCA",
+      "url": "https://youtube.com/watch?v=c3W2WxB4MUg",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-13T20:16:22Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i4.ytimg.com/vi/c3W2WxB4MUg/hqdefault.jpg",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "4a554c90be2289a9",
+      "title": "Rueda de prensa de Alberto Rodríguez tras el Logroño United 2 - 2 Dépor ABANCA",
+      "url": "https://youtube.com/watch?v=nvZ151rqJk0",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-13T20:10:25Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i3.ytimg.com/vi/nvZ151rqJk0/hqdefault.jpg",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "276317de153d37c3",
+      "title": "Bil Nsongo y su conexión visceral con Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/bil-nsongo-y-su-conexion-visceral-con-riazor-896570.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-13T20:02:40Z",
+      "kind": "article",
+      "summary": "Bil Nsongo firmó su mejor actuación en Primera, marcó, se echó el equipo a la espalda y provocó, otra vez, una reacción intensa de la…",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/13/6b1ef44da0f55.r_d.1409-1924-0.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "4644aa430cd20d66",
       "title": "Crónica | El tramo final frustra la remontada del Dépor ante el Logroño (2-2)",
@@ -2205,63 +2262,6 @@
       "thumbnailUrl": null,
       "tags": [
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "f64c9960d660dd61",
-      "title": "Cinco apuntes del Portugalete-Dépor: el equipo aún busca el camino de vuelta",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/cinco-apuntes-del-portugalete-depor-el-equipo-aun-busca-el-camino-de-vuelta-894772.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-03T19:25:05Z",
-      "kind": "article",
-      "summary": "El conjunto blanquiazul logró avanzar de ronda en Copa, pero siguió dejando dudas y se mantuvo alejado de su mejor versión",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b11c1df2c7d8.r_d.1791-1121-0.jpg",
-      "tags": [
-        "opinion",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "b02fe071f09b4c99",
-      "title": "Pablo García, baja confirmada en el Racing ante el Dépor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-03/pablo-garcia-baja-confirmada-en-el-racing-ante-el-depor-894753.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-03T18:41:00Z",
-      "kind": "article",
-      "summary": "Sufre una rotura de fibras en los isquiotibiales del muslo izquierdo",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/03/6b11b78e3ac1f.jpg",
-      "tags": [
-        "lesiones"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "e4c19ff9642394e0",
-      "title": "El Fabril pierde a Noé Carrillo… pero recupera a Rubén López",
-      "url": "https://riazor.org/fabril-pierde-noe-carrillo-recupera-ruben-lopez",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-03T17:30:01Z",
-      "kind": "article",
-      "summary": "Competición le da la razón al Deportivo y retira la segunda amarilla de Rubén López ante Unionistas. El medio estará disponible para el…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "61d2f59cabc37245",
-      "title": "El gol que hizo felices a dos aficiones",
-      "url": "https://dxtcampeon.elidealgallego.com/deportes/arosa/2026-12-03/el-gol-que-hizo-feliz-a-dos-aficiones-894731.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-03T16:10:26Z",
-      "kind": "article",
-      "summary": "“Me llegaron muchísimos mensajes de felicitación de deportivistas”, dice Lucas Castro tras marcar para eliminar al Celta en Copa",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/03/6b1193fc83e4b.jpg",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }

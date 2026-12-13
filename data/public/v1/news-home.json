@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:04:30Z",
+  "updatedAt": "2026-12-13T20:33:30Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -36,6 +36,48 @@
   ],
   "stories": [
     {
+      "id": "5b16ccfc13ffbd2a",
+      "title": "Búscate en nuestra galería con todas las imágenes del Dépor-Athletic en Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/buscate-en-nuestra-galeria-con-todas-las-imagenes-del-depor-athletic-en-riazor-896578.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-13T20:27:28Z",
+      "kind": "article",
+      "summary": "Más de 29.000 personas vibraron en una gran jornada de fútbol en el estadio herculino",
+      "thumbnailUrl": "img/news/2da0a0b4b5f31217.webp",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "a17e260c035590b5",
+      "title": "Resumen del Logroño United 2 - 2 Dépor ABANCA",
+      "url": "https://youtube.com/watch?v=c3W2WxB4MUg",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-13T20:16:22Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/47ccb17708ef8665.webp",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "276317de153d37c3",
+      "title": "Bil Nsongo y su conexión visceral con Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/bil-nsongo-y-su-conexion-visceral-con-riazor-896570.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-13T20:02:40Z",
+      "kind": "article",
+      "summary": "Bil Nsongo firmó su mejor actuación en Primera, marcó, se echó el equipo a la espalda y provocó, otra vez, una reacción intensa de la…",
+      "thumbnailUrl": "img/news/c3bfb4d36254d517.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
       "id": "4644aa430cd20d66",
       "title": "Crónica | El tramo final frustra la remontada del Dépor ante el Logroño (2-2)",
       "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor-femenino/2026-12-13/cronica-el-tramo-final-frustra-la-remontada-del-depor-ante-el-logrono-2-896529.html",
@@ -65,21 +107,6 @@
       "alsoIn": []
     },
     {
-      "id": "bb03756a91327757",
-      "title": "Comparecencia de Adrià Altimira tras el RC Deportivo 1 - 1 Athletic Club",
-      "url": "https://youtube.com/watch?v=TLrJNmK9YYA",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-13T18:25:20Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/208b354d9b454b35.webp",
-      "tags": [
-        "partido",
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
       "id": "086779f709e2828d",
       "title": "Hidalgo: «El equipo era débil, encajaba demasiado sencillo, lo hemos vuelto a recuperar con la implicación de todos»",
       "url": "https://riazor.org/antonio-hidalgo-equipo-debil-encajaba-sencillo-hemos-vuelto-recuperar",
@@ -87,42 +114,6 @@
       "publishedAt": "2026-12-13T18:09:06Z",
       "kind": "article",
       "summary": "Antonio Hidalgo analiza el 1-1 del Dépor ante el Athletic en Riazor: «Hemos estado demasiado hundidos». Sus declaraciones sobre el gol en…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "eeba3f655280c394",
-      "title": "El 1x1 del Dépor ante el Athletic: Para león, Bil Nsongo",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/el-1x1-del-depor-ante-el-athletic-para-leon-bil-nsongo-896505.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-13T17:49:47Z",
-      "kind": "article",
-      "summary": "Valoración uno por uno y notas de los jugadores del Dépor ante el Athletic Club",
-      "thumbnailUrl": "img/news/ae66ad12183491e7.webp",
-      "tags": [
-        "opinion",
-        "club"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "la-voz",
-          "title": "El «1x1» del Deportivo en el empate ante el Athletic",
-          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/13/1x1-deportivo-empate-ante-athletic/00031797183248543664511.htm",
-          "publishedAt": "2026-12-13T17:36:00Z"
-        }
-      ]
-    },
-    {
-      "id": "e98109fb75054514",
-      "title": "Terzic, sobre el gol en propia puerta de Villares: «Nosotros somos la razón del autogol»",
-      "url": "https://riazor.org/terzic-sobre-el-gol-en-propia-puerta-de-villares-nosotros-somos-la-razon-del-autogol",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-13T17:48:42Z",
-      "kind": "article",
-      "summary": "Edin Terzic valora el 1-1 del Athletic en Riazor: «No estoy contento, merecimos más de un punto». Sus declaraciones sobre el Dépor y el…",
       "thumbnailUrl": null,
       "tags": [
         "partido"
