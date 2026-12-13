@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T14:45:39Z",
+  "updatedAt": "2026-12-13T15:25:42Z",
   "season": "2026-27",
   "matches": [
     {
@@ -470,7 +470,7 @@
     {
       "id": 564781,
       "utcDate": "2026-12-13T15:15:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "home": {
@@ -488,11 +488,11 @@
         "crestUrl": "https://crests.football-data.org/77.png"
       },
       "score": {
-        "home": null,
-        "away": null,
+        "home": 0,
+        "away": 0,
         "halfTimeHome": null,
         "halfTimeAway": null,
-        "winner": null
+        "winner": "DRAW"
       },
       "deporIsHome": true,
       "venue": "Estadio Abanca-Riazor",
