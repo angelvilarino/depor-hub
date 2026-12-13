@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T00:13:01Z",
+  "updatedAt": "2026-12-13T00:58:20Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -28,6 +28,21 @@
   ],
   "stories": [
     {
+      "id": "1cc3cac73c998e62",
+      "title": "DÉPOR vs Athletic Club en DIRECTO | Dépor Live by Sotelo",
+      "url": "https://youtube.com/watch?v=0NQQbqNn2A0",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-13T00:11:53Z",
+      "kind": "video",
+      "summary": "Vive en directo el partido entre el Dépor y el Athletic perteneciente a la jornada 16 de LaLiga.",
+      "thumbnailUrl": "img/news/1e80f5e58182eed6.webp",
+      "tags": [
+        "club",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "c0a68e2e32323374",
       "title": "El Athletic Club, a Riazor como el segundo equipo de la Liga que menos concede",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/12/athletic-club-riazor-segundo-equipo-liga-concede/00031797106654044766277.htm",
@@ -41,33 +56,6 @@
         "club"
       ],
       "alsoIn": []
-    },
-    {
-      "id": "90092bbeeedcac1c",
-      "title": "Así se vivió el 120 aniversario del Dépor desde dentro | INSIDE DÉPOR",
-      "url": "https://youtube.com/watch?v=eoow4uWfNHA",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-12T20:00:21Z",
-      "kind": "video",
-      "summary": "El técnico del Athletic Club recordó en rueda de prensa un encuentro entre el equipo coruñés y el Borussia Dortmund de 1994",
-      "thumbnailUrl": "img/news/76beb0701ed549ab.webp",
-      "tags": [
-        "club"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Terzić: \"El Dépor y la gente de la ciudad están acostumbrados a jugar en Primera, saben lo que hace falta en esta categoría\"",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-12/terzic-el-depor-y-la-gente-de-la-ciudad-estan-acostumbrados-a-jugar-en-primera-saben-lo-que-hace-falta-en-esta-categoria-896341.html",
-          "publishedAt": "2026-12-12T13:55:26Z"
-        },
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Previa | Un histórico para cerrar una semana histórica",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-12/previa-un-historico-para-cerrar-una-semana-historica-896361.html",
-          "publishedAt": "2026-12-12T20:47:01Z"
-        }
-      ]
     },
     {
       "id": "d00664e8298d656b",
