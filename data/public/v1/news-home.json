@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-12-13T17:04:30Z",
+  "updatedAt": "2026-12-13T17:33:22Z",
   "sources": [
-    {
-      "id": "youtube-club",
-      "name": "RC Deportivo (YouTube)",
-      "group": "club",
-      "kind": "video",
-      "homepage": "https://www.youtube.com/@rcdeportivo",
-      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "id": "riazor",
-      "name": "Riazor.org",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.riazor.org/",
-      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
-    },
     {
       "id": "dxt-campeon",
       "name": "DXT Campeón",
@@ -32,9 +16,87 @@
       "kind": "article",
       "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
       "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
+    },
+    {
+      "id": "marca",
+      "name": "Marca",
+      "group": "nacional",
+      "kind": "article",
+      "homepage": "https://www.marca.com/futbol/deportivo.html",
+      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
     }
   ],
   "stories": [
+    {
+      "id": "497cf79dcbe2ee3a",
+      "title": "Bil Nsongo, tras el partido: \"Tengo que dar las gracias a la afición por todo\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/bil-nsongo-tras-el-partido-tengo-que-dar-las-gracias-a-la-aficion-por-todo-896520.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-13T17:24:23Z",
+      "kind": "article",
+      "summary": "El camerunés fue el protagonista del Deportivo y habló, parcamente, tras el partido",
+      "thumbnailUrl": "img/news/f39b51e0a73e4dc0.webp",
+      "tags": [
+        "partido",
+        "aficion"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "5df2bd583218b136",
+      "title": "El Dépor acaricia el éxito frente al Athletic: 1-1",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/13/depor-acaricia-exito-frente-athletic-1-1/00031797182607618628850.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-13T17:24:00Z",
+      "kind": "article",
+      "summary": "El gran partido defensivo del equipo coruñés, coronado por el gol de Bil Nsongo, sumó un solo punto frente a un rival que acabó…",
+      "thumbnailUrl": "img/news/da78588cb4ebb5da.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "6431eb526b1d8536",
+      "title": "Crónica | El empuje del Athletic frustra la victoria del Dépor (1-1)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/cronica-el-empuje-del-athletic-frustra-la-victoria-del-depor-1-896504.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-13T17:18:26Z",
+      "kind": "article",
+      "summary": "Crónica y resultado del Dépor-Athletic Club de la jornada 16 de LaLiga EA Sports",
+      "thumbnailUrl": "img/news/72c978bca5ccdee6.webp",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "a0dbb5f61edf6d43",
+      "title": "Un autogol arruina la tarde al Dépor",
+      "url": "https://marca.com/futbol/primera-division/cronica/2026/12/13/autogol-arruina-tarde-depor.html",
+      "sourceId": "marca",
+      "publishedAt": "2026-12-13T17:13:03Z",
+      "kind": "article",
+      "summary": "El Athletic empata cuando la hinchada de Riazor se veía ya con tres puntos más en la tabla",
+      "thumbnailUrl": "img/news/18e6fab38cf5ba9d.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "62b7b588eb5cd5bb",
+      "title": "Así te contamos el empate del Deportivo ante el Athletic en Abanca Riazor (1-1)",
+      "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/12/13/directo-deportivo-athletic-club-aficion-blanquiazul-protagoniza-caluroso-recibimiento-equipo-llegada-abanca-riazor/01071797167601121598757.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-13T17:11:00Z",
+      "kind": "article",
+      "summary": "Los de Hidalgo pierden una trabajada ventaja en los minutos finales en un gran partido ofensivo de los vascos y defensivo de los…",
+      "thumbnailUrl": "img/news/92aa7b57214a4c94.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "a274edc96b7ec5aa",
       "title": "Galería | Así fue la llegada de los jugadores blanquiazules en la previa del Dépor-Athletic",
@@ -47,92 +109,6 @@
       "tags": [
         "partido",
         "aficion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "0803ad98339da81d",
-      "title": "Deportivo 1-1 Athletic Club, en directo | Villares, en propia puerta, iguala el partido",
-      "url": "https://riazor.org/deportivo-athletic-club-en-directo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-13T14:00:54Z",
-      "kind": "article",
-      "summary": "Sigue en directo el Deportivo - Athletic Club de la jornada 16 de LaLiga (13 de diciembre, 16:15, Riazor). Alineaciones, goles, resultado…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido",
-        "club"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Deportivo-Athletic Club en directo | Segunda parte en juego en Riazor (1-0)",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/deportivo-athletic-club-en-directo-recibimiento-previa-y-minuto-a-minuto-de-la-jornada-16-de-laliga-ea-sports-896489.html",
-          "publishedAt": "2026-12-13T13:53:22Z"
-        },
-        {
-          "sourceId": "youtube-club",
-          "title": "DÉPOR vs Athletic Club en DIRECTO | Dépor Live by Sotelo",
-          "url": "https://youtube.com/watch?v=0NQQbqNn2A0",
-          "publishedAt": "2026-12-13T00:11:53Z"
-        }
-      ]
-    },
-    {
-      "id": "00019855f15c8c8f",
-      "title": "Resumen del CD Mirandes 0 - 1 Fabril",
-      "url": "https://youtube.com/watch?v=Z-oMhdYSduE",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-13T12:55:27Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/bc24c3d2bc65204c.webp",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "05d0b7f055f2f583",
-      "title": "Muñiz Muñoz, árbitro del tenso Dépor – Racing del pasado curso, vuelve a Riazor este domingo",
-      "url": "https://riazor.org/muniz-munoz-arbitro-vuelve-riazor-domingo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-13T08:00:43Z",
-      "kind": "article",
-      "summary": "Carlos Muñiz Muñoz regresará este domingo a Riazor, por primera vez en Primera División. El aragonés ha sido designado para arbitrar el…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "f0ed7f4688a92a15",
-      "title": "Los lectores de Riazor.org confían en que Antonio Hidalgo repita once inicial para recibir al Athletic",
-      "url": "https://riazor.org/los-lectores-de-riazor-org-confian-en-que-antonio-hidalgo-repita-once-inicial-para-recibir-al-athletic",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-13T06:00:22Z",
-      "kind": "article",
-      "summary": "El Deportivo afronta este domingo la visita de un histórico como el Athletic Club de Bilbao como una oportunidad ideal para asentarse en…",
-      "thumbnailUrl": null,
-      "tags": [
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "c0a68e2e32323374",
-      "title": "El Athletic Club, a Riazor como el segundo equipo de la Liga que menos concede",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/12/athletic-club-riazor-segundo-equipo-liga-concede/00031797106654044766277.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-12T20:21:00Z",
-      "kind": "article",
-      "summary": "Lanzado tras su contundente victoria en Vallecas, este curso solo ha encajado 16 goles; únicamente el Real Madrid supera el registro",
-      "thumbnailUrl": "img/news/04a6b731ce8f903e.webp",
-      "tags": [
-        "partido",
-        "club"
       ],
       "alsoIn": []
     }
