@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T07:34:11Z",
+  "updatedAt": "2026-12-13T08:06:20Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -36,6 +36,20 @@
   ],
   "stories": [
     {
+      "id": "05d0b7f055f2f583",
+      "title": "Muñiz Muñoz, árbitro del tenso Dépor – Racing del pasado curso, vuelve a Riazor este domingo",
+      "url": "https://riazor.org/muniz-munoz-arbitro-vuelve-riazor-domingo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-13T08:00:43Z",
+      "kind": "article",
+      "summary": "Carlos Muñiz Muñoz regresará este domingo a Riazor, por primera vez en Primera División. El aragonés ha sido designado para arbitrar el…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "f0ed7f4688a92a15",
       "title": "Los lectores de Riazor.org confían en que Antonio Hidalgo repita once inicial para recibir al Athletic",
       "url": "https://riazor.org/los-lectores-de-riazor-org-confian-en-que-antonio-hidalgo-repita-once-inicial-para-recibir-al-athletic",
@@ -63,28 +77,6 @@
         "partido"
       ],
       "alsoIn": []
-    },
-    {
-      "id": "5d807cfb0e583836",
-      "title": "Previa | Un histórico para cerrar una semana histórica",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-12/previa-un-historico-para-cerrar-una-semana-historica-896361.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-12T20:47:01Z",
-      "kind": "article",
-      "summary": "El Dépor recibe al Athletic como broche de los actos por el 120 aniversario, con la moral recuperada tras ganar en Santander",
-      "thumbnailUrl": "img/news/70921f5206900abe.webp",
-      "tags": [
-        "club",
-        "partido"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "youtube-club",
-          "title": "Así se vivió el 120 aniversario del Dépor desde dentro | INSIDE DÉPOR",
-          "url": "https://youtube.com/watch?v=eoow4uWfNHA",
-          "publishedAt": "2026-12-12T20:00:21Z"
-        }
-      ]
     },
     {
       "id": "c0a68e2e32323374",

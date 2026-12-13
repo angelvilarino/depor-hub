@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T07:34:11Z",
+  "updatedAt": "2026-12-13T08:06:20Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -44,6 +44,20 @@
   ],
   "stories": [
     {
+      "id": "05d0b7f055f2f583",
+      "title": "Muñiz Muñoz, árbitro del tenso Dépor – Racing del pasado curso, vuelve a Riazor este domingo",
+      "url": "https://riazor.org/muniz-munoz-arbitro-vuelve-riazor-domingo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-13T08:00:43Z",
+      "kind": "article",
+      "summary": "Carlos Muñiz Muñoz regresará este domingo a Riazor, por primera vez en Primera División. El aragonés ha sido designado para arbitrar el…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "f0ed7f4688a92a15",
       "title": "Los lectores de Riazor.org confían en que Antonio Hidalgo repita once inicial para recibir al Athletic",
       "url": "https://riazor.org/los-lectores-de-riazor-org-confian-en-que-antonio-hidalgo-repita-once-inicial-para-recibir-al-athletic",
@@ -73,28 +87,6 @@
       "alsoIn": []
     },
     {
-      "id": "5d807cfb0e583836",
-      "title": "Previa | Un histórico para cerrar una semana histórica",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-12/previa-un-historico-para-cerrar-una-semana-historica-896361.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-12T20:47:01Z",
-      "kind": "article",
-      "summary": "El Dépor recibe al Athletic como broche de los actos por el 120 aniversario, con la moral recuperada tras ganar en Santander",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1d65dbe8e91.r_d.1271-911-0.jpg",
-      "tags": [
-        "club",
-        "partido"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "youtube-club",
-          "title": "Así se vivió el 120 aniversario del Dépor desde dentro | INSIDE DÉPOR",
-          "url": "https://youtube.com/watch?v=eoow4uWfNHA",
-          "publishedAt": "2026-12-12T20:00:21Z"
-        }
-      ]
-    },
-    {
       "id": "c0a68e2e32323374",
       "title": "El Athletic Club, a Riazor como el segundo equipo de la Liga que menos concede",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/12/athletic-club-riazor-segundo-equipo-liga-concede/00031797106654044766277.htm",
@@ -108,6 +100,33 @@
         "club"
       ],
       "alsoIn": []
+    },
+    {
+      "id": "5d807cfb0e583836",
+      "title": "Así se vivió el 120 aniversario del Dépor desde dentro | INSIDE DÉPOR",
+      "url": "https://youtube.com/watch?v=eoow4uWfNHA",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-12T20:00:21Z",
+      "kind": "video",
+      "summary": "El técnico del Athletic Club recordó en rueda de prensa un encuentro entre el equipo coruñés y el Borussia Dortmund de 1994",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/eoow4uWfNHA/hqdefault.jpg",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "dxt-campeon",
+          "title": "Terzić: \"El Dépor y la gente de la ciudad están acostumbrados a jugar en Primera, saben lo que hace falta en esta categoría\"",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-12/terzic-el-depor-y-la-gente-de-la-ciudad-estan-acostumbrados-a-jugar-en-primera-saben-lo-que-hace-falta-en-esta-categoria-896341.html",
+          "publishedAt": "2026-12-12T13:55:26Z"
+        },
+        {
+          "sourceId": "dxt-campeon",
+          "title": "Previa | Un histórico para cerrar una semana histórica",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-12/previa-un-historico-para-cerrar-una-semana-historica-896361.html",
+          "publishedAt": "2026-12-12T20:47:01Z"
+        }
+      ]
     },
     {
       "id": "790f25336ea5089c",
@@ -238,28 +257,6 @@
         "partido"
       ],
       "alsoIn": []
-    },
-    {
-      "id": "771730d63f8a5c94",
-      "title": "Terzić: \"El Dépor y la gente de la ciudad están acostumbrados a jugar en Primera, saben lo que hace falta en esta categoría\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-12/terzic-el-depor-y-la-gente-de-la-ciudad-estan-acostumbrados-a-jugar-en-primera-saben-lo-que-hace-falta-en-esta-categoria-896341.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-12T13:55:26Z",
-      "kind": "article",
-      "summary": "El técnico del Athletic Club recordó en rueda de prensa un encuentro entre el equipo coruñés y el Borussia Dortmund de 1994",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1d4b4c3c31d.r_d.1516-948-0.jpg",
-      "tags": [
-        "club",
-        "partido"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "youtube-club",
-          "title": "Así se vivió el 120 aniversario del Dépor desde dentro | INSIDE DÉPOR",
-          "url": "https://youtube.com/watch?v=eoow4uWfNHA",
-          "publishedAt": "2026-12-12T20:00:21Z"
-        }
-      ]
     },
     {
       "id": "996dab026fd1a133",
