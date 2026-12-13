@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:33:38Z",
+  "updatedAt": "2026-12-13T16:04:49Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -59,21 +59,6 @@
       "alsoIn": []
     },
     {
-      "id": "7150b2fb686ea669",
-      "title": "Deportivo-Athletic Club en directo | ¡Arranca el partido en Riazor! (0-0)",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/deportivo-athletic-club-en-directo-recibimiento-previa-y-minuto-a-minuto-de-la-jornada-16-de-laliga-ea-sports-896489.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-13T13:53:22Z",
-      "kind": "article",
-      "summary": "Sigue en directo todo lo que suceda en Riazor en el Deportivo-Athletic Club de la jornada 16 de LaLiga EA Sports",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/13/6b1e93c87df88.png",
-      "tags": [
-        "partido",
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
       "id": "00019855f15c8c8f",
       "title": "Resumen del CD Mirandes 0 - 1 Fabril",
       "url": "https://youtube.com/watch?v=Z-oMhdYSduE",
@@ -129,7 +114,20 @@
         "club",
         "partido"
       ],
-      "alsoIn": []
+      "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "Deportivo 1-0 Athletic Club, en directo | El Dépor gana al descanso con gol de Bil",
+          "url": "https://riazor.org/deportivo-athletic-club-en-directo",
+          "publishedAt": "2026-12-13T14:00:54Z"
+        },
+        {
+          "sourceId": "dxt-campeon",
+          "title": "Deportivo-Athletic Club en directo | Bil Nsongo adelanta al Dépor (1-0)",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/deportivo-athletic-club-en-directo-recibimiento-previa-y-minuto-a-minuto-de-la-jornada-16-de-laliga-ea-sports-896489.html",
+          "publishedAt": "2026-12-13T13:53:22Z"
+        }
+      ]
     },
     {
       "id": "c0a68e2e32323374",

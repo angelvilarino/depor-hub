@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:33:38Z",
+  "updatedAt": "2026-12-13T16:04:49Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -47,21 +47,6 @@
       "tags": [
         "partido",
         "aficion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "7150b2fb686ea669",
-      "title": "Deportivo-Athletic Club en directo | ¡Arranca el partido en Riazor! (0-0)",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/deportivo-athletic-club-en-directo-recibimiento-previa-y-minuto-a-minuto-de-la-jornada-16-de-laliga-ea-sports-896489.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-13T13:53:22Z",
-      "kind": "article",
-      "summary": "Sigue en directo todo lo que suceda en Riazor en el Deportivo-Athletic Club de la jornada 16 de LaLiga EA Sports",
-      "thumbnailUrl": "img/news/a71012bd0906a383.webp",
-      "tags": [
-        "partido",
-        "club"
       ],
       "alsoIn": []
     },
@@ -120,6 +105,21 @@
       "tags": [
         "partido",
         "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "d00664e8298d656b",
+      "title": "Examen de madurez para David Mella ante el Athletic Club",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/12/examen-madurez-david-mella-ante-athletic-club/00031797099046065112637.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-12T18:50:00Z",
+      "kind": "article",
+      "summary": "«El de Santander fue su mejor partido desde que yo estoy en el Dépor», apunta Hidalgo sobre el extremo, referencia blanquiazul para…",
+      "thumbnailUrl": "img/news/5fcdab5fd7a3c10c.webp",
+      "tags": [
+        "club",
+        "partido"
       ],
       "alsoIn": []
     }
