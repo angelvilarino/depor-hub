@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T13:04:30Z",
+  "updatedAt": "2026-12-13T14:32:43Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -123,7 +123,7 @@
       "sourceId": "youtube-club",
       "publishedAt": "2026-12-12T20:00:21Z",
       "kind": "video",
-      "summary": "El técnico del Athletic Club recordó en rueda de prensa un encuentro entre el equipo coruñés y el Borussia Dortmund de 1994",
+      "summary": "El Dépor recibe al Athletic como broche de los actos por el 120 aniversario, con la moral recuperada tras ganar en Santander",
       "thumbnailUrl": "https://i2.ytimg.com/vi/eoow4uWfNHA/hqdefault.jpg",
       "tags": [
         "club"
@@ -131,15 +131,15 @@
       "alsoIn": [
         {
           "sourceId": "dxt-campeon",
-          "title": "Terzić: \"El Dépor y la gente de la ciudad están acostumbrados a jugar en Primera, saben lo que hace falta en esta categoría\"",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-12/terzic-el-depor-y-la-gente-de-la-ciudad-estan-acostumbrados-a-jugar-en-primera-saben-lo-que-hace-falta-en-esta-categoria-896341.html",
-          "publishedAt": "2026-12-12T13:55:26Z"
-        },
-        {
-          "sourceId": "dxt-campeon",
           "title": "Previa | Un histórico para cerrar una semana histórica",
           "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-12/previa-un-historico-para-cerrar-una-semana-historica-896361.html",
           "publishedAt": "2026-12-12T20:47:01Z"
+        },
+        {
+          "sourceId": "dxt-campeon",
+          "title": "Terzić: \"El Dépor y la gente de la ciudad están acostumbrados a jugar en Primera, saben lo que hace falta en esta categoría\"",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-12/terzic-el-depor-y-la-gente-de-la-ciudad-estan-acostumbrados-a-jugar-en-primera-saben-lo-que-hace-falta-en-esta-categoria-896341.html",
+          "publishedAt": "2026-12-12T13:55:26Z"
         }
       ]
     },
