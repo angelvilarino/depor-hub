@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T17:06:03Z",
+  "updatedAt": "2026-12-13T17:26:05Z",
   "season": "2026-27",
   "matchday": 23,
   "team": {
@@ -10,17 +10,33 @@
     "crestUrl": "https://crests.football-data.org/560.png"
   },
   "summary": {
-    "position": 10,
-    "points": 21,
+    "position": 11,
+    "points": 19,
     "played": 16,
-    "won": 5,
-    "drawn": 6,
+    "won": 4,
+    "drawn": 7,
     "lost": 5,
     "goalsFor": 20,
-    "goalsAgainst": 23,
-    "goalDifference": -3
+    "goalsAgainst": 24,
+    "goalDifference": -4
   },
   "form": [
+    {
+      "matchId": 564781,
+      "matchday": 16,
+      "date": "2026-12-13",
+      "opponent": {
+        "id": 77,
+        "name": "Athletic Club",
+        "shortName": "Athletic",
+        "tla": "ATH",
+        "crestUrl": "https://crests.football-data.org/77.png"
+      },
+      "home": true,
+      "scoreFor": 1,
+      "scoreAgainst": 1,
+      "result": "D"
+    },
     {
       "matchId": 564772,
       "matchday": 15,
@@ -84,22 +100,6 @@
       "scoreFor": 0,
       "scoreAgainst": 0,
       "result": "D"
-    },
-    {
-      "matchId": 564731,
-      "matchday": 11,
-      "date": "2026-11-02",
-      "opponent": {
-        "id": 79,
-        "name": "CA Osasuna",
-        "shortName": "Osasuna",
-        "tla": "OSA",
-        "crestUrl": "https://crests.football-data.org/79.png"
-      },
-      "home": true,
-      "scoreFor": 2,
-      "scoreAgainst": 1,
-      "result": "W"
     }
   ],
   "positionEvolution": [
@@ -177,25 +177,30 @@
       "matchday": 15,
       "position": 12,
       "points": 18
+    },
+    {
+      "matchday": 16,
+      "position": 11,
+      "points": 19
     }
   ],
   "provenance": {
     "summary": {
       "source": "football-data.org",
       "confidence": "verified",
-      "capturedAt": "2026-12-13T17:06:03Z",
+      "capturedAt": "2026-12-13T17:26:05Z",
       "url": null
     },
     "form": {
       "source": "football-data.org",
       "confidence": "verified",
-      "capturedAt": "2026-12-13T17:06:03Z",
+      "capturedAt": "2026-12-13T17:26:05Z",
       "url": null
     },
     "positionEvolution": {
       "source": "football-data.org (cálculo propio por jornada)",
       "confidence": "estimated",
-      "capturedAt": "2026-12-13T17:06:03Z",
+      "capturedAt": "2026-12-13T17:26:05Z",
       "url": null
     }
   }
