@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:04:09Z",
+  "updatedAt": "2026-12-13T20:04:30Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -32,17 +32,38 @@
       "kind": "article",
       "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
       "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
-    },
-    {
-      "id": "marca",
-      "name": "Marca",
-      "group": "nacional",
-      "kind": "article",
-      "homepage": "https://www.marca.com/futbol/deportivo.html",
-      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
     }
   ],
   "stories": [
+    {
+      "id": "4644aa430cd20d66",
+      "title": "Crónica | El tramo final frustra la remontada del Dépor ante el Logroño (2-2)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor-femenino/2026-12-13/cronica-el-tramo-final-frustra-la-remontada-del-depor-ante-el-logrono-2-896529.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-13T19:37:19Z",
+      "kind": "article",
+      "summary": "Paula Hernández y Marisa le dieron la vuelta al tanto inicial de Falfán, pero Giménez firmó el empate a falta de ocho minutos para el 90",
+      "thumbnailUrl": "img/news/823c959f692be50a.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "cf21198727b8d9cb",
+      "title": "Bil Nsongo, el más listo de la clase ante el Athletic Club",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/13/bil-nsongo-listo-clase-ante-athletic-club/00031797189173071516279.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-13T19:17:00Z",
+      "kind": "article",
+      "summary": "Marcó para el Dépor tras aprovechar un error defensivo, exhibió su poderío físico, ofreció sacrificio y fue ovacionado en su mejor partido…",
+      "thumbnailUrl": "img/news/fdda560d6b61117f.webp",
+      "tags": [
+        "club",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "bb03756a91327757",
       "title": "Comparecencia de Adrià Altimira tras el RC Deportivo 1 - 1 Athletic Club",
@@ -105,34 +126,6 @@
       "thumbnailUrl": null,
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "4d07de798459b12c",
-      "title": "Antonio Hidalgo: \"Nos sabe mal el empate al final”",
-      "url": "https://marca.com/futbol/deportivo/2026/12/13/antonio-hidalgo-mal-empate-final.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-12-13T17:44:26Z",
-      "kind": "article",
-      "summary": "Valoró el buen partido de Nsongo",
-      "thumbnailUrl": "img/news/248a076ba0b338f5.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "d70683584dceed75",
-      "title": "El Dépor estrenó la camiseta conmemorativa de los 120 años",
-      "url": "https://marca.com/futbol/deportivo/2026/12/13/depor-estreno-camiseta-conmemorativa-120-anos.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-12-13T17:38:37Z",
-      "kind": "article",
-      "summary": "Recupera el gris, color presente en las primeras equipaciones del club",
-      "thumbnailUrl": "img/news/33a9ef31330ebb05.webp",
-      "tags": [
-        "club"
       ],
       "alsoIn": []
     }

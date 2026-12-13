@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:04:09Z",
+  "updatedAt": "2026-12-13T20:04:30Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,35 @@
     }
   ],
   "stories": [
+    {
+      "id": "4644aa430cd20d66",
+      "title": "Crónica | El tramo final frustra la remontada del Dépor ante el Logroño (2-2)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor-femenino/2026-12-13/cronica-el-tramo-final-frustra-la-remontada-del-depor-ante-el-logrono-2-896529.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-13T19:37:19Z",
+      "kind": "article",
+      "summary": "Paula Hernández y Marisa le dieron la vuelta al tanto inicial de Falfán, pero Giménez firmó el empate a falta de ocho minutos para el 90",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/13/6b1ef3a7eff76.r_d.850-632-0.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "cf21198727b8d9cb",
+      "title": "Bil Nsongo, el más listo de la clase ante el Athletic Club",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/13/bil-nsongo-listo-clase-ante-athletic-club/00031797189173071516279.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-13T19:17:00Z",
+      "kind": "article",
+      "summary": "Marcó para el Dépor tras aprovechar un error defensivo, exhibió su poderío físico, ofreció sacrificio y fue ovacionado en su mejor partido…",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/MwBCDOt79HJ8_I41bKnnZdVIAYA=/768x/2026/12/13/00121797189362189995585/Foto/h_20261213_195307000.jpg",
+      "tags": [
+        "club",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "bb03756a91327757",
       "title": "Comparecencia de Adrià Altimira tras el RC Deportivo 1 - 1 Athletic Club",
@@ -2233,36 +2262,6 @@
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/03/6b1193fc83e4b.jpg",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "28cd1fd2897ca866",
-      "title": "Comparecencia de Álvaro Ferllo tras el Club Portugalete 2 - 3 RC Deportivo",
-      "url": "https://youtube.com/watch?v=PR-OU5U_98k",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-02T21:07:23Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i1.ytimg.com/vi/PR-OU5U_98k/hqdefault.jpg",
-      "tags": [
-        "partido",
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "1f1426488f65c00b",
-      "title": "Rueda de prensa de Antonio Hidalgo tras el Club Portugalete 2 - 3 RC Deportivo",
-      "url": "https://youtube.com/watch?v=8gfuB9B30cI",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-02T21:06:31Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i1.ytimg.com/vi/8gfuB9B30cI/hqdefault.jpg",
-      "tags": [
-        "partido",
-        "club"
       ],
       "alsoIn": []
     }
