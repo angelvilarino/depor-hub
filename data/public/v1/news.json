@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T13:06:07Z",
+  "updatedAt": "2026-12-14T14:38:16Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "584761195a74f3e4",
+      "title": "Así fue el empate del Dépor ABANCA en Logroño (VÍDEO)",
+      "url": "https://riazor.org/asi-fue-el-empate-del-depor-abanca-en-logrono-video",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-14T14:11:46Z",
+      "kind": "article",
+      "summary": "El Dépor ABANCA empató (2-2) ante el Logroño United en la última jornada del año de Liga F. Paula Hernández y Marisa anotaron los tantos…",
+      "thumbnailUrl": "https://www.riazor.org/wp-content/uploads/2026/12/resumen-del-logrono-united-2-2-d.jpg",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "3d23befc8b4d0cb0",
       "title": "Directo | Orden y Talento #59: Así vimos el Dépor 1-1 Athletic",
@@ -2255,21 +2270,6 @@
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/10/10/6aca732fb952b.r_d.1067-681-0.jpg",
       "tags": [
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a6b6349eb37458d9",
-      "title": "Rueda de prensa de Manuel Pablo previa al Fabril - Real Avilés Industrial",
-      "url": "https://youtube.com/watch?v=TdqycGtKIa0",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-04T09:29:44Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i1.ytimg.com/vi/TdqycGtKIa0/hqdefault.jpg",
-      "tags": [
-        "cantera",
-        "partido"
       ],
       "alsoIn": []
     }

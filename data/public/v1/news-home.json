@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-14T13:06:07Z",
+  "updatedAt": "2026-12-14T14:38:16Z",
   "sources": [
-    {
-      "id": "youtube-club",
-      "name": "RC Deportivo (YouTube)",
-      "group": "club",
-      "kind": "video",
-      "homepage": "https://www.youtube.com/@rcdeportivo",
-      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -27,6 +19,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "584761195a74f3e4",
+      "title": "Así fue el empate del Dépor ABANCA en Logroño (VÍDEO)",
+      "url": "https://riazor.org/asi-fue-el-empate-del-depor-abanca-en-logrono-video",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-14T14:11:46Z",
+      "kind": "article",
+      "summary": "El Dépor ABANCA empató (2-2) ante el Logroño United en la última jornada del año de Liga F. Paula Hernández y Marisa anotaron los tantos…",
+      "thumbnailUrl": "img/news/4c9186524b42ff75.webp",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "3d23befc8b4d0cb0",
       "title": "Directo | Orden y Talento #59: Así vimos el Dépor 1-1 Athletic",
@@ -105,34 +112,6 @@
         "partido"
       ],
       "alsoIn": []
-    },
-    {
-      "id": "5c2cf54b581fccf8",
-      "title": "Resumen del RC Deportivo 1 - 1 Athletic Club",
-      "url": "https://youtube.com/watch?v=SMFVsNt_24Q",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-13T22:00:27Z",
-      "kind": "video",
-      "summary": "El Deportivo y el Athletic Club empataron 1-1 en Riazor en la jornada 16 de LaLiga. Goles, alineaciones, cambios y el minuto a minuto del…",
-      "thumbnailUrl": "img/news/96764972772b61bd.webp",
-      "tags": [
-        "partido",
-        "club"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "riazor",
-          "title": "Deportivo 1-1 Athletic Club | Un gol en propia en el 86 frena al Dépor",
-          "url": "https://riazor.org/deportivo-athletic-club-en-directo",
-          "publishedAt": "2026-12-13T14:00:54Z"
-        },
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Deportivo-Athletic Club en directo | Segunda parte en juego en Riazor (1-0)",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/deportivo-athletic-club-en-directo-recibimiento-previa-y-minuto-a-minuto-de-la-jornada-16-de-laliga-ea-sports-896489.html",
-          "publishedAt": "2026-12-13T13:53:22Z"
-        }
-      ]
     }
   ]
 }
