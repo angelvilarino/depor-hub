@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:07:22Z",
+  "updatedAt": "2026-12-14T13:06:07Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "3d23befc8b4d0cb0",
+      "title": "Directo | Orden y Talento #59: Así vimos el Dépor 1-1 Athletic",
+      "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/podcast/2026-12-14/directo-orden-y-talento-59-asi-vimos-el-depor-1-1-athletic-896632.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-14T12:55:27Z",
+      "kind": "article",
+      "summary": "Lucía Dávila, Bea Arrizado, Xurxo Gómez y Jorge Lema analizan desde las 14.00 horas el empate blanquiazul en Riazor",
+      "thumbnailUrl": "img/news/553662c7d18c94ee.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "127826c4b91a8287",
       "title": "El Dépor ya sabe ponerse por delante en Riazor: le falta sostenerlo desde el minuto 76",
@@ -119,18 +133,6 @@
           "publishedAt": "2026-12-13T13:53:22Z"
         }
       ]
-    },
-    {
-      "id": "276317de153d37c3",
-      "title": "Bil Nsongo y su conexión visceral con Riazor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/bil-nsongo-y-su-conexion-visceral-con-riazor-896570.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-13T20:02:40Z",
-      "kind": "article",
-      "summary": "Bil Nsongo firmó su mejor actuación en Primera, marcó, se echó el equipo a la espalda y provocó, otra vez, una reacción intensa de la…",
-      "thumbnailUrl": "img/news/c3bfb4d36254d517.webp",
-      "tags": [],
-      "alsoIn": []
     }
   ]
 }

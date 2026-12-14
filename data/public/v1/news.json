@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:07:22Z",
+  "updatedAt": "2026-12-14T13:06:07Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "3d23befc8b4d0cb0",
+      "title": "Directo | Orden y Talento #59: Así vimos el Dépor 1-1 Athletic",
+      "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/podcast/2026-12-14/directo-orden-y-talento-59-asi-vimos-el-depor-1-1-athletic-896632.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-14T12:55:27Z",
+      "kind": "article",
+      "summary": "Lucía Dávila, Bea Arrizado, Xurxo Gómez y Jorge Lema analizan desde las 14.00 horas el empate blanquiazul en Riazor",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/14/6b1fe7317580c.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "127826c4b91a8287",
       "title": "El Dépor ya sabe ponerse por delante en Riazor: le falta sostenerlo desde el minuto 76",
@@ -2256,20 +2270,6 @@
       "tags": [
         "cantera",
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "e2355c52da8835e0",
-      "title": "Isi Gómez se despide de un Real Avilés cargado de recuerdos del Dépor de barro",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-04/isi-gomez-se-despide-de-un-real-aviles-cargado-de-recuerdos-del-depor-de-barro-894672.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-04T09:15:07Z",
-      "kind": "article",
-      "summary": "El próximo rival del Fabril reúne a varios nombres ligados a la travesía blanquiazul por el fútbol de bronce",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b1157b7bd8ae.r_d.1287-499-0.jfif",
-      "tags": [
-        "cantera"
       ],
       "alsoIn": []
     }
