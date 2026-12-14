@@ -1,4 +1,4 @@
-# Estado del proyecto — 17-nov-2026
+# Estado del proyecto — 10-dic-2026
 
 H0 (andamiaje), H1 (contratos + ingesta + Pages), H2 (capa de datos), H3 (calendario), **H4 (plantilla + ficha enriquecida, rediseño, escudos, entrenador y cuerpo técnico)**, **H5 (inicio + identidad Cartel/Prensa, iteración 3)**, **H6 (noticias, vídeos y redes curadas)** y **H7 (club, ajustes y acerca de)** implementados; H4, H5, H6 y H7 pendientes de verificación final en dispositivo (ver «Verificación H4», «Verificación H5», «Verificación H6» y «Verificación H7»). Fase 2 en curso: H0.1 (sincronización con `main`), H0.2 (salud del pipeline + `status.json`), el Hito 1 visible (ficha de partido con ciclo de vida y degradación honesta), H3.5 (snapshots congelados), H2 (iconos de fuentes), el detalle de partido con BDFutbol (ADR 0031), el proxy en directo (Worker + fusión en la app) y **H7.1 (club ampliado, ADR 0032)** hechos. Pendiente para cerrar el Hito 4: desplegar el Worker y definir `EXPO_PUBLIC_LIVE_BASE_URL`.
 
@@ -253,7 +253,7 @@ Probar en iPhone: pestaña Noticias con historias agrupadas por día, búsqueda 
 
 - **Base compartida:** nuevos `HeroHeader`, `StatCounter` compatible con Reducir movimiento, `Timeline` filtrable/expandible, `PhotoGallery` con modal, `MediaCredit`, `ConfidenceBadge` y `MapActions`. La portada ahora presenta cabecera editorial, cifras, identidad jerarquizada y mosaico de secciones; incluye siempre el aviso no oficial.
 - **Escudo:** 14 versiones con años/contexto, comparación seleccionable antes/después entre versiones adyacentes y visor modal a pantalla completa. Cada versión muestra `MediaCredit`; las 13 fuentes de 1000logos quedan marcadas con licencia no verificada (no se afirma permiso de reutilización). **Superado por H7.7 (ADR 0039):** el comparador se retira y el eje pasa a ser proporcional.
-- **Equipaciones:** filtro por tipo y SectionList por década; las ilustraciones existentes se etiquetan explícitamente «Ilustración». Cobertura regenerada: **3 fotos verificadas** (1987-88 y 1999-00, Wikimedia Commons, CC0; 2026-27, Deportienda, derechos reservados), todas con fuente y crédito visibles; las tres URL responden HTTP 200 `image/jpeg`. Las otras **41 equipaciones** conservan ilustración SVG. No se reasignaron fotos por suposición.
+- **Equipaciones:** filtro por tipo y SectionList por década; las ilustraciones existentes se etiquetan explícitamente «Ilustración». Cobertura regenerada: **3 fotos verificadas** (1987-88 y 1999-00, Wikimedia Commons, CC0; 2026-27, Deportienda, derechos reservados), todas con fuente y crédito visibles; las tres URL responden HTTP 200 `image/jpeg`. Las otras **41 equipaciones** conservan ilustración SVG. No se reasignaron fotos por suposición. **Superado por H7.16 (ADR 0051):** 39 fotos verificadas, 5 ilustraciones y sin créditos visibles en pantalla.
 - **Himnos:** «Voa» tiene una acción de reproducción externa a su publicación oficial; se verifica `origin=club_official` y `status=verified`. No se carga WebView. La app oculta letras sin un estado de derechos autorizado.
 - **Estadio y museo:** aforo animado con fuente/confianza; capacidad oficial corregida a 32.490, cronología de inauguración/reforma y acceso nativo a mapas. El museo ofrece mapas y galería modal solo para fotos verificadas con crédito; no hay fotos u horarios verificados, así que se ocultan la galería vacía y el estado Abierto/Cerrado.
 - **Junta y patrocinadores:** organigrama visual con iniciales, consejo publicado y entrenador enlazado desde `squad.json`; dirección deportiva ausente oculta. Patrocinadores agrupados por papel como lista tipográfica con nota y enlace (sin monogramas ni cajas por marca). La cronología solo incluye acuerdos con fechas verificadas (Nike desde 2026); no se inventa la antigüedad de ABANCA. **Superado por H7.6 (ADR 0038):** fotos y fichas ampliadas en la junta y rejilla de logotipos en patrocinadores.
@@ -630,7 +630,7 @@ data-v14` se actualizan juntos. `byDecade` y los extremos se calculan con las
 - **Siete oficiales:** Liga 1999-00, Copa 1995 y 2002, Supercopa 1995, 2000 y
   2002 y Concurso España 1912. La pestaña abre con «7 títulos oficiales» y un
   carrusel de héroes; una única `FilterBar` (`Todos · Liga · Copa · Supercopa ·
-  Concurso España`) filtra el carrusel y el resto queda en «Otros títulos»,
+Concurso España`) filtra el carrusel y el resto queda en «Otros títulos»,
   colapsado.
 - **Ficha rica:** siete fichas publicadas. El hero usa la foto del club o del
   trofeo, el marcador va en chips y la ficha reúne partido, sede, árbitro,
@@ -646,6 +646,146 @@ data-v14` se actualizan juntos. `byDecade` y los extremos se calculan con las
 - **Pruebas:** render de los siete héroes, marcador global, filtro por
   categoría, resto colapsado, galería y caída a iniciales; contrato compartido
   Pydantic/Zod; `club titles` idempotente y siete fichas publicadas.
+
+### H7.15 — Museo: sala de trofeos y galería (hecho, ADR 0050)
+
+- **Sala de trofeos:** las siete ediciones oficiales se presentan en un carrusel
+  de `HeroCard` grandes (foto a sangre, año, competición y titular) y cada una
+  abre su ficha en `/club/titulo/[slug]` mediante `detailSlug`. Si una edición
+  no tiene foto, se pinta una ilustración neutra de trofeo; nunca un hueco.
+- **Sin duplicar el palmarés:** Museo sigue leyendo `titles.json` y el filtro
+  existente `Museum.trophyEditions`; no se copian fotos ni metadatos a
+  `club.json`. Los enlaces sin ficha conservan la ruta anterior a
+  `/club/titulos` con competición y año.
+- **Concurso España 1912:** la edición de `titles.json` y su ficha rica usan una
+  foto de la RFEF con los siete trofeos durante la entrega del Concurso España
+  (`© RFEF`, uso editorial sin reutilización, enlace a la noticia) y documentan
+  la entrega del **8 de abril de 2023**. Antes se mostraba una foto de equipo
+  que no enseñaba el trofeo. La foto no se copia a `club.json`: el museo sigue
+  leyendo el palmarés de `titles.json` sin duplicar datos de títulos.
+- **Galería:** pasa justo debajo de la sala de trofeos, con `ImageCarousel`,
+  modal a pantalla completa, swipe, contador `n/N` y cierre de 44 pt. El orden
+  del museo queda: portada → colección y servicios → trofeos → galería → salas
+  → piezas → datos prácticos → visitas y enlaces.
+- **Créditos discretos:** se retira de Museo el chrome de confianza
+  (`ConfidenceBadge`, `MediaCredit`) que ya no pinta nada. La ficha de una pieza
+  conserva un único enlace «Ver fuente oficial» cuando hay `sourceUrl`. La
+  procedencia sigue en los JSON y se consulta en **Ajustes → Fuentes y
+  créditos**, que recoge la foto de la RFEF automáticamente.
+- **Contrato:** sin campos nuevos. `Museum.media`, `Museum.trophyEditions`,
+  `TitleEdition.media` y `detailSlug` ya existían; Pydantic, JSON Schema y Zod
+  no cambian. Sin binarios nuevos: solo URLs externas con crédito y licencia.
+- **Verificación:** `ruff check scripts` y **31 pruebas de Club**; `validate`
+  (11 JSON + 36 fichas/detalles), `schemas` sin diferencias; `npm run lint`,
+  `npm run typecheck` y **60 suites / 551 pruebas**. Pruebas nuevas de los siete
+  trofeos, navegación a la ficha y caída a ilustración neutra.
+- **Capturas:** simulador iPhone 17 Pro (iOS 26.5, tema oscuro) en
+  [`docs/capturas/`](capturas/):
+  [`inicio-2026-12-10.png`](capturas/inicio-2026-12-10.png),
+  [`club-2026-12-10.png`](capturas/club-2026-12-10.png),
+  [`ajustes-2026-12-10.png`](capturas/ajustes-2026-12-10.png) y
+  [`museo-sala-trofeos-2026-12-10.png`](capturas/museo-sala-trofeos-2026-12-10.png),
+  con la portada del museo y las tarjetas grandes de la sala de trofeos.
+
+### H7.16 — Equipaciones: fotos reales y filtros por tipo y década (hecho, ADR 0051)
+
+- **Cobertura real:** de las 44 equipaciones, **39 tienen foto verificada** y
+  **5 conservan ilustración SVG** etiquetada (1986-87, 1988-89, 1989-90,
+  1990-91 y 1991-92). No se asignó ninguna foto dudosa por suposición.
+- **Fuentes:** 29 fotos de OldFootballShirts.com, 5 de Footy Headlines, 2 de
+  Classic Football Shirts, 2 de Wikimedia Commons (CC0) y 1 de Deportienda
+  (club oficial). Todas se enlazan en caliente, sin binarios nuevos, con autor,
+  licencia, enlace original y dimensiones en `Kit.media`.
+- **Trazabilidad:** `data/manual/kits_photos.yml` guarda las 44 candidatas.
+  `club probe-media --kits-photos` hace HEAD + GET mínimo, exige MIME de imagen
+  y proporciones razonables; solo las que pasan se aplican a `club.yml`. Un test
+  comprueba que cada foto publicada tiene su entrada `verified` y que las cinco
+  sin foto están como `missing`.
+- **Sondeo limpio:** `club_images.yml` separa 15 fuentes descargables (14
+  escudos y la foto 2026-27) de 43 ilustraciones SVG generadas, que ya no se
+  sondean como URL remota. Las 19 fotos del once de los títulos usan URL directa
+  de `thumb.wikimedia.org` o `upload.wikimedia.org`. Resultado de
+  `club probe-media`: 202 medios, 159 OK, 43 locales, 0 rotos, 0 bloqueados y 0
+  ausentes.
+- **Interfaz:** tarjetas grandes con foto sobre fondo limpio y `contain`,
+  encabezados de década fijos, dos `FilterBar` (tipo y década) con «Todo»,
+  apagado del chip activo, «Limpiar» y degradado de borde, objetivos de 44 pt y
+  visor modal de foto. Si una combinación no devuelve nada, el estado vacío
+  conserva las barras para deshacer el filtro. Las ilustraciones no abren el
+  visor y no se pinta ningún crédito por tarjeta; todo sigue en Ajustes ›
+  Fuentes y créditos.
+- **Contrato:** sin cambios. `Kit.media` ya existía; Pydantic, JSON Schema y Zod
+  no cambian. `docs/kits_coverage.md` pasa a distinguir «Fotos verificadas» de
+  «Ilustraciones de respaldo SVG».
+- **Verificación:** `ruff check scripts` y `pytest scripts/tests` (**322 passed**);
+  `npm run lint`, `npm run typecheck` y la suite móvil (**60 suites / 551
+  pruebas**); `club` idempotente (`changed=false`), `validate` (11 JSON + 36
+  snapshots/fichas + 28 jugadores) y `schemas` sin diferencias. Pruebas nuevas
+  de filtro por tipo y década, alternancia del chip, visor de foto y fallback al
+  SVG.
+- **Capturas:** simulador iPhone 17 Pro (iOS 26.5, tema oscuro) en
+  [`docs/capturas/`](capturas/):
+  [`inicio-2026-12-12.png`](capturas/inicio-2026-12-12.png),
+  [`club-2026-12-12.png`](capturas/club-2026-12-12.png),
+  [`ajustes-2026-12-12.png`](capturas/ajustes-2026-12-12.png),
+  [`equipaciones-2026-12-12.png`](capturas/equipaciones-2026-12-12.png),
+  [`fuentes-2026-12-12.png`](capturas/fuentes-2026-12-12.png) y
+  [`fuentes-imagenes-2026-12-12.png`](capturas/fuentes-imagenes-2026-12-12.png).
+
+### H7.17 — Estadio: plano oficial, galería y cronología (hecho, ADR 0052)
+
+- **Plano:** se retira la ilustración SVG de gradas, sus chips y la hoja por
+  grada. En su lugar se enlaza en caliente el plano oficial de sectores del
+  club, con la leyenda incluida, a ancho completo y con zoom por pellizco,
+  doble toque y desplazamiento a dos dedos. Si la imagen falla se muestra un
+  marcador honesto. Los ocho nombres de grada siguen como texto accesible.
+- **Contrato:** `Stadium.plan` es un `MediaRef` opcional y aditivo
+  (`default null`) con crédito, licencia y enlace original; `plan_url` se
+  mantiene como alias heredado. Pydantic, JSON Schema y Zod quedan alineados.
+- **Portada y mapa:** `HeroCard` con la foto destacada, aforo e inauguración, y
+  dos botones nativos: «Abrir en el mapa» y «Cómo llegar» (`directionsUrl` con
+  caída a la ruta web).
+- **Galería:** `ImageCarousel` de 240 pt con las 13 fotos verificadas, contador,
+  puntos y visor modal con flechas y deslizamiento. El filtro por categoría
+  mantiene «Todas» y permite apagar el chip activo.
+- **Cronología:** 1944, 1982 y 1998 con detalle y miniatura cuando la foto es
+  inequívoca: placa conmemorativa para 1944 y monumento del Mundial para 1982;
+  1998 se queda sin foto antes que reutilizar una que no le corresponde.
+- **Sin créditos en pantalla:** la procedencia del plano y de las fotos vive en
+  el JSON y en Ajustes › Fuentes y créditos.
+- **Verificación:** `pytest scripts/tests` (**322 passed**); `npm run lint`,
+  `npm run typecheck` y la suite móvil (**60 suites / 552 pruebas**) en verde,
+  con pruebas de plano y fallback, filtro de galería, visor, fotos de la
+  cronología y URL de ruta.
+- **Capturas:** Inicio ([`inicio-2026-12-13.png`](capturas/inicio-2026-12-13.png)),
+  Club ([`club-2026-12-13.png`](capturas/club-2026-12-13.png)), Ajustes
+  ([`ajustes-2026-12-13.png`](capturas/ajustes-2026-12-13.png)), plano oficial
+  ([`estadio-plano-2026-12-13.png`](capturas/estadio-plano-2026-12-13.png)),
+  galería ([`estadio-galeria-2026-12-13.png`](capturas/estadio-galeria-2026-12-13.png))
+  y el plano dentro de Fuentes › Imágenes enlazadas
+  ([`fuentes-imagenes-2026-12-13.png`](capturas/fuentes-imagenes-2026-12-13.png)).
+
+### H7.18 — Rivalidades: cabecera, protagonistas y momentos (hecho)
+
+- **Contrato:** `RivalryDetail` gana `heroImage` (`MediaRef`), `players`
+  (`RivalryPlayer`: nombre, retrato, club, época y nota) y `moments`
+  (`RivalryMoment`: `MediaRef` + pie, estado y procedencia). Todo es aditivo,
+  con `default(null)`/`default([])`; Pydantic, JSON Schema y Zod quedan
+  alineados y `buster` sube a `data-v15`.
+- **Contenido:** el YAML cubre los 6 rivales con foto de cabecera, 4–7
+  protagonistas y 2–4 momentos (fotos, entrada de 1995 como documento y
+  gradas). Solo se publican sujetos y medios verificados en Commons/Wikidata,
+  con autor, licencia y enlace; lo dudoso se descarta antes que inventarlo.
+- **Pantalla:** el cartel usa `heroImage` (con caída a la primera foto
+  verificada), el balance pasa a `StatPill` con G/E/P y etiquetas accesibles,
+  «Protagonistas» usa `HorizontalCarousel` + `PhotoImage` con iniciales como
+  respaldo, y «Momentos de derbi» mezcla foto, documento y vídeo con su pie.
+  Los cinco últimos cruces conservan ambos escudos.
+- **Privacidad de créditos:** como en el resto del club, los créditos no se
+  pintan sobre la foto; viven en Ajustes › Fuentes y créditos.
+- **Verificación:** `pytest scripts/tests` (**322 passed**), `validate`,
+  `ruff`, `tsc`, ESLint sin errores y **554 pruebas / 60 suites** en verde,
+  incluidas las de render y las de respaldo de foto (sin URL y error de red).
 
 ### Salud de workflows (08-dic-2026)
 

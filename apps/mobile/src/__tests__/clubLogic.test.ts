@@ -17,6 +17,7 @@ import {
   crestYearRange,
   currentCrest,
   decadeLabel,
+  directionsUrl,
   decadeOf,
   formatDate,
   formatPrice,
@@ -120,6 +121,15 @@ describe('lógica del Club', () => {
       'https://www.google.com/maps/search/?api=1&query=43.368667,-8.417372',
     );
     expect(webMapUrl(1, 2)).toBe('https://www.google.com/maps/search/?api=1&query=1,2');
+    expect(directionsUrl(43.368667, -8.417372, 'ios')).toBe(
+      'http://maps.apple.com/?daddr=43.368667,-8.417372&dirflg=d',
+    );
+    expect(directionsUrl(43.368667, -8.417372, 'android')).toBe(
+      'google.navigation:q=43.368667,-8.417372',
+    );
+    expect(directionsUrl(43.368667, -8.417372, 'web')).toBe(
+      'https://www.google.com/maps/dir/?api=1&destination=43.368667,-8.417372',
+    );
   });
 
   it('resuelve imágenes locales contra la base de datos y respeta URLs absolutas', () => {

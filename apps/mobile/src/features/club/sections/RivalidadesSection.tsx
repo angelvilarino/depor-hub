@@ -7,21 +7,17 @@ import { useTranslation } from 'react-i18next';
 import { Pressable } from '@/components/Pressable';
 import { EmptyState, ErrorState, LoadingState } from '@/components/StateViews';
 import { TeamCrest } from '@/components/TeamCrest';
-import {
-  ConfidenceBadge,
-  MediaCredit,
-  PhotoGallery,
-  SectionHeader,
-  StatCounter,
-} from '@/components/club/Editorial';
+import { ConfidenceBadge, MediaCredit, SectionHeader } from '@/components/club/Editorial';
 import { DetailSheet } from '@/components/design/DetailSheet';
+import { HorizontalCarousel, PhotoImage, StatPill } from '@/components/ui';
 import { useRivalries } from '@/data/queries';
 import type {
   ClubT,
   HeadToHeadMeetingT,
   RivalryDetailT,
   RivalryMeetingT,
-  SharedPersonT,
+  RivalryMomentT,
+  RivalryPlayerT,
   TopScorerT,
 } from '@/data/schemas';
 import { formatDate } from '@/features/club/logic';
@@ -38,7 +34,6 @@ import {
   rivalryGradient,
   shortTeamName,
   sortRivalries,
-  spellLabel,
   type DecadeBar,
 } from '@/features/club/rivalries/logic';
 import {
@@ -197,13 +192,13 @@ export function RivalidadesSection({ club }: { club: ClubT }) {
               ) : null}
               <RivalryHero parallax={parallax} rivalry={active} />
               <BalanceBlock rivalry={active} />
-              <DecadeBlock rivalry={active} />
-              <IconicMatchesBlock onOpen={setDetail} rivalry={active} />
+              <ProtagonistasBlock rivalry={active} />
+              <MomentosBlock rivalry={active} />
               <LastFiveBlock rivalry={active} />
+              <IconicMatchesBlock onOpen={setDetail} rivalry={active} />
+              <DecadeBlock rivalry={active} />
               <TopScorersBlock rivalry={active} />
-              <SharedPeopleBlock rivalry={active} />
               <FactsBlock rivalry={active} />
-              <GalleryBlock rivalry={active} />
               <SourcesFooter
                 locale={i18n.language}
                 updatedAt={query.data?.updatedAt ?? null}
@@ -317,8 +312,14 @@ function RivalryHero({
   const { width } = useWindowDimensions();
   const [imageFailed, setImageFailed] = useState(false);
   const head = rivalry.headToHead;
-  const photo = rivalry.media.find((item) => item.kind === 'photo' && item.status === 'verified');
-  const image = imageFailed ? null : photo?.url;
+  // La foto de cabecera es explícita; si falta, cae a la primera foto verificada
+  // de la galería para no romper el diseño de cartel.
+  const hero =
+    rivalry.heroImage ??
+    rivalry.media.find((item) => item.kind === 'photo' && item.status === 'verified') ??
+    null;
+  const photo = hero;
+  const image = imageFailed ? null : (photo?.url ?? null);
   const gradient = rivalryGradient(rivalry, colors.poster.stops);
   const short = rivalry.team?.shortName ?? rivalry.rival;
   const tier =
@@ -385,7 +386,7 @@ function RivalryHero({
 }
 
 function BalanceBlock({ rivalry }: { rivalry: RivalryDetailT }) {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
   const { colors } = useTheme();
   const head = rivalry.headToHead;
   if (!head) return null;
@@ -399,28 +400,30 @@ function BalanceBlock({ rivalry }: { rivalry: RivalryDetailT }) {
   return (
     <View style={styles.section}>
       <SectionHeader title={t('club.rivalidades.balanceTitle')} icon="stats-chart-outline" />
-      <View style={styles.counters}>
-        <StatCounter
+      <View style={styles.statPills}>
+        <StatPill
+          accessibilityLabel={t('club.rivalidades.playedA11y', { count: head.played })}
+          icon="calendar-outline"
           label={t('club.rivalidades.played')}
-          locale={i18n.language}
           value={head.played}
         />
-        <StatCounter
+        <StatPill
+          accessibilityLabel={t('club.rivalidades.wonA11y', { count: head.won })}
           icon="trophy-outline"
-          label={t('club.rivalidades.won')}
-          locale={i18n.language}
+          label={t('club.rivalidades.pillWon')}
+          tone="accent"
           value={head.won}
         />
-        <StatCounter
+        <StatPill
+          accessibilityLabel={t('club.rivalidades.drawnA11y', { count: head.drawn })}
           icon="remove-outline"
-          label={t('club.rivalidades.drawn')}
-          locale={i18n.language}
+          label={t('club.rivalidades.pillDrawn')}
           value={head.drawn}
         />
-        <StatCounter
+        <StatPill
+          accessibilityLabel={t('club.rivalidades.lostA11y', { count: head.lost })}
           icon="close-outline"
-          label={t('club.rivalidades.lost')}
-          locale={i18n.language}
+          label={t('club.rivalidades.pillLost')}
           value={head.lost}
         />
       </View>
@@ -694,6 +697,7 @@ function LastFiveBlock({ rivalry }: { rivalry: RivalryDetailT }) {
             key={`${meeting.date}-${meeting.home}`}
             locale={i18n.language}
             meeting={meeting}
+            rivalCrest={rivalry.team?.crestUrl ?? null}
           />
         ))}
       </ScrollView>
@@ -706,14 +710,25 @@ function LastFiveBlock({ rivalry }: { rivalry: RivalryDetailT }) {
   );
 }
 
-function LastFiveCard({ meeting, locale }: { meeting: HeadToHeadMeetingT; locale: string }) {
+function LastFiveCard({
+  meeting,
+  locale,
+  rivalCrest,
+}: {
+  meeting: HeadToHeadMeetingT;
+  locale: string;
+  rivalCrest: string | null;
+}) {
   const { colors } = useTheme();
   const date = formatDate(meeting.date, locale) ?? meeting.date;
+  const homeCrest = /deportivo/i.test(meeting.home) ? DEPOR_CREST_URL : rivalCrest;
+  const awayCrest = /deportivo/i.test(meeting.away) ? DEPOR_CREST_URL : rivalCrest;
   return (
     <View
       accessible
       accessibilityLabel={`${date}: ${meeting.home} ${meeting.homeGoals}–${meeting.awayGoals} ${meeting.away}`}
       style={[styles.lastFiveCard, { backgroundColor: colors.surface, borderColor: colors.border }]}
+      testID="rivalry-last-five-card"
     >
       <View style={styles.matchTop}>
         <Text style={{ color: colors.textMuted, ...text.caption, fontWeight: '700' }}>
@@ -721,9 +736,27 @@ function LastFiveCard({ meeting, locale }: { meeting: HeadToHeadMeetingT; locale
         </Text>
         <ResultPill compact result={meeting.deporResult} />
       </View>
-      <Text style={{ color: colors.text, ...text.title, fontWeight: '900' }}>
-        {meeting.homeGoals}–{meeting.awayGoals}
-      </Text>
+      <View style={styles.lastFiveTeams}>
+        <TeamCrest
+          size={26}
+          team={{
+            name: meeting.home,
+            tla: initials(shortTeamName(meeting.home, null)),
+            crestUrl: homeCrest,
+          }}
+        />
+        <Text style={{ color: colors.text, ...text.title, fontWeight: '900' }}>
+          {meeting.homeGoals}–{meeting.awayGoals}
+        </Text>
+        <TeamCrest
+          size={26}
+          team={{
+            name: meeting.away,
+            tla: initials(shortTeamName(meeting.away, null)),
+            crestUrl: awayCrest,
+          }}
+        />
+      </View>
       <Text numberOfLines={1} style={{ color: colors.textMuted, ...text.caption }}>
         {shortTeamName(meeting.home, null)} · {shortTeamName(meeting.away, null)}
       </Text>
@@ -801,67 +834,77 @@ function ScorerRow({ scorer, index }: { scorer: TopScorerT; index: number }) {
   );
 }
 
-function SharedPeopleBlock({ rivalry }: { rivalry: RivalryDetailT }) {
+function ProtagonistasBlock({ rivalry }: { rivalry: RivalryDetailT }) {
   const { t } = useTranslation();
-  const { colors } = useTheme();
-  if (rivalry.sharedPeople.length === 0) return null;
-  const rivalShort = rivalry.team?.shortName ?? rivalry.rival;
+  if (rivalry.players.length === 0) return null;
   return (
     <View style={styles.section}>
       <SectionHeader
-        icon="swap-horizontal-outline"
-        subtitle={t('club.rivalidades.sharedHint')}
-        title={t('club.rivalidades.sharedTitle')}
+        icon="people-outline"
+        subtitle={t('club.rivalidades.protagonistsHint')}
+        title={t('club.rivalidades.protagonistsTitle')}
       />
-      <ScrollView
-        contentContainerStyle={styles.horizontal}
-        horizontal
-        showsHorizontalScrollIndicator={false}
-      >
-        {rivalry.sharedPeople.map((person, index) => (
-          <SharedPersonCard
-            key={`${person.name}-${index}`}
-            person={person}
-            rivalShort={rivalShort}
-          />
-        ))}
-      </ScrollView>
-      <Text style={{ color: colors.textMuted, ...text.caption }}>
-        {t('club.rivalidades.sharedSource')}
-      </Text>
+      <HorizontalCarousel
+        accessibilityLabel={t('club.rivalidades.protagonistsA11y')}
+        data={rivalry.players}
+        itemWidth={168}
+        keyExtractor={(player, index) => `${player.name}-${index}`}
+        renderItem={(player) => <PlayerCard player={player} />}
+      />
     </View>
   );
 }
 
-function SharedPersonCard({ person, rivalShort }: { person: SharedPersonT; rivalShort: string }) {
+function PlayerCard({ player }: { player: RivalryPlayerT }) {
   const { t } = useTranslation();
   const { colors } = useTheme();
-  const spell = (value: { from: number | null; to: number | null }) =>
-    spellLabel(value) ?? t('club.rivalidades.unknownPeriod');
-  return (
+  const meta = [player.club, player.era].filter(Boolean).join(' · ');
+  const fallback = (
     <View
-      style={[styles.sharedCard, { backgroundColor: colors.surface, borderColor: colors.border }]}
+      style={[styles.playerFallback, { backgroundColor: `${colors.primary}1A` }]}
+      testID="rivalry-player-fallback"
     >
-      <Text style={{ color: colors.text, ...text.subtitle, fontWeight: '800' }}>{person.name}</Text>
-      <Text style={{ color: colors.textMuted, ...text.caption }}>
-        {t(`club.rivalidades.role.${person.role}`)}
+      <Text style={{ color: colors.primary, ...text.title, fontWeight: '900' }}>
+        {initials(player.name)}
       </Text>
-      <View style={{ gap: spacing.xs }}>
-        <SpellRow label="Dépor" value={spell(person.depor)} />
-        <SpellRow label={rivalShort} value={spell(person.rival)} />
-      </View>
     </View>
   );
-}
-
-function SpellRow({ label, value }: { label: string; value: string }) {
-  const { colors } = useTheme();
   return (
-    <View style={styles.spellRow}>
-      <Text numberOfLines={1} style={{ color: colors.textMuted, ...text.caption, flex: 1 }}>
-        {label}
-      </Text>
-      <Text style={{ color: colors.text, ...text.caption, fontWeight: '800' }}>{value}</Text>
+    <View
+      accessibilityLabel={t('club.rivalidades.playerA11y', {
+        name: player.name,
+        meta: meta || t('club.rivalidades.protagonistsTitle'),
+      })}
+      accessible
+      style={[styles.playerCard, { backgroundColor: colors.surface, borderColor: colors.border }]}
+      testID="rivalry-player-card"
+    >
+      <PhotoImage
+        accessibilityLabel={player.name}
+        fallback={fallback}
+        rounded={0}
+        style={styles.playerPhoto}
+        testID={`rivalry-player-photo-${player.name}`}
+        uri={player.photo?.url ?? player.photoUrl}
+      />
+      <View style={styles.playerCopy}>
+        <Text
+          numberOfLines={2}
+          style={{ color: colors.text, ...text.bodyLarge, fontWeight: '800' }}
+        >
+          {player.name}
+        </Text>
+        {meta ? (
+          <Text numberOfLines={1} style={{ color: colors.textMuted, ...text.caption }}>
+            {meta}
+          </Text>
+        ) : null}
+        {player.note ? (
+          <Text numberOfLines={2} style={{ color: colors.textMuted, ...text.caption }}>
+            {player.note}
+          </Text>
+        ) : null}
+      </View>
     </View>
   );
 }
@@ -911,20 +954,78 @@ function FactsBlock({ rivalry }: { rivalry: RivalryDetailT }) {
   );
 }
 
-function GalleryBlock({ rivalry }: { rivalry: RivalryDetailT }) {
+function MomentosBlock({ rivalry }: { rivalry: RivalryDetailT }) {
   const { t } = useTranslation();
-  const photos = rivalry.media.filter(
-    (photo) => photo.kind === 'photo' && photo.status === 'verified',
-  );
-  if (photos.length === 0) return null;
+  const moments = rivalry.moments.filter((moment) => moment.media.url);
+  if (moments.length === 0) return null;
   return (
     <View style={styles.section}>
       <SectionHeader
         icon="images-outline"
-        subtitle={t('club.rivalidades.galleryHint')}
-        title={t('club.rivalidades.galleryTitle')}
+        subtitle={t('club.rivalidades.momentsHint')}
+        title={t('club.rivalidades.momentsTitle')}
       />
-      <PhotoGallery photos={photos} />
+      <HorizontalCarousel
+        accessibilityLabel={t('club.rivalidades.momentsA11y')}
+        data={moments}
+        itemWidth={260}
+        keyExtractor={(moment, index) => `${moment.media.url}-${index}`}
+        renderItem={(moment) => <MomentCard moment={moment} />}
+      />
+    </View>
+  );
+}
+
+function MomentCard({ moment }: { moment: RivalryMomentT }) {
+  const { t } = useTranslation();
+  const { colors } = useTheme();
+  const media = moment.media;
+  const caption = moment.caption ?? media.caption ?? media.title ?? '';
+  const isVideo = media.kind === 'video';
+
+  if (isVideo) {
+    return (
+      <View
+        style={[styles.momentCard, { backgroundColor: colors.surface, borderColor: colors.border }]}
+        testID="rivalry-moment-video"
+      >
+        <View style={styles.momentVideo}>
+          <RivalryVideo gradient={colors.poster.stops} title={caption} video={media} />
+        </View>
+      </View>
+    );
+  }
+
+  const isPaper = media.kind === 'document' || media.kind === 'newspaper';
+  return (
+    <View
+      style={[styles.momentCard, { backgroundColor: colors.surface, borderColor: colors.border }]}
+      testID={`rivalry-moment-${media.kind}`}
+    >
+      <PhotoImage
+        accessibilityLabel={caption || undefined}
+        contentFit={isPaper ? 'contain' : 'cover'}
+        fallback={
+          <View style={[styles.momentFallback, { backgroundColor: colors.border }]}>
+            <Ionicons color={colors.textMuted} name="image-outline" size={28} />
+          </View>
+        }
+        rounded={0}
+        style={styles.momentImage}
+        uri={media.url}
+      />
+      <View style={styles.momentCopy}>
+        <View style={[styles.momentKind, { backgroundColor: `${colors.primary}1A` }]}>
+          <Text style={{ color: colors.primary, ...text.caption, fontWeight: '800' }}>
+            {t(`club.rivalidades.momentKinds.${media.kind}`)}
+          </Text>
+        </View>
+        {caption ? (
+          <Text numberOfLines={2} style={{ color: colors.text, ...text.body, fontWeight: '700' }}>
+            {caption}
+          </Text>
+        ) : null}
+      </View>
     </View>
   );
 }
@@ -1158,7 +1259,7 @@ const styles = StyleSheet.create({
   },
   heroChipText: { color: imageTokens.text, ...text.caption, fontWeight: '700' },
   section: { paddingHorizontal: spacing.md, paddingTop: spacing.lg, gap: spacing.sm },
-  counters: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
+  statPills: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
   resultBar: {
     flexDirection: 'row',
     height: 12,
@@ -1201,12 +1302,18 @@ const styles = StyleSheet.create({
   },
   resultPillCompact: { paddingHorizontal: spacing.xs, minWidth: 24, alignItems: 'center' },
   lastFiveCard: {
-    width: 132,
-    minHeight: 108,
+    width: 164,
+    minHeight: 128,
     gap: spacing.xs,
     padding: spacing.sm,
     borderRadius: radius.md,
     borderWidth: StyleSheet.hairlineWidth,
+  },
+  lastFiveTeams: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    gap: spacing.xs,
   },
   scorerRow: {
     minHeight: minTouch,
@@ -1224,15 +1331,37 @@ const styles = StyleSheet.create({
     borderRadius: radius.md,
     borderWidth: StyleSheet.hairlineWidth,
   },
-  sharedCard: {
-    width: 250,
-    minHeight: 132,
-    gap: spacing.xs,
-    padding: spacing.md,
+  playerCard: {
     borderRadius: radius.md,
     borderWidth: StyleSheet.hairlineWidth,
+    overflow: 'hidden',
   },
-  spellRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
+  playerPhoto: { width: '100%', height: 188 },
+  playerFallback: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  playerCopy: { gap: spacing.xs, padding: spacing.sm },
+  momentCard: {
+    borderRadius: radius.md,
+    borderWidth: StyleSheet.hairlineWidth,
+    overflow: 'hidden',
+  },
+  momentImage: { width: '100%', height: 172 },
+  momentVideo: { padding: spacing.sm },
+  momentFallback: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  momentCopy: { gap: spacing.xs, padding: spacing.sm },
+  momentKind: {
+    alignSelf: 'flex-start',
+    borderRadius: radius.pill,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+  },
   factCard: {
     gap: spacing.xs,
     padding: spacing.md,

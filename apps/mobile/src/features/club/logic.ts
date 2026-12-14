@@ -202,6 +202,22 @@ export function webMapUrl(latitude: number, longitude: number): string {
   return `https://www.google.com/maps/search/?api=1&query=${latitude},${longitude}`;
 }
 
+/**
+ * Ruta hasta el estadio en la app de mapas nativa. Apple Maps usa `daddr`;
+ * Android usa el esquema de navegación de Google Maps. En web, la ruta de
+ * Google Maps por HTTPS.
+ */
+export function directionsUrl(latitude: number, longitude: number, platform: string): string {
+  const coords = `${latitude},${longitude}`;
+  if (platform === 'ios') {
+    return `http://maps.apple.com/?daddr=${coords}&dirflg=d`;
+  }
+  if (platform === 'android') {
+    return `google.navigation:q=${coords}`;
+  }
+  return `https://www.google.com/maps/dir/?api=1&destination=${coords}`;
+}
+
 export function anthemKindKey(kind: AnthemT['kind']): string {
   return `club.anthemKinds.${kind ?? 'unknown'}`;
 }

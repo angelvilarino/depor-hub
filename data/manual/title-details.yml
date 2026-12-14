@@ -846,17 +846,20 @@ details:
   summary: >-
     El Deportivo ganó al Vigo FC por 4-3 en el Parque de Riazor los días 7 y 8
     de septiembre de 1912. La RFEF reconoció oficialmente aquel Concurso España
-    el 25 de marzo de 2023 y entregó el trofeo al club.
+    el 25 de marzo de 2023 y entregó el trofeo al club en Riazor el 8 de abril
+    de 2023.
   hero:
-    url: https://scdn.ovixia.app/images/scn1tr4b/production/ce3e9e17f141e332d57386903eba52568c0d964f-4096x1365.jpg
+    url: https://rfef.es/sites/default/files/styles/large/public/rcdfuenlabr_207.jpg.webp?itok=fE4sXF4k&cb=3940b29a
     kind: photo
-    caption: El trofeo del Concurso España de 1912.
-    license: Todos los derechos reservados (RC Deportivo)
-    author: RC Deportivo
-    credit: RC Deportivo
-    source_url: https://www.rcdeportivo.es/es/trofeos
-    origin: club_official
-    verified_at: '2026-12-09'
+    width: 847
+    height: 564
+    caption: La RFEF entrega al RC Deportivo el trofeo del Concurso España de 1912, el 8 de abril de 2023.
+    license: Uso editorial de la RFEF (sin licencia de reutilización)
+    author: RFEF
+    credit: © RFEF
+    source_url: https://rfef.es/es/noticias/la-rfef-entrega-al-rc-deportivo-el-trofeo-del-concurso-espana-de-1912
+    origin: press
+    verified_at: '2026-12-10'
     status: verified
   matches:
   - date: null
@@ -890,15 +893,17 @@ details:
     status: verified
     captured_at: '2026-12-09'
   photos:
-  - url: https://scdn.ovixia.app/images/scn1tr4b/production/ce3e9e17f141e332d57386903eba52568c0d964f-4096x1365.jpg
+  - url: https://rfef.es/sites/default/files/styles/large/public/rcdfuenlabr_207.jpg.webp?itok=fE4sXF4k&cb=3940b29a
     kind: photo
-    caption: El trofeo del Concurso España de 1912.
-    license: Todos los derechos reservados (RC Deportivo)
-    author: RC Deportivo
-    credit: RC Deportivo
-    source_url: https://www.rcdeportivo.es/es/trofeos
-    origin: club_official
-    verified_at: '2026-12-09'
+    width: 847
+    height: 564
+    caption: La RFEF entrega al RC Deportivo el trofeo del Concurso España de 1912, el 8 de abril de 2023.
+    license: Uso editorial de la RFEF (sin licencia de reutilización)
+    author: RFEF
+    credit: © RFEF
+    source_url: https://rfef.es/es/noticias/la-rfef-entrega-al-rc-deportivo-el-trofeo-del-concurso-espana-de-1912
+    origin: press
+    verified_at: '2026-12-10'
     status: verified
   press:
   - outlet: RFEF

@@ -1,9 +1,9 @@
 """Club público (H7, ADR 0025): contrato, himnos e imágenes locales.
 
 Fuente de verdad: `data/manual/club.yml` (datos), `data/manual/himnos/<id>.txt`
-(letras) y `data/manual/club_images.yml` (URLs de las imágenes). El JSON público
-solo contiene rutas relativas a `data/public/v1`; la app las resuelve con la base
-de datos configurada.
+(letras) y `data/manual/club_images.yml` (fuentes descargables e ilustraciones
+generadas). El JSON público solo contiene rutas relativas a `data/public/v1`; la
+app las resuelve con la base de datos configurada.
 
 Reglas de este módulo:
 - lo desconocido se queda en `null` y no se inventa;
@@ -288,7 +288,7 @@ def kits_coverage(club: m.Club) -> str:
         "",
         f"- Temporadas documentadas: {len(seasons)}",
         f"- Equipaciones: {total}",
-        f"- Fotos verificadas con crédito visible: {verified_photos}",
+        f"- Fotos verificadas: {verified_photos}",
         f"- Ilustraciones de respaldo SVG: {illustrations}",
         f"- Sin foto ni ilustración: {total - verified_photos - illustrations}",
         "",

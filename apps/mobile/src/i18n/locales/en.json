@@ -759,13 +759,16 @@
       "empty": "No kits have been documented.",
       "illustration": "Illustration",
       "allTypes": "All kits",
-      "intro": "Every documented season, newest first. Use the selector to jump between decades.",
+      "allDecades": "All decades",
+      "intro": "Every documented season, newest first. Filter by type or decade and tap a photo to see it full size.",
+      "filterTypes": "Filter by kit type",
+      "filterDecades": "Filter by decade",
+      "viewPhoto": "View photo of {{label}}",
       "sleeveSponsorValue": "Sleeve: {{name}}",
       "backSponsorValue": "Back: {{name}}",
       "colorsValue": "Colours: {{colors}}",
       "kitCount_one": "1 kit",
-      "kitCount_other": "{{count}} kits",
-      "jump": "Jump to the {{decade}}"
+      "kitCount_other": "{{count}} kits"
     },
     "estadio": {
       "empty": "No stadium data.",
@@ -787,16 +790,10 @@
       "capacity": "Capacity",
       "capacityTotal": "{{seats}} spectators",
       "spectators": "spectators",
-      "zoneValue": "{{seats}} · {{share}}%",
       "capacityNote": "Figures for specific areas are not added to the stadium capacity unless confirmed as additional seats.",
-      "capacitySource": "Official source · Confidence: {{confidence}}",
-      "capacityConfidence": "Capacity confidence",
       "capacityAlternatives": "Other published figures",
-      "alternativeSource": "Open figure source",
-      "sourceError": "The source could not be opened.",
       "noCapacity": "Capacity not available.",
       "renovations": "Renovations",
-      "history": "Stadium history",
       "inauguration": "Opening of Riazor",
       "renovationEntry": "Stadium renovation",
       "unknownYear": "Date unconfirmed",
@@ -804,24 +801,7 @@
       "access": "Access",
       "transport": "Transport",
       "parking": "Parking",
-      "planA11y": "Schematic plan of the Abanca-Riazor stands",
-      "planHint": "Schematic illustration of the stands. It is not a seat map and does not split the capacity.",
-      "planOpen": "View official plan",
-      "zoneA11y": "Open the {{name}} stand",
-      "zoneTier": "{{tier}}",
-      "zoneSheetNote": "The plan is an illustration of the stands published by the club; it shows neither seats nor capacity per area.",
-      "tiers": {
-        "upper": "Upper tier",
-        "lower": "Lower tier"
-      },
-      "stands": {
-        "tribuna": "Tribuna",
-        "marathon": "Marathón",
-        "pabellon": "Pabellón",
-        "preferencia": "Preferencia"
-      },
-      "servicesNote": "Only facilities published by the club.",
-      "servicesSource": "Open the official page",
+      "planA11y": "Official sector plan of Abanca-Riazor",
       "serviceNames": {
         "vestuarios": "Locker rooms",
         "sauna": "Sauna",
@@ -851,7 +831,11 @@
         "history": "History",
         "other": "Other"
       },
-      "galleryNote": "Official club photos and Wikimedia Commons images, with licence and credit."
+      "heroOverline": "RC Deportivo stadium",
+      "planUnavailable": "The club does not publish an image sector plan.",
+      "planFallback": "The official plan could not be loaded.",
+      "zoomHint": "Pinch or double-tap to zoom the plan. The legend is part of the image.",
+      "standsListA11y": "Stadium stands"
     },
     "more": "Show more",
     "less": "Show less",
@@ -885,8 +869,9 @@
       "parking": "Parking",
       "accessibility": "Accessibility",
       "access": "Access",
-      "trophies": "Featured trophies",
+      "trophies": "Trophy room",
       "trophiesSubtitle": "From the club honours",
+      "trophiesCount": "{{count}} official titles",
       "highlights": "Featured pieces",
       "pieceCategories": {
         "jersey": "Shirt",
@@ -898,6 +883,7 @@
         "other": "Item"
       },
       "gallery": "Museum gallery",
+      "galleryCount": "{{count}} verified photos",
       "source": "View official source"
     },
     "training": {
@@ -1048,6 +1034,28 @@
       "selectRival": "Open the rivalry with {{rival}}",
       "officialMatches": "{{count}} official matches",
       "balanceTitle": "The rivalry in numbers",
+      "playedA11y": "{{count}} matches played",
+      "wonA11y": "{{count}} wins",
+      "drawnA11y": "{{count}} draws",
+      "lostA11y": "{{count}} losses",
+      "pillWon": "W",
+      "pillDrawn": "D",
+      "pillLost": "L",
+      "protagonistsTitle": "Key players",
+      "protagonistsHint": "Players who left their mark on the derby.",
+      "protagonistsA11y": "Rivalry key players",
+      "playerA11y": "{{name}}. {{meta}}.",
+      "momentsTitle": "Derby moments",
+      "momentsHint": "Photos, documents and videos with their credit.",
+      "momentsA11y": "Rivalry moments",
+      "momentKinds": {
+        "photo": "Photo",
+        "logo": "Crest",
+        "video": "Video",
+        "audio": "Audio",
+        "document": "Document",
+        "newspaper": "Front page"
+      },
       "goalsSummary": "{{for}} goals for and {{against}} against ({{diff}}).",
       "openHeadToHead": "View the head-to-head on BDFutbol",
       "decadesTitle": "By decade",

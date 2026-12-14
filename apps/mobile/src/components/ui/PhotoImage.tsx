@@ -21,6 +21,7 @@ export function PhotoImage({
   fallback = null,
   recyclingKey,
   rounded = radius.md,
+  testID,
 }: {
   uri?: string | null;
   style?: StyleProp<ImageStyle>;
@@ -29,6 +30,7 @@ export function PhotoImage({
   fallback?: ReactNode;
   recyclingKey?: string;
   rounded?: number;
+  testID?: string;
 }) {
   const { colors } = useTheme();
   const reduced = useReducedMotion();
@@ -52,6 +54,7 @@ export function PhotoImage({
           recyclingKey={recyclingKey ?? source}
           source={{ uri: source }}
           style={StyleSheet.absoluteFill}
+          testID={testID}
           transition={reduced ? 0 : 180}
         />
       ) : (

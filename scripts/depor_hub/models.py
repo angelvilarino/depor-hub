@@ -1003,6 +1003,9 @@ class Stadium(Public):
     zones: list[StadiumZone] = Field(default_factory=list)
     services: list[StadiumService] = Field(default_factory=list)
     gallery: list[StadiumGalleryItem] = Field(default_factory=list)
+    # ADR 0052: plano oficial de sectores con su procedencia. `plan_url` se
+    # mantiene como alias heredado y solo se usa si `plan` no está publicado.
+    plan: Optional[MediaRef] = None
     plan_url: Optional[str] = None
 
     @field_validator("opened_on")
@@ -1592,6 +1595,33 @@ class RivalryFact(Public):
     provenance: Provenance
 
 
+class RivalryPlayer(Public):
+    """Protagonista del derbi: retrato real enlazado, nunca inventado.
+
+    `photo_url` es el enlace directo que pinta la tarjeta; `photo` conserva la
+    ficha completa (autor, licencia y origen) para «Fuentes y créditos». La app
+    cae a las iniciales si la imagen no existe o falla.
+    """
+
+    name: str
+    photo_url: Optional[str] = None
+    photo: Optional[MediaRef] = None
+    club: Optional[str] = None
+    era: Optional[str] = None
+    note: Optional[str] = None
+    status: DataStatus = "pending_verification"
+    provenance: Optional[Provenance] = None
+
+
+class RivalryMoment(Public):
+    """Una imagen, portada o vídeo de la galería «Momentos de derbi»."""
+
+    media: MediaRef
+    caption: Optional[str] = None
+    status: DataStatus = "pending_verification"
+    provenance: Optional[Provenance] = None
+
+
 class RivalryDetail(Public):
     """Rivalidad con narrativa, cruces icónicos y balance histórico opcional.
 
@@ -1612,6 +1642,9 @@ class RivalryDetail(Public):
     shared_people: list[SharedPerson] = Field(default_factory=list)
     facts: list[RivalryFact] = Field(default_factory=list)
     media: list[MediaRef] = Field(default_factory=list)
+    hero_image: Optional[MediaRef] = None
+    players: list[RivalryPlayer] = Field(default_factory=list)
+    moments: list[RivalryMoment] = Field(default_factory=list)
     provenance: Provenance
 
 

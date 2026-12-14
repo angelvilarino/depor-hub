@@ -49,7 +49,7 @@ editions:
   lineup:
   - name: Songo'o
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/SONGHO_JACQUES_(cropped).jpg?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/SONGHO_JACQUES_%28cropped%29.jpg/250px-SONGHO_JACQUES_%28cropped%29.jpg"
       kind: photo
       license: CC BY-SA 4.0
       license_url: https://creativecommons.org/licenses/by-sa/4.0/
@@ -63,7 +63,7 @@ editions:
     shirt_number: 1
   - name: Manuel Pablo
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Manuel_Pablo_2011.png?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Manuel_Pablo_2011.png/250px-Manuel_Pablo_2011.png"
       kind: photo
       license: CC BY 3.0
       license_url: https://creativecommons.org/licenses/by/3.0/
@@ -80,7 +80,7 @@ editions:
     shirt_number: 4
   - name: Donato
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/DonatoGamadaSilva.jpg?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/DonatoGamadaSilva.jpg/250px-DonatoGamadaSilva.jpg"
       kind: photo
       license: CC0
       license_url: https://creativecommons.org/publicdomain/zero/1.0/
@@ -94,7 +94,7 @@ editions:
     shirt_number: 20
   - name: Romero
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Quique_Romero.jpg?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Quique_Romero.jpg/250px-Quique_Romero.jpg"
       kind: photo
       license: CC BY 3.0
       license_url: https://creativecommons.org/licenses/by/3.0/
@@ -111,7 +111,7 @@ editions:
     shirt_number: 10
   - name: Djalminha
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Djalminha2.jpg?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Djalminha2.jpg/250px-Djalminha2.jpg"
       kind: photo
       license: CC0
       license_url: https://creativecommons.org/publicdomain/zero/1.0/
@@ -128,7 +128,7 @@ editions:
     shirt_number: 18
   - name: Mauro Silva
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Maurosilva.png?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Maurosilva.png/250px-Maurosilva.png"
       kind: photo
       license: CC BY-SA 4.0
       license_url: https://creativecommons.org/licenses/by-sa/4.0/
@@ -142,7 +142,7 @@ editions:
     shirt_number: 6
   - name: Jokanović
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Slaviša_Jokanović_2022_(cropped).jpg?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Slavi%C5%A1a_Jokanovi%C4%87_2022_%28cropped%29.jpg/250px-Slavi%C5%A1a_Jokanovi%C4%87_2022_%28cropped%29.jpg"
       kind: photo
       license: CC BY-SA 3.0
       license_url: https://creativecommons.org/licenses/by-sa/3.0/
@@ -156,7 +156,7 @@ editions:
     shirt_number: 24
   - name: Makaay
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Roy_Makaay_001.jpg?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Roy_Makaay_001.jpg/250px-Roy_Makaay_001.jpg"
       kind: photo
       license: Public domain
       license_url: https://creativecommons.org/publicdomain/mark/1.0/
@@ -333,7 +333,7 @@ editions:
     role: Lateral
   - name: Voro
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Voro_González_Marco.JPG?width=240"
+      url: "https://upload.wikimedia.org/wikipedia/commons/2/2d/Voro_Gonz%C3%A1lez_Marco.JPG"
       kind: photo
       license: CC BY-SA 4.0
       license_url: https://creativecommons.org/licenses/by-sa/4.0/
@@ -346,7 +346,7 @@ editions:
     role: Defensa central
   - name: Miroslav Đukić
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Miroslav_Djukic.jpg?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Miroslav_Djukic.jpg/250px-Miroslav_Djukic.jpg"
       kind: photo
       license: CC BY-SA 3.0
       license_url: https://creativecommons.org/licenses/by-sa/3.0/
@@ -363,7 +363,7 @@ editions:
     role: Lateral
   - name: Adolfo Aldana
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Adolfo_Aldana_Torres.jpg?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Adolfo_Aldana_Torres.jpg/250px-Adolfo_Aldana_Torres.jpg"
       kind: photo
       license: CC BY-SA 2.0
       license_url: https://creativecommons.org/licenses/by-sa/2.0/
@@ -376,7 +376,7 @@ editions:
     role: Centrocampista
   - name: Donato
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/DonatoGamadaSilva.jpg?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/DonatoGamadaSilva.jpg/250px-DonatoGamadaSilva.jpg"
       kind: photo
       license: CC0
       license_url: https://creativecommons.org/publicdomain/zero/1.0/
@@ -391,7 +391,7 @@ editions:
     role: Centrocampista
   - name: Javier Manjarín
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Javier_Manjarín.jpg?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Javier_Manjar%C3%ADn.jpg/250px-Javier_Manjar%C3%ADn.jpg"
       kind: photo
       license: CC0
       license_url: https://creativecommons.org/publicdomain/zero/1.0/
@@ -404,7 +404,7 @@ editions:
     role: Delantero
   - name: Bebeto
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Bebeto_cropped.jpg?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Bebeto_cropped.jpg/250px-Bebeto_cropped.jpg"
       kind: photo
       license: CC BY 3.0 br
       license_url: https://creativecommons.org/licenses/by/3.0/br/
@@ -604,7 +604,7 @@ editions:
   lineup:
   - name: José Francisco Molina
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Jose_Francisco_Molina_29abr2007.jpg?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Jose_Francisco_Molina_29abr2007.jpg/250px-Jose_Francisco_Molina_29abr2007.jpg"
       kind: photo
       license: CC BY-SA 2.5 es
       license_url: https://creativecommons.org/licenses/by-sa/2.5/es/
@@ -617,7 +617,7 @@ editions:
     role: Portero
   - name: Lionel Scaloni
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Lionel_Scaloni_Argentina_v_Spain_19_July_2026-239_(cropped).jpg?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Lionel_Scaloni_Argentina_v_Spain_19_July_2026-239_%28cropped%29.jpg/250px-Lionel_Scaloni_Argentina_v_Spain_19_July_2026-239_%28cropped%29.jpg"
       kind: photo
       license: CC BY-SA 4.0
       license_url: https://creativecommons.org/licenses/by-sa/4.0/
@@ -634,7 +634,7 @@ editions:
     role: Defensa central
   - name: Enrique Romero
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Quique_Romero.jpg?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Quique_Romero.jpg/250px-Quique_Romero.jpg"
       kind: photo
       license: CC BY 3.0
       license_url: https://creativecommons.org/licenses/by/3.0/
@@ -647,7 +647,7 @@ editions:
     role: Lateral
   - name: Sergio
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Sergio_González_2.jpg?width=240"
+      url: "https://upload.wikimedia.org/wikipedia/commons/4/45/Sergio_Gonz%C3%A1lez_2.jpg"
       kind: photo
       license: CC BY-SA 4.0
       license_url: https://creativecommons.org/licenses/by-sa/4.0/
@@ -660,7 +660,7 @@ editions:
     role: Centrocampista
   - name: Mauro Silva
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Maurosilva.png?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Maurosilva.png/250px-Maurosilva.png"
       kind: photo
       license: CC BY-SA 4.0
       license_url: https://creativecommons.org/licenses/by-sa/4.0/
@@ -675,7 +675,7 @@ editions:
     role: Centrocampista
   - name: Juan Carlos Valerón
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Carlos_Valerón_20minutos.jpg?width=240"
+      url: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Juan_Carlos_Valer%C3%B3n_20minutos.jpg"
       kind: photo
       license: CC BY-SA 2.1 es
       license_url: https://creativecommons.org/licenses/by-sa/2.1/es/
@@ -690,7 +690,7 @@ editions:
     role: Centrocampista
   - name: Diego Tristán
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Diego_tristan.jpg?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Diego_tristan.jpg/250px-Diego_tristan.jpg"
       kind: photo
       license: CC BY-SA 4.0
       license_url: https://creativecommons.org/licenses/by-sa/4.0/
@@ -818,7 +818,7 @@ editions:
   lineup:
   - name: Songo'o
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/SONGHO_JACQUES_(cropped).jpg?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/SONGHO_JACQUES_%28cropped%29.jpg/250px-SONGHO_JACQUES_%28cropped%29.jpg"
       kind: photo
       license: CC BY-SA 4.0
       license_url: https://creativecommons.org/licenses/by-sa/4.0/
@@ -831,7 +831,7 @@ editions:
     role: Portero
   - name: Manuel Pablo
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Manuel_Pablo_2011.png?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Manuel_Pablo_2011.png/250px-Manuel_Pablo_2011.png"
       kind: photo
       license: CC BY 3.0
       license_url: https://creativecommons.org/licenses/by/3.0/
@@ -846,7 +846,7 @@ editions:
     role: Defensa central
   - name: Romero
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Quique_Romero.jpg?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Quique_Romero.jpg/250px-Quique_Romero.jpg"
       kind: photo
       license: CC BY 3.0
       license_url: https://creativecommons.org/licenses/by/3.0/
@@ -859,7 +859,7 @@ editions:
     role: Lateral
   - name: Donato
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/DonatoGamadaSilva.jpg?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/DonatoGamadaSilva.jpg/250px-DonatoGamadaSilva.jpg"
       kind: photo
       license: CC0
       license_url: https://creativecommons.org/publicdomain/zero/1.0/
@@ -872,7 +872,7 @@ editions:
     role: Centrocampista
   - name: Mauro Silva
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Maurosilva.png?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Maurosilva.png/250px-Maurosilva.png"
       kind: photo
       license: CC BY-SA 4.0
       license_url: https://creativecommons.org/licenses/by-sa/4.0/
@@ -885,7 +885,7 @@ editions:
     role: Centrocampista
   - name: Jokanović
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Slaviša_Jokanović_2022_(cropped).jpg?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Slavi%C5%A1a_Jokanovi%C4%87_2022_%28cropped%29.jpg/250px-Slavi%C5%A1a_Jokanovi%C4%87_2022_%28cropped%29.jpg"
       kind: photo
       license: CC BY-SA 3.0
       license_url: https://creativecommons.org/licenses/by-sa/3.0/
@@ -900,7 +900,7 @@ editions:
     role: Centrocampista
   - name: Djalminha
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Djalminha2.jpg?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Djalminha2.jpg/250px-Djalminha2.jpg"
       kind: photo
       license: CC0
       license_url: https://creativecommons.org/publicdomain/zero/1.0/
@@ -915,7 +915,7 @@ editions:
     role: Delantero
   - name: Pauleta
     photo:
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Pedro_Pauleta_2012.jpg?width=240"
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Pedro_Pauleta_2012.jpg/250px-Pedro_Pauleta_2012.jpg"
       kind: photo
       license: CC BY-SA 3.0
       license_url: https://creativecommons.org/licenses/by-sa/3.0/
@@ -1032,15 +1032,17 @@ editions:
   squad: []
   lineup: []
   media:
-  - url: https://scdn.ovixia.app/images/scn1tr4b/production/ce3e9e17f141e332d57386903eba52568c0d964f-4096x1365.jpg
+  - url: https://rfef.es/sites/default/files/styles/large/public/rcdfuenlabr_207.jpg.webp?itok=fE4sXF4k&cb=3940b29a
     kind: photo
-    caption: El trofeo del Concurso España de 1912.
-    license: Todos los derechos reservados (RC Deportivo)
-    author: RC Deportivo
-    credit: RC Deportivo
-    source_url: https://www.rcdeportivo.es/es/trofeos
-    origin: club_official
-    verified_at: '2026-12-09'
+    width: 847
+    height: 564
+    caption: La RFEF entrega al RC Deportivo el trofeo del Concurso España de 1912, el 8 de abril de 2023.
+    license: Uso editorial de la RFEF (sin licencia de reutilización)
+    author: RFEF
+    credit: © RFEF
+    source_url: https://rfef.es/es/noticias/la-rfef-entrega-al-rc-deportivo-el-trofeo-del-concurso-espana-de-1912
+    origin: press
+    verified_at: '2026-12-10'
     status: verified
   note: La RFEF reconoció el título el 25 de marzo de 2023.
   provenance:

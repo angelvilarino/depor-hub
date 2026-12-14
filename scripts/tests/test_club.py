@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 
 import pytest
+import yaml
 from PIL import Image
 from pydantic import ValidationError
 
@@ -23,6 +24,7 @@ from depor_hub.club import (
     sorted_seasons,
     thumbnail_image,
 )
+from depor_hub.club_extra import collect_media_candidates
 
 ROOT = Path(__file__).resolve().parents[2]
 MANUAL = ROOT / "data" / "manual"
@@ -288,23 +290,47 @@ def test_season_contract_rejects_invalid_format():
 
 def test_every_declared_image_has_a_local_source_and_a_file():
     club = real_club()
+    raw = yaml.safe_load((MANUAL / "club_images.yml").read_text(encoding="utf-8"))
     sources = load_image_sources(MANUAL / "club_images.yml")
+    generated = raw.get("generated") or {}
+    assert isinstance(generated, dict)
     declared = {crest.image for crest in club.crests if crest.image}
     declared |= {kit.image for season in club.kits for kit in season.kits if kit.image}
-    assert declared == set(sources)
+    assert declared == set(sources) | set(generated)
+    assert set(sources).isdisjoint(generated)
+    assert len(sources) == 15
+    assert len(generated) == 43
     for relative_path in declared:
         assert (ROOT / "data" / "public" / "v1" / relative_path).exists()
+    for relative_path, item in generated.items():
+        assert relative_path.endswith(".svg"), relative_path
+        assert item.get("source"), relative_path
+        assert "url" not in item, relative_path
+
+
+def test_generated_illustrations_are_only_probed_as_local_files():
+    raw = yaml.safe_load((MANUAL / "club_images.yml").read_text(encoding="utf-8"))
+    generated = raw.get("generated") or {}
+    candidates = collect_media_candidates(
+        MANUAL / "club.yml", club_images_path=MANUAL / "club_images.yml"
+    )
+    by_path = {item["path"]: item for item in candidates if item.get("path")}
+    for relative_path in generated:
+        candidate = by_path[relative_path]
+        assert candidate["url"] is None
+        assert candidate["kind"] == "photo"
 
 
 def test_coverage_report_lists_the_current_season():
     report = kits_coverage(real_club())
     assert "Temporadas documentadas: 42" in report
-    assert "Fotos verificadas con crédito visible: 3" in report
-    assert "Ilustraciones de respaldo SVG: 41" in report
+    assert "Fotos verificadas: 39" in report
+    assert "Ilustraciones de respaldo SVG: 5" in report
     assert "| 1987-88 | home | Gilcor / Rafrei | — | foto verificada |" in report
     assert "| 1999-00 | home | Adidas | Feiraco | foto verificada |" in report
     assert "| 2026-27 | home | Nike | Estrella Galicia | foto verificada |" in report
-    assert "| 2026-27 | away | Nike | Estrella Galicia | ilustración SVG |" in report
+    assert "| 2026-27 | away | Nike | Estrella Galicia | foto verificada |" in report
+    assert "| 1986-87 | home | Gilcor | La Coruña Despega | ilustración SVG |" in report
 
 
 def test_historical_kit_photos_have_verified_sources_and_svg_fallbacks():
@@ -326,6 +352,30 @@ def test_historical_kit_photos_have_verified_sources_and_svg_fallbacks():
         assert kit.media.author == "Magno2002"
         assert kit.media.source_url == source_url
         assert kit.image is not None and kit.image.endswith(".svg")
+
+
+def test_kits_photo_candidates_match_published_verified_media():
+    """Las fotos aplicadas a club.yml deben estar trazadas en kits_photos.yml."""
+    club = real_club()
+    entries = yaml.safe_load((MANUAL / "kits_photos.yml").read_text(encoding="utf-8"))["kits"]
+    assert len(entries) == 44
+    by_key = {(entry["season"], entry["type"]): entry for entry in entries}
+    for season in club.kits:
+        for kit in season.kits:
+            entry = by_key[(season.season, kit.type)]
+            verified = (
+                kit.media is not None
+                and kit.media.kind == "photo"
+                and kit.media.status == "verified"
+            )
+            if verified:
+                assert entry["status"] == "verified"
+                assert entry["url"] == kit.media.url
+                assert entry.get("credit")
+                assert entry.get("source_url")
+                assert entry.get("license")
+            else:
+                assert entry["status"] == "missing"
 
 
 def test_normalize_crest_trims_padding_and_keeps_alpha():

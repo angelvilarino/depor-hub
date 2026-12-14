@@ -85,7 +85,7 @@ def test_seven_official_titles_have_stable_slug_and_media():
     for edition in official:
         assert edition.headline, edition.slug
         assert edition.media, edition.slug
-        assert edition.media[0].origin == "club_official"
+        assert edition.media[0].origin in {"club_official", "press"}
         assert edition.detail_slug, edition.slug
         if edition.highlights_video_id:
             assert len(edition.highlights_video_id) == 11

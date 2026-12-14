@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T16:11:22Z",
+  "updatedAt": "2026-12-12T12:35:56Z",
   "editions": [
     {
       "slug": "liga-1999-2000",
@@ -55,7 +55,7 @@
           "shirtNumber": 1,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SONGHO_JACQUES_(cropped).jpg?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/SONGHO_JACQUES_%28cropped%29.jpg/250px-SONGHO_JACQUES_%28cropped%29.jpg",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -83,7 +83,7 @@
           "shirtNumber": 2,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manuel_Pablo_2011.png?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Manuel_Pablo_2011.png/250px-Manuel_Pablo_2011.png",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -120,7 +120,7 @@
           "shirtNumber": 20,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DonatoGamadaSilva.jpg?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/DonatoGamadaSilva.jpg/250px-DonatoGamadaSilva.jpg",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -148,7 +148,7 @@
           "shirtNumber": 3,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Quique_Romero.jpg?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Quique_Romero.jpg/250px-Quique_Romero.jpg",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -185,7 +185,7 @@
           "shirtNumber": 8,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Djalminha2.jpg?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Djalminha2.jpg/250px-Djalminha2.jpg",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -222,7 +222,7 @@
           "shirtNumber": 6,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurosilva.png?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Maurosilva.png/250px-Maurosilva.png",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -250,7 +250,7 @@
           "shirtNumber": 24,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Slaviša_Jokanović_2022_(cropped).jpg?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Slavi%C5%A1a_Jokanovi%C4%87_2022_%28cropped%29.jpg/250px-Slavi%C5%A1a_Jokanovi%C4%87_2022_%28cropped%29.jpg",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -278,7 +278,7 @@
           "shirtNumber": 7,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Roy_Makaay_001.jpg?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Roy_Makaay_001.jpg/250px-Roy_Makaay_001.jpg",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -631,7 +631,7 @@
           "shirtNumber": null,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Voro_González_Marco.JPG?width=240",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Voro_Gonz%C3%A1lez_Marco.JPG",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -659,7 +659,7 @@
           "shirtNumber": null,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Miroslav_Djukic.jpg?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Miroslav_Djukic.jpg/250px-Miroslav_Djukic.jpg",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -705,7 +705,7 @@
           "shirtNumber": null,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolfo_Aldana_Torres.jpg?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Adolfo_Aldana_Torres.jpg/250px-Adolfo_Aldana_Torres.jpg",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -733,7 +733,7 @@
           "shirtNumber": null,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DonatoGamadaSilva.jpg?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/DonatoGamadaSilva.jpg/250px-DonatoGamadaSilva.jpg",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -770,7 +770,7 @@
           "shirtNumber": null,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Javier_Manjarín.jpg?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Javier_Manjar%C3%ADn.jpg/250px-Javier_Manjar%C3%ADn.jpg",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -798,7 +798,7 @@
           "shirtNumber": null,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bebeto_cropped.jpg?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Bebeto_cropped.jpg/250px-Bebeto_cropped.jpg",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -1201,7 +1201,7 @@
           "shirtNumber": null,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jose_Francisco_Molina_29abr2007.jpg?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Jose_Francisco_Molina_29abr2007.jpg/250px-Jose_Francisco_Molina_29abr2007.jpg",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -1229,7 +1229,7 @@
           "shirtNumber": null,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lionel_Scaloni_Argentina_v_Spain_19_July_2026-239_(cropped).jpg?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Lionel_Scaloni_Argentina_v_Spain_19_July_2026-239_%28cropped%29.jpg/250px-Lionel_Scaloni_Argentina_v_Spain_19_July_2026-239_%28cropped%29.jpg",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -1275,7 +1275,7 @@
           "shirtNumber": null,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Quique_Romero.jpg?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Quique_Romero.jpg/250px-Quique_Romero.jpg",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -1303,7 +1303,7 @@
           "shirtNumber": null,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sergio_González_2.jpg?width=240",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Sergio_Gonz%C3%A1lez_2.jpg",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -1331,7 +1331,7 @@
           "shirtNumber": null,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurosilva.png?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Maurosilva.png/250px-Maurosilva.png",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -1368,7 +1368,7 @@
           "shirtNumber": null,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Carlos_Valerón_20minutos.jpg?width=240",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Juan_Carlos_Valer%C3%B3n_20minutos.jpg",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -1405,7 +1405,7 @@
           "shirtNumber": null,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diego_tristan.jpg?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Diego_tristan.jpg/250px-Diego_tristan.jpg",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -1610,7 +1610,7 @@
           "shirtNumber": null,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SONGHO_JACQUES_(cropped).jpg?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/SONGHO_JACQUES_%28cropped%29.jpg/250px-SONGHO_JACQUES_%28cropped%29.jpg",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -1638,7 +1638,7 @@
           "shirtNumber": null,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manuel_Pablo_2011.png?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Manuel_Pablo_2011.png/250px-Manuel_Pablo_2011.png",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -1675,7 +1675,7 @@
           "shirtNumber": null,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Quique_Romero.jpg?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Quique_Romero.jpg/250px-Quique_Romero.jpg",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -1703,7 +1703,7 @@
           "shirtNumber": null,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DonatoGamadaSilva.jpg?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/DonatoGamadaSilva.jpg/250px-DonatoGamadaSilva.jpg",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -1731,7 +1731,7 @@
           "shirtNumber": null,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurosilva.png?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Maurosilva.png/250px-Maurosilva.png",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -1759,7 +1759,7 @@
           "shirtNumber": null,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Slaviša_Jokanović_2022_(cropped).jpg?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Slavi%C5%A1a_Jokanovi%C4%87_2022_%28cropped%29.jpg/250px-Slavi%C5%A1a_Jokanovi%C4%87_2022_%28cropped%29.jpg",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -1796,7 +1796,7 @@
           "shirtNumber": null,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Djalminha2.jpg?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Djalminha2.jpg/250px-Djalminha2.jpg",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -1833,7 +1833,7 @@
           "shirtNumber": null,
           "photoUrl": null,
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pedro_Pauleta_2012.jpg?width=240",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Pedro_Pauleta_2012.jpg/250px-Pedro_Pauleta_2012.jpg",
             "kind": "photo",
             "width": null,
             "height": null,
@@ -2016,18 +2016,18 @@
       "squadProvenance": null,
       "media": [
         {
-          "url": "https://scdn.ovixia.app/images/scn1tr4b/production/ce3e9e17f141e332d57386903eba52568c0d964f-4096x1365.jpg",
+          "url": "https://rfef.es/sites/default/files/styles/large/public/rcdfuenlabr_207.jpg.webp?itok=fE4sXF4k&cb=3940b29a",
           "kind": "photo",
-          "width": null,
-          "height": null,
-          "caption": "El trofeo del Concurso España de 1912.",
-          "license": "Todos los derechos reservados (RC Deportivo)",
+          "width": 847,
+          "height": 564,
+          "caption": "La RFEF entrega al RC Deportivo el trofeo del Concurso España de 1912, el 8 de abril de 2023.",
+          "license": "Uso editorial de la RFEF (sin licencia de reutilización)",
           "licenseUrl": null,
-          "author": "RC Deportivo",
-          "credit": "RC Deportivo",
-          "sourceUrl": "https://www.rcdeportivo.es/es/trofeos",
-          "origin": "club_official",
-          "verifiedAt": "2026-12-09",
+          "author": "RFEF",
+          "credit": "© RFEF",
+          "sourceUrl": "https://rfef.es/es/noticias/la-rfef-entrega-al-rc-deportivo-el-trofeo-del-concurso-espana-de-1912",
+          "origin": "press",
+          "verifiedAt": "2026-12-10",
           "status": "verified",
           "youtubeId": null,
           "channel": null,

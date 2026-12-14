@@ -645,6 +645,17 @@
           ],
           "default": null
         },
+        "heroImage": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MediaRef"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
         "iconicMatches": {
           "items": {
             "$ref": "#/$defs/RivalryMeeting"
@@ -657,6 +668,20 @@
             "$ref": "#/$defs/MediaRef"
           },
           "title": "Media",
+          "type": "array"
+        },
+        "moments": {
+          "items": {
+            "$ref": "#/$defs/RivalryMoment"
+          },
+          "title": "Moments",
+          "type": "array"
+        },
+        "players": {
+          "items": {
+            "$ref": "#/$defs/RivalryPlayer"
+          },
+          "title": "Players",
           "type": "array"
         },
         "provenance": {
@@ -928,6 +953,146 @@
         "awayGoals"
       ],
       "title": "RivalryMeeting",
+      "type": "object"
+    },
+    "RivalryMoment": {
+      "additionalProperties": false,
+      "description": "Una imagen, portada o v\u00eddeo de la galer\u00eda \u00abMomentos de derbi\u00bb.",
+      "properties": {
+        "caption": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Caption"
+        },
+        "media": {
+          "$ref": "#/$defs/MediaRef"
+        },
+        "provenance": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Provenance"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "status": {
+          "default": "pending_verification",
+          "enum": [
+            "verified",
+            "pending_verification"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "media"
+      ],
+      "title": "RivalryMoment",
+      "type": "object"
+    },
+    "RivalryPlayer": {
+      "additionalProperties": false,
+      "description": "Protagonista del derbi: retrato real enlazado, nunca inventado.\n\n`photo_url` es el enlace directo que pinta la tarjeta; `photo` conserva la\nficha completa (autor, licencia y origen) para \u00abFuentes y cr\u00e9ditos\u00bb. La app\ncae a las iniciales si la imagen no existe o falla.",
+      "properties": {
+        "club": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Club"
+        },
+        "era": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Era"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        },
+        "photo": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MediaRef"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "photoUrl": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Photourl"
+        },
+        "provenance": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Provenance"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "status": {
+          "default": "pending_verification",
+          "enum": [
+            "verified",
+            "pending_verification"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "RivalryPlayer",
       "type": "object"
     },
     "RivalryStadium": {

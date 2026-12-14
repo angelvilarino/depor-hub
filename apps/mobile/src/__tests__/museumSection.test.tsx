@@ -91,22 +91,42 @@ describe('Museo (MuseoSection)', () => {
     expect(screen.queryByText('Cerrado')).toBeNull();
   });
 
-  it('deriva trofeos de titles.json y navega a /club/titulos al pulsar', async () => {
-    const clubWithTrophies: ClubT = {
-      ...baseClub,
-      museum: {
-        ...baseClub.museum!,
-        trophyEditions: [{ competition: 'Primera División', year: 2000 }],
-      },
-    };
-    await render(<MuseoSection club={clubWithTrophies} />);
+  it('deriva los siete trofeos de titles.json y navega a su ficha', async () => {
+    await render(<MuseoSection club={baseClub} />);
 
     expect(screen.getByTestId('museum-trophies-section')).toBeTruthy();
+    expect(screen.getByText('Sala de trofeos')).toBeTruthy();
+    expect(screen.getByText(/7 TÍTULOS OFICIALES/i)).toBeTruthy();
+    for (const slug of [
+      'liga-1999-2000',
+      'copa-del-rey-1995',
+      'copa-del-rey-2002',
+      'supercopa-1995',
+      'supercopa-2000',
+      'supercopa-2002',
+      'concurso-espana-1912',
+    ]) {
+      expect(screen.getByTestId(`museum-trophy-${slug}`)).toBeTruthy();
+    }
+
     await fireEvent.press(screen.getByRole('button', { name: 'Primera División 2000' }));
     expect(mockPush).toHaveBeenCalledWith({
-      pathname: '/club/titulos',
-      params: { competition: 'Primera División', year: '2000' },
+      pathname: '/club/titulo/[slug]',
+      params: { slug: 'liga-1999-2000' },
     });
+  });
+
+  it('usa una ilustración neutra cuando un trofeo no tiene foto', async () => {
+    mockUseTitles.mockReturnValue({
+      data: {
+        ...titlesData,
+        editions: titlesData.editions.map((edition) => ({ ...edition, media: [] })),
+      },
+    });
+    await render(<MuseoSection club={baseClub} />);
+
+    expect(screen.getByTestId('museum-trophies-section')).toBeTruthy();
+    expect(screen.getAllByTestId('museum-trophy-fallback')).toHaveLength(7);
   });
 
   it('renderiza salas, chips con fallback literal, piezas con modal y pending_verification', async () => {

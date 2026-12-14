@@ -684,6 +684,7 @@ export const Stadium = z.object({
   zones: z.array(StadiumZone).default([]),
   services: z.array(StadiumService).default([]),
   gallery: z.array(StadiumGalleryItem).default([]),
+  plan: MediaRef.nullable().default(null),
   planUrl: optionalNull(),
 });
 
@@ -1125,6 +1126,24 @@ export const RivalryFact = z.object({
   provenance: Provenance,
 });
 
+export const RivalryPlayer = z.object({
+  name: z.string(),
+  photoUrl: optionalNull(),
+  photo: MediaRef.nullable().default(null),
+  club: optionalNull(),
+  era: optionalNull(),
+  note: optionalNull(),
+  status: DataStatus.default('pending_verification'),
+  provenance: Provenance.nullable().default(null),
+});
+
+export const RivalryMoment = z.object({
+  media: MediaRef,
+  caption: optionalNull(),
+  status: DataStatus.default('pending_verification'),
+  provenance: Provenance.nullable().default(null),
+});
+
 export const RivalryDetail = z.object({
   rival: z.string(),
   rivalBdfutbolId: optionalNull(),
@@ -1139,6 +1158,9 @@ export const RivalryDetail = z.object({
   sharedPeople: z.array(SharedPerson).default([]),
   facts: z.array(RivalryFact).default([]),
   media: z.array(MediaRef).default([]),
+  heroImage: MediaRef.nullable().default(null),
+  players: z.array(RivalryPlayer).default([]),
+  moments: z.array(RivalryMoment).default([]),
   provenance: Provenance,
 });
 
@@ -1401,6 +1423,8 @@ export type RivalryDetailT = z.infer<typeof RivalryDetail>;
 export type RivalriesT = z.infer<typeof Rivalries>;
 export type RivalryMeetingT = z.infer<typeof RivalryMeeting>;
 export type RivalryFactT = z.infer<typeof RivalryFact>;
+export type RivalryPlayerT = z.infer<typeof RivalryPlayer>;
+export type RivalryMomentT = z.infer<typeof RivalryMoment>;
 export type RivalryTeamT = z.infer<typeof RivalryTeam>;
 export type RivalryColorT = z.infer<typeof RivalryColor>;
 export type RivalryStadiumT = z.infer<typeof RivalryStadium>;

@@ -185,7 +185,7 @@ describe('pestaña Club', () => {
     expect(kits.every((kit) => Boolean(kit.image) || kit.colors.length > 0)).toBe(true);
     expect(
       kits.filter((kit) => kit.media?.kind === 'photo' && kit.media.status === 'verified'),
-    ).toHaveLength(3);
+    ).toHaveLength(39);
   });
 
   it('renders a verified historical shirt photo without visible credit and keeps the SVG fallback', async () => {
@@ -202,6 +202,10 @@ describe('pestaña Club', () => {
     expect(
       screen.queryByLabelText('Crédito de imagen: Magno2002 / Wikimedia Commons · Magno2002 · CC0'),
     ).toBeNull();
+
+    await fireEvent.press(screen.getByLabelText('Ver foto de 1999-00 · Primera equipación'));
+    await waitFor(() => expect(screen.getByTestId('kit-photo-viewer')).toBeTruthy());
+    await fireEvent.press(screen.getByRole('button', { name: 'Cerrar' }));
 
     fireEvent(image, 'onError', { nativeEvent: { error: 'network' } });
     await waitFor(() => {
@@ -309,9 +313,35 @@ describe('secciones del Club', () => {
         'Crédito de imagen: Foto de producto: Deportienda · Derechos reservados',
       ),
     ).toBeNull();
+
+    // La barra de décadas filtra y se apaga al volver a pulsar el chip activo.
+    await fireEvent.press(screen.getByRole('button', { name: '1980s' }));
+    expect(screen.getByRole('button', { name: '1980s' }).props.accessibilityState).toEqual({
+      selected: true,
+    });
+    expect(screen.queryByText('2026-27')).toBeNull();
+    expect(screen.getByText('1989-90')).toBeTruthy();
     expect(screen.getAllByText('Ilustración').length).toBeGreaterThan(0);
 
-    fireEvent.press(screen.getByLabelText('Ir a la década de 1980s'));
+    await fireEvent.press(screen.getByRole('button', { name: '1980s' }));
+    expect(screen.getByRole('button', { name: '1980s' }).props.accessibilityState).toEqual({
+      selected: false,
+    });
+    expect(screen.getByText('2026-27')).toBeTruthy();
+
+    // La barra de tipos también vuelve a «Todas» al desactivar el chip.
+    await fireEvent.press(screen.getByRole('button', { name: 'Segunda equipación' }));
+    expect(screen.queryByTestId('kit-2026-27-home-image')).toBeNull();
+    expect(screen.getByTestId('kit-2026-27-away-image')).toBeTruthy();
+    await fireEvent.press(screen.getByRole('button', { name: 'Todas' }));
+    expect(screen.getByTestId('kit-2026-27-home-image')).toBeTruthy();
+
+    // Una combinación sin resultados conserva las barras para poder limpiarla.
+    await fireEvent.press(screen.getByRole('button', { name: 'Tercera equipación' }));
+    await fireEvent.press(screen.getByRole('button', { name: '1980s' }));
+    await waitFor(() => expect(screen.getByText('No hay equipaciones documentadas.')).toBeTruthy());
+    expect(screen.getByRole('button', { name: 'Todas' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Todas las décadas' })).toBeTruthy();
   });
 
   it('muestra marcador de sustitución cuando una equipación no tiene imagen', async () => {
@@ -336,7 +366,7 @@ describe('secciones del Club', () => {
     ).toBeGreaterThan(0);
   });
 
-  it('muestra el aforo verificado, su fuente, la historia y abre el mapa nativo', async () => {
+  it('muestra el aforo verificado, el plano, la historia y abre el mapa nativo', async () => {
     mockParams = { section: 'estadio' };
     mockReducedMotion = true;
     const linking = jest.spyOn(Linking, 'openURL').mockResolvedValue(undefined);
@@ -344,47 +374,56 @@ describe('secciones del Club', () => {
 
     expect(screen.getByLabelText('32.490 espectadores')).toBeTruthy();
     expect(screen.getByText('32.490')).toBeTruthy();
-    expect(screen.getByText('Fuente oficial · Confianza: contrastado')).toBeTruthy();
+    expect(screen.queryByText(/Fuente oficial/)).toBeNull();
     expect(screen.getAllByText('1944').length).toBeGreaterThan(0);
     expect(screen.getByText('Inauguración de Riazor')).toBeTruthy();
     expect(screen.queryByText('Cifras alternativas publicadas')).toBeNull();
+    expect(screen.getByTestId('estadio-hero')).toBeTruthy();
+    expect(screen.getByTestId('estadio-plan-image')).toBeTruthy();
+    expect(
+      screen.getByLabelText('Placa conmemorativa de la construcción y ampliaciones del estadio.'),
+    ).toBeTruthy();
+    expect(screen.getByLabelText('Monumento a la Copa del Mundo de 1982.')).toBeTruthy();
 
-    fireEvent.press(screen.getAllByRole('button', { name: 'Cómo llegar' })[0]!);
+    fireEvent.press(screen.getByRole('button', { name: 'Cómo llegar' }));
     await waitFor(() => expect(linking).toHaveBeenCalled());
     expect(String(linking.mock.calls[0]?.[0])).toContain('maps.apple.com');
     linking.mockRestore();
   });
 
-  it('abre la ficha de una grada desde el plano, lista servicios y filtra la galería', async () => {
+  it('lista servicios, filtra la galería y abre el visor a pantalla completa', async () => {
     mockParams = { section: 'estadio' };
     mockReducedMotion = true;
     await render(<ClubSectionScreen />);
 
-    expect(screen.getByTestId('estadio-plan-zone-tribuna-superior')).toBeTruthy();
-    fireEvent.press(screen.getAllByLabelText('Abrir la grada Tribuna superior')[0]!);
-    await waitFor(() => expect(screen.getByTestId('estadio-zone-sheet')).toBeTruthy());
-    expect(screen.getByText('Grada superior')).toBeTruthy();
-    fireEvent.press(screen.getByTestId('detail-sheet-close'));
-    await waitFor(() => expect(screen.queryByTestId('estadio-zone-sheet')).toBeNull());
-
+    expect(screen.getByTestId('estadio-plan-image')).toBeTruthy();
+    expect(screen.queryByTestId('estadio-zone-sheet')).toBeNull();
     expect(screen.getByText('Vestuarios')).toBeTruthy();
     expect(screen.getByText('AsistiDÉ')).toBeTruthy();
+    expect(screen.getByTestId('estadio-gallery')).toBeTruthy();
+    expect(screen.getByTestId('carousel-counter')).toHaveTextContent('1/13');
 
-    expect(
-      screen.getByLabelText('Ver imagen ampliada de Vestuario del primer equipo.'),
-    ).toBeTruthy();
     fireEvent.press(screen.getAllByText('Césped').at(-1)!);
     await waitFor(() =>
       expect(
-        screen.queryByLabelText('Ver imagen ampliada de Vestuario del primer equipo.'),
-      ).toBeNull(),
+        screen.getByLabelText('Ver imagen ampliada de Partido nocturno en Riazor.'),
+      ).toBeTruthy(),
     );
     expect(
-      screen.getByLabelText('Ver imagen ampliada de Partido nocturno en Riazor.'),
-    ).toBeTruthy();
+      screen.queryByLabelText('Ver imagen ampliada de Vestuario del primer equipo.'),
+    ).toBeNull();
     fireEvent.press(screen.getByLabelText('Ver imagen ampliada de Partido nocturno en Riazor.'));
     await waitFor(() => expect(screen.getByTestId('club-photo-fullscreen-viewer')).toBeTruthy());
     expect(screen.getByText('Partido nocturno en Riazor.')).toBeTruthy();
+  });
+
+  it('muestra un marcador honesto si el plano oficial no carga', async () => {
+    mockParams = { section: 'estadio' };
+    await render(<ClubSectionScreen />);
+
+    await fireEvent(screen.getByTestId('estadio-plan-image'), 'error', { nativeEvent: {} });
+    expect(screen.getByTestId('estadio-plan-fallback')).toBeTruthy();
+    expect(screen.getByText('No se ha podido cargar el plano oficial.')).toBeTruthy();
   });
 
   it('presenta cifras alternativas solo si incluyen fuente', async () => {
@@ -695,12 +734,25 @@ describe('secciones del Club', () => {
     // Cabecera y carrusel: el derbi abre la pantalla y queda seleccionado.
     expect(screen.getByText('La rivalidad en números')).toBeTruthy();
     expect(screen.getByText('133 partidos oficiales')).toBeTruthy();
+    // El balance usa StatPills con G/E/P y etiqueta accesible completa.
+    expect(screen.getByLabelText('133 partidos jugados')).toBeTruthy();
+    expect(screen.getByLabelText('49 victorias')).toBeTruthy();
+    expect(screen.getByLabelText('32 empates')).toBeTruthy();
+    expect(screen.getByLabelText('52 derrotas')).toBeTruthy();
+    expect(screen.getByText('Protagonistas')).toBeTruthy();
+    expect(screen.getAllByText('Diego Tristán').length).toBeGreaterThan(0);
+    expect(screen.getByText('Momentos de derbi')).toBeTruthy();
+    expect(screen.getByText('Documento')).toBeTruthy();
     expect(screen.getByText('Partidos míticos')).toBeTruthy();
     expect(screen.getByText('Últimos cinco cruces')).toBeTruthy();
     expect(screen.getByText('Goleadores históricos')).toBeTruthy();
-    expect(screen.getByText('Vistieron ambos escudos')).toBeTruthy();
     expect(screen.getByText('Sabías que…')).toBeTruthy();
-    expect(screen.getByText('Galería')).toBeTruthy();
+    // La foto de cabecera del derbi se pinta con su pie accesible.
+    expect(screen.getByLabelText(/Unha xogada do derbi/)).toBeTruthy();
+    // Los cinco últimos cruces conservan ambos escudos.
+    const lastFive = screen.getAllByTestId('rivalry-last-five-card');
+    expect(lastFive.length).toBe(5);
+    expect(within(lastFive[0]!).getAllByTestId('team-crest')).toHaveLength(2);
     // La procedencia y el balance comparten la misma ficha de BDFutbol: el pie
     // deduplica el enlace y no repite claves de React.
     expect(screen.getAllByRole('link', { name: /^Abrir la fuente:/ })).toHaveLength(1);
@@ -741,6 +793,40 @@ describe('secciones del Club', () => {
     expect(screen.queryByTestId('video-player-webview')).toBeNull();
     expect(screen.queryByText('youtube-nocookie.com')).toBeNull();
     expect(screen.getAllByTestId('team-crest').length).toBeGreaterThan(0);
+  });
+
+  it('cae a las iniciales cuando un protagonista no tiene foto', async () => {
+    mockParams = { section: 'rivalidades' };
+    const withoutPhoto = rivalriesData.rivalries.map(
+      (rivalry: { players: Record<string, unknown>[] }, index: number) =>
+        index === 0
+          ? {
+              ...rivalry,
+              players: rivalry.players.map((player, playerIndex) =>
+                playerIndex === 0 ? { ...player, photoUrl: null, photo: null } : player,
+              ),
+            }
+          : rivalry,
+    );
+    mockUseRivalries.mockReturnValue(query({ ...rivalriesData, rivalries: withoutPhoto }));
+    await render(<ClubSectionScreen />);
+
+    expect(screen.getByTestId('rivalry-player-fallback')).toBeTruthy();
+    expect(screen.getByText('DT')).toBeTruthy();
+  });
+
+  it('cae a las iniciales cuando la foto de un protagonista falla al cargar', async () => {
+    mockParams = { section: 'rivalidades' };
+    await render(<ClubSectionScreen />);
+
+    expect(screen.queryByTestId('rivalry-player-fallback')).toBeNull();
+    fireEvent(screen.getByTestId('rivalry-player-photo-Diego Tristán'), 'onError', {
+      nativeEvent: { error: 'network' },
+    });
+    await waitFor(() => {
+      expect(screen.getByTestId('rivalry-player-fallback')).toBeTruthy();
+      expect(screen.getByText('DT')).toBeTruthy();
+    });
   });
 });
 

@@ -11,18 +11,20 @@ export function StatPill({
   value,
   icon,
   tone = 'neutral',
+  accessibilityLabel,
 }: {
   label: string;
   value: string | number;
   icon?: IconName;
   tone?: 'neutral' | 'accent';
+  accessibilityLabel?: string;
 }) {
   const { colors } = useTheme();
   const accent = tone === 'accent';
   return (
     <View
       accessible
-      accessibilityLabel={`${label}: ${value}`}
+      accessibilityLabel={accessibilityLabel ?? `${label}: ${value}`}
       style={[
         styles.pill,
         {

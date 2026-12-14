@@ -2,7 +2,8 @@
 #
 # `club.yml` conserva la lista breve que ya usa la app. Este fichero añade
 # narrativa, identidad visual del rival, cruces icónicos, goleadores, personas
-# compartidas, curiosidades y galería. El comando
+# compartidas, curiosidades, galería, foto de cabecera, protagonistas con
+# retrato y «Momentos de derbi». El comando
 # `python -m depor_hub.cli club rivalries` rellena `head_to_head` desde
 # BDFutbol con PoliteClient (caché, robots.txt y 1 s/host) y publica
 # `rivalries.json`; nunca modifica este YAML.
@@ -334,6 +335,206 @@ rivalries:
     origin: commons
     verified_at: '2026-12-01'
     status: verified
+  hero_image:
+    url: https://upload.wikimedia.org/wikipedia/commons/9/9b/Partido_Celta_Depor.jpg
+    kind: photo
+    width: 914
+    height: 600
+    caption: Unha xogada do derbi Celta-Deportivo en Balaídos (27 de outubro de 2012)
+    license: CC BY-SA 3.0
+    license_url: https://creativecommons.org/licenses/by-sa/3.0
+    author: Zelia García
+    credit: Wikimedia Commons
+    source_url: https://commons.wikimedia.org/wiki/File:Partido_Celta_Depor.jpg
+    origin: commons
+    verified_at: '2026-12-14'
+    status: verified
+  players:
+  - name: Diego Tristán
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/f/fa/DiegoTrist%C3%A1n.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/f/fa/DiegoTrist%C3%A1n.jpg
+      kind: photo
+      width: 130
+      height: 319
+      caption: null
+      license: Public domain
+      license_url: null
+      author: Egghead06
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:DiegoTrist%C3%A1n.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Dépor
+    era: 2000–2006
+    note: 5 goles en el derbi
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:DiegoTrist%C3%A1n.jpg
+  - name: Joselu
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/3/3b/Joselu%2C_16_September_2024.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/3/3b/Joselu%2C_16_September_2024.jpg
+      kind: photo
+      width: 573
+      height: 722
+      caption: null
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0
+      author: SonoGrazy
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Joselu,_16_September_2024.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Ambos
+    era: 2009–2017
+    note: Celta 2009-10 · Dépor 2016-17
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Joselu,_16_September_2024.jpg
+  - name: Michael Krohn-Dehli
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/e/e9/Krohn-Dehli.JPG
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e9/Krohn-Dehli.JPG
+      kind: photo
+      width: 323
+      height: 412
+      caption: null
+      license: CC BY-SA 3.0
+      license_url: https://creativecommons.org/licenses/by-sa/3.0
+      author: Dmitry Neimyrok
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Krohn-Dehli.JPG
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Celta
+    era: 2012–2015
+    note: También jugó en el Dépor (2018-19)
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Krohn-Dehli.JPG
+  - name: Luis Otero
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/d/d7/Luis_Otero%2C_1925.png
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d7/Luis_Otero%2C_1925.png
+      kind: photo
+      width: 410
+      height: 628
+      caption: null
+      license: CC0
+      license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+      author: Augusto Portela
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Luis_Otero,_1925.png
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Ambos
+    era: 1923–1930
+    note: Celta 1923-24 · Dépor 1924-30
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Luis_Otero,_1925.png
+  moments:
+  - media:
+      url: https://upload.wikimedia.org/wikipedia/commons/6/65/Partido_Celta_Depor_2.jpg
+      kind: photo
+      width: 796
+      height: 600
+      caption: Celebración do gol do Deportivo no derbi de 2012
+      license: CC BY-SA 3.0
+      license_url: https://creativecommons.org/licenses/by-sa/3.0
+      author: Zelia García
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Partido_Celta_Depor_2.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    caption: Celebración do gol do Deportivo no derbi de 2012
+    status: verified
+    provenance:
+      source: Wikimedia Commons
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Partido_Celta_Depor_2.jpg
+  - media:
+      url: https://upload.wikimedia.org/wikipedia/commons/5/5d/Entrada_Celta_-_Deportivo%2C_Bala%C3%ADdos_11-11-1995.jpg
+      kind: document
+      width: 1280
+      height: 677
+      caption: Entrada del derbi del 11 de noviembre de 1995 en Balaídos
+      license: Public domain
+      license_url: null
+      author: Fábrica Nacional de Moneda y Timbre
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Entrada_Celta_-_Deportivo,_Bala%C3%ADdos_11-11-1995.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    caption: Entrada del derbi del 11 de noviembre de 1995 en Balaídos
+    status: verified
+    provenance:
+      source: Wikimedia Commons
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Entrada_Celta_-_Deportivo,_Bala%C3%ADdos_11-11-1995.jpg
+  - media:
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Bus_del_Depor_en_Coruxo_%28Vigo%29.jpg/1280px-Bus_del_Depor_en_Coruxo_%28Vigo%29.jpg
+      kind: photo
+      width: 3968
+      height: 2976
+      caption: El autobús del Deportivo en Vigo durante un desplazamiento
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0
+      author: Bopeixe
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Bus_del_Depor_en_Coruxo_(Vigo).jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    caption: El autobús del Deportivo en Vigo durante un desplazamiento
+    status: verified
+    provenance:
+      source: Wikimedia Commons
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Bus_del_Depor_en_Coruxo_(Vigo).jpg
+  - media:
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/2014-12-06_-_Estadio_de_Bala%C3%ADdos_-_Vigo_-_Spain_%282%29.JPG/1280px-2014-12-06_-_Estadio_de_Bala%C3%ADdos_-_Vigo_-_Spain_%282%29.JPG
+      kind: photo
+      width: 4928
+      height: 3264
+      caption: Grada del Estadio de Balaídos
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0
+      author: Ploetzlich
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:2014-12-06_-_Estadio_de_Bala%C3%ADdos_-_Vigo_-_Spain_(2).JPG
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    caption: Grada del Estadio de Balaídos
+    status: verified
+    provenance:
+      source: Wikimedia Commons
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:2014-12-06_-_Estadio_de_Bala%C3%ADdos_-_Vigo_-_Spain_(2).JPG
   provenance:
     source: BDFutbol, Wikidata y Wikimedia Commons
     confidence: cross_checked
@@ -612,6 +813,256 @@ rivalries:
     origin: commons
     verified_at: '2026-12-01'
     status: verified
+  hero_image:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Compos_vs_Coruxo_%281%29.jpg/1280px-Compos_vs_Coruxo_%281%29.jpg
+    kind: photo
+    width: 3264
+    height: 2448
+    caption: Partido del Compostela en San Lázaro (temporada 2021-22)
+    license: CC BY-SA 4.0
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    author: Jorjum
+    credit: Wikimedia Commons
+    source_url: https://commons.wikimedia.org/wiki/File:Compos_vs_Coruxo_(1).jpg
+    origin: commons
+    verified_at: '2026-12-14'
+    status: verified
+  players:
+  - name: Dmitri Rádchenko
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/3/34/Dmitri_Radchenko_2022.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/3/34/Dmitri_Radchenko_2022.jpg
+      kind: photo
+      width: 532
+      height: 745
+      caption: null
+      license: CC BY-SA 3.0
+      license_url: https://creativecommons.org/licenses/by-sa/3.0
+      author: Кирилл Венедиктов
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Dmitri_Radchenko_2022.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Ambos
+    era: 1995–1999
+    note: Dépor 1995-96 · Compostela 1998-99
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Dmitri_Radchenko_2022.jpg
+  - name: José Veloso
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/d/d4/Jos%C3%A9_Luis_Veloso.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d4/Jos%C3%A9_Luis_Veloso.jpg
+      kind: photo
+      width: 650
+      height: 774
+      caption: null
+      license: CC0
+      license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+      author: Ron Kroon for Anefo
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Luis_Veloso.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Ambos
+    era: 1958–1973
+    note: Dépor 1958-65 · Compostela 1972-73
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Luis_Veloso.jpg
+  - name: Bebeto
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/6/68/Bebeto_brazil_%28cropped%29.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/6/68/Bebeto_brazil_%28cropped%29.jpg
+      kind: photo
+      width: 323
+      height: 435
+      caption: null
+      license: CC BY-SA 2.0
+      license_url: https://creativecommons.org/licenses/by-sa/2.0
+      author: Sergio Savarese from Sao Paulo City / Ipiranga, Brasil
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Bebeto_brazil_(cropped).jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Dépor
+    era: 1992–1996
+    note: Goleador histórico ante el Compostela
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Bebeto_brazil_(cropped).jpg
+  - name: Djalminha
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/5/52/Djalminha.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/5/52/Djalminha.jpg
+      kind: photo
+      width: 1053
+      height: 1118
+      caption: null
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0
+      author: Romean2
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Djalminha.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Dépor
+    era: 1997–2004
+    note: Goleador ante el Compostela
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Djalminha.jpg
+  - name: Rivaldo
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/b/b4/Rivaldo_bunyodkor_2010.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b4/Rivaldo_bunyodkor_2010.jpg
+      kind: photo
+      width: 438
+      height: 386
+      caption: null
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0
+      author: w:User:Nursultan12
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Rivaldo_bunyodkor_2010.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Dépor
+    era: 1996–1997
+    note: Goleador ante el Compostela
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Rivaldo_bunyodkor_2010.jpg
+  - name: Noureddine Naybet
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/1/19/%D9%86%D9%88%D8%B1_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%86%D9%8A%D8%A8%D8%AA_%28cropped%29.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/1/19/%D9%86%D9%88%D8%B1_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%86%D9%8A%D8%A8%D8%AA_%28cropped%29.jpg
+      kind: photo
+      width: 300
+      height: 396
+      caption: null
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0
+      author: Aldar.ma الدار
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:%D9%86%D9%88%D8%B1_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%86%D9%8A%D8%A8%D8%AA_(cropped).jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Dépor
+    era: 1996–2004
+    note: Goleador ante el Compostela
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:%D9%86%D9%88%D8%B1_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%86%D9%8A%D8%A8%D8%AA_(cropped).jpg
+  moments:
+  - media:
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Compos_vs_Lugo.jpg/1280px-Compos_vs_Lugo.jpg
+      kind: photo
+      width: 1600
+      height: 1370
+      caption: Partido del Compostela en San Lázaro
+      license: CC BY 3.0
+      license_url: https://creativecommons.org/licenses/by/3.0
+      author: Matxonatxo
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Compos_vs_Lugo.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    caption: Partido del Compostela en San Lázaro
+    status: verified
+    provenance:
+      source: Wikimedia Commons
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Compos_vs_Lugo.jpg
+  - media:
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e3/Estadio_Multiusos_de_San_Lazaro.jpg
+      kind: photo
+      width: 480
+      height: 360
+      caption: Estadio Multiusos de San Lázaro
+      license: Public domain
+      license_url: null
+      author: JonnyJonny
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Estadio_Multiusos_de_San_Lazaro.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    caption: Estadio Multiusos de San Lázaro
+    status: verified
+    provenance:
+      source: Wikimedia Commons
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Estadio_Multiusos_de_San_Lazaro.jpg
+  - media:
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Compos_vs_Coruxo_%282%29.jpg/1280px-Compos_vs_Coruxo_%282%29.jpg
+      kind: photo
+      width: 3264
+      height: 2448
+      caption: Ambiente en San Lázaro (temporada 2021-22)
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0
+      author: Jorjum
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Compos_vs_Coruxo_(2).jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    caption: Ambiente en San Lázaro (temporada 2021-22)
+    status: verified
+    provenance:
+      source: Wikimedia Commons
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Compos_vs_Coruxo_(2).jpg
+  - media:
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Compos_vs_Coruxo_%283%29.jpg/1280px-Compos_vs_Coruxo_%283%29.jpg
+      kind: photo
+      width: 3264
+      height: 2448
+      caption: Partido del Compostela en San Lázaro
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0
+      author: Jorjum
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Compos_vs_Coruxo_(3).jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    caption: Partido del Compostela en San Lázaro
+    status: verified
+    provenance:
+      source: Wikimedia Commons
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Compos_vs_Coruxo_(3).jpg
   provenance:
     source: BDFutbol, Wikidata y Wikimedia Commons
     confidence: cross_checked
@@ -909,6 +1360,260 @@ rivalries:
     origin: commons
     verified_at: '2026-12-01'
     status: verified
+  hero_image:
+    url: https://upload.wikimedia.org/wikipedia/commons/8/8f/Carlos_Tartiere_lleno.jpg
+    kind: photo
+    width: 500
+    height: 332
+    caption: El Carlos Tartiere lleno durante un partido del Real Oviedo
+    license: CC BY-SA 4.0
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    author: ScreemFace
+    credit: Wikimedia Commons
+    source_url: https://commons.wikimedia.org/wiki/File:Carlos_Tartiere_lleno.jpg
+    origin: commons
+    verified_at: '2026-12-14'
+    status: verified
+  players:
+  - name: Adrián López
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/6/68/Adri%C3%A1n_L%C3%B3pez_U21_in_2011.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/6/68/Adri%C3%A1n_L%C3%B3pez_U21_in_2011.jpg
+      kind: photo
+      width: 309
+      height: 294
+      caption: null
+      license: CC BY 2.0
+      license_url: https://creativecommons.org/licenses/by/2.0
+      author: henrikalexandersen
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Adri%C3%A1n_L%C3%B3pez_U21_in_2011.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Ambos
+    era: 2005–2011
+    note: Oviedo 2005-06 · Dépor 2006-11
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Adri%C3%A1n_L%C3%B3pez_U21_in_2011.jpg
+  - name: Slaviša Jokanović
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/c/cb/Slavi%C5%A1a_Jokanovi%C4%87_2022_%28cropped%29.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/c/cb/Slavi%C5%A1a_Jokanovi%C4%87_2022_%28cropped%29.jpg
+      kind: photo
+      width: 503
+      height: 701
+      caption: null
+      license: CC BY-SA 3.0
+      license_url: https://creativecommons.org/licenses/by-sa/3.0
+      author: Екатерина Лаут
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Slavi%C5%A1a_Jokanovi%C4%87_2022_(cropped).jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Ambos
+    era: 1993–2000
+    note: Oviedo 1993-95 · Dépor 1999-2000
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Slavi%C5%A1a_Jokanovi%C4%87_2022_(cropped).jpg
+  - name: César Martín
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/1/1f/Na_reforma_del_Estatutu%2C_yo_doi_la_cara_pola_oficialid%C3%A1_%283137541325%29.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/1/1f/Na_reforma_del_Estatutu%2C_yo_doi_la_cara_pola_oficialid%C3%A1_%283137541325%29.jpg
+      kind: photo
+      width: 600
+      height: 450
+      caption: null
+      license: CC BY 2.0
+      license_url: https://creativecommons.org/licenses/by/2.0
+      author: CAO - Conceyu Abiertu pola Oficialidá
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Na_reforma_del_Estatutu,_yo_doi_la_cara_pola_oficialid%C3%A1_(3137541325).jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Ambos
+    era: 1995–2006
+    note: Oviedo 1995-99 · Dépor 1999-2006
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Na_reforma_del_Estatutu,_yo_doi_la_cara_pola_oficialid%C3%A1_(3137541325).jpg
+  - name: Alejandro Arribas
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/4/49/Arribas.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/4/49/Arribas.jpg
+      kind: photo
+      width: 237
+      height: 345
+      caption: null
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0
+      author: Manuel G. Moratalla
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Arribas.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Ambos
+    era: 2015–2021
+    note: Dépor 2015-18 · Oviedo 2019-21
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Arribas.jpg
+  - name: Borja Bastón
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/0/04/Borjabaston.JPG
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/0/04/Borjabaston.JPG
+      kind: photo
+      width: 382
+      height: 499
+      caption: null
+      license: CC BY-SA 3.0
+      license_url: https://creativecommons.org/licenses/by-sa/3.0
+      author: Mandzukic06
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Borjabaston.JPG
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Ambos
+    era: 2013–2024
+    note: Dépor 2013-14 · Oviedo 2021-24
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Borjabaston.JPG
+  - name: Bebeto
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/6/68/Bebeto_brazil_%28cropped%29.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/6/68/Bebeto_brazil_%28cropped%29.jpg
+      kind: photo
+      width: 323
+      height: 435
+      caption: null
+      license: CC BY-SA 2.0
+      license_url: https://creativecommons.org/licenses/by-sa/2.0
+      author: Sergio Savarese from Sao Paulo City / Ipiranga, Brasil
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Bebeto_brazil_(cropped).jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Dépor
+    era: 1992–1996
+    note: Goleador ante el Oviedo
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Bebeto_brazil_(cropped).jpg
+  - name: Djalminha
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/5/52/Djalminha.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/5/52/Djalminha.jpg
+      kind: photo
+      width: 1053
+      height: 1118
+      caption: null
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0
+      author: Romean2
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Djalminha.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Dépor
+    era: 1997–2004
+    note: Goleador ante el Oviedo
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Djalminha.jpg
+  moments:
+  - media:
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Estadio_Carlos_Tartiere_Oviedo-Athletic_Copa_2011.jpg/1280px-Estadio_Carlos_Tartiere_Oviedo-Athletic_Copa_2011.jpg
+      kind: photo
+      width: 2048
+      height: 1536
+      caption: El Carlos Tartiere en un partido de Copa (2011)
+      license: CC BY-SA 3.0
+      license_url: https://creativecommons.org/licenses/by-sa/3.0
+      author: Celticgubrath
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Estadio_Carlos_Tartiere_Oviedo-Athletic_Copa_2011.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    caption: El Carlos Tartiere en un partido de Copa (2011)
+    status: verified
+    provenance:
+      source: Wikimedia Commons
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Estadio_Carlos_Tartiere_Oviedo-Athletic_Copa_2011.jpg
+  - media:
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Estadio_Carlos_Tartiere_01.jpg/1280px-Estadio_Carlos_Tartiere_01.jpg
+      kind: photo
+      width: 1600
+      height: 1200
+      caption: Exterior del Estadio Carlos Tartiere
+      license: CC BY-SA 2.5 es
+      license_url: https://creativecommons.org/licenses/by-sa/2.5/es/deed.en
+      author: rsg
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Estadio_Carlos_Tartiere_01.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    caption: Exterior del Estadio Carlos Tartiere
+    status: verified
+    provenance:
+      source: Wikimedia Commons
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Estadio_Carlos_Tartiere_01.jpg
+  - media:
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Interior_del_estadio_Carlos_Tartiere.jpg/1280px-Interior_del_estadio_Carlos_Tartiere.jpg
+      kind: photo
+      width: 3968
+      height: 2976
+      caption: Interior del Estadio Carlos Tartiere
+      license: CC BY-SA 3.0
+      license_url: https://creativecommons.org/licenses/by-sa/3.0
+      author: Sergio M. Alonso
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Interior_del_estadio_Carlos_Tartiere.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    caption: Interior del Estadio Carlos Tartiere
+    status: verified
+    provenance:
+      source: Wikimedia Commons
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Interior_del_estadio_Carlos_Tartiere.jpg
   provenance:
     source: BDFutbol, Wikidata y Wikimedia Commons
     confidence: cross_checked
@@ -1206,6 +1911,260 @@ rivalries:
     origin: commons
     verified_at: '2026-12-01'
     status: verified
+  hero_image:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/El_Molin%C3%B3n_Sporting-Oviedo_2017-18.jpg/1280px-El_Molin%C3%B3n_Sporting-Oviedo_2017-18.jpg
+    kind: photo
+    width: 4032
+    height: 3024
+    caption: El Molinón en el derbi asturiano de la temporada 2017-18
+    license: CC BY-SA 4.0
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    author: Zarz
+    credit: Wikimedia Commons
+    source_url: https://commons.wikimedia.org/wiki/File:El_Molin%C3%B3n_Sporting-Oviedo_2017-18.jpg
+    origin: commons
+    verified_at: '2026-12-14'
+    status: verified
+  players:
+  - name: Julio Salinas
+    photo_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Julio_Salinas_Fernandez_2016.jpg/1280px-Julio_Salinas_Fernandez_2016.jpg
+    photo:
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Julio_Salinas_Fernandez_2016.jpg/1280px-Julio_Salinas_Fernandez_2016.jpg
+      kind: photo
+      width: 2261
+      height: 3182
+      caption: null
+      license: CC BY 4.0
+      license_url: https://creativecommons.org/licenses/by/4.0
+      author: Biser Todorov
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Julio_Salinas_Fernandez_2016.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Ambos
+    era: 1994–1996
+    note: Dépor 1994-95 · Sporting 1995-96
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Julio_Salinas_Fernandez_2016.jpg
+  - name: Javier Manjarín
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/1/12/Manjar%C3%ADn.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/1/12/Manjar%C3%ADn.jpg
+      kind: photo
+      width: 424
+      height: 767
+      caption: null
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0
+      author: Romean2
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Manjar%C3%ADn.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Ambos
+    era: 1989–1999
+    note: Sporting 1989-93 · Dépor 1993-99
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Manjar%C3%ADn.jpg
+  - name: Álex Bergantiños
+    photo_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Alex_Berganti%C3%B1os_Real_Club_Deportivo_de_la_Coru%C3%B1a.jpg/1280px-Alex_Berganti%C3%B1os_Real_Club_Deportivo_de_la_Coru%C3%B1a.jpg
+    photo:
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Alex_Berganti%C3%B1os_Real_Club_Deportivo_de_la_Coru%C3%B1a.jpg/1280px-Alex_Berganti%C3%B1os_Real_Club_Deportivo_de_la_Coru%C3%B1a.jpg
+      kind: photo
+      width: 1552
+      height: 1843
+      caption: null
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0
+      author: Xcarlos4
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Alex_Berganti%C3%B1os_Real_Club_Deportivo_de_la_Coru%C3%B1a.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Ambos
+    era: 2008–2023
+    note: Dépor 2008-23 · Sporting 2017-18
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Alex_Berganti%C3%B1os_Real_Club_Deportivo_de_la_Coru%C3%B1a.jpg
+  - name: Roberto Canella
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/5/54/RobertoCanella.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/5/54/RobertoCanella.jpg
+      kind: photo
+      width: 464
+      height: 1352
+      caption: null
+      license: CC BY-SA 3.0
+      license_url: https://creativecommons.org/licenses/by-sa/3.0
+      author: Asturkian
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:RobertoCanella.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Ambos
+    era: 2006–2015
+    note: Sporting 2006-14 · Dépor 2014-15
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:RobertoCanella.jpg
+  - name: Pablo Insua
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/a/a0/Pabloinsua.JPG
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a0/Pabloinsua.JPG
+      kind: photo
+      width: 386
+      height: 473
+      caption: null
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0
+      author: Alenitchev
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Pabloinsua.JPG
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Ambos
+    era: 2012–2022
+    note: Dépor 2012-15 · Sporting 2022-
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Pabloinsua.JPG
+  - name: Amancio Amaro
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/9/91/Real_Madrid_tegen_Partizan_2-1_te_Brussel%2C_elftal_Real_Madrid%2C_Bestanddeelnr_919-1283_%28Amancio%29.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/9/91/Real_Madrid_tegen_Partizan_2-1_te_Brussel%2C_elftal_Real_Madrid%2C_Bestanddeelnr_919-1283_%28Amancio%29.jpg
+      kind: photo
+      width: 701
+      height: 991
+      caption: null
+      license: CC0
+      license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+      author: Ron Kroon / Anefo
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Real_Madrid_tegen_Partizan_2-1_te_Brussel,_elftal_Real_Madrid,_Bestanddeelnr_919-1283_(Amancio).jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Dépor
+    era: 1958–1962
+    note: Goleador ante el Sporting
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Real_Madrid_tegen_Partizan_2-1_te_Brussel,_elftal_Real_Madrid,_Bestanddeelnr_919-1283_(Amancio).jpg
+  - name: Donato
+    photo_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/DonatoGamadaSilva.jpg/1280px-DonatoGamadaSilva.jpg
+    photo:
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/DonatoGamadaSilva.jpg/1280px-DonatoGamadaSilva.jpg
+      kind: photo
+      width: 3072
+      height: 2304
+      caption: null
+      license: CC0
+      license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+      author: Kefren2002
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:DonatoGamadaSilva.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Dépor
+    era: 1994–2003
+    note: Goleador ante el Sporting
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:DonatoGamadaSilva.jpg
+  moments:
+  - media:
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/El_Molin%C3%B3n_Sporting-Real_Madrid_15-16.JPG/1280px-El_Molin%C3%B3n_Sporting-Real_Madrid_15-16.JPG
+      kind: photo
+      width: 3920
+      height: 2204
+      caption: El Molinón en la jornada 1 de la Liga 2015-16
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0
+      author: Zarz
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:El_Molin%C3%B3n_Sporting-Real_Madrid_15-16.JPG
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    caption: El Molinón en la jornada 1 de la Liga 2015-16
+    status: verified
+    provenance:
+      source: Wikimedia Commons
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:El_Molin%C3%B3n_Sporting-Real_Madrid_15-16.JPG
+  - media:
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/El_Molinon_%28Oeste%29.jpg/1280px-El_Molinon_%28Oeste%29.jpg
+      kind: photo
+      width: 1600
+      height: 1200
+      caption: Grada oeste de El Molinón
+      license: CC BY-SA 3.0
+      license_url: http://creativecommons.org/licenses/by-sa/3.0/
+      author: Omarete
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:El_Molinon_(Oeste).jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    caption: Grada oeste de El Molinón
+    status: verified
+    provenance:
+      source: Wikimedia Commons
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:El_Molinon_(Oeste).jpg
+  - media:
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Interior_de_El_Molin%C3%B3n.JPG/1280px-Interior_de_El_Molin%C3%B3n.JPG
+      kind: photo
+      width: 4000
+      height: 2672
+      caption: Interior de El Molinón
+      license: CC BY-SA 3.0
+      license_url: https://creativecommons.org/licenses/by-sa/3.0
+      author: HesselinK
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Interior_de_El_Molin%C3%B3n.JPG
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    caption: Interior de El Molinón
+    status: verified
+    provenance:
+      source: Wikimedia Commons
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Interior_de_El_Molin%C3%B3n.JPG
   provenance:
     source: BDFutbol, Wikidata y Wikimedia Commons
     confidence: cross_checked
@@ -1502,6 +2461,210 @@ rivalries:
     origin: commons
     verified_at: '2026-12-01'
     status: verified
+  hero_image:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Racing_de_Ferrol_2-2_CD_Legan%C3%A9s_2024.jpg/1280px-Racing_de_Ferrol_2-2_CD_Legan%C3%A9s_2024.jpg
+    kind: photo
+    width: 4624
+    height: 3472
+    caption: Partido del Racing de Ferrol en A Malata (2024)
+    license: CC BY-SA 4.0
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    author: Miguelazo84
+    credit: Wikimedia Commons
+    source_url: https://commons.wikimedia.org/wiki/File:Racing_de_Ferrol_2-2_CD_Legan%C3%A9s_2024.jpg
+    origin: commons
+    verified_at: '2026-12-14'
+    status: verified
+  players:
+  - name: Sabin Merino
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/9/93/Sabin_Merino_%28cropped%29.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/9/93/Sabin_Merino_%28cropped%29.jpg
+      kind: photo
+      width: 765
+      height: 946
+      caption: null
+      license: CC BY-SA 2.0
+      license_url: https://creativecommons.org/licenses/by-sa/2.0
+      author: Hodei Torres - Hiruka komunikazio-taldea
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Sabin_Merino_(cropped).jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Ambos
+    era: 2019–2024
+    note: Dépor 2019-20 · Racing 2023-24
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Sabin_Merino_(cropped).jpg
+  - name: Jaime Sánchez
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/e/e4/Jaimedepor.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e4/Jaimedepor.jpg
+      kind: photo
+      width: 659
+      height: 1139
+      caption: null
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0
+      author: Zimbruggink
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Jaimedepor.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Ambos
+    era: 1999–2006
+    note: Dépor 1999-2004 · Racing 2005-06
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Jaimedepor.jpg
+  - name: Luis Miguel Ramis
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/d/d4/Luis_Miguel_Ramis_%28cropped%29.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d4/Luis_Miguel_Ramis_%28cropped%29.jpg
+      kind: photo
+      width: 243
+      height: 357
+      caption: null
+      license: CC BY-SA 3.0
+      license_url: https://creativecommons.org/licenses/by-sa/3.0
+      author: Богдан Заяц
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Luis_Miguel_Ramis_(cropped).jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Ambos
+    era: 1997–2003
+    note: Dépor 1997-2001 · Racing 2002-03
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Luis_Miguel_Ramis_(cropped).jpg
+  - name: Yeremay Hernández
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/6/6d/Yeremay.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/6/6d/Yeremay.jpg
+      kind: photo
+      width: 861
+      height: 946
+      caption: null
+      license: CC0
+      license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+      author: Magno2002
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Yeremay.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Dépor
+    era: 2022–
+    note: Goleador ante el Racing
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Yeremay.jpg
+  - name: Albert Luque
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/2/2f/Albert-Luque.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/2/2f/Albert-Luque.jpg
+      kind: photo
+      width: 700
+      height: 525
+      caption: null
+      license: CC BY-SA 3.0
+      license_url: http://creativecommons.org/licenses/by-sa/3.0/
+      author: Paulblank
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Albert-Luque.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Dépor
+    era: 2002–2005
+    note: Goleador ante el Racing
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Albert-Luque.jpg
+  moments:
+  - media:
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Racing-Xerez_2005_012.jpg/1280px-Racing-Xerez_2005_012.jpg
+      kind: photo
+      width: 2272
+      height: 1704
+      caption: Partido del Racing en A Malata
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0
+      author: Nexios83
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Racing-Xerez_2005_012.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    caption: Partido del Racing en A Malata
+    status: verified
+    provenance:
+      source: Wikimedia Commons
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Racing-Xerez_2005_012.jpg
+  - media:
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/XLVI_Trofeo_Concepci%C3%B3n_Arenal.jpg/1280px-XLVI_Trofeo_Concepci%C3%B3n_Arenal.jpg
+      kind: photo
+      width: 2272
+      height: 1704
+      caption: Ambiente en A Malata antes del Trofeo Concepción Arenal de 2005
+      license: CC BY-SA 3.0
+      license_url: https://creativecommons.org/licenses/by-sa/3.0
+      author: Nexios83
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:XLVI_Trofeo_Concepci%C3%B3n_Arenal.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    caption: Ambiente en A Malata antes del Trofeo Concepción Arenal de 2005
+    status: verified
+    provenance:
+      source: Wikimedia Commons
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:XLVI_Trofeo_Concepci%C3%B3n_Arenal.jpg
+  - media:
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/A_Malata_Ferrol.jpg/1280px-A_Malata_Ferrol.jpg
+      kind: photo
+      width: 1600
+      height: 1200
+      caption: Estadio Municipal de A Malata
+      license: Public domain
+      license_url: null
+      author: Usuario:JonnyJonny
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:A_Malata_Ferrol.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    caption: Estadio Municipal de A Malata
+    status: verified
+    provenance:
+      source: Wikimedia Commons
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:A_Malata_Ferrol.jpg
   provenance:
     source: BDFutbol, Wikidata y Wikimedia Commons
     confidence: cross_checked
@@ -1798,6 +2961,189 @@ rivalries:
     origin: commons
     verified_at: '2026-12-01'
     status: verified
+  hero_image:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Anxo_Carro_file_17_18.jpg/1280px-Anxo_Carro_file_17_18.jpg
+    kind: photo
+    width: 5627
+    height: 2843
+    caption: El Anxo Carro en la temporada 2017-18
+    license: CC BY-SA 4.0
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    author: Alejblanco
+    credit: Wikimedia Commons
+    source_url: https://commons.wikimedia.org/wiki/File:Anxo_Carro_file_17_18.jpg
+    origin: commons
+    verified_at: '2026-12-14'
+    status: verified
+  players:
+  - name: Paco Jémez
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/e/ef/Paco_J%C3%A9mez._Marbella_Football_Center.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/e/ef/Paco_J%C3%A9mez._Marbella_Football_Center.jpg
+      kind: photo
+      width: 309
+      height: 447
+      caption: null
+      license: CC BY-SA 2.0
+      license_url: https://creativecommons.org/licenses/by-sa/2.0
+      author: Pedrito Guzman
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Paco_J%C3%A9mez._Marbella_Football_Center.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Ambos
+    era: 1993–2006
+    note: Dépor 1993-98 · Lugo 2005-06
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Paco_J%C3%A9mez._Marbella_Football_Center.jpg
+  - name: Roberto Canella
+    photo_url: https://upload.wikimedia.org/wikipedia/commons/5/54/RobertoCanella.jpg
+    photo:
+      url: https://upload.wikimedia.org/wikipedia/commons/5/54/RobertoCanella.jpg
+      kind: photo
+      width: 464
+      height: 1352
+      caption: null
+      license: CC BY-SA 3.0
+      license_url: https://creativecommons.org/licenses/by-sa/3.0
+      author: Asturkian
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:RobertoCanella.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Ambos
+    era: 2014–2022
+    note: Dépor 2014-15 · Lugo 2019-22
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:RobertoCanella.jpg
+  - name: Pablo Álvarez
+    photo_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Pablo_%C3%81lvarez.jpg/1280px-Pablo_%C3%81lvarez.jpg
+    photo:
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Pablo_%C3%81lvarez.jpg/1280px-Pablo_%C3%81lvarez.jpg
+      kind: photo
+      width: 1464
+      height: 1124
+      caption: null
+      license: Public domain
+      license_url: null
+      author: Adrián López Fernández
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Pablo_%C3%81lvarez.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Ambos
+    era: 2006–2014
+    note: Dépor 2006-12 · Lugo 2012-14
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Pablo_%C3%81lvarez.jpg
+  - name: Dani Mallo
+    photo_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/DaniMallo.jpg/1280px-DaniMallo.jpg
+    photo:
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/DaniMallo.jpg/1280px-DaniMallo.jpg
+      kind: photo
+      width: 3072
+      height: 2304
+      caption: null
+      license: CC0
+      license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+      author: Kefren2002
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:DaniMallo.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Ambos
+    era: 2001–2015
+    note: Dépor 2001-06 · Lugo 2013-15
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:DaniMallo.jpg
+  - name: David Mella
+    photo_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Deportivo_da_Coru%C3%B1a_-_CD_Castell%C3%B3n%2C_ida_da_final_da_Primeira_RFEF_2023-24_-_22.jpg/1280px-Deportivo_da_Coru%C3%B1a_-_CD_Castell%C3%B3n%2C_ida_da_final_da_Primeira_RFEF_2023-24_-_22.jpg
+    photo:
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Deportivo_da_Coru%C3%B1a_-_CD_Castell%C3%B3n%2C_ida_da_final_da_Primeira_RFEF_2023-24_-_22.jpg/1280px-Deportivo_da_Coru%C3%B1a_-_CD_Castell%C3%B3n%2C_ida_da_final_da_Primeira_RFEF_2023-24_-_22.jpg
+      kind: photo
+      width: 1368
+      height: 2116
+      caption: null
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0
+      author: Estevoaei
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Deportivo_da_Coru%C3%B1a_-_CD_Castell%C3%B3n,_ida_da_final_da_Primeira_RFEF_2023-24_-_22.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    club: Dépor
+    era: 2023–
+    note: Goleador ante el Lugo
+    status: verified
+    provenance:
+      source: Wikimedia Commons y Wikidata
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Deportivo_da_Coru%C3%B1a_-_CD_Castell%C3%B3n,_ida_da_final_da_Primeira_RFEF_2023-24_-_22.jpg
+  moments:
+  - media:
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Estadio_Anxo_Carro.jpg/1280px-Estadio_Anxo_Carro.jpg
+      kind: photo
+      width: 1912
+      height: 660
+      caption: Estadio Anxo Carro
+      license: Public domain
+      license_url: null
+      author: Adrián López Fernández (User:Adorian)
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Estadio_Anxo_Carro.jpg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    caption: Estadio Anxo Carro
+    status: verified
+    provenance:
+      source: Wikimedia Commons
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Estadio_Anxo_Carro.jpg
+  - media:
+      url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Interior_Estadio_%C3%81ngel_Carro.jpeg/1280px-Interior_Estadio_%C3%81ngel_Carro.jpeg
+      kind: photo
+      width: 1600
+      height: 903
+      caption: Interior del Estadio Anxo Carro
+      license: CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0
+      author: Asturkian
+      credit: Wikimedia Commons
+      source_url: https://commons.wikimedia.org/wiki/File:Interior_Estadio_%C3%81ngel_Carro.jpeg
+      origin: commons
+      verified_at: '2026-12-14'
+      status: verified
+    caption: Interior del Estadio Anxo Carro
+    status: verified
+    provenance:
+      source: Wikimedia Commons
+      confidence: cross_checked
+      captured_at: '2026-12-14'
+      url: https://commons.wikimedia.org/wiki/File:Interior_Estadio_%C3%81ngel_Carro.jpeg
   provenance:
     source: BDFutbol, Wikidata y Wikimedia Commons
     confidence: cross_checked

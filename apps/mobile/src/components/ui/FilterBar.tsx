@@ -1,4 +1,5 @@
 import { Ionicons } from '@expo/vector-icons';
+import { LinearGradient } from 'expo-linear-gradient';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Pressable } from '@/components/Pressable';
 import { useTheme } from '@/theme/useTheme';
@@ -54,35 +55,44 @@ export function FilterBar({
         </Text>
       </Pressable>
 
-      <ScrollView
-        contentContainerStyle={styles.scroll}
-        horizontal
-        showsHorizontalScrollIndicator={false}
-        style={styles.scrollView}
-      >
-        {options.map((option) => {
-          const selected = option.value === value;
-          return (
-            <Pressable
-              key={option.value}
-              accessibilityRole="button"
-              accessibilityState={{ selected }}
-              onPress={() => onChange(selected ? null : option.value)}
-              style={[
-                styles.chip,
-                {
-                  backgroundColor: selected ? colors.primary : colors.surface,
-                  borderColor: selected ? colors.primary : colors.border,
-                },
-              ]}
-            >
-              <Text style={[styles.label, { color: selected ? colors.onPrimary : colors.text }]}>
-                {option.label}
-              </Text>
-            </Pressable>
-          );
-        })}
-      </ScrollView>
+      <View style={styles.scrollWrap}>
+        <ScrollView
+          contentContainerStyle={styles.scroll}
+          horizontal
+          showsHorizontalScrollIndicator={false}
+          style={styles.scrollView}
+        >
+          {options.map((option) => {
+            const selected = option.value === value;
+            return (
+              <Pressable
+                key={option.value}
+                accessibilityRole="button"
+                accessibilityState={{ selected }}
+                onPress={() => onChange(selected ? null : option.value)}
+                style={[
+                  styles.chip,
+                  {
+                    backgroundColor: selected ? colors.primary : colors.surface,
+                    borderColor: selected ? colors.primary : colors.border,
+                  },
+                ]}
+              >
+                <Text style={[styles.label, { color: selected ? colors.onPrimary : colors.text }]}>
+                  {option.label}
+                </Text>
+              </Pressable>
+            );
+          })}
+        </ScrollView>
+        <LinearGradient
+          colors={['transparent', colors.background]}
+          end={{ x: 1, y: 0.5 }}
+          pointerEvents="none"
+          start={{ x: 0, y: 0.5 }}
+          style={styles.fade}
+        />
+      </View>
 
       <Pressable
         accessibilityLabel={clearLabel}
@@ -95,7 +105,7 @@ export function FilterBar({
           {
             borderColor: colors.border,
             opacity: value === null ? 0.45 : 1,
-            display: showClear ? 'flex' : 'none',
+            display: showClear && value !== null ? 'flex' : 'none',
           },
         ]}
       >
@@ -110,7 +120,15 @@ export function FilterBar({
 
 const styles = StyleSheet.create({
   row: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs },
+  scrollWrap: { flex: 1, minWidth: 0 },
   scrollView: { flex: 1, minWidth: 0 },
+  fade: {
+    position: 'absolute',
+    top: 0,
+    right: 0,
+    bottom: 0,
+    width: 20,
+  },
   scroll: { gap: spacing.xs, paddingRight: spacing.xs },
   chip: {
     minHeight: minTouch,

@@ -12,6 +12,7 @@ export function MediaCard({
   title,
   meta,
   image,
+  imageFallback,
   badge,
   onPress,
   width = 220,
@@ -23,6 +24,7 @@ export function MediaCard({
   title: string;
   meta?: string | null;
   image?: string | null;
+  imageFallback?: ReactNode;
   badge?: ReactNode;
   onPress?: () => void;
   width?: number;
@@ -47,6 +49,7 @@ export function MediaCard({
       <View>
         <PhotoImage
           accessibilityLabel={accessibilityLabel ?? title}
+          fallback={imageFallback}
           rounded={0}
           style={{ width, height: imageHeight }}
           uri={image}

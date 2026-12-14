@@ -1195,8 +1195,11 @@ def _media_candidate(
         "source_file": source_file,
         "context": context,
         "license": entry.get("license"),
+        "license_url": entry.get("license_url") or entry.get("licenseUrl"),
         "credit": entry.get("credit"),
+        "author": entry.get("author"),
         "source_url": entry.get("source_url") or entry.get("sourceUrl"),
+        "note": entry.get("note"),
     }
 
 
@@ -1306,6 +1309,7 @@ def collect_media_candidates(
     rivalries_path: Path | None = None,
     club_images_path: Path | None = None,
     manual_media_path: Path | None = None,
+    kits_photos_path: Path | None = None,
 ) -> list[dict[str, Any]]:
     """Descubre todos los medios del club, títulos, rivalidades y fuentes locales.
 
@@ -1360,6 +1364,30 @@ def collect_media_candidates(
                     candidates,
                     _media_candidate(
                         item, f"media[{index}]", manual_media_path.name
+                    ),
+                )
+    if kits_photos_path:
+        kits = _load_yaml(kits_photos_path)
+        if kits:
+            entries = kits.get("kits")
+            if entries is not None and not isinstance(entries, list):
+                raise ValueError(f"{kits_photos_path}: kits debe ser una lista")
+            for index, item in enumerate(entries or []):
+                if not isinstance(item, dict):
+                    raise ValueError(
+                        f"{kits_photos_path}: la equipación #{index + 1} debe ser un objeto"
+                    )
+                if not item.get("url"):
+                    # Las equipaciones sin foto conservan su ilustración local.
+                    continue
+                season = item.get("season") or "sin-temporada"
+                kit_type = item.get("type") or "sin-tipo"
+                _merge_candidate(
+                    candidates,
+                    _media_candidate(
+                        item,
+                        f"kits[{index}] {season} {kit_type}",
+                        kits_photos_path.name,
                     ),
                 )
     return candidates
@@ -1569,6 +1597,7 @@ def probe_club_media(
     rivalries_path: Path | None = None,
     club_images_path: Path | None = None,
     manual_media_path: Path | None = None,
+    kits_photos_path: Path | None = None,
     public_root: Path | None = None,
     checked_at: str | None = None,
 ) -> dict[str, Any]:
@@ -1579,6 +1608,7 @@ def probe_club_media(
         rivalries_path=rivalries_path,
         club_images_path=club_images_path,
         manual_media_path=manual_media_path,
+        kits_photos_path=kits_photos_path,
     )
     result = _probe_candidates(candidates, http, checked_at, public_root)
     result["source"] = str(club_path)
@@ -1590,6 +1620,7 @@ def probe_club_media(
             rivalries_path,
             club_images_path,
             manual_media_path,
+            kits_photos_path,
         )
         if path is not None
     ]

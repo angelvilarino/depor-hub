@@ -1,4 +1,5 @@
 import { Ionicons } from '@expo/vector-icons';
+import { Image } from 'expo-image';
 import { useCallback, useRef, useState } from 'react';
 import {
   Alert,
@@ -11,28 +12,22 @@ import {
   View,
   useWindowDimensions,
 } from 'react-native';
-import Animated from 'react-native-reanimated';
+import Animated, { useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
+import { Gesture, GestureDetector } from 'react-native-gesture-handler';
 import { useTranslation } from 'react-i18next';
-import Svg, { Circle, Line, Rect, Text as SvgText } from 'react-native-svg';
 import { Button } from '@/components/Button';
 import { Pressable } from '@/components/Pressable';
-import {
-  ConfidenceBadge,
-  HeroHeader,
-  PhotoGallery,
-  StatCounter,
-  Timeline,
-} from '@/components/club/Editorial';
-import { DetailSheet } from '@/components/design/DetailSheet';
+import { StatCounter } from '@/components/club/Editorial';
+import { ImageCarousel } from '@/components/club/VenueWidgets';
+import { FilterBar, HeroCard, PhotoImage } from '@/components/ui';
 import { EmptyState } from '@/components/StateViews';
-import type { ClubT, StadiumServiceT, StadiumZoneT } from '@/data/schemas';
+import type { ClubT, MediaRefT, StadiumServiceT } from '@/data/schemas';
 import { formatDate, formatSeats } from '@/features/club/logic';
-import { openMapLocation } from '@/features/club/openMap';
-import { minTouch, radius, spacing, text } from '@/theme/tokens';
+import { openDirections, openMapLocation } from '@/features/club/openMap';
+import { minTouch, motion, radius, spacing, text } from '@/theme/tokens';
 import { useReducedMotion } from '@/theme/useReducedMotion';
 import { useTheme } from '@/theme/useTheme';
-import { openExternal } from '@/utils/openExternal';
-import { MutedText, SectionTitle } from './ui';
+import { MutedText, SectionTitle, TagList } from './ui';
 
 type AnchorId = 'ficha' | 'gradas' | 'servicios' | 'historia' | 'galeria';
 
@@ -46,18 +41,6 @@ const GALLERY_CATEGORIES = [
   'history',
   'other',
 ] as const;
-
-/** Posición de cada grada en la ilustración esquemática (300 × 200). */
-const PLAN_ZONES: Record<string, { x: number; y: number; width: number; height: number }> = {
-  'tribuna-superior': { x: 40, y: 6, width: 220, height: 17 },
-  'tribuna-inferior': { x: 50, y: 25, width: 200, height: 15 },
-  'pabellon-superior': { x: 6, y: 50, width: 17, height: 100 },
-  'pabellon-inferior': { x: 25, y: 60, width: 15, height: 80 },
-  'preferencia-superior': { x: 277, y: 50, width: 17, height: 100 },
-  'preferencia-inferior': { x: 260, y: 60, width: 15, height: 80 },
-  'marathon-inferior': { x: 50, y: 160, width: 200, height: 15 },
-  'marathon-superior': { x: 40, y: 177, width: 220, height: 17 },
-};
 
 const SERVICE_ICONS: Record<string, keyof typeof Ionicons.glyphMap> = {
   locker_room: 'shirt-outline',
@@ -79,6 +62,20 @@ const SERVICE_ICONS: Record<string, keyof typeof Ionicons.glyphMap> = {
   other: 'information-circle-outline',
 };
 
+type StadiumPhoto = MediaRefT & {
+  id?: string;
+  caption?: string | null;
+  category?: string | null;
+  featured?: boolean;
+};
+
+type StadiumTimelineEntry = {
+  year: string;
+  title: string;
+  detail?: string | null;
+  photo?: MediaRefT | null;
+};
+
 export function EstadioSection({ club }: { club: ClubT }) {
   const { t, i18n } = useTranslation();
   const { colors } = useTheme();
@@ -86,8 +83,7 @@ export function EstadioSection({ club }: { club: ClubT }) {
   const reduceMotion = useReducedMotion();
   const [mapFailed, setMapFailed] = useState(false);
   const [active, setActive] = useState<AnchorId>('ficha');
-  const [zone, setZone] = useState<StadiumZoneT | null>(null);
-  const [category, setCategory] = useState<string>('all');
+  const [category, setCategory] = useState<string | null>(null);
   const scrollRef = useRef<Animated.ScrollView>(null);
   const anchorsRef = useRef<Partial<Record<AnchorId, number>>>({});
   const stadium = club.stadium;
@@ -132,35 +128,43 @@ export function EstadioSection({ club }: { club: ClubT }) {
   const opened = formatDate(stadium.openedOn, locale);
   const capacity = stadium.capacity;
   const coordinates = stadium.coordinates;
-  const gallery = stadium.gallery.filter((item) => item.status === 'verified');
-  const verifiedPhotos = (stadium.media.length > 0 ? stadium.media : gallery).filter(
-    (media) => media.kind === 'photo' && media.status === 'verified',
+  const galleryPhotos: StadiumPhoto[] = stadium.gallery.filter(
+    (item) => item.status === 'verified' && item.kind === 'photo',
   );
+  const mediaPhotos: StadiumPhoto[] = stadium.media.filter(
+    (item) => item.status === 'verified' && item.kind === 'photo',
+  );
+  // La galería curada es la fuente principal; `media` cubre estadios que aún no
+  // tienen fichas de galería. Nunca se mezclan para no duplicar fotos.
+  const photos: StadiumPhoto[] = galleryPhotos.length > 0 ? galleryPhotos : mediaPhotos;
+  const heroPhoto = photos.find((photo) => photo.featured) ?? photos[0] ?? null;
   const verifiedAlternatives = stadium.capacityAlternatives.filter((alternative) =>
     Boolean(alternative.sourceUrl),
   );
-  const capacitySourceUrl = capacity?.sourceUrl;
   const services = stadium.services.filter((service) => service.status === 'verified');
-  const serviceSourceUrl = services.find((service) => Boolean(service.sourceUrl))?.sourceUrl;
   const galleryCategories = GALLERY_CATEGORIES.filter((value) =>
-    gallery.some((item) => item.category === value),
+    galleryPhotos.some((item) => item.category === value),
   );
-  const visibleGallery =
-    category === 'all' ? gallery : gallery.filter((item) => item.category === category);
-  const timelineEntries = [
+  const visiblePhotos =
+    category === null ? photos : photos.filter((item) => item.category === category);
+  const photoById = (id: string): MediaRefT | null =>
+    galleryPhotos.find((item) => item.id === id) ?? null;
+  const timelineEntries: StadiumTimelineEntry[] = [
     ...(stadium.openedOn
       ? [
           {
             year: stadium.openedOn.slice(0, 4),
             title: t('club.estadio.inauguration'),
             detail: opened,
+            photo: photoById('placa-conmemorativa'),
           },
         ]
       : []),
-    ...stadium.renovations.map((detail) => ({
+    ...stadium.renovations.map((detail, index) => ({
       year: detail.match(/^\d{4}/)?.[0] ?? t('club.estadio.unknownYear'),
       title: t('club.estadio.renovationEntry'),
       detail,
+      photo: index === 0 ? photoById('monumento-mundial-82') : null,
     })),
   ];
   const chipItems: { id: AnchorId; label: string }[] = [
@@ -174,7 +178,7 @@ export function EstadioSection({ club }: { club: ClubT }) {
     ...(timelineEntries.length > 0
       ? [{ id: 'historia' as const, label: t('club.estadio.anchors.historia') }]
       : []),
-    ...(gallery.length > 0
+    ...(photos.length > 0
       ? [{ id: 'galeria' as const, label: t('club.estadio.anchors.galeria') }]
       : []),
   ];
@@ -188,10 +192,13 @@ export function EstadioSection({ club }: { club: ClubT }) {
     }
   };
 
-  const openSource = (url: string) => {
-    void openExternal(url).then((openedSource) => {
-      if (!openedSource) Alert.alert(t('club.estadio.sourceError'));
-    });
+  const startRoute = async () => {
+    if (!coordinates) return;
+    const openedRoute = await openDirections(coordinates.lat, coordinates.lon);
+    if (!openedRoute) {
+      setMapFailed(true);
+      Alert.alert(t('club.estadio.mapError'));
+    }
   };
 
   return (
@@ -204,13 +211,15 @@ export function EstadioSection({ club }: { club: ClubT }) {
       style={{ flex: 1, backgroundColor: colors.background }}
     >
       <View style={styles.heroBlock}>
-        <HeroHeader
+        <HeroCard
           title={stadium.name}
           subtitle={stadium.address}
-          icon="football-outline"
-          image={verifiedPhotos[0]?.url}
-          credit={verifiedPhotos[0]}
-          chips={[stadium.dimensions, stadium.pitch].filter((chip): chip is string => !!chip)}
+          overline={t('club.estadio.heroOverline')}
+          image={heroPhoto?.url}
+          chips={[stadium.dimensions, stadium.pitch].filter((chip): chip is string =>
+            Boolean(chip),
+          )}
+          testID="estadio-hero"
         />
         <View style={styles.stats}>
           {capacity ? (
@@ -231,6 +240,21 @@ export function EstadioSection({ club }: { club: ClubT }) {
         {stadium.description ? (
           <Text style={{ color: colors.text, ...text.bodyLarge }}>{stadium.description}</Text>
         ) : null}
+        {coordinates ? (
+          <View style={styles.mapRow}>
+            <View style={styles.mapButton}>
+              <Button label={t('club.estadio.openMap')} onPress={() => void openMap()} />
+            </View>
+            <View style={styles.mapButton}>
+              <Button
+                label={t('club.estadio.visit')}
+                variant="secondary"
+                onPress={() => void startRoute()}
+              />
+            </View>
+          </View>
+        ) : null}
+        {mapFailed ? <MutedText>{t('club.estadio.mapError')}</MutedText> : null}
       </View>
 
       <View
@@ -317,56 +341,24 @@ export function EstadioSection({ club }: { club: ClubT }) {
               })}
             </Text>
             <MutedText>{t('club.estadio.capacityNote')}</MutedText>
-            <ConfidenceBadge
-              label={t('club.estadio.capacityConfidence')}
-              status={capacity.status}
-            />
-            {capacitySourceUrl ? (
-              <Button
-                label={t('club.estadio.capacitySource', {
-                  confidence: t(`common.confidenceLevel.${capacity.confidence}`),
-                })}
-                variant="secondary"
-                onPress={() => openSource(capacitySourceUrl)}
-              />
-            ) : null}
           </View>
         ) : (
           <MutedText>{t('club.estadio.noCapacity')}</MutedText>
         )}
-
-        {coordinates ? (
-          <Button label={t('club.estadio.visit')} onPress={() => void openMap()} />
-        ) : null}
-        {mapFailed ? <MutedText>{t('club.estadio.mapError')}</MutedText> : null}
 
         {verifiedAlternatives.length > 0 ? (
           <View style={{ gap: spacing.sm }}>
             <Text style={{ color: colors.text, ...text.bodyLarge, fontWeight: '700' }}>
               {t('club.estadio.capacityAlternatives')}
             </Text>
-            {verifiedAlternatives.map((alternative) => {
-              const sourceUrl = alternative.sourceUrl;
-              return (
-                <View key={`${alternative.label}-${alternative.total}`} style={{ gap: spacing.xs }}>
-                  <Text style={{ color: colors.text, fontWeight: '700' }}>
-                    {alternative.label} · {formatSeats(alternative.total, locale)}
-                  </Text>
-                  {alternative.note ? <MutedText>{alternative.note}</MutedText> : null}
-                  <ConfidenceBadge
-                    label={t('club.estadio.capacityConfidence')}
-                    status={alternative.status}
-                  />
-                  {sourceUrl ? (
-                    <Button
-                      label={t('club.estadio.alternativeSource')}
-                      variant="secondary"
-                      onPress={() => openSource(sourceUrl)}
-                    />
-                  ) : null}
-                </View>
-              );
-            })}
+            {verifiedAlternatives.map((alternative) => (
+              <View key={`${alternative.label}-${alternative.total}`} style={{ gap: spacing.xs }}>
+                <Text style={{ color: colors.text, fontWeight: '700' }}>
+                  {alternative.label} · {formatSeats(alternative.total, locale)}
+                </Text>
+                {alternative.note ? <MutedText>{alternative.note}</MutedText> : null}
+              </View>
+            ))}
           </View>
         ) : null}
       </View>
@@ -378,44 +370,18 @@ export function EstadioSection({ club }: { club: ClubT }) {
           style={styles.section}
         >
           <SectionTitle>{t('club.estadio.anchors.gradas')}</SectionTitle>
-          <StadiumPlan
-            zones={stadium.zones}
-            width={Math.max(240, width - spacing.md * 2)}
-            selectedId={zone?.id ?? null}
-            onSelect={setZone}
-          />
-          <MutedText>{t('club.estadio.planHint')}</MutedText>
-          <ScrollView
-            horizontal
-            showsHorizontalScrollIndicator={false}
-            contentContainerStyle={styles.zoneChips}
-          >
-            {stadium.zones.map((item) => (
-              <Pressable
-                key={item.id}
-                accessibilityRole="button"
-                accessibilityLabel={t('club.estadio.zoneA11y', { name: item.name })}
-                accessibilityState={{ selected: zone?.id === item.id }}
-                onPress={() => setZone(item)}
-                style={[
-                  styles.zoneChip,
-                  {
-                    backgroundColor: colors.surface,
-                    borderColor: zone?.id === item.id ? colors.primary : colors.border,
-                  },
-                ]}
-              >
-                <Text style={{ color: colors.text, ...text.body }}>{item.name}</Text>
-              </Pressable>
-            ))}
-          </ScrollView>
-          {stadium.planUrl ? (
-            <Button
-              label={t('club.estadio.planOpen')}
-              variant="secondary"
-              onPress={() => openSource(stadium.planUrl!)}
-            />
-          ) : null}
+          {stadium.plan ? (
+            <>
+              <StadiumPlanImage plan={stadium.plan} width={Math.max(240, width - spacing.md * 2)} />
+              {stadium.plan.caption ? <MutedText>{stadium.plan.caption}</MutedText> : null}
+              <MutedText>{t('club.estadio.zoomHint')}</MutedText>
+            </>
+          ) : (
+            <MutedText>{t('club.estadio.planUnavailable')}</MutedText>
+          )}
+          <View accessibilityLabel={t('club.estadio.standsListA11y')} style={styles.standsList}>
+            <TagList items={stadium.zones.map((zone) => zone.name)} />
+          </View>
         </View>
       ) : null}
 
@@ -431,14 +397,6 @@ export function EstadioSection({ club }: { club: ClubT }) {
               <ServiceTile key={service.id} service={service} />
             ))}
           </View>
-          <MutedText>{t('club.estadio.servicesNote')}</MutedText>
-          {serviceSourceUrl ? (
-            <Button
-              label={t('club.estadio.servicesSource')}
-              variant="secondary"
-              onPress={() => openSource(serviceSourceUrl)}
-            />
-          ) : null}
         </View>
       ) : null}
 
@@ -449,11 +407,11 @@ export function EstadioSection({ club }: { club: ClubT }) {
           style={styles.section}
         >
           <SectionTitle>{t('club.estadio.anchors.historia')}</SectionTitle>
-          <Timeline entries={timelineEntries} />
+          <StadiumTimeline entries={timelineEntries} />
         </View>
       ) : null}
 
-      {gallery.length > 0 ? (
+      {photos.length > 0 ? (
         <View
           testID="estadio-section-galeria"
           onLayout={onSectionLayout('galeria')}
@@ -461,188 +419,178 @@ export function EstadioSection({ club }: { club: ClubT }) {
         >
           <SectionTitle>{t('club.estadio.anchors.galeria')}</SectionTitle>
           {galleryCategories.length > 1 ? (
-            <ScrollView
-              horizontal
-              showsHorizontalScrollIndicator={false}
-              contentContainerStyle={styles.zoneChips}
+            <FilterBar
               accessibilityLabel={t('club.estadio.galleryFilterA11y')}
-            >
-              {(['all', ...galleryCategories] as const).map((value) => {
-                const selected = category === value;
-                return (
-                  <Pressable
-                    key={value}
-                    accessibilityRole="button"
-                    accessibilityState={{ selected }}
-                    onPress={() => setCategory(value)}
-                    style={[
-                      styles.filterChip,
-                      {
-                        backgroundColor: selected ? colors.primary : colors.surface,
-                        borderColor: selected ? colors.primary : colors.border,
-                      },
-                    ]}
-                  >
-                    <Text
-                      style={{
-                        color: selected ? colors.onPrimary : colors.text,
-                        ...text.body,
-                        fontWeight: '700',
-                      }}
-                    >
-                      {value === 'all'
-                        ? t('club.estadio.galleryAll')
-                        : t(`club.estadio.galleryCategories.${value}`)}
-                    </Text>
-                  </Pressable>
-                );
-              })}
-            </ScrollView>
+              allLabel={t('club.estadio.galleryAll')}
+              clearLabel={t('common.clearFilters')}
+              onChange={setCategory}
+              options={galleryCategories.map((value) => ({
+                value,
+                label: t(`club.estadio.galleryCategories.${value}`),
+              }))}
+              testID="estadio-gallery-filter"
+              value={category}
+            />
           ) : null}
-          <PhotoGallery photos={visibleGallery} />
-          <MutedText>{t('club.estadio.galleryNote')}</MutedText>
+          <ImageCarousel photos={visiblePhotos} height={240} testID="estadio-gallery" />
         </View>
       ) : null}
-
-      <DetailSheet
-        visible={zone !== null}
-        onClose={() => setZone(null)}
-        title={zone?.name ?? ''}
-        testID="estadio-zone-sheet"
-      >
-        {zone ? (
-          <View style={{ gap: spacing.sm }}>
-            <Text style={{ color: colors.text, ...text.bodyLarge }}>
-              {t('club.estadio.zoneTier', {
-                tier: t(`club.estadio.tiers.${zone.tier}`),
-              })}
-            </Text>
-            <MutedText>{t('club.estadio.zoneSheetNote')}</MutedText>
-          </View>
-        ) : null}
-      </DetailSheet>
     </Animated.ScrollView>
   );
 }
 
-function StadiumPlan({
-  zones,
-  width,
-  selectedId,
-  onSelect,
-}: {
-  zones: StadiumZoneT[];
-  width: number;
-  selectedId: string | null;
-  onSelect: (zone: StadiumZoneT) => void;
-}) {
+/**
+ * Plano oficial de sectores a ancho completo. Se puede ampliar con dos dedos o
+ * con doble toque; el desplazamiento también necesita dos dedos para no pelear
+ * con el scroll vertical de la ficha.
+ */
+function StadiumPlanImage({ plan, width }: { plan: MediaRefT; width: number }) {
   const { t } = useTranslation();
   const { colors } = useTheme();
-  const height = Math.round(width * 0.66);
+  const reduceMotion = useReducedMotion();
+  const [failed, setFailed] = useState(false);
+  const ratio = plan.width && plan.height ? plan.width / plan.height : 1.45;
+  const height = Math.round(width / ratio);
+
+  const scale = useSharedValue(1);
+  const savedScale = useSharedValue(1);
+  const translateX = useSharedValue(0);
+  const translateY = useSharedValue(0);
+  const savedX = useSharedValue(0);
+  const savedY = useSharedValue(0);
+
+  const clamp = (value: number, limit: number) => {
+    'worklet';
+    return Math.min(limit, Math.max(-limit, value));
+  };
+  const animate = (target: number) => {
+    'worklet';
+    return reduceMotion ? target : withTiming(target, { duration: motion.standard });
+  };
+  const reset = () => {
+    'worklet';
+    scale.value = animate(1);
+    translateX.value = animate(0);
+    translateY.value = animate(0);
+    savedScale.value = 1;
+    savedX.value = 0;
+    savedY.value = 0;
+  };
+
+  const pinch = Gesture.Pinch()
+    .onUpdate((event) => {
+      scale.value = Math.min(3, Math.max(1, savedScale.value * event.scale));
+    })
+    .onEnd(() => {
+      savedScale.value = scale.value;
+      if (scale.value <= 1.01) reset();
+    });
+
+  const pan = Gesture.Pan()
+    .minPointers(2)
+    .onUpdate((event) => {
+      const limitX = Math.max(0, (width * (scale.value - 1)) / 2);
+      const limitY = Math.max(0, (height * (scale.value - 1)) / 2);
+      translateX.value = clamp(savedX.value + event.translationX, limitX);
+      translateY.value = clamp(savedY.value + event.translationY, limitY);
+    })
+    .onEnd(() => {
+      savedX.value = translateX.value;
+      savedY.value = translateY.value;
+    });
+
+  const doubleTap = Gesture.Tap()
+    .numberOfTaps(2)
+    .onEnd(() => {
+      if (scale.value > 1.01) {
+        reset();
+        return;
+      }
+      scale.value = animate(2);
+      savedScale.value = 2;
+    });
+
+  const gesture = Gesture.Exclusive(doubleTap, Gesture.Simultaneous(pinch, pan));
+  const style = useAnimatedStyle(() => ({
+    transform: [
+      { translateX: translateX.value },
+      { translateY: translateY.value },
+      { scale: scale.value },
+    ],
+  }));
+
   return (
-    <View style={styles.planFrame}>
-      <Svg
-        width={width}
-        height={height}
-        viewBox="0 0 300 200"
-        accessibilityLabel={t('club.estadio.planA11y')}
-      >
-        <Rect x={0} y={0} width={300} height={200} rx={12} fill={colors.background} />
-        <Rect
-          x={54}
-          y={40}
-          width={192}
-          height={120}
-          rx={4}
-          fill={colors.surface}
-          stroke={colors.border}
-          strokeWidth={2}
-        />
-        <Line x1={150} y1={40} x2={150} y2={160} stroke={colors.border} strokeWidth={2} />
-        <Circle cx={150} cy={100} r={18} fill="none" stroke={colors.border} strokeWidth={2} />
-        <Rect
-          x={54}
-          y={76}
-          width={16}
-          height={48}
-          fill="none"
-          stroke={colors.border}
-          strokeWidth={2}
-        />
-        <Rect
-          x={230}
-          y={76}
-          width={16}
-          height={48}
-          fill="none"
-          stroke={colors.border}
-          strokeWidth={2}
-        />
-        {zones.map((zone) => {
-          const box = PLAN_ZONES[zone.id];
-          if (!box) return null;
-          const selected = selectedId === zone.id;
-          return (
-            <Rect
-              key={zone.id}
-              x={box.x}
-              y={box.y}
-              width={box.width}
-              height={box.height}
-              rx={4}
-              fill={selected ? colors.primary : colors.surface}
-              stroke={colors.primary}
-              strokeWidth={selected ? 2.5 : 1.5}
-              onPress={() => onSelect(zone)}
-              accessible
-              accessibilityLabel={t('club.estadio.zoneA11y', { name: zone.name })}
-              testID={`estadio-plan-zone-${zone.id}`}
+    <View
+      style={[styles.planFrame, { borderColor: colors.border, backgroundColor: colors.surface }]}
+    >
+      <GestureDetector gesture={gesture}>
+        <Animated.View style={[{ width, height }, style]}>
+          {failed ? (
+            <View
+              testID="estadio-plan-fallback"
+              style={[styles.planFallback, { backgroundColor: colors.surface }]}
+            >
+              <Ionicons name="map-outline" size={34} color={colors.textMuted} />
+              <Text style={{ color: colors.textMuted, ...text.body, textAlign: 'center' }}>
+                {t('club.estadio.planFallback')}
+              </Text>
+            </View>
+          ) : (
+            <Image
+              testID="estadio-plan-image"
+              accessibilityLabel={t('club.estadio.planA11y')}
+              cachePolicy="memory-disk"
+              contentFit="contain"
+              onError={() => setFailed(true)}
+              source={{ uri: plan.url }}
+              style={{ width, height }}
             />
-          );
-        })}
-        <SvgText
-          x={150}
-          y={18}
-          fill={colors.textMuted}
-          fontSize={text.caption.fontSize}
-          textAnchor="middle"
-        >
-          {t('club.estadio.stands.tribuna')}
-        </SvgText>
-        <SvgText
-          x={150}
-          y={193}
-          fill={colors.textMuted}
-          fontSize={text.caption.fontSize}
-          textAnchor="middle"
-        >
-          {t('club.estadio.stands.marathon')}
-        </SvgText>
-        <SvgText
-          x={14}
-          y={100}
-          fill={colors.textMuted}
-          fontSize={text.caption.fontSize}
-          textAnchor="middle"
-          rotation={-90}
-          originX={14}
-          originY={100}
-        >
-          {t('club.estadio.stands.pabellon')}
-        </SvgText>
-        <SvgText
-          x={286}
-          y={100}
-          fill={colors.textMuted}
-          fontSize={text.caption.fontSize}
-          textAnchor="middle"
-          rotation={90}
-          originX={286}
-          originY={100}
-        >
-          {t('club.estadio.stands.preferencia')}
-        </SvgText>
-      </Svg>
+          )}
+        </Animated.View>
+      </GestureDetector>
+    </View>
+  );
+}
+
+function StadiumTimeline({ entries }: { entries: StadiumTimelineEntry[] }) {
+  const { colors } = useTheme();
+  return (
+    <View>
+      {entries.map((entry, index) => (
+        <View key={`${entry.year}-${entry.title}`} style={styles.timelineRow}>
+          <View style={styles.timelineAxis}>
+            <View style={[styles.timelineDot, { backgroundColor: colors.primary }]} />
+            {index < entries.length - 1 ? (
+              <View style={[styles.timelineLine, { backgroundColor: colors.border }]} />
+            ) : null}
+          </View>
+          <View style={styles.timelineCopy}>
+            <Text style={{ color: colors.primary, ...text.body, fontWeight: '800' }}>
+              {entry.year}
+            </Text>
+            <Text style={{ color: colors.text, ...text.bodyLarge, fontWeight: '700' }}>
+              {entry.title}
+            </Text>
+            {entry.detail ? (
+              <Text style={{ color: colors.textMuted, ...text.body }}>{entry.detail}</Text>
+            ) : null}
+            {entry.photo ? (
+              <PhotoImage
+                accessibilityLabel={entry.photo.caption ?? entry.title}
+                contentFit="cover"
+                fallback={
+                  <View style={styles.timelinePhotoFallback}>
+                    <Ionicons name="image-outline" size={24} color={colors.textMuted} />
+                  </View>
+                }
+                rounded={radius.md}
+                style={styles.timelinePhoto}
+                uri={entry.photo.url}
+              />
+            ) : null}
+          </View>
+        </View>
+      ))}
     </View>
   );
 }
@@ -711,6 +659,8 @@ const styles = StyleSheet.create({
   content: { paddingBottom: spacing.xl },
   heroBlock: { padding: spacing.md, gap: spacing.md },
   stats: { flexDirection: 'row', gap: spacing.sm },
+  mapRow: { flexDirection: 'row', gap: spacing.sm },
+  mapButton: { flex: 1 },
   chipsBar: {
     minHeight: CHIPS_HEIGHT,
     justifyContent: 'center',
@@ -734,20 +684,24 @@ const styles = StyleSheet.create({
     gap: spacing.xs,
   },
   serviceTile: { flexBasis: '47%', flexGrow: 1 },
-  planFrame: { alignItems: 'center', overflow: 'hidden', borderRadius: radius.lg },
-  zoneChips: { gap: spacing.sm },
-  zoneChip: {
-    minHeight: minTouch,
-    justifyContent: 'center',
-    paddingHorizontal: spacing.md,
-    borderRadius: radius.pill,
+  planFrame: {
+    overflow: 'hidden',
+    borderRadius: radius.lg,
     borderWidth: StyleSheet.hairlineWidth,
   },
-  filterChip: {
-    minHeight: minTouch,
+  planFallback: {
+    flex: 1,
+    alignItems: 'center',
     justifyContent: 'center',
-    paddingHorizontal: spacing.md,
-    borderRadius: radius.pill,
-    borderWidth: StyleSheet.hairlineWidth,
+    gap: spacing.sm,
+    padding: spacing.lg,
   },
+  standsList: { gap: spacing.xs },
+  timelineRow: { flexDirection: 'row', gap: spacing.sm, alignItems: 'flex-start' },
+  timelineAxis: { width: 16, alignItems: 'center', alignSelf: 'stretch' },
+  timelineDot: { width: 10, height: 10, borderRadius: 5, marginTop: spacing.xs },
+  timelineLine: { width: 2, flex: 1, marginTop: spacing.xs },
+  timelineCopy: { flex: 1, gap: spacing.xs, paddingBottom: spacing.lg },
+  timelinePhoto: { width: 140, height: 96 },
+  timelinePhotoFallback: { flex: 1, alignItems: 'center', justifyContent: 'center' },
 });

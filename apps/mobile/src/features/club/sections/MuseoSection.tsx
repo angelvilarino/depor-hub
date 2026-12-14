@@ -1,21 +1,16 @@
 import { Ionicons } from '@expo/vector-icons';
 import { Image } from 'expo-image';
+import { LinearGradient } from 'expo-linear-gradient';
 import { router } from 'expo-router';
 import { useState } from 'react';
 import { FlatList, Modal, StyleSheet, Text, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { Button } from '@/components/Button';
 import { Pressable } from '@/components/Pressable';
 import { Card } from '@/components/Screen';
-import {
-  ConfidenceBadge,
-  HeroHeader,
-  MapActions,
-  MediaCredit,
-  StatCounter,
-} from '@/components/club/Editorial';
+import { HeroHeader, MapActions, StatCounter } from '@/components/club/Editorial';
 import { ImageCarousel, ServiceChip } from '@/components/club/VenueWidgets';
 import { EmptyState } from '@/components/StateViews';
+import { HeroCard, HorizontalCarousel, SectionHeader } from '@/components/ui';
 import { useTitles } from '@/data/queries';
 import type { ClubT } from '@/data/schemas';
 import { formatPrice, museumPieces } from '@/features/club/logic';
@@ -65,16 +60,19 @@ export function MuseoSection({ club }: { club: ClubT }) {
     (piece) => piece.media && piece.media.kind === 'photo' && piece.media.status === 'verified',
   );
 
-  // Trofeos derivados de titles.json sin duplicar datos (404 = bloque oculto).
+  // La sala de trofeos reutiliza `titles.json` (no duplica la fuente). El orden
+  // y la selección salen de `museum.trophy_editions`; si no está curado, se
+  // muestran los títulos oficiales. Sin `titles.json` (404) el bloque se oculta.
   const allEditions = titlesQuery.data?.editions ?? [];
+  const editionsByKey = new Map(
+    allEditions.map((edition) => [`${edition.competition}|${edition.year}`, edition] as const),
+  );
   const featuredEditions =
     museum.trophyEditions.length > 0
-      ? allEditions.filter((edition) =>
-          museum.trophyEditions.some(
-            (ref) => ref.competition === edition.competition && ref.year === edition.year,
-          ),
-        )
-      : allEditions.slice(0, 6);
+      ? museum.trophyEditions
+          .map((ref) => editionsByKey.get(`${ref.competition}|${ref.year}`))
+          .filter((edition): edition is NonNullable<typeof edition> => Boolean(edition))
+      : allEditions.filter((edition) => edition.official);
 
   const practicalSchedule = museum.practical?.schedule;
   const hasVerifiedSchedule = Boolean(
@@ -86,6 +84,66 @@ export function MuseoSection({ club }: { club: ClubT }) {
     ? [practicalSchedule?.days, practicalSchedule?.hours].filter(Boolean).join(' · ')
     : museum.schedule;
   const practicalAccess = museum.practical?.access;
+
+  const trophyRoom =
+    featuredEditions.length > 0 ? (
+      <View style={styles.section} testID="museum-trophies-section">
+        <SectionHeader
+          icon="trophy-outline"
+          subtitle={t('club.museo.trophiesCount', { count: featuredEditions.length })}
+          title={t('club.museo.trophies')}
+        />
+        <HorizontalCarousel
+          accessibilityLabel={t('club.museo.trophies')}
+          data={featuredEditions}
+          itemWidth={280}
+          keyExtractor={(item) =>
+            item.detailSlug ?? item.slug ?? `${item.competition}-${item.year}`
+          }
+          renderItem={(item) => {
+            const trophyPhoto = item.media.find(
+              (media) => media.kind === 'photo' && media.status === 'verified',
+            );
+            const slug = item.detailSlug ?? item.slug;
+            const openEdition = () => {
+              if (slug) {
+                router.push({ pathname: '/club/titulo/[slug]', params: { slug } });
+                return;
+              }
+              router.push({
+                pathname: '/club/titulos',
+                params: { competition: item.competition, year: String(item.year) },
+              });
+            };
+            return (
+              <HeroCard
+                accessibilityLabel={`${item.competition} ${item.year}`}
+                height={248}
+                image={trophyPhoto?.url}
+                imageFallback={<TrophyFallback year={item.year} />}
+                onPress={openEdition}
+                overline={String(item.year)}
+                subtitle={item.headline}
+                testID={slug ? `museum-trophy-${slug}` : `museum-trophy-${item.year}`}
+                title={item.competition}
+              />
+            );
+          }}
+        />
+      </View>
+    ) : null;
+
+  const gallery =
+    verifiedPhotos.length > 0 ? (
+      <View style={styles.section} testID="museum-gallery-section">
+        <SectionHeader
+          icon="images-outline"
+          subtitle={t('club.museo.galleryCount', { count: verifiedPhotos.length })}
+          title={t('club.museo.gallery')}
+        />
+        <ImageCarousel photos={verifiedPhotos} height={220} testID="museum-gallery-carousel" />
+      </View>
+    ) : null;
 
   return (
     <View style={{ gap: spacing.md }}>
@@ -128,6 +186,9 @@ export function MuseoSection({ club }: { club: ClubT }) {
         </View>
       ) : null}
 
+      {trophyRoom}
+      {gallery}
+
       {museum.rooms.length > 0 ? (
         <View style={styles.section} testID="museum-rooms-section">
           <SectionTitle>{t('club.museo.rooms')}</SectionTitle>
@@ -159,9 +220,6 @@ export function MuseoSection({ club }: { club: ClubT }) {
                   </Text>
                 ) : null}
                 {roomPhotos.length > 0 ? <ImageCarousel photos={roomPhotos} height={150} /> : null}
-                {room.status !== 'verified' ? (
-                  <ConfidenceBadge label={room.name} status={room.status} />
-                ) : null}
               </View>
             );
           })}
@@ -241,9 +299,6 @@ export function MuseoSection({ club }: { club: ClubT }) {
             <Ionicons name="open-outline" size={18} color={colors.primary} />
           </Pressable>
         ) : null}
-        {museum.practical && museum.practical.status !== 'verified' ? (
-          <ConfidenceBadge label={t('club.museo.practical')} status={museum.practical.status} />
-        ) : null}
       </Card>
 
       {museum.prices.length > 0 ? (
@@ -268,69 +323,9 @@ export function MuseoSection({ club }: { club: ClubT }) {
         </Card>
       ) : null}
 
-      {featuredEditions.length > 0 ? (
-        <View style={styles.section} testID="museum-trophies-section">
-          <SectionTitle>{t('club.museo.trophies')}</SectionTitle>
-          <FlatList
-            horizontal
-            data={featuredEditions}
-            keyExtractor={(item) => `${item.competition}-${item.year}`}
-            showsHorizontalScrollIndicator={false}
-            contentContainerStyle={{ gap: spacing.sm }}
-            renderItem={({ item }) => {
-              const trophyPhoto = item.media.find(
-                (m) => m.kind === 'photo' && m.status === 'verified',
-              );
-              return (
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel={`${item.competition} ${item.year}`}
-                  onPress={() =>
-                    router.push({
-                      pathname: '/club/titulos',
-                      params: { competition: item.competition, year: String(item.year) },
-                    })
-                  }
-                  style={[
-                    styles.trophyCard,
-                    { backgroundColor: colors.surface, borderColor: colors.border },
-                  ]}
-                >
-                  {trophyPhoto ? (
-                    <Image
-                      source={{ uri: trophyPhoto.url }}
-                      contentFit="cover"
-                      cachePolicy="memory-disk"
-                      recyclingKey={trophyPhoto.url}
-                      style={styles.trophyImage}
-                    />
-                  ) : (
-                    <View style={[styles.trophyIcon, { backgroundColor: colors.background }]}>
-                      <Ionicons name="trophy-outline" size={26} color={colors.primary} />
-                    </View>
-                  )}
-                  <Text style={{ color: colors.primary, ...text.subtitle, fontWeight: '900' }}>
-                    {item.year}
-                  </Text>
-                  <Text
-                    numberOfLines={2}
-                    style={{ color: colors.text, ...text.body, fontWeight: '700' }}
-                  >
-                    {item.competition}
-                  </Text>
-                  {item.status !== 'verified' ? (
-                    <ConfidenceBadge label={`${item.year}`} status={item.status} />
-                  ) : null}
-                </Pressable>
-              );
-            }}
-          />
-        </View>
-      ) : null}
-
       {verifiedPieces.length > 0 ? (
         <View style={styles.section} testID="museum-pieces-section">
-          <SectionTitle>{t('club.museo.highlights')}</SectionTitle>
+          <SectionHeader title={t('club.museo.highlights')} />
           <FlatList
             horizontal
             data={verifiedPieces}
@@ -378,13 +373,6 @@ export function MuseoSection({ club }: { club: ClubT }) {
               </Pressable>
             )}
           />
-        </View>
-      ) : null}
-
-      {verifiedPhotos.length > 0 ? (
-        <View style={styles.section} testID="museum-gallery-section">
-          <SectionTitle>{t('club.museo.gallery')}</SectionTitle>
-          <ImageCarousel photos={verifiedPhotos} testID="museum-gallery-carousel" />
         </View>
       ) : null}
 
@@ -453,19 +441,29 @@ export function MuseoSection({ club }: { club: ClubT }) {
                   {selectedPiece.description}
                 </Text>
               ) : null}
-              {selectedPiece.media ? <MediaCredit media={selectedPiece.media} inline /> : null}
-              {selectedPiece.status !== 'verified' ? (
-                <ConfidenceBadge label={selectedPiece.title} status={selectedPiece.status} />
-              ) : null}
               <View style={styles.modalActions}>
                 {selectedPiece.sourceUrl ? (
-                  <Button
-                    label={t('club.museo.source')}
-                    variant="secondary"
+                  <Pressable
+                    accessibilityRole="link"
+                    accessibilityLabel={t('club.museo.source')}
                     onPress={() => void openExternal(selectedPiece.sourceUrl!)}
-                  />
+                    style={[styles.modalClose, { borderColor: colors.border }]}
+                  >
+                    <Text style={{ color: colors.primary, ...text.bodyLarge, fontWeight: '700' }}>
+                      {t('club.museo.source')}
+                    </Text>
+                  </Pressable>
                 ) : null}
-                <Button label={t('common.close')} onPress={() => setSelectedPiece(null)} />
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel={t('common.close')}
+                  onPress={() => setSelectedPiece(null)}
+                  style={[styles.modalClose, { borderColor: colors.border }]}
+                >
+                  <Text style={{ color: colors.text, ...text.bodyLarge, fontWeight: '700' }}>
+                    {t('common.close')}
+                  </Text>
+                </Pressable>
               </View>
             </View>
           ) : null}
@@ -485,6 +483,21 @@ function PracticalItem({ icon, label, value }: { icon: IconName; label: string; 
         <Text style={{ color: colors.text, ...text.body }}>{value}</Text>
       </View>
     </View>
+  );
+}
+
+/** Ilustración neutra para un trofeo sin foto verificada: nunca un hueco. */
+function TrophyFallback({ year }: { year: number }) {
+  const { colors } = useTheme();
+  return (
+    <LinearGradient
+      colors={[colors.poster.stops[1], colors.poster.stops[0]]}
+      style={styles.trophyFallback}
+      testID="museum-trophy-fallback"
+    >
+      <Ionicons name="trophy-outline" size={54} color={colors.poster.accent} />
+      <Text style={{ color: colors.poster.text, ...text.subtitle, fontWeight: '800' }}>{year}</Text>
+    </LinearGradient>
   );
 }
 
@@ -515,20 +528,12 @@ const styles = StyleSheet.create({
     gap: spacing.sm,
     borderRadius: radius.sm,
   },
-  trophyCard: {
-    width: 156,
-    borderRadius: radius.md,
-    borderWidth: StyleSheet.hairlineWidth,
-    padding: spacing.sm,
-    gap: spacing.xs,
-  },
-  trophyIcon: {
-    height: 72,
-    borderRadius: radius.sm,
+  trophyFallback: {
+    flex: 1,
     alignItems: 'center',
     justifyContent: 'center',
+    gap: spacing.xs,
   },
-  trophyImage: { width: '100%', height: 72, borderRadius: radius.sm },
   pieceCard: {
     width: 204,
     borderRadius: radius.md,
@@ -551,4 +556,11 @@ const styles = StyleSheet.create({
   },
   modalImage: { width: '100%', height: 200, borderRadius: radius.md },
   modalActions: { gap: spacing.xs },
+  modalClose: {
+    minHeight: minTouch,
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderRadius: radius.sm,
+    borderWidth: StyleSheet.hairlineWidth,
+  },
 });

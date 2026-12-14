@@ -1,0 +1,458 @@
+# Fotos candidatas de las equipaciones del RC Deportivo.
+#
+# Una entrada solo pasa a club.yml si su URL responde a `club probe-media`
+# (HEAD + GET, MIME de imagen y proporciones razonables). Las que no tienen
+# foto conservan la ilustración SVG publicada. No se copian binarios al repo.
+#
+# status: verified (ya aplicada) | candidate (pendiente de sondeo) | missing
+#
+# 1986-87, 1988-89, 1989-90, 1990-91 y 1991-92 siguen sin una foto fiable: no
+# se asigna ninguna por parecido. Conservan su ilustración SVG y figuran como
+# missing en el informe de cobertura.
+
+kits:
+- season: 1985-86
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-1984-1986-s_36567_1.jpg
+  author: AVRIDAS
+  credit: AVRIDAS / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s36567.html
+  license: Derechos reservados
+  origin: other
+  width: 1125
+  height: 1500
+- season: 1986-87
+  type: home
+  status: missing
+- season: 1987-88
+  type: home
+  status: verified
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Camisetavicenteceleiro.jpg/960px-Camisetavicenteceleiro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  author: Magno2002
+  credit: Magno2002 / Wikimedia Commons
+  source_url: https://commons.wikimedia.org/wiki/File:Camisetavicenteceleiro.jpg
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  origin: commons
+  width: 800
+  height: 1067
+- season: 1988-89
+  type: home
+  status: missing
+- season: 1989-90
+  type: home
+  status: missing
+- season: 1990-91
+  type: home
+  status: missing
+- season: 1991-92
+  type: home
+  status: missing
+- season: 1992-93
+  type: home
+  status: verified
+  url: https://classicfootballshirts.co.uk/pub/media/catalog/product/1/9/191026265575-1_oo1puc9b8cyfcaq6.jpg
+  author: Classic Football Shirts
+  credit: Classic Football Shirts
+  source_url: https://www.classicfootballshirts.com/1992-94-deportivo-de-la-coruna-signed-home-shirt-810-s-deph92752954.html
+  license: Derechos reservados
+  origin: other
+  note: Etiquetada 1992-94 por la tienda; se aplica a 1992-93.
+  width: 2500
+  height: 2038
+- season: 1993-94
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-1993-1994-s_29592_1.jpg
+  author: OÑATIBIA
+  credit: OÑATIBIA / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s29592.html
+  license: Derechos reservados
+  origin: other
+  width: 442
+  height: 507
+- season: 1994-95
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-1994-1996-s_5187_1.jpg
+  author: Alastair Adams
+  credit: Alastair Adams / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s5187.html
+  license: Derechos reservados
+  origin: other
+  width: 1101
+  height: 1500
+- season: 1995-96
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-1994-1996-s_5187_1.jpg
+  author: Alastair Adams
+  credit: Alastair Adams / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s5187.html
+  license: Derechos reservados
+  origin: other
+  width: 1101
+  height: 1500
+- season: 1996-97
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-1996-1998-s_7008_1.jpg
+  author: maurotasoti
+  credit: maurotasoti / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s7008.html
+  license: Derechos reservados
+  origin: other
+  width: 1143
+  height: 945
+- season: 1997-98
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-1996-1998-s_7008_1.jpg
+  author: maurotasoti
+  credit: maurotasoti / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s7008.html
+  license: Derechos reservados
+  origin: other
+  width: 1143
+  height: 945
+- season: 1998-99
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-1998-2000-s_78917_1.jpg
+  author: vintagesportsclothingcom
+  credit: vintagesportsclothingcom / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s78917.html
+  license: Derechos reservados
+  origin: other
+  width: 917
+  height: 978
+- season: 1999-00
+  type: home
+  status: verified
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Camisetadjalminhaliga9900.jpg/960px-Camisetadjalminhaliga9900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  author: Magno2002
+  credit: Magno2002 / Wikimedia Commons
+  source_url: https://commons.wikimedia.org/wiki/File:Camisetadjalminhaliga9900.jpg
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  origin: commons
+  width: 800
+  height: 1067
+- season: 2000-01
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-2000-2001-s_17381_1.jpg
+  author: vintagesportsclothingcom
+  credit: vintagesportsclothingcom / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s17381.html
+  license: Derechos reservados
+  origin: other
+  width: 1024
+  height: 768
+- season: 2001-02
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-2001-2002-s_4378_1.jpg
+  author: Phil
+  credit: Phil / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s4378.html
+  license: Derechos reservados
+  origin: other
+  width: 1024
+  height: 869
+- season: 2002-03
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-2002-2003-s_25064_1.jpg
+  author: Roman Liashok
+  credit: Roman Liashok / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s25064.html
+  license: Derechos reservados
+  origin: other
+  width: 1152
+  height: 864
+- season: 2003-04
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-2003-2004-s_25455_1.jpg
+  author: Blacksmerto
+  credit: Blacksmerto / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s25455.html
+  license: Derechos reservados
+  origin: other
+  width: 1124
+  height: 1500
+- season: 2004-05
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-2004-2005-s_21043_1.jpg
+  author: Pirsholine
+  credit: Pirsholine / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s21043.html
+  license: Derechos reservados
+  origin: other
+  width: 1200
+  height: 900
+- season: 2005-06
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-2005-2006-s_3091_1.jpg
+  author: Luiz Modolo
+  credit: Luiz Modolo / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s3091.html
+  license: Derechos reservados
+  origin: other
+  width: 942
+  height: 867
+- season: 2006-07
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-2006-2007-s_3089_1.jpg
+  author: deporik
+  credit: deporik / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s3089.html
+  license: Derechos reservados
+  origin: other
+  width: 334
+  height: 485
+- season: 2007-08
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-2007-2008-s_50347_1.jpg
+  author: Engin Tuna Akpinar
+  credit: Engin Tuna Akpinar / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s50347.html
+  license: Derechos reservados
+  origin: other
+  width: 1124
+  height: 1107
+- season: 2008-09
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-2008-2009-s_8769_1.jpg
+  author: GIO_ART
+  credit: GIO_ART / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s8769.html
+  license: Derechos reservados
+  origin: other
+  width: 619
+  height: 600
+- season: 2009-10
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-2009-2010-s_15203_1.jpg
+  author: Jonathan Pereira
+  credit: Jonathan Pereira / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s15203.html
+  license: Derechos reservados
+  origin: other
+  width: 768
+  height: 1024
+- season: 2010-11
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-2010-2011-s_23802_1.jpg
+  author: Oñatibia
+  credit: Oñatibia / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s23802.html
+  license: Derechos reservados
+  origin: other
+  width: 635
+  height: 453
+- season: 2011-12
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-2011-2012-s_52639_1.jpg
+  author: Rodrigo Soares
+  credit: Rodrigo Soares / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s52639.html
+  license: Derechos reservados
+  origin: other
+  width: 480
+  height: 800
+- season: 2012-13
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-2012-2013-s_31690_1.jpg
+  author: babkin_retro_shirts
+  credit: babkin_retro_shirts / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s31690.html
+  license: Derechos reservados
+  origin: other
+  width: 1099
+  height: 1500
+- season: 2013-14
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-2013-2014-s_46451_1.jpg
+  author: Oñatibia
+  credit: Oñatibia / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s46451.html
+  license: Derechos reservados
+  origin: other
+  width: 610
+  height: 523
+- season: 2014-15
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-2014-2015-s_46161_1.jpg
+  author: JEAN PHILIBERT
+  credit: JEAN PHILIBERT / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s46161.html
+  license: Derechos reservados
+  origin: other
+  width: 1125
+  height: 990
+- season: 2015-16
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-2015-2016-s_47506_1.jpg
+  author: Oñatibia
+  credit: Oñatibia / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s47506.html
+  license: Derechos reservados
+  origin: other
+  width: 762
+  height: 696
+- season: 2016-17
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-2016-2017-s_56613_1.jpg
+  author: ANDER1975
+  credit: ANDER1975 / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s56613.html
+  license: Derechos reservados
+  origin: other
+  width: 437
+  height: 448
+- season: 2017-18
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-2017-2018-s_62355_1.jpg
+  author: ANDER1975
+  credit: ANDER1975 / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s62355.html
+  license: Derechos reservados
+  origin: other
+  width: 238
+  height: 351
+- season: 2018-19
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-2018-2019-s_71302_1.jpg
+  author: Oñatibia
+  credit: Oñatibia / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s71302.html
+  license: Derechos reservados
+  origin: other
+  width: 199
+  height: 258
+- season: 2019-20
+  type: home
+  status: verified
+  url: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5dVpkBxkJrn0GY0MiEXAxXMc5u5BBZywYB8FVR4I6JWiIRaMkoQRtK__2iIrlbGCpgip6JQHdbvd_HClLfbhl1Wzods1K-0D-0_egfOYbWsXNxUelYerY7dEq_jPDYPDqZ1-uIbLi3Cjd/s1000/depor-19-20-home-kit-1.jpg
+  author: Footy Headlines
+  credit: Footy Headlines
+  source_url: https://www.footyheadlines.com/2019/07/hoops-revolutionary-deportivo-19-20-kit.html
+  license: Derechos reservados
+  origin: press
+  width: 1000
+  height: 1000
+- season: 2020-21
+  type: home
+  status: verified
+  url: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimCNDEe7qtzkHXJ4dvp7onSWjw_3YRbB-kLgQw4JG5WBDRzqu69sOgaahI392YFfELUEco28GiiUgVVWjCmAm961JX-gF2rahb75dUfOk-fCdQcjiGPY888CpVPfXNiReIEfsERMONbGl3/s1000/deportivo-de-la-coruna-20-21-kit-3.jpg
+  author: Footy Headlines
+  credit: Footy Headlines
+  source_url: https://www.footyheadlines.com/2020/06/deportivo-de-la-coruna-20-21-kit.html
+  license: Derechos reservados
+  origin: press
+  width: 1000
+  height: 1000
+- season: 2021-22
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-2021-2022-s_85809_1.jpg
+  author: Guilllaume
+  credit: Guilllaume / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s85809.html
+  license: Derechos reservados
+  origin: other
+  width: 1125
+  height: 1500
+- season: 2022-23
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-2022-2023-s_95076_1.jpg
+  author: nico
+  credit: nico / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s95076.html
+  license: Derechos reservados
+  origin: other
+  width: 1125
+  height: 1500
+- season: 2023-24
+  type: home
+  status: verified
+  url: https://oldfootballshirts.com/img/shirts/323/deportivo-la-coruna-home-football-shirt-2023-2024-s_90640_1.jpg
+  author: OÑATIBIA
+  credit: OÑATIBIA / OldFootballShirts.com
+  source_url: https://oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s90640.html
+  license: Derechos reservados
+  origin: other
+  width: 1500
+  height: 1271
+- season: 2024-25
+  type: home
+  status: verified
+  url: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgijzSLoRsK5mJdXSN8OUt0dZ7pKw9BPndWNCsfV7JB_nqUcMTz_MnYWgTqfNWg7ATWAARhh-rWiWKT225vID0un5-OsDkfAX19VzpFD9hDMdpgMivSxk0JhT18KldasdHmDQc4EjAXUkq7uwafxACfKm6Pxwp_E-xwfPmfLMCZLQpuqt873a3oc0JVY5eF/s1000/Deportivo%20La%20Coru%C3%B1a%2024-25%20Home%20Kit%20%20%289%29.jpg
+  author: Footy Headlines
+  credit: Footy Headlines
+  source_url: https://www.footyheadlines.com/2024/07/deportivo-la-coruna-24-25-home-kit.html
+  license: Derechos reservados
+  origin: press
+  width: 800
+  height: 1000
+- season: 2025-26
+  type: home
+  status: verified
+  url: https://classicfootballshirts.co.uk/pub/media/catalog/product/8/0/8055037921226-1_thydkpuctrnxonxn.jpg
+  author: Classic Football Shirts
+  credit: Classic Football Shirts
+  source_url: https://www.classicfootballshirts.com/2025-26-deportivo-de-la-coruna-kappa-kombat-xxv-home-shirt322f26w.html
+  license: Derechos reservados
+  origin: other
+  width: 2500
+  height: 1955
+- season: 2026-27
+  type: home
+  status: verified
+  url: https://deportienda.es/cdn/shop/files/01_65178d22-bec4-485c-9b3a-a907043c7d69.jpg?width=600
+  author: Deportienda
+  credit: 'Foto de producto: Deportienda'
+  source_url: https://deportienda.es/products/camiseta-primera-equipacion-2026-2027
+  license: Derechos reservados
+  origin: club_official
+- season: 2026-27
+  type: away
+  status: verified
+  url: https://www.footyheadlines.com/static/img/post/2026/07/14/G514sUUrhpRenlP/no-more-kappa-nike-deportivo-la-coruna-26-27-away-kit-released.jpg
+  author: Footy Headlines
+  credit: Footy Headlines
+  source_url: https://www.footyheadlines.com/5816182218/no-more-kappa-nike-deportivo-la-coruna-26-27-away-kit-released.html
+  license: Derechos reservados
+  origin: press
+  width: 1136
+  height: 1136
+- season: 2026-27
+  type: third
+  status: verified
+  url: https://www.footyheadlines.com/static/img/post/2026/07/25/6oT32IqM5OQEgKx/no-more-kappa-nike-deportivo-la-coruna-26-27-third-kit-released.jpg
+  author: Footy Headlines
+  credit: Footy Headlines
+  source_url: https://www.footyheadlines.com/8272276467/no-more-kappa-nike-deportivo-la-coruna-26-27-third-kit-released.html
+  license: Derechos reservados
+  origin: press
+  width: 900
+  height: 1125

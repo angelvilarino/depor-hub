@@ -1038,6 +1038,7 @@ def cmd_club_probe_media(args: argparse.Namespace) -> int:
             rivalries_path=Path(args.rivalries),
             club_images_path=Path(args.club_images),
             manual_media_path=Path(args.sources),
+            kits_photos_path=Path(args.kits_photos),
             public_root=Path(args.out),
         )
     finally:
@@ -2064,6 +2065,7 @@ def main(argv: list[str] | None = None) -> int:
     probe_media.add_argument("--rivalries", default="data/manual/rivalries.yml")
     probe_media.add_argument("--club-images", default="data/manual/club_images.yml")
     probe_media.add_argument("--sources", default="data/manual/club_media.yml")
+    probe_media.add_argument("--kits-photos", default="data/manual/kits_photos.yml")
     probe_media.add_argument("--out", default="data/public/v1")
     probe_media.add_argument(
         "--proposal", default="data/manual/club_media.proposed.yml"

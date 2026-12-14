@@ -23,6 +23,7 @@ export function HeroCard({
   title,
   subtitle,
   image,
+  imageFallback,
   overline,
   chips = [],
   badge,
@@ -36,6 +37,7 @@ export function HeroCard({
   title: string;
   subtitle?: string | null;
   image?: string | null;
+  imageFallback?: ReactNode;
   overline?: string | null;
   chips?: string[];
   badge?: ReactNode;
@@ -60,6 +62,7 @@ export function HeroCard({
       <PhotoImage
         accessibilityLabel={accessibilityLabel ?? title}
         contentFit="cover"
+        fallback={imageFallback}
         rounded={0}
         style={StyleSheet.absoluteFill}
         uri={image}

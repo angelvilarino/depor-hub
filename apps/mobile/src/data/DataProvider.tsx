@@ -36,10 +36,11 @@ export function DataProvider({
       persistOptions={{
         persister,
         maxAge: GC_TIME,
-        // v14: rivalidades ampliadas (ADR 0045); v12: fichas ricas de títulos
-        // (H8); v11: himnos con vídeo y letra sincronizada (ADR 0037); v10:
-        // caché por consulta (F3-04); v9: resumen + detalle de jugador.
-        buster: 'data-v14',
+        // v15: foto de cabecera, protagonistas y momentos de rivalidad; v14:
+        // rivalidades ampliadas (ADR 0045); v12: fichas ricas de títulos (H8);
+        // v11: himnos con vídeo y letra sincronizada (ADR 0037); v10: caché por
+        // consulta (F3-04); v9: resumen + detalle de jugador.
+        buster: 'data-v15',
         dehydrateOptions: { shouldDehydrateQuery: (q) => q.state.status === 'success' },
       }}
     >

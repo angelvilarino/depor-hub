@@ -2232,6 +2232,17 @@
           "default": null,
           "title": "Pitch"
         },
+        "plan": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MediaRef"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
         "planUrl": {
           "anyOf": [
             {

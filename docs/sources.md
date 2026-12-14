@@ -21,7 +21,8 @@ Regla general: solo datos públicos, con User-Agent identificable y contacto (`C
 | **RSS/Atom de medios y YouTube** | Titular, fuente, fecha, miniatura y resumen tal como los publica el feed; nunca el cuerpo del artículo | Solo lo que el feed entrega; User-Agent identificable, 1 s por dominio y `ETag`/`If-Modified-Since`. Los 403/406/429 se documentan y no se rodean | Cada 30 min; 14 días de ventana | En uso: 5 fuentes curadas y 0 errores en la calibración del 29-oct-2026 (tabla en «Noticias») |
 | `data/manual/club.yml` | Identidad, himnos (metadatos y créditos), escudos, equipaciones, estadio y aforo, museo, ciudad deportiva, junta, patrocinadores, títulos, rivalidades, hechos y enlaces | Elaboración propia con fuente en cada bloque; el contrato público no expone procedencia | Manual / `club` | En uso (H7). 42 temporadas, 44 equipaciones, 14 escudos |
 | `data/manual/himnos/*.txt` | Letras de los himnos tal como las publica el club; se conservan en el contrato, pero desde la ADR 0048 la app no las muestra | Texto público; los créditos se modelan en `club.yml`, no se mezclan con la letra | Manual / `club` | En uso en datos (H7). «Voa», «Fillos de Breogán» y «El Rock del Deportivo» |
-| `data/manual/club_images.yml` | URLs y fuente de los 14 escudos históricos y de las 44 equipaciones | Solo para imágenes de consulta pública; se normalizan y se guardan en local con la ruta relativa | Manual / `club-images` | En uso (H7). 58 ficheros: 14 escudos y 44 equipaciones; los escudos PNG pesan 2,3 MB hasta el Lote 2 |
+| `data/manual/club_images.yml` | Imágenes locales del club: `sources` con las 15 URL descargables (14 escudos y la foto 2026-27) y `generated` con las 43 ilustraciones SVG creadas para las equipaciones sin foto | `sources` se normaliza y se guarda en local; `generated` no se descarga ni se sondea, vive en el repositorio | Manual / `club-images` | En uso (H7.16). 58 ficheros: 15 con fuente remota y 43 ilustraciones generadas |
+| `data/manual/kits_photos.yml` | Candidatas de foto real para las 44 equipaciones con `status`, autor, licencia, URL original y dimensiones | Se enlazan en caliente, sin binarios; solo pasan a `club.yml` si `club probe-media` valida la URL | Manual / `club probe-media` | En uso (H7.16). 39 verificadas y 5 `missing` |
 
 ### Fuentes descartadas para el enriquecimiento (H4)
 
@@ -182,9 +183,9 @@ La ficha del club se cura a mano en `data/manual/club.yml`; cada bloque lleva su
 | Identidad, fundación, colores, apodos, presidencia, sede y contacto | Web oficial del club y datos societarios publicados | Sin lema documentado: `motto: null`. El contacto es el publicado por el club |
 | Himnos y créditos | Páginas oficiales del club y notas de estreno; créditos de «Voa» revisados en el YAML | La letra se lee de `data/manual/himnos/<id>.txt`; solo se publica el bloque posterior a `Letra`. Sin audio |
 | Escudos históricos | 1000logos para 13 versiones y la web de identidad corporativa para el vigente (SVG) | Las 14 versiones enlazan su fuente en `MediaCredit`; la licencia de reutilización de 1000logos y la de la imagen oficial no están verificadas |
-| Equipaciones | Recopilación de temporadas publicadas (fabricante, patrocinador y colores); Commons para fotos históricas identificadas explícitamente por temporada; tienda para la local 2026-27 | 42 temporadas y 44 equipaciones: 3 fotos con URL verificada y crédito visible (1987-88 y 1999-00, Wikimedia Commons, CC0; 2026-27, Deportienda, derechos reservados) y 41 ilustraciones SVG. No se asignan fotos por suposición |
+| Equipaciones | Recopilación de temporadas publicadas (fabricante, patrocinador y colores); fotos reales de Wikimedia Commons, OldFootballShirts.com, Classic Football Shirts, Footy Headlines y Deportienda, cada una con autor, licencia y enlace | 42 temporadas y 44 equipaciones: 39 fotos con URL sondeada y crédito en el JSON y 5 ilustraciones SVG (1986-92) sin foto fiable. No se asignan fotos por suposición; el detalle está en `data/manual/kits_photos.yml` |
 | Estadio, gradas y servicios | [Página oficial del Estadio Abanca-Riazor](https://www.rcdeportivo.es/es/estadio-abanca-riazor) y notas oficiales de accesibilidad; capacidad contrastada con [Wikipedia](https://es.wikipedia.org/wiki/Estadio_de_Riazor) | **32.490 localidades sentadas**. Los 34.611 mencionados en notas anteriores no tienen fuente identificada y no se publican; las 8 gradas oficiales se listan sin aforo por zona y no se suman sectores. Servicios solo los publicados por el club. El plano es una ilustración esquemática propia, no un plano oficial. Galería: Commons CC0/CC BY/CC BY-SA y fotos oficiales con crédito, solo `verified` (ver [ADR 0039](adr/0039-escudo-estadio-plano-galeria.md)) |
-| Museo, visitas y entradas | `ticketing.museo.rcdeportivo.es`, `rcdeportivo.es/es/museo-and-tour` y la [nota oficial de inauguración](https://www.rcdeportivo.es/es/noticias/inaugurado-el-depor-museo-and-tour-primer-museo-deportivo-de-galicia) | 250 piezas, salas Blanca, Dorada y Azul, servicios (`guided_tour`, `self_guided`, `free_entry`) y 7 trofeos derivados de `titles.json`. La descripción de cada sala se apoya en la nota oficial. Horarios no verificados: no se calcula estado Abierto/Cerrado. Fotos oficiales del museo con crédito; las salas Dorada y Azul no tienen foto propia verificada |
+| Museo, visitas y entradas | `ticketing.museo.rcdeportivo.es`, `rcdeportivo.es/es/museo-and-tour` y la [nota oficial de inauguración](https://www.rcdeportivo.es/es/noticias/inaugurado-el-depor-museo-and-tour-primer-museo-deportivo-de-galicia) | 250 piezas, salas Blanca, Dorada y Azul, servicios (`guided_tour`, `self_guided`, `free_entry`) y 7 trofeos derivados de `titles.json`. La descripción de cada sala se apoya en la nota oficial. Horarios no verificados: no se calcula estado Abierto/Cerrado. Fotos oficiales del museo con crédito; las salas Dorada y Azul no tienen foto propia verificada. La foto de la entrega del Concurso España (8-abr-2023), usada en la edición de `titles.json` y su ficha, es de la [RFEF](https://rfef.es/es/noticias/la-rfef-entrega-al-rc-deportivo-el-trofeo-del-concurso-espana-de-1912) y se enlaza con uso editorial y crédito |
 | Ciudad deportiva | [Dépor Training Center](https://www.rcdeportivo.es/es/depor-training-center), [nota de presentación](https://www.rcdeportivo.es/es/noticias/el-depor-presenta-el-depor-training-center-en-abegondo-un-lugar-donde-naceran-vidas-suenos-y-futuro), [Populous](https://populous.com/article/real-deportivo-de-la-coruna-unveils-new-populous-designed-training-center) y Wikimedia Commons | 140.000 m², 8 campos de tamaño Riazor, 3 de calentamiento, campo principal Arsenio Iglesias, edificio principal de 7.650 m², gimnasio y bienestar, edificio de cantera (2.055 m²) y del equipo femenino (2.105 m²), diseño Populous y sostenibilidad. Galería con 7 fotos oficiales y 1 de Commons (CC BY 2.0, Borja Vilas). Sin coordenadas ni plano oficial verificados: `coordinates: null`, `plan: null` |
 | Junta y organigrama | Comunicaciones oficiales del club y `squad.json` | Organigrama presidencial → consejo publicado → dirección deportiva (solo si consta) → entrenador, con foto oficial o iniciales. El entrenador se lee de `squad.json` y enlaza a `/coach`. La ficha ampliada muestra la biografía profesional publicada (sin lugar ni año de nacimiento), fuente y fecha de verificación; las fechas no publicadas no se inventan (ver [ADR 0038](adr/0038-patrocinadores-junta-web-oficial.md)) |
 | Patrocinadores | Web oficial y camisetas oficiales de la temporada | Rejilla de dos columnas con los 19 patrocinadores y su logotipo sobre plato oscuro neutro (monograma si falta o falla). Chips solo para principal y proveedor técnico; el resto se explica en la ficha. La cronología solo muestra tenencias con fecha y estado verificados: Nike desde 2026; ABANCA no tiene fecha de inicio verificada (ver [ADR 0038](adr/0038-patrocinadores-junta-web-oficial.md)) |
@@ -193,8 +194,9 @@ La ficha del club se cura a mano en `data/manual/club.yml`; cada bloque lleva su
 
 Reglas:
 
-- `data/manual/club_images.yml` es la lista revisable de imágenes descargables; las atribuciones se publican en el `MediaRef` correspondiente. Las tres fotos responden HTTP 200 con `image/jpeg`; las fichas Commons indican CC0 y la de producto 2026-27 declara «Derechos reservados». No se añade ningún binario nuevo en este hito.
-- `docs/kits_coverage.md` se regenera con `python -m depor_hub.cli club` y distingue foto verificada, ilustración SVG y falta de imagen. Cobertura actual: 3 fotos y 41 ilustraciones SVG (44/44 con soporte visual).
+- `data/manual/club_images.yml` separa las **15 fuentes descargables** (14 escudos y la foto local 2026-27) de las **43 ilustraciones SVG generadas**. Solo las primeras se descargan y se sondean; las ilustraciones viven en `data/public/v1/img/club/` y no tienen URL remota. Las atribuciones de las fotos se publican en el `MediaRef` correspondiente. No se añade ningún binario nuevo en este hito.
+- `docs/kits_coverage.md` se regenera con `python -m depor_hub.cli club` y distingue foto verificada, ilustración SVG y falta de imagen. Cobertura actual: 39 fotos y 5 ilustraciones SVG (44/44 con soporte visual).
+- `data/manual/kits_photos.yml` conserva las 44 candidatas con `status` (`verified`, `candidate` o `missing`). `club probe-media --kits-photos` comprueba HEAD + GET mínimo, MIME de imagen y proporciones; solo las que pasan se aplican a `club.yml`. Un test ata ambas fuentes para que no se publique una foto sin traza.
 - El árbol ya versionado `data/public/v1/img/club/` contiene 58 ficheros, incluidos 14 PNG/JPEG rasterizados preexistentes. No se añadieron archivos de imagen; eliminar o sustituir esos ficheros requiere una migración separada porque las rutas del contrato y de la app los usan.
 - `club.json` no entra en el `dataHash` deportivo; se valida como los demás ficheros y se escribe de forma idempotente (sin cambios, conserva `updatedAt`).
 - Las licencias de terceros de la app se generan con `npm run licenses` desde `package-lock.json` (1.052 paquetes de producción en 16 grupos) y se muestran en Acerca de. No se publica un listado de fuentes de datos en la app.
@@ -437,65 +439,21 @@ npm run mobile
 Arranca Expo y un servidor estático de solo lectura sobre `data/public` (puerto 8000). La app deriva la URL del host de Metro; no hay IPs fijas. Para usar los datos publicados, define `EXPO_PUBLIC_DATA_BASE_URL` en `apps/mobile/.env`. Detalles en `docs/adr/0009-fotos-y-fuente-oficial.md`.
 
 <!-- club-media:start -->
-### Sondeo de medios del club — 2026-11-27T17:10:18Z
+### Sondeo de medios del club — 2026-12-12T12:36:16Z
 
 Generado por `python -m depor_hub.cli club probe-media`. No sustituye ninguna URL: las rotas quedan en `null` y se listan aquí.
 
-OK: **87** · locales: **0** · rotas: **43** · bloqueadas: **0** · ausentes: **0**
+OK: **159** · locales: **43** · rotas: **0** · bloqueadas: **0** · ausentes: **0**
 
-| Estado | Contexto | URL o ruta | HTTP / MIME | Motivo |
-|---|---|---|---|---|
-| broken | kits[0].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1985-86-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1985-86-home.svg |
-| broken | kits[1].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1986-87-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1986-87-home.svg |
-| broken | kits[2].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1987-88-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1987-88-home.svg |
-| broken | kits[3].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1988-89-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1988-89-home.svg |
-| broken | kits[4].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1989-90-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1989-90-home.svg |
-| broken | kits[5].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1990-91-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1990-91-home.svg |
-| broken | kits[6].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1991-92-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1991-92-home.svg |
-| broken | kits[7].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1992-93-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1992-93-home.svg |
-| broken | kits[8].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1993-94-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1993-94-home.svg |
-| broken | kits[9].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1994-95-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1994-95-home.svg |
-| broken | kits[10].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1995-96-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1995-96-home.svg |
-| broken | kits[11].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1996-97-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1996-97-home.svg |
-| broken | kits[12].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1997-98-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1997-98-home.svg |
-| broken | kits[13].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1998-99-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1998-99-home.svg |
-| broken | kits[14].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/1999-00-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/1999-00-home.svg |
-| broken | kits[15].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2000-01-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2000-01-home.svg |
-| broken | kits[16].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2001-02-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2001-02-home.svg |
-| broken | kits[17].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2002-03-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2002-03-home.svg |
-| broken | kits[18].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2003-04-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2003-04-home.svg |
-| broken | kits[19].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2004-05-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2004-05-home.svg |
-| broken | kits[20].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2005-06-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2005-06-home.svg |
-| broken | kits[21].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2006-07-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2006-07-home.svg |
-| broken | kits[22].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2007-08-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2007-08-home.svg |
-| broken | kits[23].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2008-09-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2008-09-home.svg |
-| broken | kits[24].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2009-10-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2009-10-home.svg |
-| broken | kits[25].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2010-11-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2010-11-home.svg |
-| broken | kits[26].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2011-12-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2011-12-home.svg |
-| broken | kits[27].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2012-13-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2012-13-home.svg |
-| broken | kits[28].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2013-14-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2013-14-home.svg |
-| broken | kits[29].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2014-15-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2014-15-home.svg |
-| broken | kits[30].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2015-16-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2015-16-home.svg |
-| broken | kits[31].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2016-17-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2016-17-home.svg |
-| broken | kits[32].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2017-18-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2017-18-home.svg |
-| broken | kits[33].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2018-19-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2018-19-home.svg |
-| broken | kits[34].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2019-20-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2019-20-home.svg |
-| broken | kits[35].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2020-21-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2020-21-home.svg |
-| broken | kits[36].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2021-22-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2021-22-home.svg |
-| broken | kits[37].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2022-23-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2022-23-home.svg |
-| broken | kits[38].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2023-24-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2023-24-home.svg |
-| broken | kits[39].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2024-25-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2024-25-home.svg |
-| broken | kits[40].kits[0].image | https://scdn.ovixia.app/images/scn1tr4b/production/2025-26-home.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2025-26-home.svg |
-| broken | kits[41].kits[1].image | https://scdn.ovixia.app/images/scn1tr4b/production/2026-27-away.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2026-27-away.svg |
-| broken | kits[41].kits[2].image | https://scdn.ovixia.app/images/scn1tr4b/production/2026-27-third.svg | 404 | 404 en https://scdn.ovixia.app/images/scn1tr4b/production/2026-27-third.svg |
+Sin URLs rotas, bloqueadas ni ficheros locales ausentes en el último sondeo.
 <!-- club-media:end -->
 
-> **Nota (2026-11-27):** las 43 URLs rotas son las ilustraciones SVG de equipaciones
-> bajo `scdn.ovixia.app`, preexistentes y ajenas a este cambio. El host devuelve 404
-> también en su raíz mientras las fotos oficiales del club bajo
-> `/images/scn1tr4b/production/*.jpg` responden 200, por lo que se interpreta como una
-> caída externa del CDN. No se han sustituido ni eliminado esas URLs: la app ya usa el
-> patrón de respaldo cuando falta la imagen.
+> **Nota (2026-12-12):** las 43 ilustraciones SVG de equipaciones viven en
+> `data/public/v1/img/club/` y se declaran en la sección `generated` de
+> `club_images.yml`; no se descargan ni se sondean como URL remota. Las fotos
+> del once de los títulos usan ya la URL directa de `thumb.wikimedia.org` o
+> `upload.wikimedia.org`, así que el sondeo tampoco queda bloqueado por
+> `robots.txt`.
 
 ## Fuentes dentro de la app
 

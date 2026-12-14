@@ -1,11 +1,12 @@
 import { Ionicons } from '@expo/vector-icons';
 import { Image } from 'expo-image';
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import {
   FlatList,
   Modal,
   type NativeScrollEvent,
   type NativeSyntheticEvent,
+  PanResponder,
   type StyleProp,
   StyleSheet,
   Text,
@@ -47,6 +48,19 @@ export function PhotoViewerModal({
   };
 
   const selected = initialIndex !== null ? (photos[index] ?? null) : null;
+  // Deslizar también cambia de foto, además de las flechas y el contador.
+  const swipe = useMemo(
+    () =>
+      PanResponder.create({
+        onMoveShouldSetPanResponder: (_event, gesture) =>
+          Math.abs(gesture.dx) > 12 && Math.abs(gesture.dx) > Math.abs(gesture.dy),
+        onPanResponderRelease: (_event, gesture) => {
+          if (gesture.dx <= -40) setOffset((prev) => prev + 1);
+          else if (gesture.dx >= 40) setOffset((prev) => prev - 1);
+        },
+      }),
+    [],
+  );
 
   return (
     <Modal
@@ -71,51 +85,55 @@ export function PhotoViewerModal({
             testID="club-photo-fullscreen-viewer"
             style={[styles.viewerContent, { width, height: height * 0.88 }]}
           >
-            <ViewerImage
-              key={selected.url}
-              photo={selected}
-              width={width - spacing.lg * 2}
-              height={height * 0.6}
-            />
-            {selected.caption ? <Text style={styles.viewerCaption}>{selected.caption}</Text> : null}
-            <MediaCredit media={selected} />
-            {photos.length > 1 ? (
-              <View style={styles.viewerPager}>
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel={t('club.carousel.previous')}
-                  testID="viewer-prev"
-                  onPress={() => setOffset((prev) => prev - 1)}
-                  style={styles.viewerNavBtn}
-                >
-                  <Ionicons name="chevron-back" size={22} color={imageTokens.text} />
-                </Pressable>
-                <Text testID="viewer-counter" style={styles.viewerCounter}>
-                  {index + 1}/{photos.length}
+            <View {...swipe.panHandlers} style={styles.viewerSwipe}>
+              <ViewerImage
+                key={selected.url}
+                photo={selected}
+                width={width - spacing.lg * 2}
+                height={height * 0.6}
+              />
+              {selected.caption ? (
+                <Text style={styles.viewerCaption}>{selected.caption}</Text>
+              ) : null}
+              <MediaCredit media={selected} />
+              {photos.length > 1 ? (
+                <View style={styles.viewerPager}>
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel={t('club.carousel.previous')}
+                    testID="viewer-prev"
+                    onPress={() => setOffset((prev) => prev - 1)}
+                    style={styles.viewerNavBtn}
+                  >
+                    <Ionicons name="chevron-back" size={22} color={imageTokens.text} />
+                  </Pressable>
+                  <Text testID="viewer-counter" style={styles.viewerCounter}>
+                    {index + 1}/{photos.length}
+                  </Text>
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel={t('club.carousel.next')}
+                    testID="viewer-next"
+                    onPress={() => setOffset((prev) => prev + 1)}
+                    style={styles.viewerNavBtn}
+                  >
+                    <Ionicons name="chevron-forward" size={22} color={imageTokens.text} />
+                  </Pressable>
+                </View>
+              ) : null}
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel={t('common.close')}
+                testID="club-photo-fullscreen-close-action"
+                onPress={handleClose}
+                style={styles.viewerClose}
+              >
+                <Ionicons name="close" size={24} color={imageTokens.text} />
+                <Text style={{ color: imageTokens.text, fontWeight: '700' }}>
+                  {t('common.close')}
                 </Text>
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel={t('club.carousel.next')}
-                  testID="viewer-next"
-                  onPress={() => setOffset((prev) => prev + 1)}
-                  style={styles.viewerNavBtn}
-                >
-                  <Ionicons name="chevron-forward" size={22} color={imageTokens.text} />
-                </Pressable>
-              </View>
-            ) : null}
-            <Pressable
-              accessibilityRole="button"
-              accessibilityLabel={t('common.close')}
-              testID="club-photo-fullscreen-close-action"
-              onPress={handleClose}
-              style={styles.viewerClose}
-            >
-              <Ionicons name="close" size={24} color={imageTokens.text} />
-              <Text style={{ color: imageTokens.text, fontWeight: '700' }}>
-                {t('common.close')}
-              </Text>
-            </Pressable>
+              </Pressable>
+            </View>
           </View>
         ) : null}
       </View>
@@ -450,6 +468,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     gap: spacing.md,
   },
+  viewerSwipe: { alignItems: 'center', gap: spacing.md },
   viewerCaption: {
     color: imageTokens.text,
     ...text.body,
