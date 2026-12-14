@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T14:38:16Z",
+  "updatedAt": "2026-12-14T16:06:11Z",
   "sources": [
     {
       "id": "riazor",
@@ -19,6 +19,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "7f62924585944745",
+      "title": "El Deportivo pierde a José María Giménez para la visita del Real Madrid a Riazor",
+      "url": "https://riazor.org/deportivo-pierde-gimenez-visita-real-madrid-riazor",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-14T15:59:25Z",
+      "kind": "article",
+      "summary": "José María Giménez no podrá jugar el Deportivo - Real Madrid por sanción. El uruguayo vio su quinta amarilla de la temporada ante el…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "584761195a74f3e4",
       "title": "Así fue el empate del Dépor ABANCA en Logroño (VÍDEO)",
@@ -95,20 +107,6 @@
       "thumbnailUrl": "img/news/eb68295bd7fe681d.webp",
       "tags": [
         "opinion",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "ce5f0e236fbe9a5d",
-      "title": "Alti y su duelo con Nico Williams: «Contento con lo individual, estos partidos sirven para coger confianza»",
-      "url": "https://riazor.org/alti-nico-williams-contento-individual-confianza",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-14T06:00:52Z",
-      "kind": "article",
-      "summary": "Adrià Altimira, en zona mixta, valoró positivamente su partido, pero se mostró apenado por el momento y la forma en la que llegó el empate…",
-      "thumbnailUrl": null,
-      "tags": [
         "partido"
       ],
       "alsoIn": []

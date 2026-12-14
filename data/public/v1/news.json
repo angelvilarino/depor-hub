@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T14:38:16Z",
+  "updatedAt": "2026-12-14T16:06:11Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "7f62924585944745",
+      "title": "El Deportivo pierde a José María Giménez para la visita del Real Madrid a Riazor",
+      "url": "https://riazor.org/deportivo-pierde-gimenez-visita-real-madrid-riazor",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-14T15:59:25Z",
+      "kind": "article",
+      "summary": "José María Giménez no podrá jugar el Deportivo - Real Madrid por sanción. El uruguayo vio su quinta amarilla de la temporada ante el…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "584761195a74f3e4",
       "title": "Así fue el empate del Dépor ABANCA en Logroño (VÍDEO)",
@@ -2256,20 +2268,6 @@
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b12928d91184.r_d.1501-895-0.jpg",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "5aa6d1a8ef14168a",
-      "title": "Manuel Pablo exige un paso adelante al Fabril: \"Es un crecimiento que hay que hacer ya\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-04/manuel-pablo-exige-un-paso-adelante-al-fabril-es-un-crecimiento-que-hay-que-hacer-ya-894858.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-04T10:04:57Z",
-      "kind": "article",
-      "summary": "El técnico grancanario reclama mayor contundencia en las áreas para afrontar el exigente calendario hasta final de año",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/10/10/6aca732fb952b.r_d.1067-681-0.jpg",
-      "tags": [
-        "cantera"
       ],
       "alsoIn": []
     }
