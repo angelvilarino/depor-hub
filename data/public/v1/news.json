@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T05:39:19Z",
+  "updatedAt": "2026-12-14T06:11:21Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "ce5f0e236fbe9a5d",
+      "title": "Alti y su duelo con Nico Williams: «Contento con lo individual, estos partidos sirven para coger confianza»",
+      "url": "https://riazor.org/alti-nico-williams-contento-individual-confianza",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-14T06:00:52Z",
+      "kind": "article",
+      "summary": "Adrià Altimira, en zona mixta, valoró positivamente su partido, pero se mostró apenado por el momento y la forma en la que llegó el empate…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "030e4afd36649e35",
       "title": "Rueda de prensa de Antonio Hidalgo tras el RC Deportivo 1 - 1 Athletic Club",
@@ -2242,18 +2256,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "1b1d815a4f1ab1c8",
-      "title": "El Dépor sufre ante un Portugalete que mereció más",
-      "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-12-02T20:11:12Z",
-      "kind": "article",
-      "summary": "Los vascos fueron superiores en muchas fases del encuentro y el Dépor pasa de ronda con lo mínimo y dando muestras de mucha debilidad…",
-      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/02/hRdDo1h48o6XPw9Up.jpeg",
-      "tags": [],
       "alsoIn": []
     }
   ]

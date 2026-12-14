@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T05:39:19Z",
+  "updatedAt": "2026-12-14T06:11:21Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "ce5f0e236fbe9a5d",
+      "title": "Alti y su duelo con Nico Williams: «Contento con lo individual, estos partidos sirven para coger confianza»",
+      "url": "https://riazor.org/alti-nico-williams-contento-individual-confianza",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-14T06:00:52Z",
+      "kind": "article",
+      "summary": "Adrià Altimira, en zona mixta, valoró positivamente su partido, pero se mostró apenado por el momento y la forma en la que llegó el empate…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "030e4afd36649e35",
       "title": "Rueda de prensa de Antonio Hidalgo tras el RC Deportivo 1 - 1 Athletic Club",
@@ -102,20 +116,6 @@
       "thumbnailUrl": "img/news/fdda560d6b61117f.webp",
       "tags": [
         "club",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "086779f709e2828d",
-      "title": "Hidalgo: «El equipo era débil, encajaba demasiado sencillo, lo hemos vuelto a recuperar con la implicación de todos»",
-      "url": "https://riazor.org/antonio-hidalgo-equipo-debil-encajaba-sencillo-hemos-vuelto-recuperar",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-13T18:09:06Z",
-      "kind": "article",
-      "summary": "Antonio Hidalgo analiza el 1-1 del Dépor ante el Athletic en Riazor: «Hemos estado demasiado hundidos». Sus declaraciones sobre el gol en…",
-      "thumbnailUrl": null,
-      "tags": [
         "partido"
       ],
       "alsoIn": []
