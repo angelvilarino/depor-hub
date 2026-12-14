@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:33:13Z",
+  "updatedAt": "2026-12-14T20:04:55Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,32 @@
     }
   ],
   "stories": [
+    {
+      "id": "9274f2cf8938108f",
+      "title": "El Dépor encadena su peor racha del curso con la Copa como único salvavidas",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor-femenino/2026-12-14/el-depor-encadena-su-peor-racha-del-curso-con-la-copa-como-unico-salvavidas-896740.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-14T19:41:47Z",
+      "kind": "article",
+      "summary": "El equipo no enlazaba seis jornadas sin ganar desde hace más de un año",
+      "thumbnailUrl": "img/news/ed7bf3f4adbb05ad.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "4ea2bc7265ac7028",
+      "title": "Leo Román, el ‘quarterback’ fallido del Deportivo",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-14/leo-roman-el-quarterback-fallido-del-deportivo-896708.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-14T19:32:15Z",
+      "kind": "article",
+      "summary": "El portero fue el segundo jugador que más pases intentó, aunque 7 de cada 10 de sus envíos fueron largos y únicamente acertó en 4 ocasiones",
+      "thumbnailUrl": "img/news/11c6a35a3181cb2a.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "251dcce89501a654",
       "title": "Son de Riazor #30 | ¿Qué pasó SIN NSONGO BIL? | Post Deportivo 1-1 Athletic",
@@ -99,34 +125,6 @@
       "thumbnailUrl": "img/news/4c9186524b42ff75.webp",
       "tags": [
         "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "3d23befc8b4d0cb0",
-      "title": "Directo | Orden y Talento #59: Así vimos el Dépor 1-1 Athletic",
-      "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/podcast/2026-12-14/directo-orden-y-talento-59-asi-vimos-el-depor-1-1-athletic-896632.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-14T12:55:27Z",
-      "kind": "article",
-      "summary": "Lucía Dávila, Bea Arrizado, Xurxo Gómez y Jorge Lema analizan desde las 14.00 horas el empate blanquiazul en Riazor",
-      "thumbnailUrl": "img/news/553662c7d18c94ee.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "127826c4b91a8287",
-      "title": "El Dépor ya sabe ponerse por delante en Riazor: le falta sostenerlo desde el minuto 76",
-      "url": "https://riazor.org/depor-sabe-ponerse-delante-riazor-falta-sostenerlo-minuto-76",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-14T11:55:10Z",
-      "kind": "article",
-      "summary": "El Deportivo ha perdido ocho puntos tras ir ganando en Liga, seis en Riazor. Los tres empates en casa llegaron con goles en el 76, el 82 y…",
-      "thumbnailUrl": null,
-      "tags": [
         "partido"
       ],
       "alsoIn": []

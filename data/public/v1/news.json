@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:33:13Z",
+  "updatedAt": "2026-12-14T20:04:55Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,32 @@
     }
   ],
   "stories": [
+    {
+      "id": "9274f2cf8938108f",
+      "title": "El Dépor encadena su peor racha del curso con la Copa como único salvavidas",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor-femenino/2026-12-14/el-depor-encadena-su-peor-racha-del-curso-con-la-copa-como-unico-salvavidas-896740.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-14T19:41:47Z",
+      "kind": "article",
+      "summary": "El equipo no enlazaba seis jornadas sin ganar desde hace más de un año",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b2042bc2d863.r_d.1363-1258-0.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "4ea2bc7265ac7028",
+      "title": "Leo Román, el ‘quarterback’ fallido del Deportivo",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-14/leo-roman-el-quarterback-fallido-del-deportivo-896708.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-14T19:32:15Z",
+      "kind": "article",
+      "summary": "El portero fue el segundo jugador que más pases intentó, aunque 7 de cada 10 de sus envíos fueron largos y únicamente acertó en 4 ocasiones",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b2037adf0223.r_d.1499-1392-0.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "251dcce89501a654",
       "title": "Son de Riazor #30 | ¿Qué pasó SIN NSONGO BIL? | Post Deportivo 1-1 Athletic",
@@ -2251,34 +2277,6 @@
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/04/6b12b607cb64f.jpg",
       "tags": [
         "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a7cfdb43c827ca81",
-      "title": "José Alberto aparca la ‘piquilla’ ante el Dépor: «Para nosotros no hay ningún tipo de rivalidad ni cosas raras»",
-      "url": "https://riazor.org/jose-alberto-aparca-piquilla-depor-no-hay-rivalidad",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-04T12:30:13Z",
-      "kind": "article",
-      "summary": "El entrenador del Racing de Santander hizo balance en rueda de prensa antes de enfrentarse al Deportivo este fin de semana en El…",
-      "thumbnailUrl": "https://www.riazor.org/wp-content/uploads/2026/12/rueda-de-prensa-de-jose-alberto-.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "fed824386feb71ff",
-      "title": "El árbitro del Dépor-Racing de Santander: un veterano que pita al equipo blanquiazul desde 2011",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/el-arbitro-del-depor-racing-de-santander-un-veterano-que-pita-al-equipo-blanquiazul-desde-894869.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-04T10:24:32Z",
-      "kind": "article",
-      "summary": "Ricardo de Burgos será el encargado de dirigir el encuentro de este sábado en El Sardinero",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b12928d91184.r_d.1501-895-0.jpg",
-      "tags": [
         "partido"
       ],
       "alsoIn": []
