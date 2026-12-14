@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:04:57Z",
+  "updatedAt": "2026-12-14T12:07:22Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "127826c4b91a8287",
+      "title": "El Dépor ya sabe ponerse por delante en Riazor: le falta sostenerlo desde el minuto 76",
+      "url": "https://riazor.org/depor-sabe-ponerse-delante-riazor-falta-sostenerlo-minuto-76",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-14T11:55:10Z",
+      "kind": "article",
+      "summary": "El Deportivo ha perdido ocho puntos tras ir ganando en Liga, seis en Riazor. Los tres empates en casa llegaron con goles en el 76, el 82 y…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "5b16ccfc13ffbd2a",
       "title": "Búscate en Riazor: galería de la afición del Deportivo – Athletic",
@@ -116,20 +130,6 @@
       "summary": "Bil Nsongo firmó su mejor actuación en Primera, marcó, se echó el equipo a la espalda y provocó, otra vez, una reacción intensa de la…",
       "thumbnailUrl": "img/news/c3bfb4d36254d517.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "4644aa430cd20d66",
-      "title": "Crónica | El tramo final frustra la remontada del Dépor ante el Logroño (2-2)",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor-femenino/2026-12-13/cronica-el-tramo-final-frustra-la-remontada-del-depor-ante-el-logrono-2-896529.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-13T19:37:19Z",
-      "kind": "article",
-      "summary": "Paula Hernández y Marisa le dieron la vuelta al tanto inicial de Falfán, pero Giménez firmó el empate a falta de ocho minutos para el 90",
-      "thumbnailUrl": "img/news/823c959f692be50a.webp",
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     }
   ]

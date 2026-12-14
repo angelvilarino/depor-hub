@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:04:57Z",
+  "updatedAt": "2026-12-14T12:07:22Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "127826c4b91a8287",
+      "title": "El Dépor ya sabe ponerse por delante en Riazor: le falta sostenerlo desde el minuto 76",
+      "url": "https://riazor.org/depor-sabe-ponerse-delante-riazor-falta-sostenerlo-minuto-76",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-14T11:55:10Z",
+      "kind": "article",
+      "summary": "El Deportivo ha perdido ocho puntos tras ir ganando en Liga, seis en Riazor. Los tres empates en casa llegaron con goles en el 76, el 82 y…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "5b16ccfc13ffbd2a",
       "title": "Búscate en Riazor: galería de la afición del Deportivo – Athletic",
@@ -2256,20 +2270,6 @@
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b1157b7bd8ae.r_d.1287-499-0.jfif",
       "tags": [
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "cf6f011e90d84a09",
-      "title": "¿Con qué once sale el Dépor en El Sardinero? Elige tu once ante el Racing de Santander, con Procesos Inmobiliaria",
-      "url": "https://riazor.org/elige-el-once-racing-santander-deportivo-jornada-15",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-04T09:00:58Z",
-      "kind": "article",
-      "summary": "Elige el once del Deportivo ante el Racing · Jornada 15 de LaLiga EA Sports. Votación abierta hasta el sábado a las 11:00 en Riazor.org…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
