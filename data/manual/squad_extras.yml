@@ -38,15 +38,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       contractUntil:
         source: https://www.rcdeportivo.es/es/noticias/lucas-noubi-nuevo-jugador-del-rc-deportivo-hasta-2029
         confidence: verified
@@ -714,7 +714,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
   226242:
     name: Dani Barcia
     contract_until: '2028'
@@ -751,15 +751,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       contractUntil:
         source: https://www.rcdeportivo.es/es/noticias/dani-barcia-renueva-por-el-depor-hasta-2028
         confidence: verified
@@ -1731,7 +1731,7 @@ players:
       yellow_cards: 1
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
   289952:
     name: Noé Carrillo
     contract_until: '2029'
@@ -1768,15 +1768,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       contractUntil:
         source: https://www.rcdeportivo.es/es/noticias/noe-carrillo-renueva-por-el-depor-hasta-2029
         confidence: verified
@@ -2014,7 +2014,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
   245913:
     name: Teun Gijselhart
     contract_until: '2030'
@@ -2177,15 +2177,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       social:
         source: https://www.instagram.com/alvaroferllo + https://x.com/alvaroferllo98
         confidence: single_source
@@ -2752,7 +2752,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
   172628:
     name: Leo Román
     social:
@@ -2792,15 +2792,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       social:
         source: https://www.instagram.com/leo_rr0
         confidence: single_source
@@ -3158,7 +3158,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
   185093:
     name: Adrià Altimira
     social:
@@ -3198,15 +3198,15 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       social:
         source: https://www.instagram.com/adrialti_ + https://x.com/adrialti72
         confidence: single_source
@@ -3863,7 +3863,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
   213277:
     name: José Giménez
     social:
@@ -3907,15 +3907,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       social:
         source: https://www.instagram.com/josemariagimenez + https://x.com/josemagimenez13
         confidence: single_source
@@ -4241,7 +4241,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
   298636:
     name: Ede Bright
     social:
@@ -4277,15 +4277,15 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       social:
         source: https://www.instagram.com/bright_ede
         confidence: single_source
@@ -4416,7 +4416,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
   98199:
     name: Riki Rodríguez
     social:
@@ -4456,15 +4456,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       social:
         source: https://www.instagram.com/rikirgc6
         confidence: single_source
@@ -5076,7 +5076,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
   190825:
     name: Lorenzo Amatucci
     social:
@@ -5116,15 +5116,15 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       social:
         source: https://www.instagram.com/lorenzo.amatucci
         confidence: single_source
@@ -5397,7 +5397,7 @@ players:
       yellow_cards: 1
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
   246474:
     name: Jonathan Asp-Jensen
     social:
@@ -5433,15 +5433,15 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       social:
         source: https://www.instagram.com/jonathan_asp1
         confidence: single_source
@@ -5685,7 +5685,7 @@ players:
       yellow_cards: 0
       red_cards: 0
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
   171678:
     shirt_number: 1
     contract_until: '2028'
@@ -6763,7 +6763,7 @@ players:
     name: German Parreno
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -6800,15 +6800,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
   3134:
     shirt_number: 23
     contract_until: '2027'
@@ -8377,7 +8377,7 @@ players:
     name: Ximo Navarro
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -8414,15 +8414,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
   7646:
     shirt_number: 17
     contract_until: '2027'
@@ -8753,7 +8753,7 @@ players:
     name: Angeliño
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -8794,15 +8794,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
   124711:
     shirt_number: 12
     contract_until: '2028'
@@ -9706,7 +9706,7 @@ players:
     name: Giacomo Quagliata
     source: BDFutbol
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -9743,15 +9743,15 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
   145500:
     shirt_number: 3
     contract_until: '2028'
@@ -10324,7 +10324,7 @@ players:
     name: Arnau Comas
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -10361,15 +10361,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
   186699:
     shirt_number: 15
     contract_until: '2028'
@@ -11289,7 +11289,7 @@ players:
     name: Miguel Loureiro
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -11326,15 +11326,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
   69837:
     shirt_number: 21
     contract_until: '2028'
@@ -13947,7 +13947,7 @@ players:
     name: Mario Soriano
     source: BDFutbol
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -13984,15 +13984,15 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
   188817:
     shirt_number: 6
     contract_until: '2027'
@@ -14261,7 +14261,7 @@ players:
     name: Marc Casado
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -14302,15 +14302,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
   226170:
     shirt_number: 8
     contract_until: '2028'
@@ -17429,7 +17429,7 @@ players:
     name: Diego Villares
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -17466,15 +17466,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
   4221:
     shirt_number: 24
     contract_until: '2028'
@@ -17948,7 +17948,7 @@ players:
     name: Adama Traoré
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -17985,15 +17985,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
   7801:
     shirt_number: 7
     contract_until: '2028'
@@ -18441,7 +18441,7 @@ players:
     name: Pierre-Emerick Aubameyang
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -18478,15 +18478,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
   114100:
     shirt_number: 9
     contract_until: '2028'
@@ -19435,7 +19435,7 @@ players:
     name: Zakaria Eddahchouri
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -19472,15 +19472,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
   176255:
     shirt_number: 19
     contract_until: '2029'
@@ -20490,7 +20490,7 @@ players:
     name: Luismi Cruz
     source: BDFutbol
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -20527,15 +20527,15 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
   225956:
     shirt_number: 11
     contract_until: '2029'
@@ -22195,7 +22195,7 @@ players:
     name: David Mella
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -22232,15 +22232,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
   227683:
     shirt_number: 10
     contract_until: '2030'
@@ -24459,7 +24459,7 @@ players:
     name: Peke
     source: BDFutbol + Wikidata
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -24496,15 +24496,15 @@ players:
       career:
         source: BDFutbol + Wikidata
         confidence: cross_checked
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
   288836:
     shirt_number: 32
     contract_until: '2030'
@@ -25103,7 +25103,7 @@ players:
     name: Nsongo Tonfack
     source: BDFutbol
     confidence: single_source
-    captured_at: '2026-12-08'
+    captured_at: '2026-12-14'
     provenance:
       shirtNumber:
         source: BDFutbol + Wikipedia
@@ -25140,12 +25140,12 @@ players:
       career:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       careerTotals:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
       deporMatches:
         source: BDFutbol
         confidence: single_source
-        captured_at: '2026-12-08'
+        captured_at: '2026-12-14'
