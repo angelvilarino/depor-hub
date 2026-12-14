@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T09:39:17Z",
+  "updatedAt": "2026-12-14T10:04:57Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,43 @@
     }
   ],
   "stories": [
+    {
+      "id": "5b16ccfc13ffbd2a",
+      "title": "Búscate en Riazor: galería de la afición del Deportivo – Athletic",
+      "url": "https://riazor.org/aficion-riazor-buscate-galeria-deportivo-athletic-club",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-14T10:00:07Z",
+      "kind": "article",
+      "summary": "¿Estuviste en Riazor? Búscate en la galería de la afición del Deportivo - Athletic Club (1-1), jornada 16 de LaLiga, con 29.450…",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/13/6b1efebd05f46.jpg",
+      "tags": [
+        "aficion",
+        "partido"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "dxt-campeon",
+          "title": "Búscate en nuestra galería con todas las imágenes del Dépor-Athletic en Riazor",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/buscate-en-nuestra-galeria-con-todas-las-imagenes-del-depor-athletic-en-riazor-896578.html",
+          "publishedAt": "2026-12-13T20:27:28Z"
+        }
+      ]
+    },
+    {
+      "id": "406747ac3724f2c4",
+      "title": "Cinco apuntes del Dépor-Athletic: sin salida ni amenaza",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-14/cinco-apuntes-del-depor-athletic-sin-salida-ni-amenaza-896618.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-14T09:53:26Z",
+      "kind": "article",
+      "summary": "El equipo blanquiazul cedió el empate después de acabar hundido en su área y con apenas tres toques en la de Unai Simon durante los 90…",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b1fb44d080ef.r_d.1557-957-0.jpg",
+      "tags": [
+        "opinion",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "ce5f0e236fbe9a5d",
       "title": "Alti y su duelo con Nico Williams: «Contento con lo individual, estos partidos sirven para coger confianza»",
@@ -94,21 +131,6 @@
       "kind": "video",
       "summary": null,
       "thumbnailUrl": "https://i2.ytimg.com/vi/A-AQBuBSSis/hqdefault.jpg",
-      "tags": [
-        "partido",
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "5b16ccfc13ffbd2a",
-      "title": "Búscate en nuestra galería con todas las imágenes del Dépor-Athletic en Riazor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/buscate-en-nuestra-galeria-con-todas-las-imagenes-del-depor-athletic-en-riazor-896578.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-13T20:27:28Z",
-      "kind": "article",
-      "summary": "Más de 29.000 personas vibraron en una gran jornada de fútbol en el estadio herculino",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/13/6b1efebd05f46.jpg",
       "tags": [
         "partido",
         "club"
@@ -2248,21 +2270,6 @@
       "thumbnailUrl": null,
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "2e0cf710e1042ff5",
-      "title": "Lucas Castro, el goleador que apeó al Celta: «Al marcar me volví loco: ¡mi primer gol como sénior y al eterno rival!»",
-      "url": "https://lavozdegalicia.es/noticia/deportes/2026/12/04/marcar-me-volvi-loco-primer-gol-senior-eterno-rival/0003_202612A4C2992.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-03T21:53:00Z",
-      "kind": "article",
-      "summary": "Con 19 años, juega en el Arousa cedido por el Deportivo de A Coruña, en cuyas categorías inferiores se ha formado",
-      "thumbnailUrl": "https://cflvdg.avoz.es/sc/VIpcna-HWCKzT_Iruxql_49thtM=/768x/2026/12/03/00121796318821461710411/Foto/AD4C2F2_182524.jpg",
-      "tags": [
-        "partido",
-        "fichajes"
       ],
       "alsoIn": []
     }
