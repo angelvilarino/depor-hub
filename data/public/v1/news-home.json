@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T15:04:54Z",
+  "updatedAt": "2026-12-15T17:03:39Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "1846db619d60f0c7",
+      "title": "Antonio Hidalgo, «un espejo» para Aday Benítez: «Ha conseguido en poco tiempo tener mucho éxito»",
+      "url": "https://riazor.org/antonio-hidalgo-espejo-aday-benitez-mucho-exito",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-15T16:45:37Z",
+      "kind": "article",
+      "summary": "El entrenador del Mirandés destacó el crecimiento de Antonio Hidalgo como entrenador después de lograr el ascenso con el Dépor. La entrada…",
+      "thumbnailUrl": "img/news/56580b9a176b6745.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "8302d5fd2ca6ff9b",
       "title": "Xabi Campos convence en el Fabril e Hidalgo lo ‘recupera’ para la primera plantilla",
@@ -96,18 +110,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "4b73d5be76535d87",
-      "title": "Riazor.org sortea un mes de su Patreon en la semana del Dépor – Real Madrid",
-      "url": "https://riazor.org/riazor-org-sortea-un-mes-de-su-patreon-en-la-semana-del-depor-real-madrid",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-15T11:10:38Z",
-      "kind": "article",
-      "summary": "Riazor.org sortea un mes gratis en su Patreon. Deja tu nombre y tu correo antes del domingo 20 de diciembre a las 20:00. Qué incluye y…",
-      "thumbnailUrl": null,
-      "tags": [],
       "alsoIn": []
     }
   ]
