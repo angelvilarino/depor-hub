@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T17:33:37Z",
+  "updatedAt": "2026-12-15T19:04:24Z",
   "sources": [
     {
       "id": "riazor",
@@ -19,6 +19,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "760567b9433cea97",
+      "title": "El Deportivo, tras los pasos del Fabril para romper el maleficio en Anduva",
+      "url": "https://riazor.org/deportivo-pasos-fabril-romper-maleficio-anduva",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-15T19:00:16Z",
+      "kind": "article",
+      "summary": "La Copa aparece como una oportunidad para que el Deportivo busque la primera victoria de su historia en Anduva, donde ganó el Fabril este…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "fac59f5e4f9ff84b",
       "title": "En vídeo | ¿Pudo hacer más el Deportivo ante el Athletic?",
@@ -85,21 +100,6 @@
       "summary": "El portal Transfermarkt eleva el valor de la plantilla del Deportivo, con el canario y Amatucci como grandes valores",
       "thumbnailUrl": "img/news/1a70016361fad27c.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "603ee74ef2d40627",
-      "title": "«Me he cansado de escuchar que no jugamos a nada»: las claves de Manu Sánchez tras el Deportivo – Athletic",
-      "url": "https://riazor.org/cansado-jugamos-nada-claves-manu-sanchez-deportivo-athletic",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-15T13:00:03Z",
-      "kind": "article",
-      "summary": "El extécnico del Dépor ABANCA analiza las claves del empate del Deportivo ante el Athletic de Bilbao y cómo está jugando el equipo. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera",
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
