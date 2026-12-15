@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T07:07:05Z",
+  "updatedAt": "2026-12-15T08:06:43Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -255,6 +255,34 @@
       "alsoIn": []
     },
     {
+      "id": "5c2cf54b581fccf8",
+      "title": "Resumen del RC Deportivo 1 - 1 Athletic Club",
+      "url": "https://youtube.com/watch?v=SMFVsNt_24Q",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-13T22:00:27Z",
+      "kind": "video",
+      "summary": "El Deportivo y el Athletic Club empataron 1-1 en Riazor en la jornada 16 de LaLiga. Goles, alineaciones, cambios y el minuto a minuto del…",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/SMFVsNt_24Q/hqdefault.jpg",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "Deportivo 1-1 Athletic Club | Un gol en propia en el 86 frena al Dépor",
+          "url": "https://riazor.org/deportivo-athletic-club-en-directo",
+          "publishedAt": "2026-12-13T14:00:54Z"
+        },
+        {
+          "sourceId": "dxt-campeon",
+          "title": "Deportivo-Athletic Club en directo | Segunda parte en juego en Riazor (1-0)",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/deportivo-athletic-club-en-directo-recibimiento-previa-y-minuto-a-minuto-de-la-jornada-16-de-laliga-ea-sports-896489.html",
+          "publishedAt": "2026-12-13T13:53:22Z"
+        }
+      ]
+    },
+    {
       "id": "030e4afd36649e35",
       "title": "Rueda de prensa de Antonio Hidalgo tras el RC Deportivo 1 - 1 Athletic Club",
       "url": "https://youtube.com/watch?v=A-AQBuBSSis",
@@ -339,6 +367,34 @@
         "club"
       ],
       "alsoIn": []
+    },
+    {
+      "id": "141ff949aaae896d",
+      "title": "DÉPOR vs Athletic Club en DIRECTO | Dépor Live by Sotelo",
+      "url": "https://youtube.com/watch?v=0NQQbqNn2A0",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-13T18:24:56Z",
+      "kind": "video",
+      "summary": "Vive en directo el partido entre el Dépor y el Athletic perteneciente a la jornada 16 de LaLiga.",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/0NQQbqNn2A0/hqdefault.jpg",
+      "tags": [
+        "club",
+        "partido"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "riazor",
+          "title": "Deportivo 1-1 Athletic Club | Un gol en propia en el 86 frena al Dépor",
+          "url": "https://riazor.org/deportivo-athletic-club-en-directo",
+          "publishedAt": "2026-12-13T14:00:54Z"
+        },
+        {
+          "sourceId": "dxt-campeon",
+          "title": "Deportivo-Athletic Club en directo | Segunda parte en juego en Riazor (1-0)",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/deportivo-athletic-club-en-directo-recibimiento-previa-y-minuto-a-minuto-de-la-jornada-16-de-laliga-ea-sports-896489.html",
+          "publishedAt": "2026-12-13T13:53:22Z"
+        }
+      ]
     },
     {
       "id": "086779f709e2828d",
@@ -507,40 +563,6 @@
         "aficion"
       ],
       "alsoIn": []
-    },
-    {
-      "id": "141ff949aaae896d",
-      "title": "Deportivo 1-1 Athletic Club | Un gol en propia en el 86 frena al Dépor",
-      "url": "https://riazor.org/deportivo-athletic-club-en-directo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-13T14:00:54Z",
-      "kind": "article",
-      "summary": "El Deportivo y el Athletic Club empataron 1-1 en Riazor en la jornada 16 de LaLiga. Goles, alineaciones, cambios y el minuto a minuto del…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido",
-        "club"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "youtube-club",
-          "title": "Resumen del RC Deportivo 1 - 1 Athletic Club",
-          "url": "https://youtube.com/watch?v=SMFVsNt_24Q",
-          "publishedAt": "2026-12-13T22:00:27Z"
-        },
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Deportivo-Athletic Club en directo | Segunda parte en juego en Riazor (1-0)",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/deportivo-athletic-club-en-directo-recibimiento-previa-y-minuto-a-minuto-de-la-jornada-16-de-laliga-ea-sports-896489.html",
-          "publishedAt": "2026-12-13T13:53:22Z"
-        },
-        {
-          "sourceId": "youtube-club",
-          "title": "DÉPOR vs Athletic Club en DIRECTO | Dépor Live by Sotelo",
-          "url": "https://youtube.com/watch?v=0NQQbqNn2A0",
-          "publishedAt": "2026-12-13T18:24:56Z"
-        }
-      ]
     },
     {
       "id": "00019855f15c8c8f",
@@ -2270,18 +2292,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "1b1d815a4f1ab1c8",
-      "title": "El Dépor sufre ante un Portugalete que mereció más",
-      "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/02/depor-sufre-portugalete-merecio.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-12-02T20:11:12Z",
-      "kind": "article",
-      "summary": "Los vascos fueron superiores en muchas fases del encuentro y el Dépor pasa de ronda con lo mínimo y dando muestras de mucha debilidad…",
-      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/02/hRdDo1h48o6XPw9Up.jpeg",
-      "tags": [],
       "alsoIn": []
     }
   ]
