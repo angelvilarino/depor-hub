@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:35:34Z",
+  "updatedAt": "2026-12-15T15:04:54Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,36 @@
     }
   ],
   "stories": [
+    {
+      "id": "8302d5fd2ca6ff9b",
+      "title": "Xabi Campos convence en el Fabril e Hidalgo lo ‘recupera’ para la primera plantilla",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-15/xabi-campos-convence-en-el-fabril-e-hidalgo-lo-recupera-para-la-primera-plantilla-896854.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-15T15:03:31Z",
+      "kind": "article",
+      "summary": "El lateral zurdo irá convocado al duelo de Copa del Rey",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/15/6b21556756b48.jpg",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "f506a67c31d74e19",
+      "title": "‘Los Apuntes’ de Borja Guerreiro, en directo: el empate del Dépor ante el Athletic, desde la pizarra",
+      "url": "https://riazor.org/los-apuntes-borja-guerreiro-depor-athletic-pizarra",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-15T15:00:28Z",
+      "kind": "article",
+      "summary": "Borja Guerreiro analiza en directo el Deportivo 1-1 Athletic en 'Los Apuntes': el empate ante los leones, visto desde la libreta de…",
+      "thumbnailUrl": "https://www.riazor.org/wp-content/uploads/2026/12/deportivo-1-1-athletic-apuntes-1600x900-1.jpg",
+      "tags": [
+        "partido",
+        "opinion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "6c4d137e8f3105b9",
       "title": "Yeremay pierde protagonismo en el Dépor, pero se revaloriza en el mercado",
@@ -2252,41 +2282,6 @@
         "opinion"
       ],
       "alsoIn": []
-    },
-    {
-      "id": "0103a0284ad65266",
-      "title": "Aubameyang revive al Dépor y culmina la semana negra del Racing",
-      "url": "https://marca.com/futbol/primera-division/cronica/2026/12/05/aubameyang-revive-depor-culmina-semana-negra-racing.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-12-05T14:54:00Z",
-      "kind": "article",
-      "summary": "El séptimo gol del curso del gabonés rompe la mala racha de los gallegos y frena en seco a los cántabros, que llegaban con tres victorias…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a31da0250869d508",
-      "title": "Racing de Santander 1–2 Deportivo, en directo | Gol de Aubameyang",
-      "url": "https://riazor.org/racing-deportivo-en-directo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-05T11:43:38Z",
-      "kind": "article",
-      "summary": "Sigue en directo el Racing – Deportivo de LaLiga (5 de diciembre, 14:00 horas, El Sardinero): alineaciones, goles, resultado y minuto a…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b1416a204123.r_d.1718-1145-0.JPG",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Racing de Santander-Deportivo en directo | Gol del equipo blanquiazul, Aubameyang le da la vuelta al marcador (1-2)",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-05/racing-de-santander-deportivo-en-directo-previa-y-minuto-a-minuto-de-todo-lo-que-ocurra-en-el-sardinero-895083.html",
-          "publishedAt": "2026-12-05T11:41:40Z"
-        }
-      ]
     }
   ]
 }
