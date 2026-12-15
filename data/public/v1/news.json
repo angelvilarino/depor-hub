@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T04:39:30Z",
+  "updatedAt": "2026-12-15T06:08:42Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "f422341666306fb6",
+      "title": "Galería de imágenes del Deportivo – Athletic: Empate agridulce en la mayor exhibición de Nsongo Bil",
+      "url": "https://riazor.org/imagenes-deportivo-athletic-empate-nsongo-bil",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-15T06:00:04Z",
+      "kind": "article",
+      "summary": "Repasamos en imágenes el empate entre Deportivo y Athletic Club. Nsongo Bil adelantó a los blanquiazules, pero los visitantes empataron a…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "1b6978344621929a",
       "title": "Bil Nsongo, de soldado a coronel en doce meses",
@@ -2269,20 +2284,6 @@
       "tags": [
         "partido",
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "65c85fbbc96d9303",
-      "title": "Altas, bajas y posible once del Dépor ante el Racing de Santander: todos los focos en Mario Soriano",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/altas-bajas-y-posible-once-del-depor-ante-el-racing-de-santander-todos-los-focos-en-mario-soriano-894940.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-04T15:56:54Z",
-      "kind": "article",
-      "summary": "El centrocampista madrileño apunta a volver a una alineación en la que Hidalgo no hará demasiados cambios con respecto al equipo que cayó…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/30/6b0dc708839c9.r_d.1530-1097-0.jpg",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
