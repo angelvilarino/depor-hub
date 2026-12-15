@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T17:03:39Z",
+  "updatedAt": "2026-12-15T17:33:37Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "fac59f5e4f9ff84b",
+      "title": "En vídeo | ¿Pudo hacer más el Deportivo ante el Athletic?",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-15/en-video-pudo-hacer-mas-el-deportivo-ante-el-athletic-896880.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-15T17:25:25Z",
+      "kind": "article",
+      "summary": "Le ponemos la lupa al Dépor-Athletic del pasado domingo en Riazor",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/15/6b21759a2d2e3.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "1846db619d60f0c7",
       "title": "Antonio Hidalgo, «un espejo» para Aday Benítez: «Ha conseguido en poco tiempo tener mucho éxito»",
@@ -2264,20 +2276,6 @@
       "kind": "article",
       "summary": "El lateral marcó un golazo para igualar el choque en la primera mitad y dedicó el gol a su futuro hijo",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b144b115d18a.r_d.1245-985-0.JPG",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "7051606dd7501248",
-      "title": "David Mella celebra la victoria del Deportivo ante el Racing desde el 'inferno'",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-05/david-mella-celebra-la-victoria-del-deportivo-ante-el-racing-desde-el-inferno-895114.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-05T15:52:39Z",
-      "kind": "article",
-      "summary": "El canterno publicó una foto en su cuenta de Instagram",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b1432b54f5dd.r_d.281-523-0.jpeg",
       "tags": [
         "partido"
       ],

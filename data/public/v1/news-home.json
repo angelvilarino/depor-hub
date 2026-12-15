@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-15T17:03:39Z",
+  "updatedAt": "2026-12-15T17:33:37Z",
   "sources": [
-    {
-      "id": "youtube-club",
-      "name": "RC Deportivo (YouTube)",
-      "group": "club",
-      "kind": "video",
-      "homepage": "https://www.youtube.com/@rcdeportivo",
-      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -27,6 +19,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "fac59f5e4f9ff84b",
+      "title": "En vídeo | ¿Pudo hacer más el Deportivo ante el Athletic?",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-15/en-video-pudo-hacer-mas-el-deportivo-ante-el-athletic-896880.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-15T17:25:25Z",
+      "kind": "article",
+      "summary": "Le ponemos la lupa al Dépor-Athletic del pasado domingo en Riazor",
+      "thumbnailUrl": "img/news/ce12db85fb503ed4.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "1846db619d60f0c7",
       "title": "Antonio Hidalgo, «un espejo» para Aday Benítez: «Ha conseguido en poco tiempo tener mucho éxito»",
@@ -94,20 +98,6 @@
       "thumbnailUrl": null,
       "tags": [
         "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "129e99d92996edc0",
-      "title": "CD Mirandés vs DÉPOR en DIRECTO | Dépor Live by Sotelo",
-      "url": "https://youtube.com/watch?v=KOLA8EA5La0",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-15T12:56:02Z",
-      "kind": "video",
-      "summary": "Vive en directo el partido de dieciseisavos de Copa del Rey entre el CD Mirandés y el Dépor",
-      "thumbnailUrl": "img/news/80ecb97f400ee8bc.webp",
-      "tags": [
         "partido"
       ],
       "alsoIn": []
