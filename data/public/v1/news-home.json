@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T19:04:24Z",
+  "updatedAt": "2026-12-15T19:33:54Z",
   "sources": [
     {
       "id": "riazor",
@@ -16,9 +16,31 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+    },
+    {
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "036b23a1f99a7975",
+      "title": "Anduva, templo de la épica copera",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/15/anduva/00031797355194358932734.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-15T19:24:00Z",
+      "kind": "article",
+      "summary": "El Mirandés examina este miércoles al Dépor, que visita un estadio en el que en este siglo fueron derrotados varios equipos de Primera…",
+      "thumbnailUrl": "img/news/d92cdfefb3ad6122.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "760567b9433cea97",
       "title": "El Deportivo, tras los pasos del Fabril para romper el maleficio en Anduva",
@@ -88,18 +110,6 @@
         "partido",
         "opinion"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "6c4d137e8f3105b9",
-      "title": "Yeremay pierde protagonismo en el Dépor, pero se revaloriza en el mercado",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-15/yeremay-pierde-protagonismo-en-el-depor-pero-se-revaloriza-en-el-mercado-896840.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-15T13:31:54Z",
-      "kind": "article",
-      "summary": "El portal Transfermarkt eleva el valor de la plantilla del Deportivo, con el canario y Amatucci como grandes valores",
-      "thumbnailUrl": "img/news/1a70016361fad27c.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
