@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T20:35:17Z",
+  "updatedAt": "2026-12-15T22:04:20Z",
   "sources": [
     {
       "id": "riazor",
@@ -28,11 +28,23 @@
   ],
   "stories": [
     {
+      "id": "c7e11fb5106d77cd",
+      "title": "Adama Traoré y Yeremay, las alas olvidadas del Deportivo",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/15/adama-traore-yeremay-alas-olvidadas-deportivo/00031797366403582247678.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-15T20:49:18Z",
+      "kind": "article",
+      "summary": "El catalán y el canario se han visto penalizados por la renuncia de Hidalgo a jugar con extremos clásicos, pero podrían tener su opción en…",
+      "thumbnailUrl": "img/news/7799ae251884198d.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
       "id": "62ce4e7e11ab6c1e",
       "title": "Albistegui, de pieza clave en el Superdépor a senador socialista: «El fútbol y la política tienen cierto paralelismo»",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/15/alberto-albistegui-pieza-clave-superdepor-senador-socialista-futbol-politica-cierto-paralelismo-ensenar-gestionar-mejor-problemas/00031797357656306423931.htm",
       "sourceId": "la-voz",
-      "publishedAt": "2026-12-15T19:53:01Z",
+      "publishedAt": "2026-12-15T19:53:00Z",
       "kind": "article",
       "summary": "El exjugador blanquiazul, protagonista en el inicio de la época dorada del club, fue elegido el 29N para la Cámara Alta de Guipúzcoa con…",
       "thumbnailUrl": "img/news/ef9f419fba56b80b.webp",
@@ -92,21 +104,6 @@
       "summary": "El entrenador del Mirandés destacó el crecimiento de Antonio Hidalgo como entrenador después de lograr el ascenso con el Dépor. La entrada…",
       "thumbnailUrl": "img/news/56580b9a176b6745.webp",
       "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "8302d5fd2ca6ff9b",
-      "title": "Xabi Campos convence en el Fabril e Hidalgo lo ‘recupera’ para la primera plantilla",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-15/xabi-campos-convence-en-el-fabril-e-hidalgo-lo-recupera-para-la-primera-plantilla-896854.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-15T15:03:31Z",
-      "kind": "article",
-      "summary": "El lateral zurdo irá convocado al duelo de Copa del Rey",
-      "thumbnailUrl": "img/news/cdf1c8501265a737.webp",
-      "tags": [
-        "cantera",
         "partido"
       ],
       "alsoIn": []
