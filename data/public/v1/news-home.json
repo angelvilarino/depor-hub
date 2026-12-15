@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T23:33:06Z",
+  "updatedAt": "2026-12-15T00:12:17Z",
   "sources": [
     {
       "id": "riazor",
@@ -16,6 +16,14 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+    },
+    {
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
@@ -61,6 +69,40 @@
       "alsoIn": []
     },
     {
+      "id": "cf21198727b8d9cb",
+      "title": "Nsongo Bil, el rey león: las notas del Deportivo – Athletic Club",
+      "url": "https://riazor.org/nsongo-bil-re-leon-notas-deportivo-athletic-club",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-14T18:00:19Z",
+      "kind": "article",
+      "summary": "Estas son las notas de los jugadores y el cuerpo técnico blanquiazul en el Deportivo - Athletic de la jornada 16 de LaLiga EA Sports. La…",
+      "thumbnailUrl": "img/news/ae66ad12183491e7.webp",
+      "tags": [
+        "opinion",
+        "club"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "dxt-campeon",
+          "title": "El 1x1 del Dépor ante el Athletic: Para león, Bil Nsongo",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/el-1x1-del-depor-ante-el-athletic-para-leon-bil-nsongo-896505.html",
+          "publishedAt": "2026-12-13T17:49:47Z"
+        },
+        {
+          "sourceId": "la-voz",
+          "title": "El «1x1» del Deportivo en el empate ante el Athletic",
+          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/13/1x1-deportivo-empate-ante-athletic/00031797183248543664511.htm",
+          "publishedAt": "2026-12-13T17:36:00Z"
+        },
+        {
+          "sourceId": "la-voz",
+          "title": "Bil Nsongo, el más listo de la clase ante el Athletic Club",
+          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/13/bil-nsongo-listo-clase-ante-athletic-club/00031797189173071516279.htm",
+          "publishedAt": "2026-12-13T19:17:00Z"
+        }
+      ]
+    },
+    {
       "id": "7f62924585944745",
       "title": "El Deportivo pierde a José María Giménez para la visita del Real Madrid a Riazor",
       "url": "https://riazor.org/deportivo-pierde-gimenez-visita-real-madrid-riazor",
@@ -83,20 +125,6 @@
       "thumbnailUrl": "img/news/4c9186524b42ff75.webp",
       "tags": [
         "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "3d23befc8b4d0cb0",
-      "title": "Directo | Orden y Talento #59: Así vimos el Dépor 1-1 Athletic",
-      "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/podcast/2026-12-14/directo-orden-y-talento-59-asi-vimos-el-depor-1-1-athletic-896632.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-14T12:55:27Z",
-      "kind": "article",
-      "summary": "Lucía Dávila, Bea Arrizado, Xurxo Gómez y Jorge Lema analizan desde las 14.00 horas el empate blanquiazul en Riazor",
-      "thumbnailUrl": "img/news/553662c7d18c94ee.webp",
-      "tags": [
         "partido"
       ],
       "alsoIn": []
