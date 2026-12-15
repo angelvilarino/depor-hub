@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T00:12:17Z",
+  "updatedAt": "2026-12-15T04:39:30Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "1b6978344621929a",
+      "title": "Bil Nsongo, de soldado a coronel en doce meses",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-15/bil-nsongo-de-soldado-a-coronel-en-doce-meses-896680.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-15T04:00:00Z",
+      "kind": "article",
+      "summary": "Bil Nsongo firmó ante el Athletic Club su mejor partido en la élite un año después de su estreno con el primer equipo",
+      "thumbnailUrl": "img/news/102d5073b0ce6d0a.webp",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "9274f2cf8938108f",
       "title": "El Dépor encadena su peor racha del curso con la Copa como único salvavidas",
@@ -76,12 +91,18 @@
       "publishedAt": "2026-12-14T18:00:19Z",
       "kind": "article",
       "summary": "Estas son las notas de los jugadores y el cuerpo técnico blanquiazul en el Deportivo - Athletic de la jornada 16 de LaLiga EA Sports. La…",
-      "thumbnailUrl": "img/news/ae66ad12183491e7.webp",
+      "thumbnailUrl": "img/news/fdda560d6b61117f.webp",
       "tags": [
         "opinion",
         "club"
       ],
       "alsoIn": [
+        {
+          "sourceId": "la-voz",
+          "title": "Bil Nsongo, el más listo de la clase ante el Athletic Club",
+          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/13/bil-nsongo-listo-clase-ante-athletic-club/00031797189173071516279.htm",
+          "publishedAt": "2026-12-13T19:17:00Z"
+        },
         {
           "sourceId": "dxt-campeon",
           "title": "El 1x1 del Dépor ante el Athletic: Para león, Bil Nsongo",
@@ -93,12 +114,6 @@
           "title": "El «1x1» del Deportivo en el empate ante el Athletic",
           "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/13/1x1-deportivo-empate-ante-athletic/00031797183248543664511.htm",
           "publishedAt": "2026-12-13T17:36:00Z"
-        },
-        {
-          "sourceId": "la-voz",
-          "title": "Bil Nsongo, el más listo de la clase ante el Athletic Club",
-          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/13/bil-nsongo-listo-clase-ante-athletic-club/00031797189173071516279.htm",
-          "publishedAt": "2026-12-13T19:17:00Z"
         }
       ]
     },
@@ -112,21 +127,6 @@
       "summary": "José María Giménez no podrá jugar el Deportivo - Real Madrid por sanción. El uruguayo vio su quinta amarilla de la temporada ante el…",
       "thumbnailUrl": null,
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "584761195a74f3e4",
-      "title": "Así fue el empate del Dépor ABANCA en Logroño (VÍDEO)",
-      "url": "https://riazor.org/asi-fue-el-empate-del-depor-abanca-en-logrono-video",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-14T14:11:46Z",
-      "kind": "article",
-      "summary": "El Dépor ABANCA empató (2-2) ante el Logroño United en la última jornada del año de Liga F. Paula Hernández y Marisa anotaron los tantos…",
-      "thumbnailUrl": "img/news/4c9186524b42ff75.webp",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
