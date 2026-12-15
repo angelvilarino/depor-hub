@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:34:01Z",
+  "updatedAt": "2026-12-15T13:04:58Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -28,6 +28,35 @@
   ],
   "stories": [
     {
+      "id": "603ee74ef2d40627",
+      "title": "«Me he cansado de escuchar que no jugamos a nada»: las claves de Manu Sánchez tras el Deportivo – Athletic",
+      "url": "https://riazor.org/cansado-jugamos-nada-claves-manu-sanchez-deportivo-athletic",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-15T13:00:03Z",
+      "kind": "article",
+      "summary": "El extécnico del Dépor ABANCA analiza las claves del empate del Deportivo ante el Athletic de Bilbao y cómo está jugando el equipo. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "129e99d92996edc0",
+      "title": "CD Mirandés vs DÉPOR en DIRECTO | Dépor Live by Sotelo",
+      "url": "https://youtube.com/watch?v=KOLA8EA5La0",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-15T12:56:02Z",
+      "kind": "video",
+      "summary": "Vive en directo el partido de dieciseisavos de Copa del Rey entre el CD Mirandés y el Dépor",
+      "thumbnailUrl": "img/news/80ecb97f400ee8bc.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "4b73d5be76535d87",
       "title": "Riazor.org sortea un mes de su Patreon en la semana del Dépor – Real Madrid",
       "url": "https://riazor.org/riazor-org-sortea-un-mes-de-su-patreon-en-la-semana-del-depor-real-madrid",
@@ -37,20 +66,6 @@
       "summary": "Riazor.org sortea un mes gratis en su Patreon. Deja tu nombre y tu correo antes del domingo 20 de diciembre a las 20:00. Qué incluye y…",
       "thumbnailUrl": null,
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "44d0d53d0a2487c5",
-      "title": "Rueda de prensa de Antonio Hidalgo previa al CD Mirandés - RC Deportivo",
-      "url": "https://youtube.com/watch?v=3a5FQREpnxQ",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-15T09:42:24Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/0fbe34928fde6a4c.webp",
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     },
     {
@@ -86,21 +101,6 @@
       "kind": "article",
       "summary": "Repasamos en imágenes el empate entre Deportivo y Athletic Club. Nsongo Bil adelantó a los blanquiazules, pero los visitantes empataron a…",
       "thumbnailUrl": null,
-      "tags": [
-        "partido",
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "1b6978344621929a",
-      "title": "Bil Nsongo, de soldado a coronel en doce meses",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-15/bil-nsongo-de-soldado-a-coronel-en-doce-meses-896680.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-15T04:00:00Z",
-      "kind": "article",
-      "summary": "Bil Nsongo firmó ante el Athletic Club su mejor partido en la élite un año después de su estreno con el primer equipo",
-      "thumbnailUrl": "img/news/102d5073b0ce6d0a.webp",
       "tags": [
         "partido",
         "club"

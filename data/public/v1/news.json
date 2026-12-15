@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:34:01Z",
+  "updatedAt": "2026-12-15T13:04:58Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,35 @@
     }
   ],
   "stories": [
+    {
+      "id": "603ee74ef2d40627",
+      "title": "«Me he cansado de escuchar que no jugamos a nada»: las claves de Manu Sánchez tras el Deportivo – Athletic",
+      "url": "https://riazor.org/cansado-jugamos-nada-claves-manu-sanchez-deportivo-athletic",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-15T13:00:03Z",
+      "kind": "article",
+      "summary": "El extécnico del Dépor ABANCA analiza las claves del empate del Deportivo ante el Athletic de Bilbao y cómo está jugando el equipo. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "129e99d92996edc0",
+      "title": "CD Mirandés vs DÉPOR en DIRECTO | Dépor Live by Sotelo",
+      "url": "https://youtube.com/watch?v=KOLA8EA5La0",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-15T12:56:02Z",
+      "kind": "video",
+      "summary": "Vive en directo el partido de dieciseisavos de Copa del Rey entre el CD Mirandés y el Dépor",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/KOLA8EA5La0/hqdefault.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "4b73d5be76535d87",
       "title": "Riazor.org sortea un mes de su Patreon en la semana del Dépor – Real Madrid",
@@ -2259,32 +2288,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "9a757189dadf7648",
-      "title": "El Celta-Dépor ya tiene fecha y hora",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-05/el-celta-depor-ya-tiene-fecha-y-hora-895076.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-05T10:54:04Z",
-      "kind": "article",
-      "summary": "El conjunto blanquiazul jugará su primer partido del 2027 en Balaídos",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2025/12/08/6937089998d60.r_d.2059-1176-0.jpeg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "3eb32db1f6d24ec4",
-      "title": "Los lectores de Riazor.org ven a Mario Soriano de regreso al once inicial para visitar al Racing de Santander",
-      "url": "https://riazor.org/los-lectores-de-riazor-org-ven-a-mario-soriano-de-regreso-al-once-inicial-para-visitar-al-racing-de-santander",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-05T06:00:54Z",
-      "kind": "article",
-      "summary": "El Deportivo visita este sábado a otro recién ascendido como el Racing de Santander en un duelo entre dos equipos que atraviesan momentos…",
-      "thumbnailUrl": null,
-      "tags": [],
       "alsoIn": []
     }
   ]
