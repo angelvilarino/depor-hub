@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T09:37:36Z",
+  "updatedAt": "2026-12-15T10:04:49Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "44d0d53d0a2487c5",
+      "title": "Rueda de prensa de Antonio Hidalgo previa al CD Mirandés - RC Deportivo",
+      "url": "https://youtube.com/watch?v=3a5FQREpnxQ",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-15T09:42:24Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i4.ytimg.com/vi/3a5FQREpnxQ/hqdefault.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "564e1ddfb5dc3b71",
       "title": "Antonio Hidalgo: \"Vamos a sufrir muchísimo en Anduva, habrá que ir al límite\"",
@@ -2273,20 +2287,6 @@
       "tags": [
         "partido",
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "9c0761580e9b0877",
-      "title": "Previa | El Dépor visita El Sardinero entre fantasmas y sus propios miedos",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-04/previa-el-depor-visita-el-sardinero-entre-fantasmas-y-sus-propios-miedos-894964.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-04T21:16:15Z",
-      "kind": "article",
-      "summary": "Previa y datos del Racing de Santander-Dépor de la jornada 15 de LaLiga EA Sports",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c7265c67fc.r_d.1498-957-0.jpg",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }

@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-15T09:37:36Z",
+  "updatedAt": "2026-12-15T10:04:49Z",
   "sources": [
+    {
+      "id": "youtube-club",
+      "name": "RC Deportivo (YouTube)",
+      "group": "club",
+      "kind": "video",
+      "homepage": "https://www.youtube.com/@rcdeportivo",
+      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -19,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "44d0d53d0a2487c5",
+      "title": "Rueda de prensa de Antonio Hidalgo previa al CD Mirandés - RC Deportivo",
+      "url": "https://youtube.com/watch?v=3a5FQREpnxQ",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-15T09:42:24Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/0fbe34928fde6a4c.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "564e1ddfb5dc3b71",
       "title": "Antonio Hidalgo: \"Vamos a sufrir muchísimo en Anduva, habrá que ir al límite\"",
@@ -85,18 +107,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "4ea2bc7265ac7028",
-      "title": "Leo Román, el ‘quarterback’ fallido del Deportivo",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-14/leo-roman-el-quarterback-fallido-del-deportivo-896708.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-14T19:32:15Z",
-      "kind": "article",
-      "summary": "El portero fue el segundo jugador que más pases intentó, aunque 7 de cada 10 de sus envíos fueron largos y únicamente acertó en 4 ocasiones",
-      "thumbnailUrl": "img/news/11c6a35a3181cb2a.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
