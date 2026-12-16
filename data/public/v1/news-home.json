@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-16T18:04:58Z",
+  "updatedAt": "2026-12-16T19:03:06Z",
   "sources": [
-    {
-      "id": "riazor",
-      "name": "Riazor.org",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.riazor.org/",
-      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
-    },
     {
       "id": "dxt-campeon",
       "name": "DXT Campeón",
@@ -27,6 +19,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "a610afacb0391516",
+      "title": "Mirandés-Dépor, en directo | Yeremay, titular en Anduva",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/mirandes-depor-en-directo-minuto-a-minuto-y-resultado-de-los-dieciseisavos-de-copa-del-rey-897135.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-16T18:38:41Z",
+      "kind": "article",
+      "summary": "El conjunto blanquiazul busca en Anduva el pase a la siguiente ronda del torneo del KO",
+      "thumbnailUrl": "img/news/2203b9f633fd8ad7.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "60b6d7c2f9718269",
       "title": "Mauro Silva vuelve a declarar su amor por el Dépor: \"Para mí, estar en A Coruña y en Brasil era exactamente lo mismo\"",
@@ -92,21 +96,6 @@
       "summary": "Esta situación dejó varias anécdotas cómicas entre los futbolistas de ambos equipos",
       "thumbnailUrl": "img/news/d48d5038ef2e6b3d.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "527acab1d4c3260d",
-      "title": "Martín Ochoa regresa al campo en el que marcó cuatro días atrás",
-      "url": "https://riazor.org/martin-ochoa-regresa-campo-marco-cuatro-dias-atras",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-16T15:32:02Z",
-      "kind": "article",
-      "summary": "Martín Ochoa marcó el sábado en Anduva con el Fabril y entrena con el primer equipo antes de la Copa. Su trayectoria y lo que dijo Hidalgo…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera",
-        "partido"
-      ],
       "alsoIn": []
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:04:58Z",
+  "updatedAt": "2026-12-16T19:03:06Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "a610afacb0391516",
+      "title": "Mirandés-Dépor, en directo | Yeremay, titular en Anduva",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/mirandes-depor-en-directo-minuto-a-minuto-y-resultado-de-los-dieciseisavos-de-copa-del-rey-897135.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-16T18:38:41Z",
+      "kind": "article",
+      "summary": "El conjunto blanquiazul busca en Anduva el pase a la siguiente ronda del torneo del KO",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/16/6b22d9d5d6e0a.png",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "60b6d7c2f9718269",
       "title": "Mauro Silva vuelve a declarar su amor por el Dépor: \"Para mí, estar en A Coruña y en Brasil era exactamente lo mismo\"",
@@ -2255,21 +2267,6 @@
       "tags": [
         "cantera",
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "75820a9083f8559f",
-      "title": "El 1x1 del Fabril-Real Avilés: Un Hugo Ríos de sobresaliente y dos fallos de suspenso",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-06/el-1x1-del-fabril-real-aviles-un-hugo-rios-de-sobresaliente-y-dos-fallos-de-suspenso-895297.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-06T17:54:55Z",
-      "kind": "article",
-      "summary": "El guardameta de Ordes protagonizó una actuación soberbia que terminó eclipsada por los errores de sus compañeros",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/06/6b1596f503547.jpg",
-      "tags": [
-        "cantera",
-        "opinion"
       ],
       "alsoIn": []
     }
