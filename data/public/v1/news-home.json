@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-16T21:32:47Z",
+  "updatedAt": "2026-12-16T22:03:37Z",
   "sources": [
+    {
+      "id": "riazor",
+      "name": "Riazor.org",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.riazor.org/",
+      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
+    },
     {
       "id": "dxt-campeon",
       "name": "DXT Campeón",
@@ -20,6 +28,20 @@
   ],
   "stories": [
     {
+      "id": "3687c7cf970b6638",
+      "title": "Bil descongela Anduva y mantiene vivo al Dépor en Copa (1-2)",
+      "url": "https://riazor.org/bil-descongela-anduva-mantiene-depor-copa-1-2",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-16T22:02:31Z",
+      "kind": "article",
+      "summary": "Crónica y resultado del Mirandés - Deportivo de los dieciseisavos de final de la Copa del Rey que finalizó con victoria blanquiazul. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "b33c23daceac9d4c",
       "title": "Manel, de campeón de Liga con el Dépor a técnico de un Real Ávila que aspira de nuevo a la épica",
       "url": "https://lavozdegalicia.es/noticia/deportes/2026/12/16/manel-campeon-liga-depor-tecnico-real-avila-aspira-nuevo-epica/00031797447852799130422.htm",
@@ -35,16 +57,14 @@
     },
     {
       "id": "a610afacb0391516",
-      "title": "Mirandés - Dépor, en directo | Gol del equipo jabato, Peru adelanta a los locales (1-0)",
+      "title": "Así fue | Mirandés-Dépor | Final en Anduva, los blanquiazules pasan a octavos (1-2)",
       "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/mirandes-depor-en-directo-minuto-a-minuto-y-resultado-de-los-dieciseisavos-de-copa-del-rey-897135.html",
       "sourceId": "dxt-campeon",
       "publishedAt": "2026-12-16T18:38:41Z",
       "kind": "article",
       "summary": "El conjunto blanquiazul busca en Anduva el pase a la siguiente ronda del torneo del KO",
-      "thumbnailUrl": "img/news/5c1085499fb720f1.webp",
-      "tags": [
-        "partido"
-      ],
+      "thumbnailUrl": "img/news/9dd589136dd8b304.webp",
+      "tags": [],
       "alsoIn": []
     },
     {
@@ -85,20 +105,6 @@
       "thumbnailUrl": "img/news/69d512226d0401cf.webp",
       "tags": [
         "lesiones"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "3e12e04d88c51227",
-      "title": "El Dépor-Rayo que estrenará 2027 en Riazor ya tiene fecha y hora",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/el-depor-rayo-que-estrenara-2027-en-riazor-ya-tiene-fecha-y-hora-897081.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-16T16:35:52Z",
-      "kind": "article",
-      "summary": "El equipo blanquiazul regresará a su estadio el próximo sábado 9 de enero",
-      "thumbnailUrl": "img/news/f44a1613209b7433.webp",
-      "tags": [
-        "club"
       ],
       "alsoIn": []
     }
