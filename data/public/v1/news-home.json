@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-16T22:03:37Z",
+  "updatedAt": "2026-12-16T22:32:36Z",
   "sources": [
+    {
+      "id": "youtube-club",
+      "name": "RC Deportivo (YouTube)",
+      "group": "club",
+      "kind": "video",
+      "homepage": "https://www.youtube.com/@rcdeportivo",
+      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -18,15 +26,87 @@
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
     },
     {
-      "id": "la-voz",
-      "name": "La Voz de Galicia",
-      "group": "galicia",
+      "id": "marca",
+      "name": "Marca",
+      "group": "nacional",
       "kind": "article",
-      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
-      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
+      "homepage": "https://www.marca.com/futbol/deportivo.html",
+      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
     }
   ],
   "stories": [
+    {
+      "id": "0875c6bcbf79f096",
+      "title": "El 1x1 del Dépor ante el Mirandés: Adama Traoré quiere más Copa",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/depor-mirandes-897153.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-16T22:30:02Z",
+      "kind": "article",
+      "summary": "Valoración uno por uno y notas de los jugadores del Dépor en el partido de Copa con el Mirandés",
+      "thumbnailUrl": "img/news/3e7ad09b96450fb7.webp",
+      "tags": [
+        "partido",
+        "opinion"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "a5a63fa06170cfda",
+      "title": "Triunfo del Ural en el derbi coruñés para seguir soñando con la Copa del Rey Juvenil (1-2)",
+      "url": "https://dxtcampeon.elidealgallego.com/o-noso-futbol/2026-12-16/triunfo-del-ural-en-el-derbi-corunes-para-seguir-sonando-con-la-copa-del-rey-juvenil-1-897202.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-16T22:22:26Z",
+      "kind": "article",
+      "summary": "Los verdes necesitan superar al Dépor este fin de semana y que Racing y Val Miñor no ganen",
+      "thumbnailUrl": "img/news/1c018d87ba4d557c.webp",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "67790f92fad51217",
+      "title": "El Dépor pasa sin brillo en el estreno goleador de Adama Traoré",
+      "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/16/nsongo-acude-rescate-depor-anduva.html",
+      "sourceId": "marca",
+      "publishedAt": "2026-12-16T22:12:16Z",
+      "kind": "article",
+      "summary": "Un gol de Nsongo en el 91' evita la prórroga y clasifica al equipo gallego",
+      "thumbnailUrl": "img/news/47517cccc0fc70fe.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "129e99d92996edc0",
+      "title": "CD Mirandés vs DÉPOR en DIRECTO | Dépor Live by Sotelo",
+      "url": "https://youtube.com/watch?v=KOLA8EA5La0",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-16T22:11:13Z",
+      "kind": "video",
+      "summary": "Vive en directo el partido de dieciseisavos de Copa del Rey entre el CD Mirandés y el Dépor",
+      "thumbnailUrl": "img/news/80ecb97f400ee8bc.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "afef03eaab1367da",
+      "title": "Crónica | Bil Nsongo mete al Dépor en octavos de la Copa (1-2)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/cronica-bil-nsongo-mete-al-depor-en-octavos-de-la-copa-1-897150.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-16T22:03:23Z",
+      "kind": "article",
+      "summary": "El Deportivo avanza a los octavos de final tras derrotar al Mirandés gracias a un gol de Bil Nsongo",
+      "thumbnailUrl": "img/news/5efb2bf545180ceb.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "3687c7cf970b6638",
       "title": "Bil descongela Anduva y mantiene vivo al Dépor en Copa (1-2)",
@@ -38,73 +118,6 @@
       "thumbnailUrl": null,
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "b33c23daceac9d4c",
-      "title": "Manel, de campeón de Liga con el Dépor a técnico de un Real Ávila que aspira de nuevo a la épica",
-      "url": "https://lavozdegalicia.es/noticia/deportes/2026/12/16/manel-campeon-liga-depor-tecnico-real-avila-aspira-nuevo-epica/00031797447852799130422.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-16T19:06:01Z",
-      "kind": "article",
-      "summary": "Con apenas un mes en el cargo, ya eliminó al Getafe en la ronda anterior de Copa del Rey; este jueves recibe al Real Madrid",
-      "thumbnailUrl": "img/news/f4652ef80000190e.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a610afacb0391516",
-      "title": "Así fue | Mirandés-Dépor | Final en Anduva, los blanquiazules pasan a octavos (1-2)",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/mirandes-depor-en-directo-minuto-a-minuto-y-resultado-de-los-dieciseisavos-de-copa-del-rey-897135.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-16T18:38:41Z",
-      "kind": "article",
-      "summary": "El conjunto blanquiazul busca en Anduva el pase a la siguiente ronda del torneo del KO",
-      "thumbnailUrl": "img/news/9dd589136dd8b304.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "60b6d7c2f9718269",
-      "title": "Mauro Silva vuelve a declarar su amor por el Dépor: \"Para mí, estar en A Coruña y en Brasil era exactamente lo mismo\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/mauro-silva-vuelve-a-declarar-su-amor-por-el-depor-para-mi-estar-en-a-coruna-y-en-brasil-era-exactamente-lo-mismo-897111.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-16T17:53:30Z",
-      "kind": "article",
-      "summary": "La leyenda blanquiazul mostró su alegría por el buen momento del equipo tras el regreso a Primera",
-      "thumbnailUrl": "img/news/c104be6fe3daa633.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "f93fa352edd666c3",
-      "title": "Mauro Silva celebra el regreso del Dépor a Primera: «Es donde tiene que estar por la afición que tiene, A Coruña y Brasil son lo mismo para mí»",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/16/mauro-silva-celebra-regreso-depor-primera-estar-aficion-coruna-brasil-mi/00031797440731214250884.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-16T17:26:00Z",
-      "kind": "article",
-      "summary": "«Me pusieron una calle con mi nombre a 500 metros del estadio, no puedo pedir más», el brasileño repasó su carrera blanquiazul y la…",
-      "thumbnailUrl": "img/news/64582cbd07c5c9c4.webp",
-      "tags": [
-        "aficion",
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "caab3e59bd47f878",
-      "title": "El Real Madrid pierde a una pieza importante de su defensa para visitar Riazor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/el-real-madrid-pierde-a-una-pieza-importante-de-su-defensa-para-visitar-riazor-897096.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-16T17:03:43Z",
-      "kind": "article",
-      "summary": "Dean Huijsen sufre un esguince en el ligamento lateral externo de la rodilla derecha",
-      "thumbnailUrl": "img/news/69d512226d0401cf.webp",
-      "tags": [
-        "lesiones"
       ],
       "alsoIn": []
     }
