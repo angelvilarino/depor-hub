@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:03:06Z",
+  "updatedAt": "2026-12-16T19:34:37Z",
   "sources": [
     {
       "id": "dxt-campeon",
@@ -19,6 +19,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "b33c23daceac9d4c",
+      "title": "Manel, de campeón de Liga con el Dépor a técnico de un Real Ávila que aspira de nuevo a la épica",
+      "url": "https://lavozdegalicia.es/noticia/deportes/2026/12/16/manel-campeon-liga-depor-tecnico-real-avila-aspira-nuevo-epica/00031797447852799130422.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-16T19:06:01Z",
+      "kind": "article",
+      "summary": "Con apenas un mes en el cargo, ya eliminó al Getafe en la ronda anterior de Copa del Rey; este jueves recibe al Real Madrid",
+      "thumbnailUrl": "img/news/f4652ef80000190e.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "a610afacb0391516",
       "title": "Mirandés-Dépor, en directo | Yeremay, titular en Anduva",
@@ -84,18 +98,6 @@
       "tags": [
         "club"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "e144c8434c28f32b",
-      "title": "En vídeo | La rata que asustó a los jugadores del Athletic en el banquillo de Riazor: \"Cógela tú, que eres portero\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/en-video-la-rata-que-asusto-a-los-jugadores-del-athletic-en-el-banquillo-de-riazor-cogela-tu-que-eres-portero-897082.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-16T16:31:35Z",
-      "kind": "article",
-      "summary": "Esta situación dejó varias anécdotas cómicas entre los futbolistas de ambos equipos",
-      "thumbnailUrl": "img/news/d48d5038ef2e6b3d.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
