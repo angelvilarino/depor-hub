@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:03:33Z",
+  "updatedAt": "2026-12-16T23:32:32Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -18,15 +18,78 @@
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
     },
     {
-      "id": "marca",
-      "name": "Marca",
-      "group": "nacional",
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
       "kind": "article",
-      "homepage": "https://www.marca.com/futbol/deportivo.html",
-      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "1b76852e752b22c5",
+      "title": "Hidalgo analiza la situación de Dani Barcia: \"No es fácil para él, se verá cuando se abra el mercado\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-17/hidalgo-analiza-la-situacion-de-dani-barcia-no-es-facil-para-el-se-vera-cuando-se-abra-el-mercado-897221.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-16T23:16:49Z",
+      "kind": "article",
+      "summary": "El central no viajó a Anduva junto al resto de sus compañeros para el duelo de Copa del Rey ante el Mirandés",
+      "thumbnailUrl": "img/news/cbe26355642f6769.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "la-voz",
+          "title": "Hidalgo: «La situación de Barcia se resolverá cuando se abra el mercado»",
+          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/17/hidalgo-situacion-barcia-resolvera-abra-mercado/00031797462224719284227.htm",
+          "publishedAt": "2026-12-16T23:05:00Z"
+        }
+      ]
+    },
+    {
+      "id": "b7420c56aa952bcc",
+      "title": "Bil Nsongo, el remedio para un Dépor sin ritmo en Anduva",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/17/bil-nsongo-remedio-depor-ritmo-anduva/00031797462698777244803.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-16T23:15:00Z",
+      "kind": "article",
+      "summary": "Con su gol, su físico y su potencia, el camerunés volvió a convertirse en un jugador determinante para darle al cuadro coruñés el pase a…",
+      "thumbnailUrl": "img/news/35c5600fb955a4d9.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "cae0b124c877259b",
+      "title": "Galería | ¿Estuviste en Anduva para apoyar al Dépor? ¡Búscate en nuestras imágenes!",
+      "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-12-17/galeria-estuviste-en-anduva-para-apoyar-al-depor-buscate-en-nuestras-imagenes-897219.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-16T23:09:15Z",
+      "kind": "article",
+      "summary": "La afición blanquiazul no se quiso perder el encuentro copero ante el Mirandés",
+      "thumbnailUrl": "img/news/e4cba7394392bfeb.webp",
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "59de7f6a96e9d226",
+      "title": "Adama Traoré: \"Estoy haciendo mi trabajo e intentando enseñar mis cualidades. Confío en el míster, todo llegará\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-17/adama-traore-estoy-haciendo-mi-trabajo-e-intentando-ensenar-mis-cualidades-confio-en-el-mister-todo-llegara-897216.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-16T23:01:29Z",
+      "kind": "article",
+      "summary": "El extremo anotó en Anduva su primer gol con el Deportivo, que sirvió para abrir la remontada blanquiazul",
+      "thumbnailUrl": "img/news/5c1085499fb720f1.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "9413663c42f6c4ca",
       "title": "📲💬 Adama tras su primer gol con el Dépor! #dépor #futbol #football",
@@ -42,72 +105,14 @@
       "alsoIn": []
     },
     {
-      "id": "0875c6bcbf79f096",
-      "title": "El 1x1 del Dépor ante el Mirandés: Adama Traoré quiere más Copa",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/depor-mirandes-897153.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-16T22:30:02Z",
+      "id": "b22aeaffd77ad25d",
+      "title": "El Dépor ya está en octavos de la Copa: estos son sus posibles rivales",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/16/depor-octavos-copa-posibles-rivales/00031797459357410547577.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-16T22:47:00Z",
       "kind": "article",
-      "summary": "Valoración uno por uno y notas de los jugadores del Dépor en el partido de Copa con el Mirandés",
-      "thumbnailUrl": "img/news/3e7ad09b96450fb7.webp",
-      "tags": [
-        "partido",
-        "opinion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a5a63fa06170cfda",
-      "title": "Triunfo del Ural en el derbi coruñés para seguir soñando con la Copa del Rey Juvenil (1-2)",
-      "url": "https://dxtcampeon.elidealgallego.com/o-noso-futbol/2026-12-16/triunfo-del-ural-en-el-derbi-corunes-para-seguir-sonando-con-la-copa-del-rey-juvenil-1-897202.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-16T22:22:26Z",
-      "kind": "article",
-      "summary": "Los verdes necesitan superar al Dépor este fin de semana y que Racing y Val Miñor no ganen",
-      "thumbnailUrl": "img/news/1c018d87ba4d557c.webp",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "67790f92fad51217",
-      "title": "El Dépor pasa sin brillo en el estreno goleador de Adama Traoré",
-      "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/16/nsongo-acude-rescate-depor-anduva.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-12-16T22:12:16Z",
-      "kind": "article",
-      "summary": "Un gol de Nsongo en el 91' evita la prórroga y clasifica al equipo gallego",
-      "thumbnailUrl": "img/news/3a938345e2ea0e50.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "129e99d92996edc0",
-      "title": "CD Mirandés vs DÉPOR en DIRECTO | Dépor Live by Sotelo",
-      "url": "https://youtube.com/watch?v=KOLA8EA5La0",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-16T22:11:13Z",
-      "kind": "video",
-      "summary": "Vive en directo el partido de dieciseisavos de Copa del Rey entre el CD Mirandés y el Dépor",
-      "thumbnailUrl": "img/news/80ecb97f400ee8bc.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "afef03eaab1367da",
-      "title": "Crónica | Bil Nsongo mete al Dépor en octavos de la Copa (1-2)",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/cronica-bil-nsongo-mete-al-depor-en-octavos-de-la-copa-1-897150.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-16T22:03:23Z",
-      "kind": "article",
-      "summary": "El Deportivo avanza a los octavos de final tras derrotar al Mirandés gracias a un gol de Bil Nsongo",
-      "thumbnailUrl": "img/news/5efb2bf545180ceb.webp",
+      "summary": "A la espera de los últimos enfrentamientos, el equipo coruñés se medirá a un rival de Primera o de Segunda; solo podría visitar a un…",
+      "thumbnailUrl": "img/news/98a8887d19ac38b1.webp",
       "tags": [
         "partido"
       ],
