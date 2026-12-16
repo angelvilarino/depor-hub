@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T10:04:06Z",
+  "updatedAt": "2026-12-16T15:32:45Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "527acab1d4c3260d",
+      "title": "Martín Ochoa regresa al campo en el que marcó cuatro días atrás",
+      "url": "https://riazor.org/martin-ochoa-regresa-campo-marco-cuatro-dias-atras",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-16T15:32:02Z",
+      "kind": "article",
+      "summary": "Martín Ochoa marcó el sábado en Anduva con el Fabril y entrena con el primer equipo antes de la Copa. Su trayectoria y lo que dijo Hidalgo…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "0ae1eb8c893aa440",
       "title": "Zaka, Luismi, Ferllo y Yeremay; segundas oportunidades ante un Mirandés de grandes recuerdos",
@@ -533,7 +548,7 @@
       "sourceId": "youtube-club",
       "publishedAt": "2026-12-13T22:00:27Z",
       "kind": "video",
-      "summary": "El Deportivo y el Athletic Club empataron 1-1 en Riazor en la jornada 16 de LaLiga. Goles, alineaciones, cambios y el minuto a minuto del…",
+      "summary": null,
       "thumbnailUrl": "https://i4.ytimg.com/vi/SMFVsNt_24Q/hqdefault.jpg",
       "tags": [
         "partido",
@@ -2259,20 +2274,6 @@
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b1450ccdfe43.r_d.1576-1069-0.JPG",
       "tags": [
         "opinion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "ea6e89dd8b2f9400",
-      "title": "Manuel Pablo pide un paso al frente del Fabril: «El equipo está compitiendo bien, pero nos falta crecer más en los detalles»",
-      "url": "https://riazor.org/manuel-pablo-paso-frente-fabril-crecer-detalles",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-06T09:45:36Z",
-      "kind": "article",
-      "summary": "El entrenador del Fabril destacó que la competitividad del filial blanquiazul, pero echa en falta mayor contundencia en ambas áreas. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera"
       ],
       "alsoIn": []
     }

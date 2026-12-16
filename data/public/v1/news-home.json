@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T10:04:06Z",
+  "updatedAt": "2026-12-16T15:32:45Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "527acab1d4c3260d",
+      "title": "Martín Ochoa regresa al campo en el que marcó cuatro días atrás",
+      "url": "https://riazor.org/martin-ochoa-regresa-campo-marco-cuatro-dias-atras",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-16T15:32:02Z",
+      "kind": "article",
+      "summary": "Martín Ochoa marcó el sábado en Anduva con el Fabril y entrena con el primer equipo antes de la Copa. Su trayectoria y lo que dijo Hidalgo…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "0ae1eb8c893aa440",
       "title": "Zaka, Luismi, Ferllo y Yeremay; segundas oportunidades ante un Mirandés de grandes recuerdos",
@@ -93,20 +108,6 @@
       "summary": "El catalán y el canario se han visto penalizados por la renuncia de Hidalgo a jugar con extremos clásicos, pero podrían tener su opción en…",
       "thumbnailUrl": "img/news/7799ae251884198d.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "6379c003c1ca9835",
-      "title": "Albistegui, de pieza clave en el Superdépor a senador socialista: «El fútbol y la política tienen cierto paralelismo»",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/04/alberto-albistegui-pieza-clave-superdepor-senador-socialista-futbol-politica-cierto-paralelismo-ensenar-gestionar-mejor-problemas/00031797357656306423931.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-15T19:53:00Z",
-      "kind": "article",
-      "summary": "El exjugador blanquiazul, protagonista en el inicio de la época dorada del club, fue elegido el 29N para la Cámara Alta de Guipúzcoa con…",
-      "thumbnailUrl": "img/news/ef9f419fba56b80b.webp",
-      "tags": [
-        "club"
-      ],
       "alsoIn": []
     }
   ]
