@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:32:36Z",
+  "updatedAt": "2026-12-16T18:04:58Z",
   "sources": [
     {
       "id": "riazor",
@@ -16,9 +16,44 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+    },
+    {
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "60b6d7c2f9718269",
+      "title": "Mauro Silva vuelve a declarar su amor por el Dépor: \"Para mí, estar en A Coruña y en Brasil era exactamente lo mismo\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/mauro-silva-vuelve-a-declarar-su-amor-por-el-depor-para-mi-estar-en-a-coruna-y-en-brasil-era-exactamente-lo-mismo-897111.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-16T17:53:30Z",
+      "kind": "article",
+      "summary": "La leyenda blanquiazul mostró su alegría por el buen momento del equipo tras el regreso a Primera",
+      "thumbnailUrl": "img/news/c104be6fe3daa633.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "f93fa352edd666c3",
+      "title": "Mauro Silva celebra el regreso del Dépor a Primera: «Es donde tiene que estar por la afición que tiene, A Coruña y Brasil son lo mismo para mí»",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/16/mauro-silva-celebra-regreso-depor-primera-estar-aficion-coruna-brasil-mi/00031797440731214250884.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-16T17:26:00Z",
+      "kind": "article",
+      "summary": "«Me pusieron una calle con mi nombre a 500 metros del estadio, no puedo pedir más», el brasileño repasó su carrera blanquiazul y la…",
+      "thumbnailUrl": "img/news/64582cbd07c5c9c4.webp",
+      "tags": [
+        "aficion",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "caab3e59bd47f878",
       "title": "El Real Madrid pierde a una pieza importante de su defensa para visitar Riazor",
@@ -70,34 +105,6 @@
       "thumbnailUrl": null,
       "tags": [
         "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "0ae1eb8c893aa440",
-      "title": "Zaka, Luismi, Ferllo y Yeremay; segundas oportunidades ante un Mirandés de grandes recuerdos",
-      "url": "https://riazor.org/zaka-luismi-ferllo-yeremay-oportunidades-mirandes",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-16T10:00:20Z",
-      "kind": "article",
-      "summary": "Las rotaciones de la Copa sitúan a Zaka, Luismi, Ferllo o Yeremay como candidatos al once ante un Mirandés contra el que ya saben lo que…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "f778c8a32bc0a479",
-      "title": "Los lectores de Riazor.org vislumbran un once inicial ante el Mirandés plagado de novedades",
-      "url": "https://riazor.org/los-lectores-de-riazor-org-vislumbran-un-once-inicial-ante-el-mirandes-plagado-de-novedades",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-16T08:00:18Z",
-      "kind": "article",
-      "summary": "El Deportivo buscará este miércoles avanzar hasta los octavos de final de la Copa del Rey ante un Mirandés que intentará aprovechar el…",
-      "thumbnailUrl": null,
-      "tags": [
         "partido"
       ],
       "alsoIn": []
