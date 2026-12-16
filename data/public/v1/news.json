@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:03:30Z",
+  "updatedAt": "2026-12-16T17:32:36Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "caab3e59bd47f878",
+      "title": "El Real Madrid pierde a una pieza importante de su defensa para visitar Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/el-real-madrid-pierde-a-una-pieza-importante-de-su-defensa-para-visitar-riazor-897096.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-16T17:03:43Z",
+      "kind": "article",
+      "summary": "Dean Huijsen sufre un esguince en el ligamento lateral externo de la rodilla derecha",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b22c3879e202.r_d.1337-553-0.jpg",
+      "tags": [
+        "lesiones"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "3e12e04d88c51227",
       "title": "El Dépor-Rayo que estrenará 2027 en Riazor ya tiene fecha y hora",
@@ -2256,21 +2270,6 @@
       "kind": "article",
       "summary": "CC",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/06/6b1596fef3771.r_d.1266-889-0.jpg",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "b5f33ea94645e07b",
-      "title": "Fabril – Real Avilés: En busca de la ansiada reacción",
-      "url": "https://riazor.org/fabril-busca-real-aviles-ansiada-reaccion",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-06T14:00:53Z",
-      "kind": "article",
-      "summary": "El filial del Deportivo quiere volver a ganar más de un mes después de la última victoria ante el Real Avilés en el campo Arsenio…",
-      "thumbnailUrl": null,
       "tags": [
         "cantera",
         "partido"

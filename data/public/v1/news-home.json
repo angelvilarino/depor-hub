@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:03:30Z",
+  "updatedAt": "2026-12-16T17:32:36Z",
   "sources": [
     {
       "id": "riazor",
@@ -19,6 +19,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "caab3e59bd47f878",
+      "title": "El Real Madrid pierde a una pieza importante de su defensa para visitar Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/el-real-madrid-pierde-a-una-pieza-importante-de-su-defensa-para-visitar-riazor-897096.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-16T17:03:43Z",
+      "kind": "article",
+      "summary": "Dean Huijsen sufre un esguince en el ligamento lateral externo de la rodilla derecha",
+      "thumbnailUrl": "img/news/69d512226d0401cf.webp",
+      "tags": [
+        "lesiones"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "3e12e04d88c51227",
       "title": "El Dépor-Rayo que estrenará 2027 en Riazor ya tiene fecha y hora",
@@ -83,20 +97,6 @@
       "kind": "article",
       "summary": "El Deportivo buscará este miércoles avanzar hasta los octavos de final de la Copa del Rey ante un Mirandés que intentará aprovechar el…",
       "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "fb0aab79f44d343a",
-      "title": "Adama busca subir de nuevo su cotización en la Copa",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/adama-busca-subir-de-nuevo-su-cotizacion-en-la-copa-896842.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-16T04:00:00Z",
-      "kind": "article",
-      "summary": "El extremo todavía no ha sido titular en Liga y ha visto reducida su participación durante las últimas jornadas",
-      "thumbnailUrl": "img/news/f525a368837a6542.webp",
       "tags": [
         "partido"
       ],
