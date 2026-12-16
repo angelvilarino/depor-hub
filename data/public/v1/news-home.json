@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:32:45Z",
+  "updatedAt": "2026-12-16T17:03:30Z",
   "sources": [
     {
       "id": "riazor",
@@ -16,17 +16,35 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
-    },
-    {
-      "id": "la-voz",
-      "name": "La Voz de Galicia",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
-      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "3e12e04d88c51227",
+      "title": "El Dépor-Rayo que estrenará 2027 en Riazor ya tiene fecha y hora",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/el-depor-rayo-que-estrenara-2027-en-riazor-ya-tiene-fecha-y-hora-897081.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-16T16:35:52Z",
+      "kind": "article",
+      "summary": "El equipo blanquiazul regresará a su estadio el próximo sábado 9 de enero",
+      "thumbnailUrl": "img/news/f44a1613209b7433.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "e144c8434c28f32b",
+      "title": "En vídeo | La rata que asustó a los jugadores del Athletic en el banquillo de Riazor: \"Cógela tú, que eres portero\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/en-video-la-rata-que-asusto-a-los-jugadores-del-athletic-en-el-banquillo-de-riazor-cogela-tu-que-eres-portero-897082.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-16T16:31:35Z",
+      "kind": "article",
+      "summary": "Esta situación dejó varias anécdotas cómicas entre los futbolistas de ambos equipos",
+      "thumbnailUrl": "img/news/d48d5038ef2e6b3d.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "527acab1d4c3260d",
       "title": "Martín Ochoa regresa al campo en el que marcó cuatro días atrás",
@@ -82,32 +100,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "4f9cb270d668bd75",
-      "title": "Previa | Anduva invita a un trago helado",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/previa-copa-mirandes-depor-anduva-invita-trago-helado-896836.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-16T04:00:00Z",
-      "kind": "article",
-      "summary": "Previa del Mirandés-Dépor de la Copa del Rey que se disputa en Anduva",
-      "thumbnailUrl": "img/news/2f34f80d19ce34ef.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "c7e11fb5106d77cd",
-      "title": "Adama Traoré y Yeremay, las alas olvidadas del Deportivo",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/15/adama-traore-yeremay-alas-olvidadas-deportivo/00031797366403582247678.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-15T20:49:18Z",
-      "kind": "article",
-      "summary": "El catalán y el canario se han visto penalizados por la renuncia de Hidalgo a jugar con extremos clásicos, pero podrían tener su opción en…",
-      "thumbnailUrl": "img/news/7799ae251884198d.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
