@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:32:43Z",
+  "updatedAt": "2026-12-16T08:05:28Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "f778c8a32bc0a479",
+      "title": "Los lectores de Riazor.org vislumbran un once inicial ante el Mirandés plagado de novedades",
+      "url": "https://riazor.org/los-lectores-de-riazor-org-vislumbran-un-once-inicial-ante-el-mirandes-plagado-de-novedades",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-16T08:00:18Z",
+      "kind": "article",
+      "summary": "El Deportivo buscará este miércoles avanzar hasta los octavos de final de la Copa del Rey ante un Mirandés que intentará aprovechar el…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "fb0aab79f44d343a",
       "title": "Adama busca subir de nuevo su cotización en la Copa",
@@ -2260,21 +2274,6 @@
       "tags": [
         "opinion",
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "d8f6807852f8a9c6",
-      "title": "<span lang=\"gl\">Sara Rodo: «Para min, ir á biblioteca é como un acto de resistencia»</span>",
-      "url": "https://lavozdegalicia.es/noticia/carballo/cee/2026/12/06/span-langglsara-rodo-min-ir-a-biblioteca-e-acto-resistenciaspan/0003_202612C6C7991.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-06T04:00:00Z",
-      "kind": "article",
-      "summary": "La cantera del talento | Graduada en Historia, le gusta el ciclismo y es socia del Dépor, « dende sempre ». Es técnica de la biblioteca…",
-      "thumbnailUrl": "https://cflvdg.avoz.es/sc/9bdaQou026n1Kmo5uWQVlEV2Jsk=/768x/2026/12/05/00121796472962314492627/Foto/CD6C7F1_131423.jpg",
-      "tags": [
-        "cantera",
-        "club"
       ],
       "alsoIn": []
     }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:32:43Z",
+  "updatedAt": "2026-12-16T08:05:28Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "f778c8a32bc0a479",
+      "title": "Los lectores de Riazor.org vislumbran un once inicial ante el Mirandés plagado de novedades",
+      "url": "https://riazor.org/los-lectores-de-riazor-org-vislumbran-un-once-inicial-ante-el-mirandes-plagado-de-novedades",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-16T08:00:18Z",
+      "kind": "article",
+      "summary": "El Deportivo buscará este miércoles avanzar hasta los octavos de final de la Copa del Rey ante un Mirandés que intentará aprovechar el…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "fb0aab79f44d343a",
       "title": "Adama busca subir de nuevo su cotización en la Copa",
@@ -92,21 +106,6 @@
       "thumbnailUrl": "img/news/d92cdfefb3ad6122.webp",
       "tags": [
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "760567b9433cea97",
-      "title": "El Deportivo, tras los pasos del Fabril para romper el maleficio en Anduva",
-      "url": "https://riazor.org/deportivo-pasos-fabril-romper-maleficio-anduva",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-15T19:00:16Z",
-      "kind": "article",
-      "summary": "La Copa aparece como una oportunidad para que el Deportivo busque la primera victoria de su historia en Anduva, donde ganó el Fabril este…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera",
-        "partido"
       ],
       "alsoIn": []
     }
