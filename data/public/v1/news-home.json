@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:32:36Z",
+  "updatedAt": "2026-12-16T23:03:33Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -8,14 +8,6 @@
       "kind": "video",
       "homepage": "https://www.youtube.com/@rcdeportivo",
       "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "id": "riazor",
-      "name": "Riazor.org",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.riazor.org/",
-      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
     },
     {
       "id": "dxt-campeon",
@@ -35,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "9413663c42f6c4ca",
+      "title": "📲💬 Adama tras su primer gol con el Dépor! #dépor #futbol #football",
+      "url": "https://youtube.com/shorts/j5CFM-anUl0",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-16T22:50:02Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/9fae55b47e4c0d22.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "0875c6bcbf79f096",
       "title": "El 1x1 del Dépor ante el Mirandés: Adama Traoré quiere más Copa",
@@ -73,7 +79,7 @@
       "publishedAt": "2026-12-16T22:12:16Z",
       "kind": "article",
       "summary": "Un gol de Nsongo en el 91' evita la prórroga y clasifica al equipo gallego",
-      "thumbnailUrl": "img/news/47517cccc0fc70fe.webp",
+      "thumbnailUrl": "img/news/3a938345e2ea0e50.webp",
       "tags": [
         "partido"
       ],
@@ -102,20 +108,6 @@
       "kind": "article",
       "summary": "El Deportivo avanza a los octavos de final tras derrotar al Mirandés gracias a un gol de Bil Nsongo",
       "thumbnailUrl": "img/news/5efb2bf545180ceb.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "3687c7cf970b6638",
-      "title": "Bil descongela Anduva y mantiene vivo al Dépor en Copa (1-2)",
-      "url": "https://riazor.org/bil-descongela-anduva-mantiene-depor-copa-1-2",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-16T22:02:31Z",
-      "kind": "article",
-      "summary": "Crónica y resultado del Mirandés - Deportivo de los dieciseisavos de final de la Copa del Rey que finalizó con victoria blanquiazul. La…",
-      "thumbnailUrl": null,
       "tags": [
         "partido"
       ],

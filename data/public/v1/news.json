@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:32:36Z",
+  "updatedAt": "2026-12-16T23:03:33Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -44,6 +44,20 @@
   ],
   "stories": [
     {
+      "id": "9413663c42f6c4ca",
+      "title": "📲💬 Adama tras su primer gol con el Dépor! #dépor #futbol #football",
+      "url": "https://youtube.com/shorts/j5CFM-anUl0",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-16T22:50:02Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i3.ytimg.com/vi/j5CFM-anUl0/hqdefault.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "0875c6bcbf79f096",
       "title": "El 1x1 del Dépor ante el Mirandés: Adama Traoré quiere más Copa",
       "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/depor-mirandes-897153.html",
@@ -81,7 +95,7 @@
       "publishedAt": "2026-12-16T22:12:16Z",
       "kind": "article",
       "summary": "Un gol de Nsongo en el 91' evita la prórroga y clasifica al equipo gallego",
-      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/16/6b230cac93c0e.jpeg",
+      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/16/hsNkc1h8nObHh42CS.jpeg",
       "tags": [
         "partido"
       ],
@@ -2249,20 +2263,6 @@
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/07/6b169cf755ab5.jpg",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "2ef09dd5eb558d89",
-      "title": "Ayuntamiento y Deportivo acuerdan un nuevo convenio por 50 años y un canon de 650.000 euros anuales por la concesión de Riazor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-07/ayuntamiento-y-deportivo-acuerdan-un-nuevo-convenio-por-50-anos-y-un-canon-de-650-000-euros-anuales-por-la-concesion-de-riazor-895408.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-07T12:37:16Z",
-      "kind": "article",
-      "summary": "El pago por el uso del estadio se rebajará en función de la inversión del club en mejorar las instalaciones",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/03/16/69b7ded9d4823.r_d.1464-1232-0.jpg",
-      "tags": [
-        "club"
       ],
       "alsoIn": []
     }
