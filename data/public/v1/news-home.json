@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:05:28Z",
+  "updatedAt": "2026-12-16T10:04:06Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "0ae1eb8c893aa440",
+      "title": "Zaka, Luismi, Ferllo y Yeremay; segundas oportunidades ante un Mirandés de grandes recuerdos",
+      "url": "https://riazor.org/zaka-luismi-ferllo-yeremay-oportunidades-mirandes",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-16T10:00:20Z",
+      "kind": "article",
+      "summary": "Las rotaciones de la Copa sitúan a Zaka, Luismi, Ferllo o Yeremay como candidatos al once ante un Mirandés contra el que ya saben lo que…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "f778c8a32bc0a479",
       "title": "Los lectores de Riazor.org vislumbran un once inicial ante el Mirandés plagado de novedades",
@@ -90,20 +104,6 @@
       "kind": "article",
       "summary": "El exjugador blanquiazul, protagonista en el inicio de la época dorada del club, fue elegido el 29N para la Cámara Alta de Guipúzcoa con…",
       "thumbnailUrl": "img/news/ef9f419fba56b80b.webp",
-      "tags": [
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "036b23a1f99a7975",
-      "title": "Anduva, templo de la épica copera",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/15/anduva/00031797355194358932734.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-15T19:24:00Z",
-      "kind": "article",
-      "summary": "El Mirandés examina este miércoles al Dépor, que visita un estadio en el que en este siglo fueron derrotados varios equipos de Primera…",
-      "thumbnailUrl": "img/news/d92cdfefb3ad6122.webp",
       "tags": [
         "club"
       ],

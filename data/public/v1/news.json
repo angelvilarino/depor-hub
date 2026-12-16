@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:05:28Z",
+  "updatedAt": "2026-12-16T10:04:06Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "0ae1eb8c893aa440",
+      "title": "Zaka, Luismi, Ferllo y Yeremay; segundas oportunidades ante un Mirandés de grandes recuerdos",
+      "url": "https://riazor.org/zaka-luismi-ferllo-yeremay-oportunidades-mirandes",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-16T10:00:20Z",
+      "kind": "article",
+      "summary": "Las rotaciones de la Copa sitúan a Zaka, Luismi, Ferllo o Yeremay como candidatos al once ante un Mirandés contra el que ya saben lo que…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "f778c8a32bc0a479",
       "title": "Los lectores de Riazor.org vislumbran un once inicial ante el Mirandés plagado de novedades",
@@ -2259,21 +2273,6 @@
       "thumbnailUrl": null,
       "tags": [
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "862090fffa84ef0b",
-      "title": "Quagliata, el infierno del Sardinero: las notas del Racing – Deportivo",
-      "url": "https://riazor.org/quagliata-infierno-sardinero-notas-racing-deportivo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-06T07:00:04Z",
-      "kind": "article",
-      "summary": "Estas son las notas de los jugadores y el cuerpo técnico blanquiazul en el Racing - Deportivo de la jornada 15 de LaLiga EA Sports. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "opinion",
-        "partido"
       ],
       "alsoIn": []
     }
