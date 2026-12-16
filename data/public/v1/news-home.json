@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T22:04:20Z",
+  "updatedAt": "2026-12-16T04:32:36Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,34 @@
     }
   ],
   "stories": [
+    {
+      "id": "fb0aab79f44d343a",
+      "title": "Adama busca subir de nuevo su cotización en la Copa",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/adama-busca-subir-de-nuevo-su-cotizacion-en-la-copa-896842.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-16T04:00:00Z",
+      "kind": "article",
+      "summary": "El extremo todavía no ha sido titular en Liga y ha visto reducida su participación durante las últimas jornadas",
+      "thumbnailUrl": "img/news/f525a368837a6542.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "4f9cb270d668bd75",
+      "title": "Previa | Anduva invita a un trago helado",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/previa-copa-mirandes-depor-anduva-invita-trago-helado-896836.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-16T04:00:00Z",
+      "kind": "article",
+      "summary": "Previa del Mirandés-Dépor de la Copa del Rey que se disputa en Anduva",
+      "thumbnailUrl": "img/news/2f34f80d19ce34ef.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "c7e11fb5106d77cd",
       "title": "Adama Traoré y Yeremay, las alas olvidadas del Deportivo",
@@ -78,32 +106,6 @@
       "thumbnailUrl": null,
       "tags": [
         "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "fac59f5e4f9ff84b",
-      "title": "En vídeo | ¿Pudo hacer más el Deportivo ante el Athletic?",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-15/en-video-pudo-hacer-mas-el-deportivo-ante-el-athletic-896880.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-15T17:25:25Z",
-      "kind": "article",
-      "summary": "Le ponemos la lupa al Dépor-Athletic del pasado domingo en Riazor",
-      "thumbnailUrl": "img/news/ce12db85fb503ed4.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "1846db619d60f0c7",
-      "title": "Antonio Hidalgo, «un espejo» para Aday Benítez: «Ha conseguido en poco tiempo tener mucho éxito»",
-      "url": "https://riazor.org/antonio-hidalgo-espejo-aday-benitez-mucho-exito",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-15T16:45:37Z",
-      "kind": "article",
-      "summary": "El entrenador del Mirandés destacó el crecimiento de Antonio Hidalgo como entrenador después de lograr el ascenso con el Dépor. La entrada…",
-      "thumbnailUrl": "img/news/56580b9a176b6745.webp",
-      "tags": [
         "partido"
       ],
       "alsoIn": []

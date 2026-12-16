@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T22:04:20Z",
+  "updatedAt": "2026-12-16T04:32:36Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,34 @@
     }
   ],
   "stories": [
+    {
+      "id": "fb0aab79f44d343a",
+      "title": "Adama busca subir de nuevo su cotización en la Copa",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/adama-busca-subir-de-nuevo-su-cotizacion-en-la-copa-896842.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-16T04:00:00Z",
+      "kind": "article",
+      "summary": "El extremo todavía no ha sido titular en Liga y ha visto reducida su participación durante las últimas jornadas",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/10/29/6ae3b0470d749.r_d.1258-1171-0.JPG",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "4f9cb270d668bd75",
+      "title": "Previa | Anduva invita a un trago helado",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/previa-copa-mirandes-depor-anduva-invita-trago-helado-896836.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-16T04:00:00Z",
+      "kind": "article",
+      "summary": "Previa del Mirandés-Dépor de la Copa del Rey que se disputa en Anduva",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/10/29/6ae3cf3bb361d.r_d.1472-1081-0.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "c7e11fb5106d77cd",
       "title": "Adama Traoré y Yeremay, las alas olvidadas del Deportivo",
@@ -2248,34 +2276,6 @@
       "tags": [
         "partido",
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "ae0328bba38045a0",
-      "title": "Racing vs DÉPOR en DIRECTO | Dépor Live by Sotelo",
-      "url": "https://youtube.com/watch?v=BiWs53KPEYw",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-06T03:46:45Z",
-      "kind": "video",
-      "summary": "Vive en directo el partido de la jornada 15 de LaLiga EA Sports entre el Racing y el Dépor",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/BiWs53KPEYw/hqdefault.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "6a69aaa9d461e95b",
-      "title": "Resumen del Racing de Santander 1 - 2 RC Deportivo",
-      "url": "https://youtube.com/watch?v=3sZBE7gRpnc",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-05T22:00:33Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i4.ytimg.com/vi/3sZBE7gRpnc/hqdefault.jpg",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
