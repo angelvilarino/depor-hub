@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:32:21Z",
+  "updatedAt": "2026-12-17T14:32:24Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "193b4fd37f079eed",
+      "title": "Loureiro busca acompañante: ¿quién debe sustituir a Giménez en el Deportivo – Real Madrid?",
+      "url": "https://riazor.org/loureiro-sustituir-gimenez-deportivo-real-madrid",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-17T14:15:43Z",
+      "kind": "article",
+      "summary": "Ede ultima su recuperación; Noubi, Comas y Barcia esperan por una oportunidad en Liga. Vota qué central debe jugar junto a Loureiro contra…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "dd0737132e70bea6",
       "title": "Alberto Rodríguez: \"Esperamos poner al Athletic contra las cuerdas\"",
@@ -111,18 +125,6 @@
       "tags": [
         "lesiones"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "ad56c66ee8ce4a4d",
-      "title": "El Dépor y la fina línea entre guapo y riquiño",
-      "url": "https://dxtcampeon.elidealgallego.com/opinion/2026-12-17/el-depor-y-la-fina-linea-entre-guapo-y-riquino-896968.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-17T10:06:12Z",
-      "kind": "article",
-      "summary": "Aunque la vida sonría , el sol brille más fuerte que en los últimos ocho años y en el horizonte no aparezca ni una sola nube, uno posee el…",
-      "thumbnailUrl": "img/news/2afeeceae410a857.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
