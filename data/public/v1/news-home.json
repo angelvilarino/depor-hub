@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-17T16:04:19Z",
+  "updatedAt": "2026-12-17T16:32:48Z",
   "sources": [
-    {
-      "id": "youtube-club",
-      "name": "RC Deportivo (YouTube)",
-      "group": "club",
-      "kind": "video",
-      "homepage": "https://www.youtube.com/@rcdeportivo",
-      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -27,6 +19,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "2a1adb5775067817",
+      "title": "Galería de imágenes del Mirandés – Deportivo: Adama y Bil salvan la papeleta",
+      "url": "https://riazor.org/galeria-imagenes-mirandes-deportivo-adama-bil",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-17T16:15:43Z",
+      "kind": "article",
+      "summary": "Repasamos en imágenes la victoria y clasificación copera del Deportivo en Anduva. Adama y Nsongo Bil anotaron en la remontada blanquiazul…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "2b96af24daea228b",
       "title": "La semana grande de Bil Nsongo, en busca de un final apoteósico",
@@ -93,21 +99,6 @@
       "summary": "El técnico blanquiazul aseguró que el equipo bilbaíno será \"un rival exigente\" para el Dépor",
       "thumbnailUrl": "img/news/1f92f9c00b6a3db3.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "b0a336c2d509d67d",
-      "title": "Rueda de prensa de Alberto Rodríguez previa al Dépor ABANCA - Athletic Club | Copa De La Reina",
-      "url": "https://youtube.com/watch?v=Q8NMUQALF8A",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-17T12:39:05Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/e927fda90998976b.webp",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
       "alsoIn": []
     }
   ]

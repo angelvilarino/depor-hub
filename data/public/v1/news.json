@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T16:04:19Z",
+  "updatedAt": "2026-12-17T16:32:48Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "2a1adb5775067817",
+      "title": "Galería de imágenes del Mirandés – Deportivo: Adama y Bil salvan la papeleta",
+      "url": "https://riazor.org/galeria-imagenes-mirandes-deportivo-adama-bil",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-17T16:15:43Z",
+      "kind": "article",
+      "summary": "Repasamos en imágenes la victoria y clasificación copera del Deportivo en Anduva. Adama y Nsongo Bil anotaron en la remontada blanquiazul…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "2b96af24daea228b",
       "title": "La semana grande de Bil Nsongo, en busca de un final apoteósico",
@@ -2203,21 +2217,6 @@
       "thumbnailUrl": "https://i2.ytimg.com/vi/5nJT8X_u15c/hqdefault.jpg",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "53d662cede6dd423",
-      "title": "Riazor brinda con el deportivismo por otros 120 años más de ilusión",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/08/riazor-brinda-deportivismo-120-anos-ilusion/00031796758524079104873.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-08T19:46:01Z",
-      "kind": "article",
-      "summary": "La afición se congregó para celebrar el aniversario del Dépor en una jornada cargada de emociones y con la visita de Scaloni o Valerón",
-      "thumbnailUrl": "https://cflvdg.avoz.es/sc/4x5C09a3XbuzbkKL6iyGPsLyaEM=/768x/2026/12/08/00121796759102400752156/Foto/HD9P36F1_204317.jpg",
-      "tags": [
-        "partido",
-        "aficion"
       ],
       "alsoIn": []
     }
