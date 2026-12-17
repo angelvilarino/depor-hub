@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T15:32:48Z",
+  "updatedAt": "2026-12-17T16:04:19Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -24,17 +24,23 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
-    },
-    {
-      "id": "la-voz",
-      "name": "La Voz de Galicia",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
-      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "2b96af24daea228b",
+      "title": "La semana grande de Bil Nsongo, en busca de un final apoteósico",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-17/la-semana-grande-de-bil-nsongo-en-busca-de-un-final-apoteosico-897290.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-17T16:01:58Z",
+      "kind": "article",
+      "summary": "El camerunés enlaza dos tantos decisivos y busca ante el Real Madrid el tercero en tres partidos, con Luismi como socio de una conexión…",
+      "thumbnailUrl": "img/news/946436ec445ac744.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "55e86dcc5f15160e",
       "title": "¿Quieres una entrada doble para asistir al Dépor-Real Madrid del domingo? Aquí te indicamos los pasos para conseguirla",
@@ -101,21 +107,6 @@
       "tags": [
         "cantera",
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a0c839ec1ba8137b",
-      "title": "Análisis del Mirandés-Dépor: avance y resultado en la Copa del Rey",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/17/analisis-mirandes-depor-avance-resultado-copa-rey/00031797509176329210968.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-17T12:19:00Z",
-      "kind": "article",
-      "summary": null,
-      "thumbnailUrl": "img/news/8aa3c645e85934e2.webp",
-      "tags": [
-        "partido",
-        "opinion"
       ],
       "alsoIn": []
     }
