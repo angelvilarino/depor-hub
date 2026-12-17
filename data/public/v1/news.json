@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:32:32Z",
+  "updatedAt": "2026-12-17T00:42:23Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,34 @@
     }
   ],
   "stories": [
+    {
+      "id": "46f90436996794df",
+      "title": "Comparecencia de Adama Traoré tras el CD Mirandés 1 - 2 RC Deportivo",
+      "url": "https://youtube.com/watch?v=XekXmG37Pxw",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-17T00:15:22Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i1.ytimg.com/vi/XekXmG37Pxw/hqdefault.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "8df981e93c73385e",
+      "title": "Rueda de prensa de Antonio Hidalgo tras el CD Mirandés 1 -2 RC Deportivo",
+      "url": "https://youtube.com/watch?v=QAfVFANkFLc",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-17T00:15:06Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i2.ytimg.com/vi/QAfVFANkFLc/hqdefault.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "1b76852e752b22c5",
       "title": "Hidalgo analiza la situación de Dani Barcia: \"No es fácil para él, se verá cuando se abra el mercado\"",
@@ -2229,35 +2257,6 @@
       "thumbnailUrl": null,
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "894cd1ee9c0e3dee",
-      "title": "El regreso de Dipanda, un hilo de esperanza para el Fabril",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-07/el-regreso-de-dipanda-un-hilo-de-esperanza-para-el-fabril-895356.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-07T17:19:04Z",
-      "kind": "article",
-      "summary": "El delantero camerunés reapareció en la derrota ante el Real Avilés",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/07/6b16e905893a5.r_d.1385-1137-0.JPG",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "217a8000078d46dd",
-      "title": "‘Los Apuntes’ de Borja Guerreiro, en directo: la remontada del Dépor en El Sardinero, desde la pizarra",
-      "url": "https://riazor.org/apuntes-borja-guerreiro-analisis-racing-santander-deportivo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-07T16:25:37Z",
-      "kind": "article",
-      "summary": "Borja Guerreiro analiza en directo el Racing de Santander 1-2 Deportivo en 'Los Apuntes': la remontada en El Sardinero, vista desde la…",
-      "thumbnailUrl": "https://www.riazor.org/wp-content/uploads/2026/12/apuntes-las-claves-de-la-remontada-en-santander-1280x720-1.jpg",
-      "tags": [
-        "opinion"
       ],
       "alsoIn": []
     }

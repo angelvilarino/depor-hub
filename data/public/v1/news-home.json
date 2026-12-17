@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:32:32Z",
+  "updatedAt": "2026-12-17T00:42:23Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "46f90436996794df",
+      "title": "Comparecencia de Adama Traoré tras el CD Mirandés 1 - 2 RC Deportivo",
+      "url": "https://youtube.com/watch?v=XekXmG37Pxw",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-17T00:15:22Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/544a8f7bbdd403c0.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "1b76852e752b22c5",
       "title": "Hidalgo analiza la situación de Dani Barcia: \"No es fácil para él, se verá cuando se abra el mercado\"",
@@ -99,20 +113,6 @@
       "kind": "video",
       "summary": null,
       "thumbnailUrl": "img/news/9fae55b47e4c0d22.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "b22aeaffd77ad25d",
-      "title": "El Dépor ya está en octavos de la Copa: estos son sus posibles rivales",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/16/depor-octavos-copa-posibles-rivales/00031797459357410547577.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-16T22:47:00Z",
-      "kind": "article",
-      "summary": "A la espera de los últimos enfrentamientos, el equipo coruñés se medirá a un rival de Primera o de Segunda; solo podría visitar a un…",
-      "thumbnailUrl": "img/news/98a8887d19ac38b1.webp",
       "tags": [
         "partido"
       ],
