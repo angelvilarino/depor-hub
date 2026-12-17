@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T20:03:41Z",
+  "updatedAt": "2026-12-17T22:32:32Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "1703594740d6b463",
+      "title": "El Dépor conocerá este viernes a su rival en los octavos de final de Copa",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-17/el-depor-conocera-este-viernes-a-su-rival-en-los-octavos-de-final-de-copa-897391.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-17T22:29:33Z",
+      "kind": "article",
+      "summary": "El equipo coruñés será el único conjunto gallego que entre en el bombo, tras la eliminación en dieciseisavos del Arosa",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/17/6b2460feb5ee6.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "1cb1d0b599896597",
       "title": "La Copa de Adama y ‘Bil Bil Bil’: las notas del Mirandés – Deportivo",
@@ -2202,20 +2216,6 @@
       "kind": "video",
       "summary": null,
       "thumbnailUrl": "https://i4.ytimg.com/vi/oWiLHkrBGg0/hqdefault.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "70dc968d26697ce0",
-      "title": "Comparecencia de Fran tras el Dépor Lendas vs Real Madrid Veteranos",
-      "url": "https://youtube.com/watch?v=A2q_KiUpdI8",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-08T20:27:27Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i2.ytimg.com/vi/A2q_KiUpdI8/hqdefault.jpg",
       "tags": [
         "partido"
       ],
