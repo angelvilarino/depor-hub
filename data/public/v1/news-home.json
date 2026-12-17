@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-17T12:33:53Z",
+  "updatedAt": "2026-12-17T13:03:39Z",
   "sources": [
+    {
+      "id": "youtube-club",
+      "name": "RC Deportivo (YouTube)",
+      "group": "club",
+      "kind": "video",
+      "homepage": "https://www.youtube.com/@rcdeportivo",
+      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -35,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "b0a336c2d509d67d",
+      "title": "Rueda de prensa de Alberto Rodríguez previa al Dépor ABANCA - Athletic Club | Copa De La Reina",
+      "url": "https://youtube.com/watch?v=Q8NMUQALF8A",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-17T12:39:05Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/e927fda90998976b.webp",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "a0c839ec1ba8137b",
       "title": "Análisis del Mirandés-Dépor: Avance y resultado en la Copa del Rey",
@@ -99,20 +122,6 @@
       "kind": "article",
       "summary": "Hidalgo ha encontrado un once sobre el que construir en Liga y en Anduva tiró de la segunda unidad, con Luismi y Adama la cabeza",
       "thumbnailUrl": "img/news/9ac8264bf82125e8.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "bf18ef73c4d26a8c",
-      "title": "Adama se reivindica con gol en Copa: «Seguramente mi trabajo me dará más minutos»",
-      "url": "https://riazor.org/adama-reivindica-gol-copa-trabajo-dara-mas-minutos",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-17T06:00:04Z",
-      "kind": "article",
-      "summary": "Adama Traoré, en zona mixta, valoró la clasificación copera y se mostró feliz y reivindicativo tras su estreno goleador como blanquiazul…",
-      "thumbnailUrl": null,
       "tags": [
         "partido"
       ],

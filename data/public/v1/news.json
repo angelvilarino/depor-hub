@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:33:53Z",
+  "updatedAt": "2026-12-17T13:03:39Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,35 @@
     }
   ],
   "stories": [
+    {
+      "id": "b0a336c2d509d67d",
+      "title": "Rueda de prensa de Alberto Rodríguez previa al Dépor ABANCA - Athletic Club | Copa De La Reina",
+      "url": "https://youtube.com/watch?v=Q8NMUQALF8A",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-17T12:39:05Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i2.ytimg.com/vi/Q8NMUQALF8A/hqdefault.jpg",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "1b31c9c549417a97",
+      "title": "Resumen del CD Mirandés 1 - 2 RC Deportivo",
+      "url": "https://youtube.com/watch?v=Bmo4sFuaYR4",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-17T12:31:11Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i3.ytimg.com/vi/Bmo4sFuaYR4/hqdefault.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "a0c839ec1ba8137b",
       "title": "Análisis del Mirandés-Dépor: Avance y resultado en la Copa del Rey",
@@ -2226,35 +2255,6 @@
           "publishedAt": "2026-12-08T19:03:31Z"
         }
       ]
-    },
-    {
-      "id": "fdcbe3f7cffa7490",
-      "title": "Crónica | Las leyendas del Dépor hacen vibrar a casi 28.000 personas en Riazor por el 120 aniversario",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-08/cronica-las-leyendas-del-depor-hacen-vibrar-a-casi-28-000-personas-en-riazor-por-el-120-aniversario-895616.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-08T17:07:01Z",
-      "kind": "article",
-      "summary": "Scaloni y Djalminha fueron los más aclamados en un encuentro terminó con victoria de los veteranos del Madrid por 2-4",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/08/6b18293ccd185.r_d.1455-1075-0.jpeg",
-      "tags": [
-        "partido",
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "b0a87499e083ed8b",
-      "title": "La familia Escotet acuerda con ABANCA la compra del Dépor",
-      "url": "https://riazor.org/la-familia-escotet-acuerda-con-abanca-la-compra-del-depor",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-08T12:29:35Z",
-      "kind": "article",
-      "summary": "Juan Carlos Escotet ha anunciado en el 120 aniversario del club que su familia y ABANCA han acordado la adquisición de la participación…",
-      "thumbnailUrl": null,
-      "tags": [
-        "club"
-      ],
-      "alsoIn": []
     }
   ]
 }
