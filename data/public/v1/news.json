@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:42:23Z",
+  "updatedAt": "2026-12-17T06:06:23Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "bf18ef73c4d26a8c",
+      "title": "Adama se reivindica con gol en Copa: «Seguramente mi trabajo me dará más minutos»",
+      "url": "https://riazor.org/adama-reivindica-gol-copa-trabajo-dara-mas-minutos",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-17T06:00:04Z",
+      "kind": "article",
+      "summary": "Adama Traoré, en zona mixta, valoró la clasificación copera y se mostró feliz y reivindicativo tras su estreno goleador como blanquiazul…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "46f90436996794df",
       "title": "Comparecencia de Adama Traoré tras el CD Mirandés 1 - 2 RC Deportivo",
@@ -2243,20 +2257,6 @@
       "thumbnailUrl": "https://i1.ytimg.com/vi/H-sXH9OcZw4/hqdefault.jpg",
       "tags": [
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "85a3eb9b247b6265",
-      "title": "Galería de imágenes del Racing – Deportivo: El Dépor resucita en el ‘infierno’",
-      "url": "https://riazor.org/galeria-de-imagenes-del-racing-deportivo-el-depor-resucita-en-el-infierno",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-07T17:30:08Z",
-      "kind": "article",
-      "summary": "Repasamos en imágenes la victoria del Deportivo en El Sardinero. Los blanquiazules remontaron ante el Racing y volvieron a ganar en Liga…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }

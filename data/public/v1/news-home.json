@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:42:23Z",
+  "updatedAt": "2026-12-17T06:06:23Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -8,6 +8,14 @@
       "kind": "video",
       "homepage": "https://www.youtube.com/@rcdeportivo",
       "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "riazor",
+      "name": "Riazor.org",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.riazor.org/",
+      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
     },
     {
       "id": "dxt-campeon",
@@ -27,6 +35,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "bf18ef73c4d26a8c",
+      "title": "Adama se reivindica con gol en Copa: «Seguramente mi trabajo me dará más minutos»",
+      "url": "https://riazor.org/adama-reivindica-gol-copa-trabajo-dara-mas-minutos",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-17T06:00:04Z",
+      "kind": "article",
+      "summary": "Adama Traoré, en zona mixta, valoró la clasificación copera y se mostró feliz y reivindicativo tras su estreno goleador como blanquiazul…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "46f90436996794df",
       "title": "Comparecencia de Adama Traoré tras el CD Mirandés 1 - 2 RC Deportivo",
@@ -99,20 +121,6 @@
       "kind": "article",
       "summary": "El extremo anotó en Anduva su primer gol con el Deportivo, que sirvió para abrir la remontada blanquiazul",
       "thumbnailUrl": "img/news/5c1085499fb720f1.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "9413663c42f6c4ca",
-      "title": "📲💬 Adama tras su primer gol con el Dépor! #dépor #futbol #football",
-      "url": "https://youtube.com/shorts/j5CFM-anUl0",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-16T22:50:02Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/9fae55b47e4c0d22.webp",
       "tags": [
         "partido"
       ],
