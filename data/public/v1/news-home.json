@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:32:24Z",
+  "updatedAt": "2026-12-17T15:03:26Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "49e1e6a55e1e5b38",
+      "title": "Un fin de semana para que el Fabril despida 2026 más cerca de la salvación",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-17/un-fin-de-semana-para-que-el-fabril-despida-2026-mas-cerca-de-la-salvacion-897233.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-17T14:47:47Z",
+      "kind": "article",
+      "summary": "ccc",
+      "thumbnailUrl": "img/news/735c95452238b15e.webp",
+      "tags": [
+        "cantera"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "193b4fd37f079eed",
       "title": "Loureiro busca acompañante: ¿quién debe sustituir a Giménez en el Deportivo – Real Madrid?",
@@ -110,20 +124,6 @@
       "thumbnailUrl": "img/news/125ffa13638696a9.webp",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "fdcc1a6f774459c7",
-      "title": "Mourinho se queda con tres centrales para Riazor tras la lesión de Huijsen",
-      "url": "https://riazor.org/mourinho-se-queda-con-tres-centrales-para-riazor-tras-la-lesion-de-huijsen",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-17T10:08:51Z",
-      "kind": "article",
-      "summary": "El central del Real Madrid sufre un esguince en la rodilla derecha y no jugará el domingo en Riazor. Mourinho se queda con Konaté, Rüdiger…",
-      "thumbnailUrl": null,
-      "tags": [
-        "lesiones"
       ],
       "alsoIn": []
     }

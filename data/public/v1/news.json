@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:32:24Z",
+  "updatedAt": "2026-12-17T15:03:26Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "49e1e6a55e1e5b38",
+      "title": "Un fin de semana para que el Fabril despida 2026 más cerca de la salvación",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-17/un-fin-de-semana-para-que-el-fabril-despida-2026-mas-cerca-de-la-salvacion-897233.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-17T14:47:47Z",
+      "kind": "article",
+      "summary": "ccc",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/22/6b0320dd25c99.r_d.1406-1910-0.jpg",
+      "tags": [
+        "cantera"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "193b4fd37f079eed",
       "title": "Loureiro busca acompañante: ¿quién debe sustituir a Giménez en el Deportivo – Real Madrid?",
@@ -2207,18 +2221,6 @@
       "tags": [
         "club"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "c54a7aab418a0274",
-      "title": "Acto conmemorativo 120 años del RC Deportivo",
-      "url": "https://youtube.com/watch?v=FhB-VfKVoFw",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-08T18:44:26Z",
-      "kind": "video",
-      "summary": "Vive en directo el acto de los 120 años del Dépor",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/FhB-VfKVoFw/hqdefault.jpg",
-      "tags": [],
       "alsoIn": []
     }
   ]
