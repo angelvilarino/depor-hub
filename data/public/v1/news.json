@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T16:32:48Z",
+  "updatedAt": "2026-12-17T19:03:07Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "cbf11743c4d7e5b3",
+      "title": "La evolución de Adama con el Deportivo se confirma con su primer gol como blanquiazul",
+      "url": "https://riazor.org/evolucion-adama-deportivo-primer-gol-blanquiazul",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-17T18:00:55Z",
+      "kind": "article",
+      "summary": "Adama Traoré marcó su primer gol como deportivista en la visita copera a Anduva y espera ir \"cogiendo más minutos\" con el paso de las…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "2a1adb5775067817",
       "title": "Galería de imágenes del Mirandés – Deportivo: Adama y Bil salvan la papeleta",
@@ -2201,20 +2215,6 @@
       "kind": "video",
       "summary": null,
       "thumbnailUrl": "https://i4.ytimg.com/vi/Ce_ERwSkHRk/hqdefault.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a6078e6afe8134d4",
-      "title": "Comparecencia de Scaloni tras el Dépor Lendas vs Real Madrid Veteranos",
-      "url": "https://youtube.com/watch?v=5nJT8X_u15c",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-08T20:26:35Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i2.ytimg.com/vi/5nJT8X_u15c/hqdefault.jpg",
       "tags": [
         "partido"
       ],

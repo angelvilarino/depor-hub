@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T16:32:48Z",
+  "updatedAt": "2026-12-17T19:03:07Z",
   "sources": [
     {
       "id": "riazor",
@@ -19,6 +19,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "cbf11743c4d7e5b3",
+      "title": "La evolución de Adama con el Deportivo se confirma con su primer gol como blanquiazul",
+      "url": "https://riazor.org/evolucion-adama-deportivo-primer-gol-blanquiazul",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-17T18:00:55Z",
+      "kind": "article",
+      "summary": "Adama Traoré marcó su primer gol como deportivista en la visita copera a Anduva y espera ir \"cogiendo más minutos\" con el paso de las…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "2a1adb5775067817",
       "title": "Galería de imágenes del Mirandés – Deportivo: Adama y Bil salvan la papeleta",
@@ -87,18 +101,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "dd0737132e70bea6",
-      "title": "Alberto Rodríguez: \"Esperamos poner al Athletic contra las cuerdas\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor-femenino/2026-12-17/alberto-rodriguez-esperamos-poner-al-athletic-contra-las-cuerdas-897257.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-17T13:03:55Z",
-      "kind": "article",
-      "summary": "El técnico blanquiazul aseguró que el equipo bilbaíno será \"un rival exigente\" para el Dépor",
-      "thumbnailUrl": "img/news/1f92f9c00b6a3db3.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
