@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:03:39Z",
+  "updatedAt": "2026-12-17T13:32:21Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "dd0737132e70bea6",
+      "title": "Alberto Rodríguez: \"Esperamos poner al Athletic contra las cuerdas\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor-femenino/2026-12-17/alberto-rodriguez-esperamos-poner-al-athletic-contra-las-cuerdas-897257.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-17T13:03:55Z",
+      "kind": "article",
+      "summary": "El técnico blanquiazul aseguró que el equipo bilbaíno será \"un rival exigente\" para el Dépor",
+      "thumbnailUrl": "img/news/1f92f9c00b6a3db3.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "b0a336c2d509d67d",
       "title": "Rueda de prensa de Alberto Rodríguez previa al Dépor ABANCA - Athletic Club | Copa De La Reina",
@@ -111,20 +123,6 @@
       "summary": "Aunque la vida sonría , el sol brille más fuerte que en los últimos ocho años y en el horizonte no aparezca ni una sola nube, uno posee el…",
       "thumbnailUrl": "img/news/2afeeceae410a857.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "1e45f9b43c120947",
-      "title": "La Copa confirma el nuevo orden establecido en el Dépor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-17/la-copa-confirma-el-nuevo-orden-establecido-en-el-depor-897234.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-17T10:04:20Z",
-      "kind": "article",
-      "summary": "Hidalgo ha encontrado un once sobre el que construir en Liga y en Anduva tiró de la segunda unidad, con Luismi y Adama la cabeza",
-      "thumbnailUrl": "img/news/9ac8264bf82125e8.webp",
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     }
   ]

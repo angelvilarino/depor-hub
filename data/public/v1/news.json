@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:03:39Z",
+  "updatedAt": "2026-12-17T13:32:21Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "dd0737132e70bea6",
+      "title": "Alberto Rodríguez: \"Esperamos poner al Athletic contra las cuerdas\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor-femenino/2026-12-17/alberto-rodriguez-esperamos-poner-al-athletic-contra-las-cuerdas-897257.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-17T13:03:55Z",
+      "kind": "article",
+      "summary": "El técnico blanquiazul aseguró que el equipo bilbaíno será \"un rival exigente\" para el Dépor",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/10/30/6ae48b59d9e17.r_d.1262-979-0.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "b0a336c2d509d67d",
       "title": "Rueda de prensa de Alberto Rodríguez previa al Dépor ABANCA - Athletic Club | Copa De La Reina",
@@ -2209,52 +2221,6 @@
         "aficion"
       ],
       "alsoIn": []
-    },
-    {
-      "id": "c068dc41bb40f979",
-      "title": "Dépor Lendas vs Real Madrid Veteranos | Partido 120 aniversario RC Deportivo",
-      "url": "https://youtube.com/watch?v=x0GNrxyh2yE",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-08T17:10:08Z",
-      "kind": "video",
-      "summary": "Vive en directo el partido de leyendas del Dépor y el Real Madrid de Veteranos",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/x0GNrxyh2yE/hqdefault.jpg",
-      "tags": [
-        "partido",
-        "club"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "riazor",
-          "title": "Riazor desempolva viejos recuerdos para celebrar el 120 aniversario del Dépor",
-          "url": "https://riazor.org/riazor-viejos-recuerdos-120-aniversario-depor",
-          "publishedAt": "2026-12-08T17:24:40Z"
-        },
-        {
-          "sourceId": "riazor",
-          "title": "El mensaje de Bebeto y Mauro Silva en el 120 aniversario: «El Dépor y A Coruña siempre serán mi casa»",
-          "url": "https://riazor.org/el-mensaje-de-bebeto-y-mauro-silva-en-el-120-aniversario-el-depor-y-a-coruna-siempre-seran-mi-casa",
-          "publishedAt": "2026-12-08T17:20:06Z"
-        },
-        {
-          "sourceId": "riazor",
-          "title": "Valerón, Djalminha y Scaloni vuelven a Riazor: sigue en directo y en vídeo el Dépor Lendas – Real Madrid Veteranos",
-          "url": "https://riazor.org/leyendas-deportivo-real-madrid-directo-video",
-          "publishedAt": "2026-12-08T15:00:14Z"
-        },
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Galería | La afición blanquiazul disfrutó en Riazor de la fiesta del 120 aniversario del Deportivo",
-          "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-12-08/galeria-la-aficion-blanquiazul-disfruto-en-riazor-de-la-fiesta-del-120-aniversario-del-deportivo-895692.html",
-          "publishedAt": "2026-12-08T20:07:24Z"
-        },
-        {
-          "sourceId": "dxt-campeon",
-          "title": "El Dépor convierte la Torre de Marathón en el faro de Riazor por su 120 aniversario",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-08/el-depor-convierte-la-torre-de-marathon-en-el-faro-de-riazor-por-su-120-aniversario-895671.html",
-          "publishedAt": "2026-12-08T19:03:31Z"
-        }
-      ]
     }
   ]
 }
