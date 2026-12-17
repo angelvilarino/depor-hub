@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:06:23Z",
+  "updatedAt": "2026-12-17T10:32:39Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,46 @@
     }
   ],
   "stories": [
+    {
+      "id": "fdcc1a6f774459c7",
+      "title": "Mourinho se queda con tres centrales para Riazor tras la lesión de Huijsen",
+      "url": "https://riazor.org/mourinho-se-queda-con-tres-centrales-para-riazor-tras-la-lesion-de-huijsen",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-17T10:08:51Z",
+      "kind": "article",
+      "summary": "El central del Real Madrid sufre un esguince en la rodilla derecha y no jugará el domingo en Riazor. Mourinho se queda con Konaté, Rüdiger…",
+      "thumbnailUrl": null,
+      "tags": [
+        "lesiones"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "ad56c66ee8ce4a4d",
+      "title": "El Dépor y la fina línea entre guapo y riquiño",
+      "url": "https://dxtcampeon.elidealgallego.com/opinion/2026-12-17/el-depor-y-la-fina-linea-entre-guapo-y-riquino-896968.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-17T10:06:12Z",
+      "kind": "article",
+      "summary": "Aunque la vida sonría , el sol brille más fuerte que en los últimos ocho años y en el horizonte no aparezca ni una sola nube, uno posee el…",
+      "thumbnailUrl": "img/news/2afeeceae410a857.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "1e45f9b43c120947",
+      "title": "La Copa confirma el nuevo orden establecido en el Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-17/la-copa-confirma-el-nuevo-orden-establecido-en-el-depor-897234.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-17T10:04:20Z",
+      "kind": "article",
+      "summary": "Hidalgo ha encontrado un once sobre el que construir en Liga y en Anduva tiró de la segunda unidad, con Luismi y Adama la cabeza",
+      "thumbnailUrl": "img/news/9ac8264bf82125e8.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "bf18ef73c4d26a8c",
       "title": "Adama se reivindica con gol en Copa: «Seguramente mi trabajo me dará más minutos»",
@@ -83,48 +123,6 @@
           "publishedAt": "2026-12-16T23:05:00Z"
         }
       ]
-    },
-    {
-      "id": "b7420c56aa952bcc",
-      "title": "Bil Nsongo, el remedio para un Dépor sin ritmo en Anduva",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/17/bil-nsongo-remedio-depor-ritmo-anduva/00031797462698777244803.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-16T23:15:00Z",
-      "kind": "article",
-      "summary": "Con su gol, su físico y su potencia, el camerunés volvió a convertirse en un jugador determinante para darle al cuadro coruñés el pase a…",
-      "thumbnailUrl": "img/news/35c5600fb955a4d9.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "cae0b124c877259b",
-      "title": "Galería | ¿Estuviste en Anduva para apoyar al Dépor? ¡Búscate en nuestras imágenes!",
-      "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-12-17/galeria-estuviste-en-anduva-para-apoyar-al-depor-buscate-en-nuestras-imagenes-897219.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-16T23:09:15Z",
-      "kind": "article",
-      "summary": "La afición blanquiazul no se quiso perder el encuentro copero ante el Mirandés",
-      "thumbnailUrl": "img/news/e4cba7394392bfeb.webp",
-      "tags": [
-        "aficion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "59de7f6a96e9d226",
-      "title": "Adama Traoré: \"Estoy haciendo mi trabajo e intentando enseñar mis cualidades. Confío en el míster, todo llegará\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-17/adama-traore-estoy-haciendo-mi-trabajo-e-intentando-ensenar-mis-cualidades-confio-en-el-mister-todo-llegara-897216.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-16T23:01:29Z",
-      "kind": "article",
-      "summary": "El extremo anotó en Anduva su primer gol con el Deportivo, que sirvió para abrir la remontada blanquiazul",
-      "thumbnailUrl": "img/news/5c1085499fb720f1.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
     }
   ]
 }

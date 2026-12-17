@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:06:23Z",
+  "updatedAt": "2026-12-17T10:32:39Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,46 @@
     }
   ],
   "stories": [
+    {
+      "id": "fdcc1a6f774459c7",
+      "title": "Mourinho se queda con tres centrales para Riazor tras la lesión de Huijsen",
+      "url": "https://riazor.org/mourinho-se-queda-con-tres-centrales-para-riazor-tras-la-lesion-de-huijsen",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-17T10:08:51Z",
+      "kind": "article",
+      "summary": "El central del Real Madrid sufre un esguince en la rodilla derecha y no jugará el domingo en Riazor. Mourinho se queda con Konaté, Rüdiger…",
+      "thumbnailUrl": null,
+      "tags": [
+        "lesiones"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "ad56c66ee8ce4a4d",
+      "title": "El Dépor y la fina línea entre guapo y riquiño",
+      "url": "https://dxtcampeon.elidealgallego.com/opinion/2026-12-17/el-depor-y-la-fina-linea-entre-guapo-y-riquino-896968.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-17T10:06:12Z",
+      "kind": "article",
+      "summary": "Aunque la vida sonría , el sol brille más fuerte que en los últimos ocho años y en el horizonte no aparezca ni una sola nube, uno posee el…",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b1fced59e995.r_d.588-704-0.jpeg",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "1e45f9b43c120947",
+      "title": "La Copa confirma el nuevo orden establecido en el Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-17/la-copa-confirma-el-nuevo-orden-establecido-en-el-depor-897234.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-17T10:04:20Z",
+      "kind": "article",
+      "summary": "Hidalgo ha encontrado un once sobre el que construir en Liga y en Anduva tiró de la segunda unidad, con Luismi y Adama la cabeza",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b23b3465e06e.r_d.1500-1000-0.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "bf18ef73c4d26a8c",
       "title": "Adama se reivindica con gol en Copa: «Seguramente mi trabajo me dará más minutos»",
@@ -2213,50 +2253,6 @@
       "thumbnailUrl": "https://i3.ytimg.com/vi/zOR_wbp46oQ/hqdefault.jpg",
       "tags": [
         "aficion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "c908af949fcd8ecf",
-      "title": "Felices 120, Dépor… y gracias",
-      "url": "https://riazor.org/felices-120-depor-y-gracias",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-08T09:00:03Z",
-      "kind": "article",
-      "summary": "El Deportivo cumple 120 años. Una reflexión personal sobre lo que supone ser del Dépor, de la radio del ascenso de 1991 al camino a Riazor…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido",
-        "opinion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "ee596b1bf3b38f61",
-      "title": "De las 10:30 a las 19:06: la guía para no perderse nada del 120 aniversario del Dépor",
-      "url": "https://riazor.org/120-aniversario-depor-horario-entradas-programa",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-08T06:00:36Z",
-      "kind": "article",
-      "summary": "Horarios, entradas, puertas y convocados del partido de leyendas ante el Real Madrid. Todo el programa del 8 de diciembre en Riazor, hasta…",
-      "thumbnailUrl": null,
-      "tags": [
-        "club",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "441c9cf6244ba9e8",
-      "title": "Así fueron las victorias ante Portugalete y Real Racing Club desde dentro | INSIDE DÉPOR",
-      "url": "https://youtube.com/watch?v=H-sXH9OcZw4",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-07T21:14:37Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i1.ytimg.com/vi/H-sXH9OcZw4/hqdefault.jpg",
-      "tags": [
-        "club"
       ],
       "alsoIn": []
     }
