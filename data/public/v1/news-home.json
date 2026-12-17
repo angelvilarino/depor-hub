@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:03:14Z",
+  "updatedAt": "2026-12-17T11:33:00Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -26,15 +26,29 @@
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
     },
     {
-      "id": "la-voz",
-      "name": "La Voz de Galicia",
-      "group": "galicia",
+      "id": "marca",
+      "name": "Marca",
+      "group": "nacional",
       "kind": "article",
-      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
-      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
+      "homepage": "https://www.marca.com/futbol/deportivo.html",
+      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
     }
   ],
   "stories": [
+    {
+      "id": "08f97f4496f093b8",
+      "title": "El número del ascenso del Dépor arrasa en la Lotería de Navidad de A Coruña: \"Se nos agotaron en verano\"",
+      "url": "https://marca.com/loteria/loteria-navidad/2026/12/17/numero-ascenso-depor-arrasa-loteria-navidad-coruna-agotaron-verano.html",
+      "sourceId": "marca",
+      "publishedAt": "2026-12-17T11:10:23Z",
+      "kind": "article",
+      "summary": "El recuerdo del regreso a Primera del Deportivo se cuela en la Lotería de Navidad",
+      "thumbnailUrl": "img/news/125ffa13638696a9.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "fdcc1a6f774459c7",
       "title": "Mourinho se queda con tres centrales para Riazor tras la lesión de Huijsen",
@@ -102,27 +116,6 @@
         "partido"
       ],
       "alsoIn": []
-    },
-    {
-      "id": "1b76852e752b22c5",
-      "title": "Hidalgo analiza la situación de Dani Barcia: \"No es fácil para él, se verá cuando se abra el mercado\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-17/hidalgo-analiza-la-situacion-de-dani-barcia-no-es-facil-para-el-se-vera-cuando-se-abra-el-mercado-897221.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-16T23:16:49Z",
-      "kind": "article",
-      "summary": "El central no viajó a Anduva junto al resto de sus compañeros para el duelo de Copa del Rey ante el Mirandés",
-      "thumbnailUrl": "img/news/cbe26355642f6769.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "la-voz",
-          "title": "Hidalgo: «La situación de Barcia se resolverá cuando se abra el mercado»",
-          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/17/hidalgo-situacion-barcia-resolvera-abra-mercado/00031797462224719284227.htm",
-          "publishedAt": "2026-12-16T23:05:00Z"
-        }
-      ]
     }
   ]
 }
