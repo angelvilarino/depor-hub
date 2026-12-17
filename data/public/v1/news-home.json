@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:03:07Z",
+  "updatedAt": "2026-12-17T20:03:41Z",
   "sources": [
     {
       "id": "riazor",
@@ -19,6 +19,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "1cb1d0b599896597",
+      "title": "La Copa de Adama y ‘Bil Bil Bil’: las notas del Mirandés – Deportivo",
+      "url": "https://riazor.org/copa-bil-bil-bil-notas-mirandes-deportivo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-17T19:45:54Z",
+      "kind": "article",
+      "summary": "Estas son las notas de los jugadores y el cuerpo técnico blanquiazul en el Mirandés - Deportivo de los dieciseisavos de final de Copa del…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido",
+        "opinion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "cbf11743c4d7e5b3",
       "title": "La evolución de Adama con el Deportivo se confirma con su primer gol como blanquiazul",
@@ -86,20 +101,6 @@
       "thumbnailUrl": "img/news/735c95452238b15e.webp",
       "tags": [
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "193b4fd37f079eed",
-      "title": "Loureiro busca acompañante: ¿quién debe sustituir a Giménez en el Deportivo – Real Madrid?",
-      "url": "https://riazor.org/loureiro-sustituir-gimenez-deportivo-real-madrid",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-17T14:15:43Z",
-      "kind": "article",
-      "summary": "Ede ultima su recuperación; Noubi, Comas y Barcia esperan por una oportunidad en Liga. Vota qué central debe jugar junto a Loureiro contra…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
