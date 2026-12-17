@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T06:22:29Z",
+  "updatedAt": "2026-12-17T06:16:51Z",
   "season": "2026-27",
   "matches": [
     {
@@ -562,8 +562,8 @@
     },
     {
       "id": 564812,
-      "utcDate": "2027-01-10T00:00:00Z",
-      "status": "SCHEDULED",
+      "utcDate": "2027-01-09T15:15:00Z",
+      "status": "TIMED",
       "matchday": 19,
       "stage": "REGULAR_SEASON",
       "home": {
