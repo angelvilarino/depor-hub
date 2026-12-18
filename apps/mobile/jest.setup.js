@@ -27,6 +27,7 @@ jest.mock('react-native-reanimated', () => {
       createAnimatedComponent: (component) => component,
     },
     runOnJS: (callback) => callback,
+    runOnUI: (callback) => callback,
     useAnimatedStyle: (factory) => factory(),
     useSharedValue: (value) => ({ value }),
     withSpring: (value) => value,

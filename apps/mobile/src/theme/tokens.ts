@@ -190,6 +190,18 @@ export const anthemGradients = [
   ['#2A0F1A', '#5E1B2E', '#8A2B4A'],
 ] as const;
 export type AnthemGradient = (typeof anthemGradients)[number];
+// Escudo: cada época tiene su degradado. Se usa como acento en la ficha; el
+// texto blanco se valida en `tokens.test.ts`.
+export const crestGradients = {
+  origins: ['#2A1B12', '#5C3A24', '#8A5A35'],
+  monogram: ['#08233D', '#0D3A63', '#155A8A'],
+  republic: ['#3A0E16', '#6B1F2B', '#932E3C'],
+  postwar: ['#2C2408', '#6B550F', '#806417'],
+  classic: ['#082A4C', '#0B4C7A', '#1273A6'],
+  modern: ['#1C1030', '#3A1F5E', '#5A2E8C'],
+  current: ['#041324', '#07335C', '#0B5A8F'],
+} as const;
+export type CrestGradient = (typeof crestGradients)[keyof typeof crestGradients];
 // ADR 0038: los 19 logotipos oficiales son blancos. El plato debe ser oscuro
 // y neutro en ambos temas para no recolorear la marca ni perder contraste.
 export const sponsorPlate = {

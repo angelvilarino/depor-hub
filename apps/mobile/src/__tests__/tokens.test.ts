@@ -1,6 +1,7 @@
 import {
   anthemGradients,
   avatarPalette,
+  crestGradients,
   darkColors,
   imageTokens,
   lightColors,
@@ -71,6 +72,14 @@ describe.each([
       expect(contrastRatio(fg, bg)).toBeGreaterThanOrEqual(AA);
     },
   );
+
+  it.each(
+    Object.entries(crestGradients).flatMap(([epoch, stops]) =>
+      stops.map((stop, index) => [`crest ${epoch}-${index}`, imageTokens.text, stop]),
+    ),
+  )('%s has readable crest text', (_label, fg, bg) => {
+    expect(contrastRatio(fg, bg)).toBeGreaterThanOrEqual(AA);
+  });
 
   it.each([
     ['win', c.poster.outcome.winText, c.poster.outcome.winBackground],

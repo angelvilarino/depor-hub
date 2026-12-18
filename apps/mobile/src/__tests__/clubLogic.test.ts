@@ -11,9 +11,8 @@ import {
   capacityShare,
   capacitySum,
   creditRoleLabel,
-  crestAxisSegments,
-  crestDuration,
-  crestEndYear,
+  crestEpoch,
+  crestGradient,
   crestYearRange,
   currentCrest,
   decadeLabel,
@@ -99,15 +98,17 @@ describe('lógica del Club', () => {
     expect(crestYearRange(club.crests[0]!, 'actualidad')).toBe('1906-1908');
   });
 
-  it('reparte el eje temporal según la duración real de cada escudo', () => {
-    const currentYear = 2026;
-    const segments = crestAxisSegments(club.crests, currentYear);
-    expect(segments).toHaveLength(14);
-    expect(segments[0]?.duration).toBe(3);
-    expect(segments.at(-1)?.duration).toBe(1);
-    expect(segments.reduce((sum, segment) => sum + segment.share, 0)).toBeCloseTo(1, 10);
-    expect(crestEndYear(club.crests.at(-1)!, currentYear)).toBe(currentYear);
-    expect(crestDuration(club.crests.at(-1)!, currentYear)).toBe(1);
+  it('mapea cada escudo a su época visual y a un degradado estable', () => {
+    expect(crestEpoch(1906)).toBe('origins');
+    expect(crestEpoch(1912)).toBe('monogram');
+    expect(crestEpoch(1931)).toBe('republic');
+    expect(crestEpoch(1941)).toBe('postwar');
+    expect(crestEpoch(1962)).toBe('classic');
+    expect(crestEpoch(1997)).toBe('modern');
+    expect(crestEpoch(2026)).toBe('current');
+    const gradients = new Set(club.crests.map((crest) => crestGradient(crest).join(',')));
+    expect(gradients.size).toBeGreaterThan(1);
+    expect(crestGradient(club.crests[0]!)).toEqual(crestGradient(club.crests[1]!));
   });
 
   it('construye URLs de mapa nativas y alternativa web', () => {

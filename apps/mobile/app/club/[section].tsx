@@ -9,6 +9,7 @@ import { ClubGate } from '@/features/club/ClubGate';
 import type { ClubSectionId } from '@/features/club/logic';
 import { CLUB_SECTION_COMPONENTS } from '@/features/club/sections';
 import { EquipacionesSection } from '@/features/club/sections/EquipacionesSection';
+import { EscudoSection } from '@/features/club/sections/EscudoSection';
 import { EstadioSection } from '@/features/club/sections/EstadioSection';
 import { RivalidadesSection } from '@/features/club/sections/RivalidadesSection';
 import { spacing } from '@/theme/tokens';
@@ -32,13 +33,15 @@ export default function ClubSectionScreen() {
     );
   }
 
-  if (id === 'equipaciones' || id === 'estadio' || id === 'rivalidades') {
+  if (id === 'escudo' || id === 'equipaciones' || id === 'estadio' || id === 'rivalidades') {
     const Section =
-      id === 'equipaciones'
-        ? EquipacionesSection
-        : id === 'estadio'
-          ? EstadioSection
-          : RivalidadesSection;
+      id === 'escudo'
+        ? EscudoSection
+        : id === 'equipaciones'
+          ? EquipacionesSection
+          : id === 'estadio'
+            ? EstadioSection
+            : RivalidadesSection;
     return (
       <View style={styles.container}>
         {screenOptions}

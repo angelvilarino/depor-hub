@@ -34,3 +34,4 @@ Las decisiones numeradas conservan el orden histórico de asignación. El númer
 | [0050](0050-museo-sala-de-trofeos.md)                     | Museo: sala de trofeos, foto de la RFEF y galería                  |
 | [0051](0051-equipaciones-fotos-y-filtros.md)              | Equipaciones: fotos reales verificadas y filtros por tipo y década |
 | [0052](0052-estadio-plano-oficial-galeria-cronologia.md)  | Estadio: plano oficial, galería grande y cronología visual         |
+| [0053](0053-escudo-linea-temporal-comparador.md)          | Escudo: carrusel por épocas y comparador                           |

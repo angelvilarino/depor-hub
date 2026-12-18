@@ -272,31 +272,183 @@ describe('secciones del Club', () => {
     expect(screen.getAllByTestId('video-player-webview').length).toBeGreaterThan(0);
   });
 
-  it('recorre el carrusel del escudo y lo amplía en un modal', async () => {
+  it('muestra solo periodo e imagen en el carrusel y abre la ficha de detalle al pulsar', async () => {
     mockParams = { section: 'escudo' };
     await render(<ClubSectionScreen />);
 
     expect(clubData.crests).toHaveLength(14);
+    expect(screen.queryByTestId('crest-hero')).toBeNull();
+    expect(screen.queryByText('Escudo vigente')).toBeNull();
+    expect(screen.queryByRole('button', { name: 'Línea' })).toBeNull();
+    expect(screen.queryByTestId('crest-timeline')).toBeNull();
+    expect(screen.getByTestId('crest-carousel')).toBeTruthy();
+    expect(
+      screen.getByTestId('crest-carousel-progress', { includeHiddenElements: true }).children,
+    ).toHaveLength(14);
     expect(screen.getAllByText('1906-1908').length).toBeGreaterThan(0);
+    expect(
+      screen.queryByText('Monograma azul con las iniciales «SC» de la Sala Calvet.'),
+    ).toBeNull();
+    expect(screen.queryByText('Década destacada · 1900s')).toBeNull();
+    expect(screen.queryByTestId('crest-detail-sheet')).toBeNull();
+
+    // La tarjeta usa la miniatura WebP; la ficha se abre al pulsarla con el PNG de 512 px.
+    expect(screen.getByTestId('crest-card-image-escudo-1906').props.accessibilityLabel).toBe(
+      'Escudo de 1906-1908',
+    );
+    expect(
+      screen.getByTestId('crest-card-image-escudo-1906-resolved-image', {
+        includeHiddenElements: true,
+      }).props.source,
+    ).toEqual([{ uri: 'https://data.test/v1/img/club/escudos/1906-thumb.webp' }]);
+
+    fireEvent.press(screen.getByTestId('crest-card-escudo-1906'));
+    await waitFor(() => expect(screen.getByTestId('crest-detail-sheet')).toBeTruthy());
+    expect(
+      screen.getByText('Monograma azul con las iniciales «SC» de la Sala Calvet.'),
+    ).toBeTruthy();
     expect(screen.getByText('Década destacada · 1900s')).toBeTruthy();
+    expect(
+      screen.getByTestId('crest-detail-image-resolved-image', { includeHiddenElements: true }).props
+        .source,
+    ).toEqual([{ uri: 'https://data.test/v1/img/club/escudos/1906.png' }]);
+
+    expect(
+      screen.queryByText('El ancho de cada tramo representa los años que duró esa versión.'),
+    ).toBeNull();
     expect(
       screen.queryAllByLabelText(
         'Crédito de imagen: Fuente: 1000logos.net · Licencia no verificada',
       ),
     ).toHaveLength(0);
+    expect(screen.queryByText(/Crédito de imagen/)).toBeNull();
+
+    fireEvent.press(screen.getByRole('button', { name: 'Ver en grande' }));
+    await waitFor(() => {
+      expect(screen.getByTestId('crest-fullscreen-viewer')).toBeTruthy();
+      expect(screen.getAllByTestId(/^crest-zoom-/).length).toBeGreaterThan(0);
+    });
+    expect(screen.queryByTestId('crest-detail-sheet')).toBeNull();
+    expect(
+      screen.getByTestId('crest-zoom-escudo-1906-resolved-image', {
+        includeHiddenElements: true,
+      }).props.source,
+    ).toEqual([{ uri: 'https://data.test/v1/img/club/escudos/1906.png' }]);
+  });
+
+  it('navega entre versiones con flechas y tarjetas manteniendo el PNG en la ficha', async () => {
+    mockParams = { section: 'escudo' };
+    await render(<ClubSectionScreen />);
 
     fireEvent.press(screen.getByLabelText('Escudo siguiente'));
     await waitFor(() => {
       expect(screen.getAllByText('1908-1910').length).toBeGreaterThan(0);
-      expect(screen.getByText('1 de 14')).toBeTruthy();
+      expect(screen.getByText('2 de 14')).toBeTruthy();
+    });
+    expect(screen.getByTestId('crest-card-escudo-1908').props.accessibilityState).toEqual({
+      selected: true,
     });
 
-    fireEvent.press(screen.getByLabelText('Abrir el escudo de 1908-1910'));
+    fireEvent.press(screen.getByLabelText('Escudo anterior'));
+    await waitFor(() => {
+      expect(screen.getByText('1 de 14')).toBeTruthy();
+      expect(screen.getAllByText('1906-1908').length).toBeGreaterThan(0);
+    });
+
+    fireEvent.press(screen.getByTestId('crest-card-escudo-1912'));
+    await waitFor(() => {
+      expect(screen.getByTestId('crest-detail-sheet')).toBeTruthy();
+      expect(screen.getAllByText('1912-1928').length).toBeGreaterThan(0);
+      expect(screen.getByText('5 de 14')).toBeTruthy();
+    });
+    expect(screen.getByTestId('crest-card-escudo-1912').props.accessibilityState).toEqual({
+      selected: true,
+    });
+    expect(
+      screen.getByTestId('crest-detail-image-resolved-image', { includeHiddenElements: true }).props
+        .source,
+    ).toEqual([{ uri: 'https://data.test/v1/img/club/escudos/1912.png' }]);
+    fireEvent.press(screen.getByTestId('detail-sheet-close'));
+    await waitFor(() => expect(screen.queryByTestId('crest-detail-sheet')).toBeNull());
+  });
+
+  it('compara antes y después con selectores de versión y mueve el divisor con accesibilidad', async () => {
+    mockParams = { section: 'escudo' };
+    await render(<ClubSectionScreen />);
+
+    expect(screen.getByTestId('crest-comparator')).toBeTruthy();
+    expect(screen.getByText('Comparador antes / después')).toBeTruthy();
+    expect(
+      screen.getByTestId('crest-comparator-before-image-resolved-image', {
+        includeHiddenElements: true,
+      }).props.source,
+    ).toEqual([{ uri: 'https://data.test/v1/img/club/escudos/2000.png' }]);
+    expect(
+      screen.getByTestId('crest-comparator-after-image-resolved-image', {
+        includeHiddenElements: true,
+      }).props.source,
+    ).toEqual([{ uri: 'https://data.test/v1/img/club/escudos/2026.svg' }]);
+    expect(screen.getByLabelText('Comparador entre 2000-2026 y 2026-actualidad')).toBeTruthy();
+
+    fireEvent.press(screen.getByTestId('crest-comparator-before-selector'));
+    await waitFor(() => expect(screen.getByTestId('crest-comparator-before-picker')).toBeTruthy());
+    expect(screen.getByTestId('crest-comparator-before-option-escudo-1997')).toBeTruthy();
+    expect(screen.queryByTestId('crest-comparator-before-option-escudo-2026')).toBeNull();
+    fireEvent.press(screen.getByTestId('crest-comparator-before-option-escudo-1997'));
+    await waitFor(() => {
+      expect(screen.queryByTestId('crest-comparator-before-picker')).toBeNull();
+      expect(
+        screen.getByTestId('crest-comparator-before-image-resolved-image', {
+          includeHiddenElements: true,
+        }).props.source,
+      ).toEqual([{ uri: 'https://data.test/v1/img/club/escudos/1997.png' }]);
+    });
+
+    fireEvent.press(screen.getByTestId('crest-comparator-after-selector'));
+    await waitFor(() => expect(screen.getByTestId('crest-comparator-after-picker')).toBeTruthy());
+    expect(screen.getByTestId('crest-comparator-after-option-escudo-2000')).toBeTruthy();
+    expect(screen.queryByTestId('crest-comparator-after-option-escudo-1997')).toBeNull();
+    fireEvent.press(screen.getByTestId('crest-comparator-after-option-escudo-2000'));
+    await waitFor(() => {
+      expect(screen.queryByTestId('crest-comparator-after-picker')).toBeNull();
+      expect(
+        screen.getByTestId('crest-comparator-after-image-resolved-image', {
+          includeHiddenElements: true,
+        }).props.source,
+      ).toEqual([{ uri: 'https://data.test/v1/img/club/escudos/2000.png' }]);
+      expect(screen.getByLabelText('Comparador entre 1997-2000 y 2000-2026')).toBeTruthy();
+    });
+
+    const comparator = screen.getByLabelText('Comparador entre 1997-2000 y 2000-2026');
+    expect(comparator.props.accessibilityValue).toEqual({ min: 0, max: 100, now: 50 });
+    fireEvent(comparator, 'accessibilityAction', { nativeEvent: { actionName: 'increment' } });
+    await waitFor(() => {
+      expect(
+        screen.getByLabelText('Comparador entre 1997-2000 y 2000-2026').props.accessibilityValue,
+      ).toEqual({ min: 0, max: 100, now: 60 });
+    });
+  });
+
+  it('abre la ficha y el visor a pantalla completa respetando Reducir movimiento', async () => {
+    mockParams = { section: 'escudo' };
+    mockReducedMotion = true;
+    await render(<ClubSectionScreen />);
+
+    fireEvent.press(screen.getByTestId('crest-card-escudo-1906'));
+    await waitFor(() => expect(screen.getByTestId('crest-detail-sheet')).toBeTruthy());
+    fireEvent.press(screen.getByRole('button', { name: 'Ver en grande' }));
     await waitFor(() => {
       expect(screen.getByTestId('crest-fullscreen-viewer')).toBeTruthy();
+      expect(screen.getAllByTestId(/^crest-zoom-/).length).toBeGreaterThan(0);
     });
-    expect(screen.getAllByTestId(/^crest-zoom-/).length).toBeGreaterThan(0);
-    expect(screen.getByText('Cerrar')).toBeTruthy();
+    expect(
+      screen.getByTestId('crest-zoom-escudo-1906-resolved-image', {
+        includeHiddenElements: true,
+      }).props.source,
+    ).toEqual([{ uri: 'https://data.test/v1/img/club/escudos/1906.png' }]);
+    expect(screen.queryByText(/Crédito de imagen/)).toBeNull();
+    fireEvent.press(screen.getAllByRole('button', { name: 'Cerrar' })[0]!);
+    await waitFor(() => expect(screen.queryByTestId('crest-fullscreen-viewer')).toBeNull());
   });
 
   it('agrupa equipaciones por década y muestra sus imágenes', async () => {

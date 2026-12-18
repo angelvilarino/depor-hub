@@ -8,7 +8,7 @@ import type {
   TimedLyricT,
   TitleT,
 } from '@/data/schemas';
-import { anthemGradients, avatarPalette } from '@/theme/tokens';
+import { anthemGradients, avatarPalette, crestGradients, type CrestGradient } from '@/theme/tokens';
 
 export type ClubSectionId =
   | 'himnos'
@@ -102,45 +102,34 @@ export function crestYearRange(crest: CrestVersionT, presentLabel: string): stri
   return `${crest.yearFrom}-${crest.yearTo ?? presentLabel}`;
 }
 
-/** Año de cierre efectivo: el documentado o el año en curso si sigue vigente. */
-export function crestEndYear(crest: CrestVersionT, currentYear: number): number {
-  return crest.yearTo ?? currentYear;
-}
-
-/** Duración en años para el eje proporcional (nunca menor que uno). */
-export function crestDuration(crest: CrestVersionT, currentYear: number): number {
-  return Math.max(1, crestEndYear(crest, currentYear) - crest.yearFrom + 1);
-}
-
-export type CrestAxisSegment = {
-  crest: CrestVersionT;
-  duration: number;
-  share: number;
-};
-
-/**
- * Reparte el eje temporal según los años que dura cada escudo, no a partes
- * iguales. `share` suma 1 y sirve para pintar el ancho proporcional.
- */
-export function crestAxisSegments(
-  crests: CrestVersionT[],
-  currentYear: number,
-): CrestAxisSegment[] {
-  const durations = crests.map((crest) => crestDuration(crest, currentYear));
-  const total = durations.reduce((sum, value) => sum + value, 0);
-  return crests.map((crest, index) => ({
-    crest,
-    duration: durations[index]!,
-    share: total > 0 ? durations[index]! / total : 0,
-  }));
-}
-
 /** Escudo vigente: el que no tiene año de fin, o el de inicio más reciente. */
 export function currentCrest(crests: CrestVersionT[]): CrestVersionT | null {
   if (crests.length === 0) return null;
   const open = crests.filter((crest) => crest.yearTo === null);
   const pool = open.length > 0 ? open : crests;
   return pool.reduce((latest, crest) => (crest.yearFrom > latest.yearFrom ? crest : latest));
+}
+
+export type CrestEpoch = keyof typeof crestGradients;
+
+/**
+ * Época visual del escudo. No pretende ser una periodización histórica: agrupa
+ * versiones con una paleta común para el acento de la ficha sin inventar
+ * nombres de etapas.
+ */
+export function crestEpoch(yearFrom: number): CrestEpoch {
+  if (yearFrom < 1912) return 'origins';
+  if (yearFrom < 1931) return 'monogram';
+  if (yearFrom < 1941) return 'republic';
+  if (yearFrom < 1962) return 'postwar';
+  if (yearFrom < 1997) return 'classic';
+  if (yearFrom < 2026) return 'modern';
+  return 'current';
+}
+
+/** Degradado estable de la época a la que pertenece un escudo. */
+export function crestGradient(crest: CrestVersionT): CrestGradient {
+  return crestGradients[crestEpoch(crest.yearFrom)];
 }
 
 /** Porcentaje de asientos sobre el aforo total, acotado entre 0 y 100. */
