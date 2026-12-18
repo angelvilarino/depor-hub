@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:32:32Z",
+  "updatedAt": "2026-12-18T04:32:59Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,58 @@
     }
   ],
   "stories": [
+    {
+      "id": "db60ff024e851666",
+      "title": "Un nuevo socio para el jefe Loureiro en el Deportivo",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/17/nuevo-socio-jefe-loureiro-deportivo/00031797524203842616788.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-18T04:00:00Z",
+      "kind": "article",
+      "summary": "Comas, inédito en Liga, y Noubi, con solo un partido de los doce últimos, se disputan acompañar al gallego como central frente al Madrid",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/ARfqdxZVSdG6A8GWCsAL6QdIgsE=/768x/2026/12/17/00121797524282556476741/Foto/j_20261217_171434000.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "c0603b08986f9747",
+      "title": "Giménez, la baja del primer arquitecto del juego del Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-18/gimenez-la-baja-del-primer-arquitecto-del-juego-del-depor-897368.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-18T04:00:00Z",
+      "kind": "article",
+      "summary": "El uruguayo es el jugador de campo con más pases progresivos y su sanción llega cuando más dificultades tiene el equipo para construir",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b2442621fbb0.r_d.1325-1356-0.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "2074c47513947455",
+      "title": "El Dépor deja de ser amigo del balón",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-18/el-depor-deja-de-ser-amigo-del-balon-897344.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-18T04:00:00Z",
+      "kind": "article",
+      "summary": "El Deportivo ha reducido un 44% sus posesiones de diez o más pases en las cinco últimas jornadas y también ha caído la producción ofensiva",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b2436475a4d4.r_d.1032-1576-0.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "1ecb90dd577cf1c7",
+      "title": "Riazor, novedad para las estrellas del Real Madrid",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/17/riazor-novedad-estrellas-real-madrid/00031797526285317862148.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-18T04:00:00Z",
+      "kind": "article",
+      "summary": "Los blancos visitan al Dépor con un plantel liderado por Mbappé y Bellingham, en el que muy pocos futbolistas han jugado un partido…",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/NCLbKcSS5G2dzxqH6R4-7cZldxo=/768x/2026/12/17/00121797526502936446570/Foto/reu_20261209_202345431.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "1703594740d6b463",
       "title": "El Dépor conocerá este viernes a su rival en los octavos de final de Copa",
@@ -2162,62 +2214,6 @@
       "thumbnailUrl": null,
       "tags": [
         "opinion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "67633154cc9216df",
-      "title": "Ainhoa Marín y los motivos de su salida: \"Sé que el Dépor va a crecer, pero en unos tiempos que mi carrera no tiene\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor-femenino/2026-12-09/ainhoa-marin-y-los-motivos-de-su-salida-se-que-el-depor-va-a-crecer-pero-en-unos-tiempos-que-mi-carrera-no-tiene-895469.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-09T04:00:00Z",
-      "kind": "article",
-      "summary": "La jugadora de la Real Sociedad, que regresa hoy a Abegondo, explica cómo está viviendo sus convocatorias con la selección española y…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/07/6b16eff2a49a7.r_d.741-651-0.jfif",
-      "tags": [
-        "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "7b735d2027997fbb",
-      "title": "La original felicitación que recuerda una hazaña única del Dépor en sus 120 años",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-08/la-original-felicitacion-que-recuerda-una-hazana-unica-del-depor-en-sus-120-anos-895710.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-08T21:26:20Z",
-      "kind": "article",
-      "summary": "MisterChip felicita al club coruñés destacando que es el único de la historia que ha ganado en los estadios de nueve gigantes del fútbol…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/08/6b18723741f11.jpg",
-      "tags": [
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "289b375c4fb64930",
-      "title": "Comparecencia de Juan Carlos Valerón tras el Dépor Lendas vs Real Madrid Veteranos",
-      "url": "https://youtube.com/watch?v=QDTwiXV_qKw",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-08T20:27:53Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i2.ytimg.com/vi/QDTwiXV_qKw/hqdefault.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "6b9403d72e692bcc",
-      "title": "Comparecencia de Joan Capdevila tras el Dépor Lendas vs Real Madrid Veteranos",
-      "url": "https://youtube.com/watch?v=oWiLHkrBGg0",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-08T20:27:42Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i4.ytimg.com/vi/oWiLHkrBGg0/hqdefault.jpg",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }

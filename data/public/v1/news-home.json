@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:32:32Z",
+  "updatedAt": "2026-12-18T04:32:59Z",
   "sources": [
     {
       "id": "riazor",
@@ -16,9 +16,69 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+    },
+    {
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "db60ff024e851666",
+      "title": "Un nuevo socio para el jefe Loureiro en el Deportivo",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/17/nuevo-socio-jefe-loureiro-deportivo/00031797524203842616788.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-18T04:00:00Z",
+      "kind": "article",
+      "summary": "Comas, inédito en Liga, y Noubi, con solo un partido de los doce últimos, se disputan acompañar al gallego como central frente al Madrid",
+      "thumbnailUrl": "img/news/0652007c7bb99a84.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "c0603b08986f9747",
+      "title": "Giménez, la baja del primer arquitecto del juego del Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-18/gimenez-la-baja-del-primer-arquitecto-del-juego-del-depor-897368.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-18T04:00:00Z",
+      "kind": "article",
+      "summary": "El uruguayo es el jugador de campo con más pases progresivos y su sanción llega cuando más dificultades tiene el equipo para construir",
+      "thumbnailUrl": "img/news/e202612be4af877e.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "2074c47513947455",
+      "title": "El Dépor deja de ser amigo del balón",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-18/el-depor-deja-de-ser-amigo-del-balon-897344.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-18T04:00:00Z",
+      "kind": "article",
+      "summary": "El Deportivo ha reducido un 44% sus posesiones de diez o más pases en las cinco últimas jornadas y también ha caído la producción ofensiva",
+      "thumbnailUrl": "img/news/311eed08a8a64518.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "1ecb90dd577cf1c7",
+      "title": "Riazor, novedad para las estrellas del Real Madrid",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/17/riazor-novedad-estrellas-real-madrid/00031797526285317862148.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-18T04:00:00Z",
+      "kind": "article",
+      "summary": "Los blancos visitan al Dépor con un plantel liderado por Mbappé y Bellingham, en el que muy pocos futbolistas han jugado un partido…",
+      "thumbnailUrl": "img/news/56ff461ff16ab9d4.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "1703594740d6b463",
       "title": "El Dépor conocerá este viernes a su rival en los octavos de final de Copa",
@@ -45,62 +105,6 @@
       "tags": [
         "partido",
         "opinion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "cbf11743c4d7e5b3",
-      "title": "La evolución de Adama con el Deportivo se confirma con su primer gol como blanquiazul",
-      "url": "https://riazor.org/evolucion-adama-deportivo-primer-gol-blanquiazul",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-17T18:00:55Z",
-      "kind": "article",
-      "summary": "Adama Traoré marcó su primer gol como deportivista en la visita copera a Anduva y espera ir \"cogiendo más minutos\" con el paso de las…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "2a1adb5775067817",
-      "title": "Galería de imágenes del Mirandés – Deportivo: Adama y Bil salvan la papeleta",
-      "url": "https://riazor.org/galeria-imagenes-mirandes-deportivo-adama-bil",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-17T16:15:43Z",
-      "kind": "article",
-      "summary": "Repasamos en imágenes la victoria y clasificación copera del Deportivo en Anduva. Adama y Nsongo Bil anotaron en la remontada blanquiazul…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "2b96af24daea228b",
-      "title": "La semana grande de Bil Nsongo, en busca de un final apoteósico",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-17/la-semana-grande-de-bil-nsongo-en-busca-de-un-final-apoteosico-897290.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-17T16:01:58Z",
-      "kind": "article",
-      "summary": "El camerunés enlaza dos tantos decisivos y busca ante el Real Madrid el tercero en tres partidos, con Luismi como socio de una conexión…",
-      "thumbnailUrl": "img/news/946436ec445ac744.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "55e86dcc5f15160e",
-      "title": "¿Quieres una entrada doble para asistir al Dépor-Real Madrid del domingo? Aquí te indicamos los pasos para conseguirla",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-17/quieres-una-entrada-doble-para-asistir-al-depor-real-madrid-del-domingo-aqui-te-indicamos-los-pasos-para-conseguirla-897284.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-17T15:03:47Z",
-      "kind": "article",
-      "summary": "DXT Campeón sortea entre sus lectores la posibilidad de asistir a Riazor para disfrutar de la jornada 17 de LaLiga",
-      "thumbnailUrl": "img/news/a973cc112057c733.webp",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
