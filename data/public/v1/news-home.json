@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:03:36Z",
+  "updatedAt": "2026-12-18T12:05:39Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,34 @@
     }
   ],
   "stories": [
+    {
+      "id": "06717f007105e6ae",
+      "title": "Sorteo de la Copa del Rey, en directo | El Deportivo conoce su rival en los octavos de final",
+      "url": "https://riazor.org/sorteo-copa-rey-directo-deportivo-octavos-final",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-18T11:45:42Z",
+      "kind": "article",
+      "summary": "Sigue en directo y en vídeo (13:00 horas) el sorteo de los octavos de la Copa del Rey. El Dépor puede quedar emparejado con un Primera o…",
+      "thumbnailUrl": "img/news/d611187ff0d7a373.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "6537f2736eedbcad",
+      "title": "El Dépor-Madrid de 1972 y el posible récord de asistencia a Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/historia/2026-12-18/el-depor-madrid-de-1972-y-el-posible-record-de-asistencia-a-riazor-897238.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-18T10:37:39Z",
+      "kind": "article",
+      "summary": "Sin datos reales desde antes de 2005, las imágenes y las noticias de prensa llevan a pensar que podría ser el partido del Dépor en casa…",
+      "thumbnailUrl": "img/news/f2846431fda2cef9.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "3432646139ed6e05",
       "title": "El Madrid cumple en Copa y Mourinho deja pistas antes de visitar Riazor",
@@ -79,32 +107,6 @@
       "summary": "El uruguayo es el jugador de campo con más pases progresivos y su sanción llega cuando más dificultades tiene el equipo para construir",
       "thumbnailUrl": "img/news/e202612be4af877e.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "2074c47513947455",
-      "title": "El Dépor deja de ser amigo del balón",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-18/el-depor-deja-de-ser-amigo-del-balon-897344.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-18T04:00:00Z",
-      "kind": "article",
-      "summary": "El Deportivo ha reducido un 44% sus posesiones de diez o más pases en las cinco últimas jornadas y también ha caído la producción ofensiva",
-      "thumbnailUrl": "img/news/311eed08a8a64518.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "1ecb90dd577cf1c7",
-      "title": "Riazor, novedad para las estrellas del Real Madrid",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/17/riazor-novedad-estrellas-real-madrid/00031797526285317862148.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-18T04:00:00Z",
-      "kind": "article",
-      "summary": "Los blancos visitan al Dépor con un plantel liderado por Mbappé y Bellingham, en el que muy pocos futbolistas han jugado un partido…",
-      "thumbnailUrl": "img/news/56ff461ff16ab9d4.webp",
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
