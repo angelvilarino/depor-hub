@@ -1,13 +1,32 @@
 name: Data refresh
+
+# Único workflow periódico de datos. Agrupa en una sola pasada y un solo deploy:
+#   - football-data.org (clasificación, partidos, plantilla y temporada)
+#   - snapshots y fichas de partido terminado
+#   - noticias y portada
+#   - los lunes: histórico de rivales y estadísticas de jugador
+#   - validación, commit y despliegue de Pages (publish.yml) + smoke
+# Los días de partido, `data-matchday.yml` lo lanza cada 10 min dentro de la
+# ventana del encuentro con `matchday=true` para no repetir noticias ni la
+# pasada semanal.
 on:
   schedule:
-    # Una pasada diaria. Los días de partido, `data-matchday.yml` lanza este
-    # workflow cada 10 min dentro de la ventana del encuentro.
-    - cron: '0 6 * * *'
+    # Pasada cada 2 h en horas impares UTC (01, 03, ..., 23).
+    - cron: '0 1-23/2 * * *'
+    # Los lunes a las 00:00 UTC, además de la pasada normal: rivales y stats.
+    - cron: '0 0 * * 1'
   workflow_dispatch:
     inputs:
       force:
         description: 'Publicar aunque no haya cambios y saltarse --if-due'
+        type: boolean
+        default: false
+      weekly:
+        description: 'Ejecutar también rivales y estadísticas de jugador'
+        type: boolean
+        default: false
+      matchday:
+        description: 'Disparo del supervisor de partido (omite noticias y la pasada semanal)'
         type: boolean
         default: false
 
@@ -18,8 +37,8 @@ permissions:
   pages: write
   id-token: write
 
-# Un solo grupo para Data, News y Rivals: solo uno escribe `main` a la vez
-# (PIPE-06). El despliegue se serializa aparte en `pages-deploy`.
+# Un solo grupo para los procesos que escriben `main` (PIPE-06). El despliegue
+# se serializa aparte en `pages-deploy`.
 concurrency:
   group: main-write
   cancel-in-progress: false
@@ -27,10 +46,13 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
       bdfutbol: ${{ steps.match-details.outcome }}
+      stats: ${{ steps.stats.outcome }}
+      rivals: ${{ steps.rivals.outcome }}
+      news: ${{ steps.news.outcome }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
@@ -46,12 +68,6 @@ jobs:
           key: ingest-state-${{ github.run_id }}
           restore-keys: |
             ingest-state-
-      - name: Forzar una pasada diaria sin duplicar commits
-        # El cron diario siempre consulta la red, pero `write_if_changed` sigue
-        # evitando el commit si el contenido no ha cambiado. Los disparos del
-        # supervisor de partido no borran el estado.
-        if: github.event_name == 'schedule'
-        run: rm -f data/raw/ingest_state.json
       - id: ingest
         env:
           FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
@@ -67,7 +83,7 @@ jobs:
         if: steps.ingest.outputs.refreshed == 'true'
         # PIPE-04: un partido terminado sin emparejar deja el paso en rojo y una
         # anotación, pero no bloquea la publicación del resto. El job
-        # bdfutbol-alert convierte ese rojo en run no-verde al final. Un
+        # source-alert convierte ese rojo en run no-verde al final. Un
         # 403/429 de BDFutbol es distinto: el CLI lo degrada a warning y
         # conserva lo publicado para no dejar el run rojo de forma permanente.
         continue-on-error: true
@@ -80,10 +96,86 @@ jobs:
         with:
           path: data/raw/ingest_state.json
           key: ingest-state-${{ github.run_id }}
-      - name: Detectar cambios en data/public
+
+      # Pasada semanal (lunes 00:00 UTC o workflow_dispatch con weekly=true).
+      - name: Restaurar caché de BDFutbol
+        if: github.event.schedule == '0 0 * * 1' || inputs.weekly == true
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: data/raw/enrich
+          key: bdfutbol-enrich-${{ github.run_id }}
+          restore-keys: |
+            bdfutbol-enrich-
+      - name: Restaurar caché de histórico de rivales
+        if: github.event.schedule == '0 0 * * 1' || inputs.weekly == true
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: data/raw/enrich/h2h
+          key: h2h-cache-${{ github.run_id }}
+          restore-keys: |
+            h2h-cache-
+      - id: stats
+        name: Actualizar partidos y totales de jugadores
+        if: github.event.schedule == '0 0 * * 1' || inputs.weekly == true
+        # Un fallo semanal no debe bloquear los datos ni las noticias; el job
+        # `source-alert` deja el run en rojo al final.
+        continue-on-error: true
+        env:
+          CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+        run: python -m depor_hub.cli enrich --only-matches
+      - id: rivals
+        name: Histórico y contexto de los rivales
+        if: github.event.schedule == '0 0 * * 1' || inputs.weekly == true
+        continue-on-error: true
+        env:
+          CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+          FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
+        run: python -m depor_hub.cli rivals --interval 1
+      - name: Guardar caché de BDFutbol
+        if: always() && (github.event.schedule == '0 0 * * 1' || inputs.weekly == true)
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: data/raw/enrich
+          key: bdfutbol-enrich-${{ github.run_id }}
+      - name: Guardar caché de histórico de rivales
+        if: always() && (github.event.schedule == '0 0 * * 1' || inputs.weekly == true)
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: data/raw/enrich/h2h
+          key: h2h-cache-${{ github.run_id }}
+
+      # Noticias y portada. Se omiten en los disparos del supervisor de partido:
+      # ya se refrescan en la pasada programada cada 2 h.
+      - name: Restaurar caché de feeds y rotación
+        if: inputs.matchday != true
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: data/raw/news
+          key: news-cache-${{ github.run_id }}
+          restore-keys: |
+            news-cache-
+      # Si ninguna fuente responde, el comando sale con código 1: nunca se
+      # publica un news.json vacío ni se pisa el anterior.
+      - id: news
+        name: Ingesta de noticias y vídeos
+        if: inputs.matchday != true
+        # Si ninguna fuente responde, se conserva el news.json anterior y se
+        # publica igualmente el resto de datos; `source-alert` marca el run rojo.
+        continue-on-error: true
+        env:
+          CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+        run: python -m depor_hub.cli news ${{ inputs.force && '--force' || '' }}
+      - name: Guardar caché de feeds y rotación
+        if: always() && inputs.matchday != true
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: data/raw/news
+          key: news-cache-${{ github.run_id }}
+
+      - name: Detectar cambios
         id: dirty
         run: |
-          git add -A data/public
+          git add -A data/public data/manual/squad_extras.yml
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
@@ -99,7 +191,7 @@ jobs:
         run: |
           git config user.name "depor-hub-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A data/public
+          git add -A data/public data/manual/squad_extras.yml
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
@@ -125,15 +217,50 @@ jobs:
     if: needs.refresh.outputs.changed == 'true'
     uses: ./.github/workflows/publish.yml
 
-  # PIPE-04: si había partidos terminados y BDFutbol falló o no los emparejó,
-  # el run termina en rojo. Va en un job aparte para que deploy siga publicando
-  # fixtures, snapshots y club (no depende de este job).
-  bdfutbol-alert:
-    needs: refresh
-    if: needs.refresh.outputs.bdfutbol == 'failure'
+  # Smoke del contrato publicado, dentro del mismo workflow: antes era un
+  # workflow aparte que se disparaba tras cada News refresh (decenas de runs al
+  # día). Solo se ejecuta cuando ha habido despliegue.
+  smoke:
+    needs: [refresh, deploy]
+    if: needs.refresh.outputs.changed == 'true' && needs.deploy.result == 'success'
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
     steps:
-      - name: Señalar el fallo de BDFutbol
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/pyproject.toml
+      - run: pip install -e scripts
+      - name: Comprobar los documentos publicados
+        # Pages puede tardar unos segundos en propagar el último despliegue.
+        # Un fallo inmediato no siempre significa que el contrato esté roto:
+        # se reintenta con espera creciente antes de dar el run por fallido.
         run: |
-          echo "::error::BDFutbol falló o no emparejó algún partido terminado; revisa las anotaciones del job refresh."
+          for attempt in 1 2 3 4; do
+            if python -m depor_hub.cli smoke --base-url https://angelvilarino.github.io/depor-hub; then
+              exit 0
+            fi
+            echo "::warning::Smoke falló en el intento $attempt; puede ser propagación de Pages."
+            sleep "$((attempt * 15))"
+          done
+          echo "::error::Smoke falló tras 4 intentos contra Pages."
+          exit 1
+
+  # PIPE-04: si había partidos terminados y BDFutbol falló o no los emparejó,
+  # o si falló alguna fuente semanal o de noticias, el run termina en rojo. Va
+  # en un job aparte para que deploy siga publicando el resto (no depende de este).
+  source-alert:
+    needs: refresh
+    if: needs.refresh.outputs.bdfutbol == 'failure' || needs.refresh.outputs.stats == 'failure' || needs.refresh.outputs.rivals == 'failure' || needs.refresh.outputs.news == 'failure'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Señalar el fallo de una fuente
+        run: |
+          echo "::error::Falló una fuente (BDFutbol, estadísticas, rivales o noticias); revisa las anotaciones del job refresh."
           exit 1

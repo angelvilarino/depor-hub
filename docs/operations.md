@@ -27,10 +27,9 @@ curl -fsS https://raw.githubusercontent.com/angelvilarino/depor-hub/status/statu
 - `files[].ageMinutes` es informativo: un dato viejo puede ser normal si no hubo
   cambios.
 - `workflows[]` incluye `lastSuccessAt`, `expectedWithinHours` y `stale`. Cada
-  workflow tiene su ventana (Data 36 h, News 6 h, Rivals 8 días, Health 30 h);
-  `CI` no caduca porque solo corre con pushes. El club ya no tiene workflow: es
-  estático y se publica a mano. Rivals ya no queda en `null` porque la consulta
-  es por workflow, no una lista global de 50 runs. Solo se juzgan runs de `main`:
+  workflow tiene su ventana (Data refresh 6 h, Health 30 h); `CI` no caduca
+  porque solo corre con pushes. Data refresh agrupa datos, noticias, rivales y
+  stats; el club es estático y se publica a mano. Solo se juzgan runs de `main`:
   un CI rojo en una rama de Dependabot no describe lo publicado.
 - Health no usa el filtro `status=completed` al pedir los runs: la API de
   GitHub puede omitir ejecuciones recién terminadas con ese filtro (ocurrió el
@@ -66,33 +65,37 @@ en [`adr/0030-proxy-directo-worker.md`](adr/0030-proxy-directo-worker.md).
 
 ## Cadencia y publicación
 
-- **Data** hace **una pasada diaria** a las 06:00 UTC (`0 6 * * *`). El cron
-  borra `data/raw/ingest_state.json` para consultar la red aunque el contenido no
-  haya cambiado; `write_if_changed` sigue evitando el commit si no hay diff.
+- **`data-refresh.yml`** es el **único workflow periódico de datos** y agrupa
+  toda la pasada automática: `ingest --if-due`, snapshots, `match-details`,
+  noticias y portada, validación, commit, deploy con `publish.yml` y smoke.
+  Corre **cada 2 h en horas impares UTC** (`0 1-23/2 * * *`) y los **lunes a las
+  00:00 UTC** (`0 0 * * 1`) añade la pasada semanal: `rivals --interval 1` y
+  `enrich --only-matches` (actualiza `deporMatches`, `careerTotals` y la
+  temporada actual de `career`; conserva fotos, redes, dorsales y escudos y no
+  vacía el historial si BDFutbol falla). El commit incluye `data/public` y
+  `data/manual/squad_extras.yml`; si no hay diff no valida, no despliega y no
+  lanza el smoke.
 - **Día de partido**, `data-matchday.yml` revisa cada 2 h si hay un kickoff a
   menos de 2,5 h y, si lo hay, lanza `data-refresh.yml` **cada 10 minutos**
-  dentro de [−30, +150] min del partido. El supervisor no recoge datos: solo
-  dispara el workflow, que conserva su propio `publish.yml`. En días sin partido
-  los checkpoints terminan en segundos.
-- **News** cada 30 minutos, **Rivals** los **lunes a las 22:00 UTC**
-  (`0 22 * * 1`), cuando ya ha terminado la jornada del fin de semana. **Health**
-  una vez al día a las 07:00 UTC (`0 7 * * *`).
-- **Squad stats** los **lunes a las 08:00 UTC** (`0 8 * * 1`), por
-  `workflow_dispatch` o justo después de una pasada correcta de Data si hay un
-  partido terminado en las últimas 36 h. Ejecuta solo
-  `python -m depor_hub.cli enrich --only-matches`: actualiza `deporMatches`,
-  `careerTotals` y la temporada actual de `career`, conserva fotos, redes,
-  dorsales y escudos, y no vacía el historial si BDFutbol falla. Valida antes
-  del commit y despliega con el mismo `publish.yml`.
+  dentro de [−30, +150] min del partido con `-f matchday=true`: ejecuta datos,
+  snapshots y fichas de partido, pero omite noticias y la pasada semanal. El
+  supervisor no recoge datos ni publica. En días sin partido los checkpoints
+  terminan en segundos.
+- **Health** una vez al día a las 07:00 UTC (`0 7 * * *`), y **CI** solo con
+  pushes y pull requests. **Enrich proposal** es manual (`workflow_dispatch`).
 - **Club** es estático: **no hay `club-refresh.yml`**. Sus documentos se publican
   a mano cuando cambian los YAML curados (ver [Club manual](#club-manual)).
-- Data, News y Rivals comparten el grupo de concurrencia `main-write`: solo
-  uno escribe `main` a la vez. Todos llaman al workflow reutilizable
-  [`publish.yml`](../.github/workflows/publish.yml), que serializa Pages en
-  `pages-deploy` y despliega una vez por commit (PIPE-06, PIPE-16).
-- `snapshots`, `match-details`, la validación completa y el commit de Data solo
+- El grupo de concurrencia `main-write` serializa cualquier escritura en `main`.
+  El workflow reutilizable [`publish.yml`](../.github/workflows/publish.yml)
+  serializa Pages en `pages-deploy` y despliega una vez por commit (PIPE-06,
+  PIPE-16). El smoke (`cli smoke` contra Pages, con reintentos) es un job del
+  mismo `data-refresh.yml` que solo corre cuando hubo deploy.
+- `snapshots`, `match-details`, la validación completa y el commit solo
   trabajan cuando `--if-due` hizo una pasada real (`refreshed=true`) o hay cambios
   (`dirty=true`). Un run vacío ya no instala, valida 3,9 MB ni despliega (PIPE-11).
+- En desarrollo la app lee `data/public` local: si el repo local está desfasado
+  de `origin/main`, la app no verá lo publicado. Sincroniza con
+  `git pull --rebase origin main`.
 
 ## Reactivar Actions
 
@@ -106,8 +109,7 @@ gh api -X PUT repos/angelvilarino/depor-hub/actions/permissions \
 
 # 2. Lanzar una pasada manual de cada workflow y esperar a que termine.
 gh workflow run data-refresh.yml --ref main -f force=true
-gh workflow run news-refresh.yml --ref main
-gh workflow run rivals-refresh.yml --ref main
+gh workflow run data-refresh.yml --ref main -f weekly=true
 gh workflow run health.yml --ref main
 # `data-matchday.yml` solo dispara Data: no hace falta lanzarlo a mano.
 # El club es estático: se publica con los comandos de «Club manual» si cambió.
@@ -157,7 +159,7 @@ python -m depor_hub.cli match-details --force    # reescribe todos y revisa el d
 - Si BDFutbol no tiene la ficha o no se puede emparejar el partido, el comando
   imprime una anotación `::error::` y, con `--strict` (lo que usa el workflow),
   termina con código 2. El paso tiene `continue-on-error` y el job
-  `bdfutbol-alert` marca el run en rojo **después** de publicar fixtures y
+  `source-alert` marca el run en rojo **después** de publicar fixtures y
   snapshots; un día sin partidos pendientes sigue en verde (PIPE-04).
   Excepción 1: durante las primeras 24 h desde el inicio del partido, una ficha
   que BDFutbol aún no ha publicado se aplaza con `::warning::` y se reintenta en
@@ -166,7 +168,7 @@ python -m depor_hub.cli match-details --force    # reescribe todos y revisa el d
   (por ejemplo, BDFutbol rechazando la IP de GitHub Actions), no una degradación
   de nuestros datos. Se emite `::warning::`, se conserva lo publicado y se
   reintenta en la próxima pasada. Los fallos reales de HTML, emparejamiento o
-  marcador siguen entrando en `bdfutbol-alert`. Así el semáforo diario no se
+  marcador siguen entrando en `source-alert`. Así el semáforo diario no se
   queda rojo para siempre por una fuente que no nos deja leer.
   Tampoco se publica si el marcador de BDFutbol difiere del publicado.
 - Corregir un detalle publicado requiere `--force`, revisar el diff y commitear.
@@ -192,7 +194,8 @@ python -m depor_hub.cli enrich --only-matches             # aplica y publica
 - Si BDFutbol falla para un jugador, conserva su historial anterior; no escribe
   listas vacías ni `null` inventados.
 - Es idempotente: una segunda pasada sin cambios publica `changed=false`.
-- `squad-stats.yml` ejecuta este comando y es el encargado de commitear
+- La pasada semanal de `data-refresh.yml` (lunes 00:00 UTC o
+  `workflow_dispatch` con `weekly=true`) ejecuta este comando y commitea
   `data/manual/squad_extras.yml` y `data/public`. No ejecutes el comando a mano
   sobre `main` mientras el workflow esté en cola: comparte el grupo `main-write`.
 
@@ -240,8 +243,7 @@ python -m depor_hub.cli club
 
 # Remoto, con un token que ya tengas configurado para gh (no se guarda en el repo)
 gh workflow run data-refresh.yml --ref main -f force=true
-gh workflow run news-refresh.yml --ref main -f force=true
-gh workflow run rivals-refresh.yml --ref main -f force=true
+gh workflow run data-refresh.yml --ref main -f weekly=true
 gh workflow run health.yml --ref main
 ```
 
@@ -259,7 +261,7 @@ python -m depor_hub.cli status --data data/public/v1 --runs-dir /tmp/runs --comm
 
 ```bash
 curl -fsS -H "Authorization: Bearer $GITHUB_TOKEN" \
-  "https://api.github.com/repos/angelvilarino/depor-hub/actions/workflows/data-refresh.yml/runs?per_page=20&status=completed" \
+  "https://api.github.com/repos/angelvilarino/depor-hub/actions/workflows/data-refresh.yml/runs?per_page=20" \
   -o /tmp/runs/data-refresh.yml.json
 ```
 

@@ -1146,9 +1146,8 @@ _STATUS_DATA_FILES: tuple[tuple[str, bool], ...] = (
 )
 
 _STATUS_WORKFLOWS: tuple[tuple[str, str, int | None], ...] = (
-    ("Data refresh", "data-refresh.yml", 36),
-    ("News refresh", "news-refresh.yml", 6),
-    ("Rivals refresh", "rivals-refresh.yml", 24 * 8),
+    # Una sola pasada programada cada 2 h agrupa datos, noticias, rivales y stats.
+    ("Data refresh", "data-refresh.yml", 6),
     ("Health", "health.yml", 30),
     # CI solo corre con pushes: su ausencia no implica un pipeline roto.
     ("CI", "ci.yml", None),

@@ -84,12 +84,11 @@ def test_coach_fields_have_provenance_and_no_conflicts():
 
 
 def test_gaps_are_null_and_never_invented():
-    """Los tres pesos sin fuente siguen en `null`; no se estiman (D1-10)."""
+    """Los pesos sin fuente siguen en `null`; no se estiman (D1-10)."""
     gaps = {player["name"]: player.get("weightKg") for player in _players() if player.get("weightKg") is None}
 
     assert gaps == {
         "Ede Bright": None,
-        "Teun Gijselhart": None,
         "Jonathan Asp-Jensen": None,
     }
 

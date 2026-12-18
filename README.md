@@ -24,7 +24,9 @@ npm run mobile      # sirve data/public en local y arranca Expo
 
 ## Estado de Actions y actualización local
 
-**Actions está reactivado (17-nov-2026)** y los crons publican y despliegan Pages. La cadencia es: Data una vez al día (`0 6 * * *`) y cada 10 min en la ventana de un partido del Depor (supervisor `data-matchday.yml`), News cada 30 min, Rivals los lunes a las 22:00 UTC y Health una vez al día a las 07:00 UTC. Las estadísticas de jugador (`careerTotals` y partidos) se actualizan con `squad-stats.yml`: lunes a las 08:00 UTC, a mano y tras un `Data refresh` con un partido terminado en las últimas 36 h. El Club es estático y se publica a mano. Data, News, Rivals y Squad stats comparten el grupo `main-write` y despliegan con el workflow reutilizable `publish.yml`; las acciones de las workflows están fijadas por SHA. La operación y la verificación están en [`docs/operations.md`](docs/operations.md).
+**Actions está reactivado** y los crons publican y despliegan Pages. Toda la recogida automática vive en un único `data-refresh.yml`: datos deportivos, snapshots/fichas de partido y noticias cada 2 h (horas impares UTC), más rivales y estadísticas de jugador los lunes a las 00:00 UTC. Los días de partido, `data-matchday.yml` lanza esa misma pasada cada 10 min dentro de la ventana del encuentro. `Health` corre una vez al día a las 07:00 UTC y el Club es estático (se publica a mano). El deploy vive en el workflow reutilizable `publish.yml` y el smoke se ejecuta dentro de `data-refresh.yml` cuando hubo despliegue; las acciones están fijadas por SHA. La operación y la verificación están en [`docs/operations.md`](docs/operations.md).
+
+> En desarrollo la app lee `data/public` local. Si el checkout está desfasado de `origin/main`, la app enseñará datos viejos aunque Pages esté al día: sincroniza con `git pull --rebase origin main` (o apunta `EXPO_PUBLIC_DATA_BASE_URL` a Pages).
 
 La actualización también se puede lanzar a mano y en local:
 

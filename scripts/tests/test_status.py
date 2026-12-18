@@ -33,8 +33,8 @@ def make_data(tmp_path, **extra):
     return tmp_path
 
 
-def make_runs(tmp_path, conclusions=("success", "success", "success")):
-    workflows = ("data-refresh.yml", "news-refresh.yml", "rivals-refresh.yml")
+def make_runs(tmp_path, conclusions=("success",)):
+    workflows = ("data-refresh.yml",)
     body = {
         "workflow_runs": [
             {
@@ -76,7 +76,7 @@ def test_status_summarizes_files_and_workflows(tmp_path):
     assert code == 0
     assert status.ok is True
     assert status.commit == "abc1234"
-    assert [workflow.conclusion for workflow in status.workflows] == ["success"] * 3
+    assert [workflow.conclusion for workflow in status.workflows] == ["success"]
     news = next(file for file in status.files if file.name == "news.json")
     assert news.present is True
     assert news.detail == "2 historias · 1 fuentes"
@@ -116,7 +116,7 @@ def test_status_uses_only_the_latest_completed_run(tmp_path):
 
 def test_status_is_red_when_a_required_file_or_workflow_fails(tmp_path):
     data = make_data(tmp_path)
-    runs = make_runs(tmp_path, ("failure", "success", "success"))
+    runs = make_runs(tmp_path, ("failure",))
 
     code, status = run_status(tmp_path, data, runs)
     assert code == 1
@@ -147,7 +147,7 @@ def test_status_marks_a_workflow_stale_from_its_last_success(tmp_path):
     assert code == 1
     data_workflow = next(item for item in status.workflows if item.file == "data-refresh.yml")
     assert data_workflow.last_success_at == "2026-10-01T00:00:00Z"
-    assert data_workflow.expected_within_hours == 36
+    assert data_workflow.expected_within_hours == 6
     assert data_workflow.stale is True
     assert status.ok is False
 
@@ -156,7 +156,7 @@ def test_status_reads_one_window_per_workflow_from_a_directory(tmp_path):
     data = make_data(tmp_path)
     runs_dir = tmp_path / "runs"
     runs_dir.mkdir()
-    for filename in ("data-refresh.yml", "rivals-refresh.yml"):
+    for filename in ("data-refresh.yml", "health.yml"):
         (runs_dir / f"{filename}.json").write_text(
             json.dumps(
                 {
@@ -189,7 +189,7 @@ def test_status_reads_one_window_per_workflow_from_a_directory(tmp_path):
     assert code == 0
     assert {item.file for item in status.workflows} == {
         "data-refresh.yml",
-        "rivals-refresh.yml",
+        "health.yml",
     }
     assert all(item.stale is False for item in status.workflows)
 

@@ -1,9 +1,9 @@
 name: Data matchday
 
 # Supervisor de día de partido: no hace la recogida él mismo, solo lanza
-# `data-refresh.yml` cada 10 minutos dentro de la ventana del encuentro.
-# En días sin partido los checkpoints salen en segundos; la recogida real es
-# una sola pasada diaria a las 06:00 UTC.
+# `data-refresh.yml` cada 10 minutos dentro de la ventana del encuentro con
+# `matchday=true` (sin noticias ni pasada semanal). Fuera del partido la recogida
+# real es la pasada programada de `data-refresh.yml` cada 2 h.
 on:
   schedule:
     # Checkpoints cada 2 h. Con 2,5 h de antelación se cubre cualquier kickoff
@@ -47,6 +47,6 @@ jobs:
             sleep $((start - now))
           fi
           while [ "$(date +%s)" -lt "$end" ]; do
-            gh workflow run data-refresh.yml --ref main
+            gh workflow run data-refresh.yml --ref main -f matchday=true
             sleep 600
           done

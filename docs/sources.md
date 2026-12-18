@@ -8,7 +8,7 @@ Regla general: solo datos públicos, con User-Agent identificable y contacto (`C
 
 | Fuente | Aporta | Términos / robots | Frecuencia | Estado |
 |---|---|---|---|---|
-| **football-data.org** (plan gratuito) | Clasificación, partidos, plantilla y entrenador (PD) | Pendiente de revisar términos y atribución | El cron despierta cada 10 min, pero `--if-due` solo llama a la red cada 10 min entre −30 min y +150 min del kickoff y cada 60 min fuera (ADR 0015). Escribe solo si cambia el contenido | En uso. Cobertura 2026-27 en «Sondeo» |
+| **football-data.org** (plan gratuito) | Clasificación, partidos, plantilla y entrenador (PD) | Pendiente de revisar términos y atribución | Pasada programada cada 2 h; en ventana de partido `data-matchday.yml` la lanza cada 10 min. `--if-due` solo llama a la red cada 10 min entre −30 min y +150 min del kickoff y cada 60 min fuera (ADR 0015). Escribe solo si cambia el contenido | En uso. Cobertura 2026-27 en «Sondeo» |
 | **BDFutbol** (`bdfutbol.com`) | Trayectoria por club y temporada, totales, dorsal de la temporada actual, partidos con el Depor (minutos, goles, tarjetas, marcador), detalle de partidos terminados (alineaciones, entrenadores, goles, tarjetas y cambios) y, con `club titles --details`, finales, plantillas y goleadores de las temporadas con título | `robots.txt` permite `/es/`; HTML público. Solo se guardan hechos, no se redistribuye HTML, fotos ni escudos. **Riesgo alto asumido por el responsable el 05-nov-2026 para el detalle de partido; ver [informe legal](bdfutbol-legal-risk.md) y [ADR 0031](adr/0031-detalle-partido-bdfutbol.md)** | Manual / `enrich` / `match-details`; el club se regenera a mano; caché en `data/raw/enrich/`. Un 403/429, un calendario sin filas o un partido terminado sin emparejar pasada la ventana de 24 h dejan anotación y run rojo, sin bloquear la publicación (PIPE-04, PIPE-07). Una ficha recién jugada que aún no existe solo se aplaza | En uso. HTTP 200 en las pruebas del 05-nov-2026 |
 | **Wikipedia ES/EN** (`es.wikipedia.org`, `en.wikipedia.org`) | Dorsal, contrato, procedencia, cesión, altura, peso y lugar de nacimiento; trayectoria del entrenador como jugador y como entrenador; ficha de la final de Copa para contrastar fecha, marcador, sede, árbitro y goleadores | CC BY-SA; se extraen hechos, no texto | Manual / `enrich` / `club titles --details` | En uso. Se recorren los sitelinks ES/GL/EN de Wikidata; la fecha de nacimiento desambigua |
 | **Wikidata** (`www.wikidata.org`, API de entidades) | Lugar de nacimiento, altura, pie (`P8006`), dorsal con `P54=Q8760`, redes, alias, imagen (`P18`) y sitelinks; entrenador `Q602465` (`P569`, `P19`, `P27`) | CC0 | Manual / `enrich` | En uso |
@@ -18,7 +18,7 @@ Regla general: solo datos públicos, con User-Agent identificable y contacto (`C
 | `data/manual/squad_overrides.yml` | Redes aportadas por el usuario, cesión de salida y contratos publicados en notas del club | Solo enlaces/handles públicos aportados; sin scrapeo de perfiles privados | Manual | En uso (12 jugadores) |
 | `data/manual/club_crests.yml` | Escudos que no resuelven fixtures ni Wikidata | Solo URL y fuente reales; nunca se inventa ni se deduce un id | Manual | En uso (RB Leipzig, escudo apaisado) |
 | `data/manual/coach.yml` | Salida generada de la ficha del entrenador y del cuerpo técnico | Se revisa antes de aplicar; no se inventan etapas ni miembros | Manual / `coach` | En uso (Antonio Hidalgo, 15 etapas, 21 miembros) |
-| **RSS/Atom de medios y YouTube** | Titular, fuente, fecha, miniatura y resumen tal como los publica el feed; nunca el cuerpo del artículo | Solo lo que el feed entrega; User-Agent identificable, 1 s por dominio y `ETag`/`If-Modified-Since`. Los 403/406/429 se documentan y no se rodean | Cada 30 min; 14 días de ventana | En uso: 5 fuentes curadas y 0 errores en la calibración del 29-oct-2026 (tabla en «Noticias») |
+| **RSS/Atom de medios y YouTube** | Titular, fuente, fecha, miniatura y resumen tal como los publica el feed; nunca el cuerpo del artículo | Solo lo que el feed entrega; User-Agent identificable, 1 s por dominio y `ETag`/`If-Modified-Since`. Los 403/406/429 se documentan y no se rodean | Cada 2 h; 14 días de ventana | En uso: 5 fuentes curadas y 0 errores en la calibración del 29-oct-2026 (tabla en «Noticias») |
 | `data/manual/club.yml` | Identidad, himnos (metadatos y créditos), escudos, equipaciones, estadio y aforo, museo, ciudad deportiva, junta, patrocinadores, títulos, rivalidades, hechos y enlaces | Elaboración propia con fuente en cada bloque; el contrato público no expone procedencia | Manual / `club` | En uso (H7). 42 temporadas, 44 equipaciones, 14 escudos |
 | `data/manual/himnos/*.txt` | Letras de los himnos tal como las publica el club; se conservan en el contrato, pero desde la ADR 0048 la app no las muestra | Texto público; los créditos se modelan en `club.yml`, no se mezclan con la letra | Manual / `club` | En uso en datos (H7). «Voa», «Fillos de Breogán» y «El Rock del Deportivo» |
 | `data/manual/club_images.yml` | Imágenes locales del club: `sources` con las 15 URL descargables (14 escudos y la foto 2026-27) y `generated` con las 43 ilustraciones SVG creadas para las equipaciones sin foto | `sources` se normaliza y se guarda en local; `generated` no se descarga ni se sondea, vive en el repositorio | Manual / `club-images` | En uso (H7.16). 58 ficheros: 15 con fuente remota y 43 ilustraciones generadas |
@@ -91,7 +91,7 @@ La deduplicación agrupa la misma historia entre medios (±48 h, similitud base 
 
 ### Cadencia
 
-`news-refresh.yml` corre cada 30 minutos (`*/30 * * * *`) y también por `workflow_dispatch` con `force`. Tiene su propio grupo `news-publish` para no esperar a un refresco de datos lento, hace `rebase` antes de publicar con cinco reintentos y despliega Pages solo si hay cambios (los deploys se serializan en `pages-deploy`). Si ninguna fuente responde, el workflow falla y no pisa el `news.json` anterior.
+La ingesta de noticias vive en la pasada única de `data-refresh.yml` cada 2 h y también por `workflow_dispatch` con `force`. Comparte el grupo `main-write` con el resto de datos, hace `rebase` antes de publicar con cinco reintentos y despliega Pages solo si hay cambios (los deploys se serializan en `pages-deploy`). Si ninguna fuente responde, se conserva el `news.json` anterior, el resto de datos se publica igualmente y `source-alert` deja el run en rojo.
 
 ### Límites
 
@@ -106,7 +106,7 @@ YouTube es la única fuente sin miniaturas propias en todos los ítems (solo alg
 - **Sin fixtures o sin estado previo:** refresca.
 - **Si no toca:** termina con `changed=false due=false` y no hace peticiones.
 
-El último refresco se guarda en `data/raw/ingest_state.json` (no se deduce de `updatedAt`, que solo cambia cuando cambia el contenido). `Data refresh` hace **una pasada diaria** a las 06:00 UTC (`0 6 * * *`): el cron borra ese fichero para consultar la red aunque el contenido no cambie, mientras `write_if_changed` evita el commit si no hay diff. En días de partido, `data-matchday.yml` revisa cada 2 h si hay un kickoff a menos de 2,5 h y lanza `data-refresh.yml` cada 10 min dentro de [−30, +150] min. El límite de 10 peticiones/minuto se respeta porque cada ejecución hace una sola pasada. `workflow_dispatch` permite forzar con `force`.
+El último refresco se guarda en `data/raw/ingest_state.json` (no se deduce de `updatedAt`, que solo cambia cuando cambia el contenido). `Data refresh` hace **una pasada cada 2 h** en horas impares UTC (`0 1-23/2 * * *`): como supera la ventana de 55 min, cada ejecución consulta la red, mientras `write_if_changed` evita el commit si no hay diff. En días de partido, `data-matchday.yml` revisa cada 2 h si hay un kickoff a menos de 2,5 h y lanza `data-refresh.yml` cada 10 min dentro de [−30, +150] min. El límite de 10 peticiones/minuto se respeta porque cada ejecución hace una sola pasada. `workflow_dispatch` permite forzar con `force`.
 
 ## Etiqueta y límites aplicados
 
@@ -138,7 +138,7 @@ La clave es la **fecha de nacimiento** de football-data.org + nombre normalizado
 
 BDFutbol se usa para el historial oficial y los cruces Depor–rival, no como sustituto automático de datos actuales de plantilla: su cobertura para esta temporada no se considera comprobada para este uso. No se añadió `API_FOOTBALL_KEY`; no se requiere una clave para mostrar la ficha básica del rival. El mapa football-data → BDFutbol es manual y verificado en `data/manual/bdfutbol_teams.yml`. No se resuelve por búsqueda automática: un homónimo (filial, club histórico) produciría un balance equivocado. Depor = `13`. Los 19 rivales de la temporada tienen histórico; si una consulta falla, ese rival queda con `headToHead: null` y el resto se publica.
 
-`rivals` se ejecuta a diario (`rivals-refresh.yml`) y no en `ingest`: BDFutbol es más lento y no debe bloquear la cadencia de datos. La caché vive en `data/raw/enrich/h2h/`.
+`rivals` se ejecuta en la pasada semanal de `data-refresh.yml` (lunes 00:00 UTC o `weekly=true`) y no en `ingest`: BDFutbol es más lento y no debe bloquear la cadencia de datos. La caché vive en `data/raw/enrich/h2h/`.
 
 ## Tiempo en la sede (H5.2)
 
@@ -426,7 +426,7 @@ python -m depor_hub.cli club probe-media             # sondea todos los medios y
 python -m depor_hub.cli club gallery --propose --limit 20  # propone fotos libres del estadio (solo YAML de revisión)
 ```
 
-El workflow `News refresh` (`.github/workflows/news-refresh.yml`) ejecuta la ingesta cada 30 minutos. Data, News y Rivals comparten el grupo `main-write`, hacen rebase antes de empujar, reintentan cinco veces y despliegan Pages con el workflow reutilizable `publish.yml` solo cuando hay cambios; los deploys se serializan en `pages-deploy`. El club es estático: títulos, rivalidades, ficha e imágenes se regeneran a mano cuando cambian los YAML curados, sin workflow periódico.
+El workflow `data-refresh.yml` ejecuta cada 2 h la ingesta de datos y noticias, y los lunes añade rivales y estadísticas. Todo comparte el grupo `main-write`, hace rebase antes de empujar, reintenta cinco veces y despliega Pages con el workflow reutilizable `publish.yml` solo cuando hay cambios; los deploys se serializan en `pages-deploy`. El club es estático: títulos, rivalidades, ficha e imágenes se regeneran a mano cuando cambian los YAML curados, sin workflow periódico.
 
 El workflow `Enrich proposal` (`.github/workflows/enrich.yml`) es manual y solo sube el informe como artefacto. No hace commit.
 

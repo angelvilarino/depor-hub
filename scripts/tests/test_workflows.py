@@ -4,7 +4,7 @@ import yaml
 
 WORKFLOWS = Path(__file__).resolve().parents[2] / ".github" / "workflows"
 
-WRITERS = ("data-refresh.yml", "news-refresh.yml", "rivals-refresh.yml")
+WRITERS = ("data-refresh.yml",)
 
 
 def load(name: str) -> dict:
@@ -25,6 +25,17 @@ def runs(workflow: dict, job: str) -> str:
 
 def step(workflow: dict, job: str, step_id: str) -> dict:
     return next(item for item in steps(workflow, job) if item.get("id") == step_id)
+
+
+def test_only_the_essential_workflows_exist():
+    assert {path.name for path in WORKFLOWS.glob("*.yml")} == {
+        "ci.yml",
+        "data-matchday.yml",
+        "data-refresh.yml",
+        "enrich.yml",
+        "health.yml",
+        "publish.yml",
+    }
 
 
 def test_every_writer_shares_one_lock_and_one_reusable_deploy():
@@ -81,21 +92,18 @@ def test_all_writers_rebase_before_push_and_validate_before_commit():
         assert workflow["jobs"]["refresh"]["timeout-minutes"] > 0
 
 
-def test_data_refresh_runs_once_a_day_and_skips_noop_steps():
+def test_data_refresh_runs_every_two_hours_and_groups_all_automatic_data_jobs():
     workflow = load("data-refresh.yml")
     crons = [entry["cron"] for entry in workflow["on"]["schedule"]]
-    assert crons == ["0 6 * * *"]
+    assert crons == ["0 1-23/2 * * *", "0 0 * * 1"]
     body = runs(workflow, "refresh")
     assert "ingest --if-due" in body
-
-    # El cron diario consulta la red aunque el estado diga que no toca: la
-    # caché del último refresco se borra solo en `schedule`.
-    reset = next(
-        item
-        for item in steps(workflow, "refresh")
-        if "rm -f data/raw/ingest_state.json" in str(item.get("run", ""))
-    )
-    assert reset["if"] == "github.event_name == 'schedule'"
+    assert "cli snapshots" in body
+    assert "match-details --strict" in body
+    assert "cli news" in body
+    assert "cli rivals" in body
+    assert "enrich --only-matches" in body
+    assert "cli validate --data data/public/v1" in body
 
     # PIPE-11: snapshots y fichas de partido solo cuando la ingesta ha hecho una
     # pasada real. Si `--if-due` sale pronto, no hay nada nuevo que congelar.
@@ -112,21 +120,56 @@ def test_data_refresh_runs_once_a_day_and_skips_noop_steps():
     )
     assert validate["if"] == "steps.dirty.outputs.changed == 'true'"
 
+    # Rivals y stats solo en la pasada semanal del lunes o si se pide a mano.
+    weekly = "github.event.schedule == '0 0 * * 1' || inputs.weekly == true"
+    rivals = next(item for item in steps(workflow, "refresh") if "cli rivals" in str(item.get("run", "")))
+    stats = next(item for item in steps(workflow, "refresh") if "enrich --only-matches" in str(item.get("run", "")))
+    assert rivals["if"] == weekly
+    assert stats["if"] == weekly
+
+    # Las noticias se omiten en los disparos del supervisor de partido.
+    news = next(item for item in steps(workflow, "refresh") if "cli news" in str(item.get("run", "")))
+    assert news["if"] == "inputs.matchday != true"
+
+    paths = [
+        item["with"]["path"]
+        for item in steps(workflow, "refresh")
+        if str(item.get("uses", "")).startswith("actions/cache")
+    ]
+    assert "data/raw/news" in paths
+    assert "data/raw/enrich" in paths
+    assert "data/raw/enrich/h2h" in paths
+
+    # El smoke vive dentro del mismo workflow y solo corre si hubo deploy.
+    smoke = workflow["jobs"]["smoke"]
+    assert smoke["needs"] == ["refresh", "deploy"]
+    assert "needs.deploy.result == 'success'" in smoke["if"]
+    assert "cli smoke" in runs(workflow, "smoke")
+    assert "angelvilarino.github.io/depor-hub" in runs(workflow, "smoke")
+
     # PIPE-08: el club es estático y se publica a mano; ningún workflow lo toca.
     assert "cli club" not in body
     assert "club-images" not in body
 
 
-def test_data_refresh_makes_a_bdfutbol_failure_visible_without_blocking_publish():
+def test_data_refresh_makes_source_failures_visible_without_blocking_publish():
     workflow = load("data-refresh.yml")
     details = step(workflow, "refresh", "match-details")
     assert details["continue-on-error"] is True
     assert "match-details --strict" in str(details["run"])
-    assert workflow["jobs"]["refresh"]["outputs"]["bdfutbol"] == "${{ steps.match-details.outcome }}"
-    alert = workflow["jobs"]["bdfutbol-alert"]
+    outputs = workflow["jobs"]["refresh"]["outputs"]
+    assert outputs["bdfutbol"] == "${{ steps.match-details.outcome }}"
+    assert outputs["stats"] == "${{ steps.stats.outcome }}"
+    assert outputs["rivals"] == "${{ steps.rivals.outcome }}"
+    assert outputs["news"] == "${{ steps.news.outcome }}"
+    # Las fuentes semanales y las noticias no bloquean los datos deportivos.
+    for step_id in ("stats", "rivals", "news"):
+        assert step(workflow, "refresh", step_id)["continue-on-error"] is True
+    alert = workflow["jobs"]["source-alert"]
     assert alert["needs"] == "refresh"
-    assert "failure" in alert["if"]
-    # El deploy solo depende de refresh: el rojo de BDFutbol no impide publicar.
+    for output in ("bdfutbol", "stats", "rivals", "news"):
+        assert f"needs.refresh.outputs.{output} == 'failure'" in alert["if"]
+    # El deploy solo depende de refresh: el rojo de una fuente no impide publicar.
     assert workflow["jobs"]["deploy"]["needs"] == "refresh"
 
 
@@ -141,7 +184,7 @@ def test_matchday_supervisor_dispatches_data_refresh_every_ten_minutes():
     plan = step(workflow, "supervise", "plan")
     assert "matchday-plan" in str(plan["run"])
     body = runs(workflow, "supervise")
-    assert "gh workflow run data-refresh.yml --ref main" in body
+    assert "gh workflow run data-refresh.yml --ref main -f matchday=true" in body
     assert "sleep 600" in body
 
     # El supervisor no publica: reutiliza `publish.yml` vía `data-refresh.yml`.
@@ -165,53 +208,15 @@ def test_health_runs_once_a_day_and_fails_when_the_light_is_red():
     assert "per_page=20" in body
     # El semáforo refleja `main`; un PR de Dependabot en rojo no lo apaga.
     assert "branch=main" in body
-    # El club ya no se refresca solo: Health no debe esperar su run.
-    assert "club-refresh.yml" not in body
+    # Solo se consultan los workflows que siguen existiendo.
+    for old in ("news-refresh.yml", "rivals-refresh.yml", "squad-stats.yml"):
+        assert old not in body
+    assert "data-refresh.yml" in body
+    assert "health.yml" in body
+    assert "ci.yml" in body
     assert "HEAD:status" in body
     assert "deploy-pages" not in body
     # Publica primero y después refleja el rojo en el propio run (PIPE-12).
     assert '"$ok" != "true"' in body
     assert "::error::" in body
     assert "exit 1" in body
-
-
-def test_smoke_runs_after_a_successful_publish_of_any_writer():
-    workflow = load("smoke.yml")
-    assert workflow["on"]["workflow_run"]["types"] == ["completed"]
-    assert set(workflow["on"]["workflow_run"]["workflows"]) == {
-        "Data refresh",
-        "News refresh",
-        "Rivals refresh",
-    }
-    body = runs(workflow, "smoke")
-    assert "cli smoke" in body
-    assert "angelvilarino.github.io/depor-hub" in body
-
-
-def test_news_runs_every_thirty_minutes_and_caches_the_feeds():
-    workflow = load("news-refresh.yml")
-    crons = [entry["cron"] for entry in workflow["on"]["schedule"]]
-    assert "*/30 * * * *" in crons
-    body = runs(workflow, "refresh")
-    assert "cli news" in body
-    assert "force" in workflow["on"]["workflow_dispatch"]["inputs"]
-    paths = [
-        item["with"]["path"]
-        for item in steps(workflow, "refresh")
-        if str(item.get("uses", "")).startswith("actions/cache")
-    ]
-    assert "data/raw/news" in paths
-
-
-def test_rivals_refresh_runs_weekly_after_the_matchday_and_caches_bdfutbol():
-    workflow = load("rivals-refresh.yml")
-    crons = [entry["cron"] for entry in workflow["on"]["schedule"]]
-    assert crons == ["0 22 * * 1"]
-    body = runs(workflow, "refresh")
-    assert "cli rivals" in body
-    paths = [
-        item["with"]["path"]
-        for item in steps(workflow, "refresh")
-        if str(item.get("uses", "")).startswith("actions/cache")
-    ]
-    assert "data/raw/enrich/h2h" in paths
