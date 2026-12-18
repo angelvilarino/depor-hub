@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:08:17Z",
+  "updatedAt": "2026-12-18T21:08:19Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -32,17 +32,52 @@
       "kind": "article",
       "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
       "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
-    },
-    {
-      "id": "marca",
-      "name": "Marca",
-      "group": "nacional",
-      "kind": "article",
-      "homepage": "https://www.marca.com/futbol/deportivo.html",
-      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
     }
   ],
   "stories": [
+    {
+      "id": "80a6bdb71ad66080",
+      "title": "DÉPOR ABANCA vs Athletic Club en DIRECTO | Copa de la Reina",
+      "url": "https://youtube.com/watch?v=KsEDcSdmSw4",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-18T21:03:38Z",
+      "kind": "video",
+      "summary": "Vive en directo el partido entre el Dépor ABANCA y el Athletic de Copa de la Reina",
+      "thumbnailUrl": "img/news/a123caef23766a85.webp",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "7f5e26f8f3f0379c",
+      "title": "Entrevista a Jaime Sánchez: “Es difícil ganarle, pero el Real Madrid sí que es un equipo de nuestra Liga”",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-18/jaime-sanchez-es-dificil-ganarle-pero-el-real-madrid-si-que-es-un-equipo-de-nuestra-liga-897372.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-18T20:24:24Z",
+      "kind": "article",
+      "summary": "El ahora entrenador y comentarista fue campeón de Europa con el equipo merengue y de Liga con el Dépor",
+      "thumbnailUrl": "img/news/c4ad89901a39363d.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "aff6e674b12eca07",
+      "title": "El Dépor se queda solo ante Mbappé",
+      "url": "https://riazor.org/depor-queda-solo-mbappe",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-18T20:00:46Z",
+      "kind": "article",
+      "summary": "Mbappé ha marcado a los 24 rivales que ha tenido en Liga y el Dépor es el único de Primera al que no se ha medido. Lo visita el día que…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "21798d066c1e786d",
       "title": "Bright Ede completa el entrenamiento con el grupo y apunta a estar en la convocatoria ante el Real Madrid",
@@ -71,20 +106,6 @@
       "alsoIn": []
     },
     {
-      "id": "18da533f4ea95d79",
-      "title": "DÉPOR vs Real Madrid en DIRECTO | Dépor Live by Sotelo",
-      "url": "https://youtube.com/watch?v=4mZqtZLY1XE",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-18T17:53:17Z",
-      "kind": "video",
-      "summary": "Vive en directo el partido entre el Dépor y el Real Madrid perteneciente a la jornada 17 de LaLiga.",
-      "thumbnailUrl": "img/news/32a673b9c7e4c3da.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
       "id": "a63b0dc54e56fe51",
       "title": "La Copa del Rey le depara al Dépor un nuevo cruce contra el Athletic Club",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/18/copa-rey-depara-depor-nuevo-cruce-contra-athletic-club/00031797615017303369152.htm",
@@ -97,33 +118,6 @@
         "partido",
         "club"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "4ed9c4249a819215",
-      "title": "El Dépor ABANCA busca ante el Athletic los cuartos de Copa",
-      "url": "https://riazor.org/depor-abanca-busca-athletic-cuartos-copa",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-18T16:41:01Z",
-      "kind": "article",
-      "summary": "El Dépor ABANCA recibe al Athletic este viernes a las 20:00 en Abegondo. Horario, dónde verlo y cómo llegan ambos a los octavos de la Copa…",
-      "thumbnailUrl": "img/news/f67fe3d4fd5510ca.webp",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "b21f2ad5137c6f9d",
-      "title": "El Dépor no ha ganado en ninguna de sus seis visitas coperas a San Mamés",
-      "url": "https://marca.com/futbol/copa-rey/2026/12/18/depor-ganado-ninguna-seis-visitas-coperas-san-mames.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-12-18T13:35:41Z",
-      "kind": "article",
-      "summary": "El Athletic sólo ha perdido un cruce con los coruñeses, que ese año fueron campeones",
-      "thumbnailUrl": "img/news/e87b37cc675a0bb6.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]

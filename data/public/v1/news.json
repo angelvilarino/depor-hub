@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:08:17Z",
+  "updatedAt": "2026-12-18T21:08:19Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,61 @@
     }
   ],
   "stories": [
+    {
+      "id": "80a6bdb71ad66080",
+      "title": "DÉPOR ABANCA vs Athletic Club en DIRECTO | Copa de la Reina",
+      "url": "https://youtube.com/watch?v=KsEDcSdmSw4",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-18T21:03:38Z",
+      "kind": "video",
+      "summary": "Vive en directo el partido entre el Dépor ABANCA y el Athletic de Copa de la Reina",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/KsEDcSdmSw4/hqdefault.jpg",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "7f5e26f8f3f0379c",
+      "title": "Entrevista a Jaime Sánchez: “Es difícil ganarle, pero el Real Madrid sí que es un equipo de nuestra Liga”",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-18/jaime-sanchez-es-dificil-ganarle-pero-el-real-madrid-si-que-es-un-equipo-de-nuestra-liga-897372.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-18T20:24:24Z",
+      "kind": "article",
+      "summary": "El ahora entrenador y comentarista fue campeón de Europa con el equipo merengue y de Liga con el Dépor",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b244c1a14ea3.r_d.1704-944-0.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "aff6e674b12eca07",
+      "title": "El Dépor se queda solo ante Mbappé",
+      "url": "https://riazor.org/depor-queda-solo-mbappe",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-18T20:00:46Z",
+      "kind": "article",
+      "summary": "Mbappé ha marcado a los 24 rivales que ha tenido en Liga y el Dépor es el único de Primera al que no se ha medido. Lo visita el día que…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "cfc1b5fe5b934201",
+      "title": "Así fue el CD Mirandés 1 - 2 Dépor desde dentro | INSIDE DÉPOR",
+      "url": "https://youtube.com/watch?v=X-y7U0Kizms",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-18T19:00:29Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i1.ytimg.com/vi/X-y7U0Kizms/hqdefault.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "21798d066c1e786d",
       "title": "Bright Ede completa el entrenamiento con el grupo y apunta a estar en la convocatoria ante el Real Madrid",
@@ -96,21 +151,6 @@
       "tags": [
         "partido",
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "80a6bdb71ad66080",
-      "title": "DÉPOR ABANCA vs Athletic Club en DIRECTO | Copa de la Reina",
-      "url": "https://youtube.com/watch?v=KsEDcSdmSw4",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-18T16:57:58Z",
-      "kind": "video",
-      "summary": "Vive en directo el partido entre el Dépor ABANCA y el Athletic de Copa de la Reina",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/KsEDcSdmSw4/hqdefault.jpg",
-      "tags": [
-        "cantera",
-        "partido"
       ],
       "alsoIn": []
     },
@@ -2173,44 +2213,6 @@
       "tags": [
         "cantera"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "07ff9e937a1a1d64",
-      "title": "Aubameyang, a punto de firmar una ampliación de contrato con el Dépor",
-      "url": "https://marca.com/futbol/deportivo/2026/12/10/aubameyang-punto-firmar-ampliacion-contrato-depor.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-12-10T13:15:19Z",
-      "kind": "article",
-      "summary": "El Dépor tiene muy avanzada la renovación del delantero gabonés",
-      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/10/6b1aa5b33d519.jpeg",
-      "tags": [
-        "fichajes"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "29912efc06096f14",
-      "title": "La temporada de Miguel Loureiro explicada en datos, uno de los mejores ‘stoppers’ de LaLiga",
-      "url": "https://riazor.org/temporada-loureiro-datos-mejores-stoppers-laliga",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-10T11:30:23Z",
-      "kind": "article",
-      "summary": "Miguel Loureiro se ha ganado un sitio en la titularidad del Deportivo en base a buenas actuaciones que lo sitúan como uno de los mejores…",
-      "thumbnailUrl": null,
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "8b2ddea72fb38115",
-      "title": "El Deportivo vuelve a ser de sus medios: menos balón pero más control",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-10/el-deportivo-vuelve-a-ser-de-sus-medios-menos-balon-pero-mas-control-895475.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-10T11:29:39Z",
-      "kind": "article",
-      "summary": "El Dépor recuperó su identidad en El Sardinero, impulsado por un centro del campo más poblado, con Amatucci, Casadó y Soriano",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/07/6b16cc9e49a26.r_d.1381-878-0.JPG",
-      "tags": [],
       "alsoIn": []
     }
   ]
