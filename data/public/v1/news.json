@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:11:30Z",
+  "updatedAt": "2026-12-18T19:08:17Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -44,6 +44,62 @@
   ],
   "stories": [
     {
+      "id": "21798d066c1e786d",
+      "title": "Bright Ede completa el entrenamiento con el grupo y apunta a estar en la convocatoria ante el Real Madrid",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-18/bright-ede-completa-el-entrenamiento-con-el-grupo-y-apunta-a-estar-en-la-convocatoria-ante-el-real-madrid-897491.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-18T18:37:50Z",
+      "kind": "article",
+      "summary": "El central polaco acumula dos meses alejado de los terrenos de juego por la lesión que sufrió en el partido ante el Levante",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/18/6b257bad628c8.r_d.998-705-0.jpg",
+      "tags": [
+        "partido",
+        "lesiones"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "0ce9a2fcfda3f69a",
+      "title": "¿Sin entrada para el Dépor – Real Madrid? Riazor.org sortea una entre sus lectores",
+      "url": "https://riazor.org/riazor-org-sortea-entrada-deportivo-real-madrid-lectores",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-18T18:00:55Z",
+      "kind": "article",
+      "summary": "Riazor.org sortea una entrada para el Deportivo - Real Madrid del domingo 20. Participar es gratis y el plazo acaba el sábado 19 a las…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "18da533f4ea95d79",
+      "title": "DÉPOR vs Real Madrid en DIRECTO | Dépor Live by Sotelo",
+      "url": "https://youtube.com/watch?v=4mZqtZLY1XE",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-18T17:53:17Z",
+      "kind": "video",
+      "summary": "Vive en directo el partido entre el Dépor y el Real Madrid perteneciente a la jornada 17 de LaLiga.",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/4mZqtZLY1XE/hqdefault.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "a63b0dc54e56fe51",
+      "title": "La Copa del Rey le depara al Dépor un nuevo cruce contra el Athletic Club",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/18/copa-rey-depara-depor-nuevo-cruce-contra-athletic-club/00031797615017303369152.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-18T17:37:00Z",
+      "kind": "article",
+      "summary": "La única vez que el cuadro blanquiazul ganó su eliminatoria a los bilbaínos terminó proclamándose campeón",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/t9jrPgTu1YVHiaFJKjsHtTfYYJw=/768x/2026/12/18/00121797615423101305884/Foto/h_20261217_090041000.jpg",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "80a6bdb71ad66080",
       "title": "DÉPOR ABANCA vs Athletic Club en DIRECTO | Copa de la Reina",
       "url": "https://youtube.com/watch?v=KsEDcSdmSw4",
@@ -66,7 +122,7 @@
       "publishedAt": "2026-12-18T16:41:01Z",
       "kind": "article",
       "summary": "El Dépor ABANCA recibe al Athletic este viernes a las 20:00 en Abegondo. Horario, dónde verlo y cómo llegan ambos a los octavos de la Copa…",
-      "thumbnailUrl": null,
+      "thumbnailUrl": "https://www.riazor.org/wp-content/uploads/2026/11/celebracion-gol-depor-abanca-1600x900-1.jpg",
       "tags": [
         "cantera",
         "partido"
@@ -2155,65 +2211,6 @@
       "summary": "El Dépor recuperó su identidad en El Sardinero, impulsado por un centro del campo más poblado, con Amatucci, Casadó y Soriano",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/07/6b16cc9e49a26.r_d.1381-878-0.JPG",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "c90cc40a629a27e6",
-      "title": "La Liga pone al Dépor como ejemplo de gestión económica",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/09/laliga-pone-depor-ejemplo-gestion-economica/00031796845022288802575.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-10T09:43:00Z",
-      "kind": "article",
-      "summary": "«Juega con las mismas reglas que todos y a día de hoy es un club modelo», destaca Marta Alonso,",
-      "thumbnailUrl": "https://cflvdg.avoz.es/sc/qwX_-9_g6aOVGjed4Kk5U1vrlfk=/768x/2026/12/09/00121796846342580490815/Foto/efe_20261205_154904862.jpg",
-      "tags": [
-        "partido",
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "dc1e6e77b71147fc",
-      "title": "Manuel Sánchez, el aficionado que celebró el gol con Quagliata: \"Los jugadores nos decían: 'Lo remontamos' y Casadó que gracias por todo\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-10/manuel-sanchez-el-aficionado-que-celebro-el-gol-con-quagliata-los-jugadores-nos-decian-lo-remontamos-y-casado-que-gracias-por-todo-895822.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-10T03:30:00Z",
-      "kind": "article",
-      "summary": "El italiano corrió hacia el deportivista tras empatar el partido: \"Viajo mucho con el Dépor, pero son de las que se te quedan en el…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b141971dc08f.r_d.1660-795-0.JPG",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "994ce522a856faeb",
-      "title": "La Real amarga la vuelta del Dépor ABANCA a Abegondo (2-2)",
-      "url": "https://riazor.org/real-amarga-vuelta-depor-abanca-abegondo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-09T20:25:20Z",
-      "kind": "article",
-      "summary": "Crónica y resultado del Dépor ABANCA - Real Sociedad de la jornada 13 de LaLiga EA Sports que finalizó con empate entre gallegas y vascas…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "fe606490a886e196",
-      "title": "La Real amarga la vuelta del Dépor ABANCA a Abegondo (2-2)",
-      "url": "https://riazor.org/real-amarga-vuelta-depor-abanca-abegondo-2",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-09T20:15:15Z",
-      "kind": "article",
-      "summary": "Crónica y resultado del Dépor ABANCA - Real Sociedad de la jornada 13 de LaLiga EA Sports que finalizó con empate entre gallegas y vascas…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera",
-        "partido"
-      ],
       "alsoIn": []
     }
   ]

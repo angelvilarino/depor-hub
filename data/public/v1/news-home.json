@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:11:30Z",
+  "updatedAt": "2026-12-18T19:08:17Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -26,6 +26,14 @@
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
     },
     {
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
+    },
+    {
       "id": "marca",
       "name": "Marca",
       "group": "nacional",
@@ -36,17 +44,58 @@
   ],
   "stories": [
     {
-      "id": "80a6bdb71ad66080",
-      "title": "DÉPOR ABANCA vs Athletic Club en DIRECTO | Copa de la Reina",
-      "url": "https://youtube.com/watch?v=KsEDcSdmSw4",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-18T16:57:58Z",
-      "kind": "video",
-      "summary": "Vive en directo el partido entre el Dépor ABANCA y el Athletic de Copa de la Reina",
-      "thumbnailUrl": "img/news/a123caef23766a85.webp",
+      "id": "21798d066c1e786d",
+      "title": "Bright Ede completa el entrenamiento con el grupo y apunta a estar en la convocatoria ante el Real Madrid",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-18/bright-ede-completa-el-entrenamiento-con-el-grupo-y-apunta-a-estar-en-la-convocatoria-ante-el-real-madrid-897491.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-18T18:37:50Z",
+      "kind": "article",
+      "summary": "El central polaco acumula dos meses alejado de los terrenos de juego por la lesión que sufrió en el partido ante el Levante",
+      "thumbnailUrl": "img/news/0c4f0629dad33e0a.webp",
       "tags": [
-        "cantera",
+        "partido",
+        "lesiones"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "0ce9a2fcfda3f69a",
+      "title": "¿Sin entrada para el Dépor – Real Madrid? Riazor.org sortea una entre sus lectores",
+      "url": "https://riazor.org/riazor-org-sortea-entrada-deportivo-real-madrid-lectores",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-18T18:00:55Z",
+      "kind": "article",
+      "summary": "Riazor.org sortea una entrada para el Deportivo - Real Madrid del domingo 20. Participar es gratis y el plazo acaba el sábado 19 a las…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "18da533f4ea95d79",
+      "title": "DÉPOR vs Real Madrid en DIRECTO | Dépor Live by Sotelo",
+      "url": "https://youtube.com/watch?v=4mZqtZLY1XE",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-18T17:53:17Z",
+      "kind": "video",
+      "summary": "Vive en directo el partido entre el Dépor y el Real Madrid perteneciente a la jornada 17 de LaLiga.",
+      "thumbnailUrl": "img/news/32a673b9c7e4c3da.webp",
+      "tags": [
         "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "a63b0dc54e56fe51",
+      "title": "La Copa del Rey le depara al Dépor un nuevo cruce contra el Athletic Club",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/18/copa-rey-depara-depor-nuevo-cruce-contra-athletic-club/00031797615017303369152.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-18T17:37:00Z",
+      "kind": "article",
+      "summary": "La única vez que el cuadro blanquiazul ganó su eliminatoria a los bilbaínos terminó proclamándose campeón",
+      "thumbnailUrl": "img/news/3b7a28a17cbb434e.webp",
+      "tags": [
+        "partido",
+        "club"
       ],
       "alsoIn": []
     },
@@ -58,7 +107,7 @@
       "publishedAt": "2026-12-18T16:41:01Z",
       "kind": "article",
       "summary": "El Dépor ABANCA recibe al Athletic este viernes a las 20:00 en Abegondo. Horario, dónde verlo y cómo llegan ambos a los octavos de la Copa…",
-      "thumbnailUrl": null,
+      "thumbnailUrl": "img/news/f67fe3d4fd5510ca.webp",
       "tags": [
         "cantera",
         "partido"
@@ -75,48 +124,6 @@
       "summary": "El Athletic sólo ha perdido un cruce con los coruñeses, que ese año fueron campeones",
       "thumbnailUrl": "img/news/e87b37cc675a0bb6.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "536de30601ca1125",
-      "title": "Manuel Pablo, sobre las bajas del Fabril: \"Hemos tenido a varios jugadores enfermos... estamos intentando recuperarlos\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-18/manuel-pablo-sobre-las-bajas-del-fabril-hemos-tenido-a-varios-jugadores-enfermos-estamos-intentando-recuperarlos-897433.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-18T13:11:19Z",
-      "kind": "article",
-      "summary": "El técnico grancanario advierte de la dificultad del encuentro ante una UD Ourense que \"se juega mucho\"",
-      "thumbnailUrl": "img/news/d89437c70d64fcd0.webp",
-      "tags": [
-        "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "06717f007105e6ae",
-      "title": "Sorteo de la Copa del Rey, en directo | El Deportivo conoce su rival en los octavos de final",
-      "url": "https://riazor.org/sorteo-copa-rey-directo-deportivo-octavos-final",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-18T11:45:42Z",
-      "kind": "article",
-      "summary": "Sigue en directo y en vídeo (13:00 horas) el sorteo de los octavos de la Copa del Rey. El Dépor puede quedar emparejado con un Primera o…",
-      "thumbnailUrl": "img/news/d611187ff0d7a373.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "6537f2736eedbcad",
-      "title": "El Dépor-Madrid de 1972 y el posible récord de asistencia a Riazor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/historia/2026-12-18/el-depor-madrid-de-1972-y-el-posible-record-de-asistencia-a-riazor-897238.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-18T10:37:39Z",
-      "kind": "article",
-      "summary": "Sin datos reales desde antes de 2005, las imágenes y las noticias de prensa llevan a pensar que podría ser el partido del Dépor en casa…",
-      "thumbnailUrl": "img/news/f2846431fda2cef9.webp",
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
