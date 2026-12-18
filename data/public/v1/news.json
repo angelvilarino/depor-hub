@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:03:23Z",
+  "updatedAt": "2026-12-18T17:11:30Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "80a6bdb71ad66080",
+      "title": "DÉPOR ABANCA vs Athletic Club en DIRECTO | Copa de la Reina",
+      "url": "https://youtube.com/watch?v=KsEDcSdmSw4",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-18T16:57:58Z",
+      "kind": "video",
+      "summary": "Vive en directo el partido entre el Dépor ABANCA y el Athletic de Copa de la Reina",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/KsEDcSdmSw4/hqdefault.jpg",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "4ed9c4249a819215",
       "title": "El Dépor ABANCA busca ante el Athletic los cuartos de Copa",
@@ -2195,21 +2210,6 @@
       "kind": "article",
       "summary": "Crónica y resultado del Dépor ABANCA - Real Sociedad de la jornada 13 de LaLiga EA Sports que finalizó con empate entre gallegas y vascas…",
       "thumbnailUrl": null,
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "8a87920fc481fdef",
-      "title": "Rueda de prensa de Alberto Rodríguez tras el Dépor ABANCA 2 - 2 Real Sociedad",
-      "url": "https://youtube.com/watch?v=X4hPbGyeOsI",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-09T19:43:43Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i1.ytimg.com/vi/X4hPbGyeOsI/hqdefault.jpg",
       "tags": [
         "cantera",
         "partido"
