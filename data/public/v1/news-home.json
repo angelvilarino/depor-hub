@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:08:19Z",
+  "updatedAt": "2026-12-18T23:07:41Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -24,28 +24,35 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
-    },
-    {
-      "id": "la-voz",
-      "name": "La Voz de Galicia",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
-      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
     {
-      "id": "80a6bdb71ad66080",
-      "title": "DÉPOR ABANCA vs Athletic Club en DIRECTO | Copa de la Reina",
-      "url": "https://youtube.com/watch?v=KsEDcSdmSw4",
+      "id": "500076c53d19f8d4",
+      "title": "Rueda de prensa de Alberto Rodríguez tras el Dépor ABANCA 2 - 1 Athletic Club | Copa De La Reina",
+      "url": "https://youtube.com/watch?v=6sPVjz-ZlL8",
       "sourceId": "youtube-club",
-      "publishedAt": "2026-12-18T21:03:38Z",
+      "publishedAt": "2026-12-18T22:32:56Z",
       "kind": "video",
-      "summary": "Vive en directo el partido entre el Dépor ABANCA y el Athletic de Copa de la Reina",
-      "thumbnailUrl": "img/news/a123caef23766a85.webp",
+      "summary": null,
+      "thumbnailUrl": "img/news/85e32eb708128f5a.webp",
       "tags": [
         "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "dc247def565eec18",
+      "title": "El 1x1 del Dépor-Athletic: Marisa se corona y Rivas asesta el golpe definitivo",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor-femenino/2026-12-18/el-1x1-del-depor-athletic-marisa-se-corona-y-rivas-asesta-el-golpe-definitivo-897576.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-18T22:09:57Z",
+      "kind": "article",
+      "summary": "La delantera madrileña marcó su séptimo gol de la temporada y la canterana blanquiazul firmó el tanto del triunfo en el minuto 91",
+      "thumbnailUrl": "img/news/4a2fc1ebb5fcf0e5.webp",
+      "tags": [
+        "opinion",
         "partido"
       ],
       "alsoIn": []
@@ -103,21 +110,6 @@
       "summary": "Riazor.org sortea una entrada para el Deportivo - Real Madrid del domingo 20. Participar es gratis y el plazo acaba el sábado 19 a las…",
       "thumbnailUrl": null,
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "a63b0dc54e56fe51",
-      "title": "La Copa del Rey le depara al Dépor un nuevo cruce contra el Athletic Club",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/18/copa-rey-depara-depor-nuevo-cruce-contra-athletic-club/00031797615017303369152.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-18T17:37:00Z",
-      "kind": "article",
-      "summary": "La única vez que el cuadro blanquiazul ganó su eliminatoria a los bilbaínos terminó proclamándose campeón",
-      "thumbnailUrl": "img/news/3b7a28a17cbb434e.webp",
-      "tags": [
-        "partido",
-        "club"
-      ],
       "alsoIn": []
     }
   ]

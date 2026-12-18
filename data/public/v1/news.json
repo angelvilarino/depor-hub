@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:08:19Z",
+  "updatedAt": "2026-12-18T23:07:41Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,36 @@
     }
   ],
   "stories": [
+    {
+      "id": "500076c53d19f8d4",
+      "title": "Rueda de prensa de Alberto Rodríguez tras el Dépor ABANCA 2 - 1 Athletic Club | Copa De La Reina",
+      "url": "https://youtube.com/watch?v=6sPVjz-ZlL8",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-18T22:32:56Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i3.ytimg.com/vi/6sPVjz-ZlL8/hqdefault.jpg",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "dc247def565eec18",
+      "title": "El 1x1 del Dépor-Athletic: Marisa se corona y Rivas asesta el golpe definitivo",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor-femenino/2026-12-18/el-1x1-del-depor-athletic-marisa-se-corona-y-rivas-asesta-el-golpe-definitivo-897576.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-18T22:09:57Z",
+      "kind": "article",
+      "summary": "La delantera madrileña marcó su séptimo gol de la temporada y la canterana blanquiazul firmó el tanto del triunfo en el minuto 91",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/18/6b25ade8af3c3.r_d.523-387-0.jfif",
+      "tags": [
+        "opinion",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "80a6bdb71ad66080",
       "title": "DÉPOR ABANCA vs Athletic Club en DIRECTO | Copa de la Reina",
@@ -2184,34 +2214,6 @@
       "thumbnailUrl": null,
       "tags": [
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "dcacac0f6651a74f",
-      "title": "Una amarilla en la jornada 8 deja a Gerenabarrena sin volver a Riazor",
-      "url": "https://riazor.org/una-amarilla-en-la-jornada-8-deja-a-gerenabarrena-sin-volver-a-riazor",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-10T14:00:01Z",
-      "kind": "article",
-      "summary": "Beñat Gerenabarrena vio su quinta amarilla de la temporada en el partido aplazado ante el Rayo y será baja por sanción en la visita del…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "70bd57b325dc8ad5",
-      "title": "El derbi entre Fabril y Pontevedra tampoco se jugará en Riazor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-10/el-derbi-entre-fabril-y-pontevedra-tampoco-se-jugara-en-riazor-895962.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-10T13:30:01Z",
-      "kind": "article",
-      "summary": "El derbi se disputará en el Campo Arsenio Iglesias, cuya capacidad es actualmente de 500 espectadores",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/10/6b1aa0a321b5c.r_d.1443-1020-0.jpg",
-      "tags": [
-        "cantera"
       ],
       "alsoIn": []
     }
