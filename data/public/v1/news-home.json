@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:32:59Z",
+  "updatedAt": "2026-12-18T06:06:20Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "8a11627a4225a88e",
+      "title": "El Dépor espera rival para unos octavos de Copa sin media Primera División",
+      "url": "https://riazor.org/depor-rival-octavos-copa-sin-media-primera",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-18T06:00:03Z",
+      "kind": "article",
+      "summary": "El Deportivo espera rival para los octavos de Copa en el sorteo de este viernes (13:00). Diez equipos de Primera División ya han sido…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "db60ff024e851666",
       "title": "Un nuevo socio para el jefe Loureiro en el Deportivo",
@@ -90,21 +104,6 @@
       "thumbnailUrl": "img/news/e298b80b391d269b.webp",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "1cb1d0b599896597",
-      "title": "La Copa de Adama y ‘Bil Bil Bil’: las notas del Mirandés – Deportivo",
-      "url": "https://riazor.org/copa-bil-bil-bil-notas-mirandes-deportivo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-17T19:45:54Z",
-      "kind": "article",
-      "summary": "Estas son las notas de los jugadores y el cuerpo técnico blanquiazul en el Mirandés - Deportivo de los dieciseisavos de final de Copa del…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido",
-        "opinion"
       ],
       "alsoIn": []
     }
