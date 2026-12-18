@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-18T12:05:39Z",
+  "updatedAt": "2026-12-18T12:34:55Z",
   "sources": [
+    {
+      "id": "youtube-club",
+      "name": "RC Deportivo (YouTube)",
+      "group": "club",
+      "kind": "video",
+      "homepage": "https://www.youtube.com/@rcdeportivo",
+      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -27,6 +35,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "ebaa381d60ecfcf7",
+      "title": "Rueda de prensa de Giacomo Quagliata previa al RC Deportivo - Real Madrid",
+      "url": "https://youtube.com/watch?v=j5p2NR075Gg",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-18T12:08:58Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/4d10d40c962f6338.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "06717f007105e6ae",
       "title": "Sorteo de la Copa del Rey, en directo | El Deportivo conoce su rival en los octavos de final",
@@ -95,18 +117,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "c0603b08986f9747",
-      "title": "Giménez, la baja del primer arquitecto del juego del Dépor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-18/gimenez-la-baja-del-primer-arquitecto-del-juego-del-depor-897368.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-18T04:00:00Z",
-      "kind": "article",
-      "summary": "El uruguayo es el jugador de campo con más pases progresivos y su sanción llega cuando más dificultades tiene el equipo para construir",
-      "thumbnailUrl": "img/news/e202612be4af877e.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]

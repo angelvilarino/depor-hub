@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:05:39Z",
+  "updatedAt": "2026-12-18T12:34:55Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "ebaa381d60ecfcf7",
+      "title": "Rueda de prensa de Giacomo Quagliata previa al RC Deportivo - Real Madrid",
+      "url": "https://youtube.com/watch?v=j5p2NR075Gg",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-18T12:08:58Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i3.ytimg.com/vi/j5p2NR075Gg/hqdefault.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "06717f007105e6ae",
       "title": "Sorteo de la Copa del Rey, en directo | El Deportivo conoce su rival en los octavos de final",
@@ -2201,20 +2215,6 @@
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/09/6b19877182bd1.r_d.513-1016-0.jpg",
       "tags": [
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a0157fc0e4a413a7",
-      "title": "Dépor ABANCA – Real Sociedad: Tarde de reencuentros en Abegondo",
-      "url": "https://riazor.org/depor-abanca-real-sociedad-reencuentros-abegondo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-09T15:15:07Z",
-      "kind": "article",
-      "summary": "El Dépor ABANCA recibe este miércoles (18:00 h, Teledeporte) a la Real Sociedad en Abegondo. Ainhoa Marín y Lucía Pardo se verán las caras…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera"
       ],
       "alsoIn": []
     }
