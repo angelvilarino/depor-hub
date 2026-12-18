@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:03:24Z",
+  "updatedAt": "2026-12-18T17:03:23Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "4ed9c4249a819215",
+      "title": "El Dépor ABANCA busca ante el Athletic los cuartos de Copa",
+      "url": "https://riazor.org/depor-abanca-busca-athletic-cuartos-copa",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-18T16:41:01Z",
+      "kind": "article",
+      "summary": "El Dépor ABANCA recibe al Athletic este viernes a las 20:00 en Abegondo. Horario, dónde verlo y cómo llegan ambos a los octavos de la Copa…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "b21f2ad5137c6f9d",
       "title": "El Dépor no ha ganado en ninguna de sus seis visitas coperas a San Mamés",
@@ -2195,21 +2210,6 @@
       "kind": "video",
       "summary": null,
       "thumbnailUrl": "https://i1.ytimg.com/vi/X4hPbGyeOsI/hqdefault.jpg",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "c7b4803d20474c05",
-      "title": "Resumen del Dépor ABANCA 2 - 2 Real Sociedad",
-      "url": "https://youtube.com/watch?v=ucZkO5B0Fm8",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-09T19:32:48Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i2.ytimg.com/vi/ucZkO5B0Fm8/hqdefault.jpg",
       "tags": [
         "cantera",
         "partido"
