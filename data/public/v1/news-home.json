@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:06:20Z",
+  "updatedAt": "2026-12-18T10:03:36Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "3432646139ed6e05",
+      "title": "El Madrid cumple en Copa y Mourinho deja pistas antes de visitar Riazor",
+      "url": "https://riazor.org/madrid-cumple-copa-mourinho-pistas-visitar-riazor",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-18T10:00:10Z",
+      "kind": "article",
+      "summary": "El Real Madrid venció 1-3 en Ávila en una eliminatoria copera -tres días antes de visitar Riazor- en la que Vinicius fue titular y jugó 77…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "8a11627a4225a88e",
       "title": "El Dépor espera rival para unos octavos de Copa sin media Primera División",
@@ -88,20 +102,6 @@
       "kind": "article",
       "summary": "Los blancos visitan al Dépor con un plantel liderado por Mbappé y Bellingham, en el que muy pocos futbolistas han jugado un partido…",
       "thumbnailUrl": "img/news/56ff461ff16ab9d4.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "1703594740d6b463",
-      "title": "El Dépor conocerá este viernes a su rival en los octavos de final de Copa",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-17/el-depor-conocera-este-viernes-a-su-rival-en-los-octavos-de-final-de-copa-897391.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-17T22:29:33Z",
-      "kind": "article",
-      "summary": "El equipo coruñés será el único conjunto gallego que entre en el bombo, tras la eliminación en dieciseisavos del Arosa",
-      "thumbnailUrl": "img/news/e298b80b391d269b.webp",
       "tags": [
         "partido"
       ],

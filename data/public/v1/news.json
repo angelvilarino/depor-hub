@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:06:20Z",
+  "updatedAt": "2026-12-18T10:03:36Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "3432646139ed6e05",
+      "title": "El Madrid cumple en Copa y Mourinho deja pistas antes de visitar Riazor",
+      "url": "https://riazor.org/madrid-cumple-copa-mourinho-pistas-visitar-riazor",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-18T10:00:10Z",
+      "kind": "article",
+      "summary": "El Real Madrid venció 1-3 en Ávila en una eliminatoria copera -tres días antes de visitar Riazor- en la que Vinicius fue titular y jugó 77…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "8a11627a4225a88e",
       "title": "El Dépor espera rival para unos octavos de Copa sin media Primera División",
@@ -2201,20 +2215,6 @@
       "summary": "El alumnado del Rafael Dieste promotor de la iniciativa \"O Dépor é da Coruña\" será homenajeado este miércoles (19:00 horas) frente a la…",
       "thumbnailUrl": null,
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "8ddb9049c0c122fe",
-      "title": "Al Athletic le quedan 66 minutos en Vallecas antes de visitar Riazor",
-      "url": "https://riazor.org/athletic-rayo-vallecas-partido-suspendido-antes-riazor",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-09T09:16:38Z",
-      "kind": "article",
-      "summary": "El rival del Dépor completa este miércoles en Vallecas, a puerta cerrada, el partido suspendido en octubre. Terzic ve a Vivian como…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
