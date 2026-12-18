@@ -58,7 +58,6 @@ export function PlayerAvatar({
   );
 }
 
-
 /** Enlace de salida a la fuente del dato. Nunca abre nada si no hay URL. */
 export function SourceLink({ url, label }: { url: string | null; label?: string }) {
   const { t } = useTranslation();

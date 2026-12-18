@@ -2,12 +2,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { StyleSheet, Text, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 import { PaperCard, SectionHeader } from '@/components/design/DesignSystem';
-import type {
-  TitleDetailT,
-  TitleEditionT,
-  TitleLineupT,
-  TitleMatchT,
-} from '@/data/schemas';
+import type { TitleDetailT, TitleEditionT, TitleLineupT, TitleMatchT } from '@/data/schemas';
 import { formatDate } from '@/features/club/logic';
 import { scoreOf } from '@/features/club/title/logic';
 import { minTouch, spacing, text, typography } from '@/theme/tokens';

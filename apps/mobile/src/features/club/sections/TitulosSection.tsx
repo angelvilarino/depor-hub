@@ -10,11 +10,7 @@ import { FilterBar, HeroCard, HorizontalCarousel, SectionHeader } from '@/compon
 import { useTitles } from '@/data/queries';
 import type { ClubT, TitleEditionT } from '@/data/schemas';
 import { titleTotal } from '@/features/club/logic';
-import {
-  TITLE_CATEGORIES,
-  categoryOf,
-  type TitleCategory,
-} from '@/features/club/titles/filters';
+import { TITLE_CATEGORIES, categoryOf, type TitleCategory } from '@/features/club/titles/filters';
 import { minTouch, spacing, text, typography } from '@/theme/tokens';
 import { useTheme } from '@/theme/useTheme';
 
@@ -129,9 +125,7 @@ export function TitulosSection({ club }: { club: ClubT }) {
           />
         </View>
       ) : (
-        <Text style={{ color: colors.textMuted, ...text.body }}>
-          {t('club.titulos.noResults')}
-        </Text>
+        <Text style={{ color: colors.textMuted, ...text.body }}>{t('club.titulos.noResults')}</Text>
       )}
 
       {others.length > 0 ? (
@@ -217,17 +211,13 @@ function OfficialHero({
   const category = categoryOf(edition.competition);
   const chips: string[] = [];
   if (score) {
-    chips.push(
-      aggregate ? t('club.titulos.aggregateScore', { score }) : score,
-    );
+    chips.push(aggregate ? t('club.titulos.aggregateScore', { score }) : score);
   }
   if (rival) chips.push(t('club.titulos.against', { rival }));
 
   return (
     <HeroCard
-      accessibilityLabel={`${edition.competition} ${edition.year}${
-        score ? `: ${score}` : ''
-      }`}
+      accessibilityLabel={`${edition.competition} ${edition.year}${score ? `: ${score}` : ''}`}
       chips={chips}
       height={236}
       image={edition.media.find((media) => media.kind === 'photo')?.url ?? edition.media[0]?.url}
@@ -255,11 +245,7 @@ function OtherEdition({ edition }: { edition: TitleEditionT }) {
           <Text style={{ color: colors.textMuted, ...text.caption }}>
             {[
               edition.season,
-              score
-                ? aggregate
-                  ? t('club.titulos.aggregateScore', { score })
-                  : score
-                : null,
+              score ? (aggregate ? t('club.titulos.aggregateScore', { score }) : score) : null,
             ]
               .filter(Boolean)
               .join(' · ')}

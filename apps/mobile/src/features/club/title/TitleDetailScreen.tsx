@@ -61,9 +61,7 @@ export function TitleDetailScreen({ slug }: { slug: string | null }) {
   const query = useTitleDetail(slug);
   const titles = useTitles();
   const edition =
-    titles.data?.editions.find(
-      (item) => item.detailSlug === slug || item.slug === slug,
-    ) ?? null;
+    titles.data?.editions.find((item) => item.detailSlug === slug || item.slug === slug) ?? null;
   // La pestaña se reinicia cuando cambia el slug sin un efecto: se guarda el
   // slug junto a la sección y se deriva `resumen` si ya no coincide.
   const [tab, setTab] = useState<{ slug: string | null; id: TitleSectionId }>({

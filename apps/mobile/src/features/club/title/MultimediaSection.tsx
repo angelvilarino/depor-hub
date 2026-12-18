@@ -69,9 +69,7 @@ export function MultimediaSection({
             data={photos}
             itemWidth={240}
             keyExtractor={(photo) => photo.url}
-            renderItem={(photo) => (
-              <GalleryCard photo={photo} />
-            )}
+            renderItem={(photo) => <GalleryCard photo={photo} />}
           />
         </PaperCard>
       ) : null}

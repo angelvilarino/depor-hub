@@ -40,7 +40,7 @@ grandes.
   con la foto del club, el año y el marcador de la final (global si hubo ida y
   vuelta).
 - Una única `FilterBar` agrupa `Todos · Liga · Copa · Supercopa · Concurso
-  España`. No hay hoja de filtros, décadas ni estados.
+España`. No hay hoja de filtros, décadas ni estados.
 - El resto de ediciones vive en «Otros títulos», colapsado por defecto.
 
 ### 3. Ficha rica
