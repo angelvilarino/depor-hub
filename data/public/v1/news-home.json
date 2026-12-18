@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:34:55Z",
+  "updatedAt": "2026-12-18T14:04:25Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -26,15 +26,27 @@
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
     },
     {
-      "id": "la-voz",
-      "name": "La Voz de Galicia",
-      "group": "galicia",
+      "id": "marca",
+      "name": "Marca",
+      "group": "nacional",
       "kind": "article",
-      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
-      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
+      "homepage": "https://www.marca.com/futbol/deportivo.html",
+      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
     }
   ],
   "stories": [
+    {
+      "id": "b21f2ad5137c6f9d",
+      "title": "El Dépor no ha ganado en ninguna de sus seis visitas coperas a San Mamés",
+      "url": "https://marca.com/futbol/copa-rey/2026/12/18/depor-ganado-ninguna-seis-visitas-coperas-san-mames.html",
+      "sourceId": "marca",
+      "publishedAt": "2026-12-18T13:35:41Z",
+      "kind": "article",
+      "summary": "El Athletic sólo ha perdido un cruce con los coruñeses, que ese año fueron campeones",
+      "thumbnailUrl": "img/news/e87b37cc675a0bb6.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "ebaa381d60ecfcf7",
       "title": "Rueda de prensa de Giacomo Quagliata previa al RC Deportivo - Real Madrid",
@@ -100,20 +112,6 @@
       "kind": "article",
       "summary": "El Deportivo espera rival para los octavos de Copa en el sorteo de este viernes (13:00). Diez equipos de Primera División ya han sido…",
       "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "db60ff024e851666",
-      "title": "Un nuevo socio para el jefe Loureiro en el Deportivo",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/17/nuevo-socio-jefe-loureiro-deportivo/00031797524203842616788.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-18T04:00:00Z",
-      "kind": "article",
-      "summary": "Comas, inédito en Liga, y Noubi, con solo un partido de los doce últimos, se disputan acompañar al gallego como central frente al Madrid",
-      "thumbnailUrl": "img/news/0652007c7bb99a84.webp",
       "tags": [
         "partido"
       ],

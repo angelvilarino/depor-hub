@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:34:55Z",
+  "updatedAt": "2026-12-18T14:04:25Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "b21f2ad5137c6f9d",
+      "title": "El Dépor no ha ganado en ninguna de sus seis visitas coperas a San Mamés",
+      "url": "https://marca.com/futbol/copa-rey/2026/12/18/depor-ganado-ninguna-seis-visitas-coperas-san-mames.html",
+      "sourceId": "marca",
+      "publishedAt": "2026-12-18T13:35:41Z",
+      "kind": "article",
+      "summary": "El Athletic sólo ha perdido un cruce con los coruñeses, que ese año fueron campeones",
+      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/11/26/6b0884d8ab18d.jpeg",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "ebaa381d60ecfcf7",
       "title": "Rueda de prensa de Giacomo Quagliata previa al RC Deportivo - Real Madrid",
@@ -2201,20 +2213,6 @@
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/09/6b1997bdac7f9.r_d.1493-1563-0.jpeg",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "122598641de8510b",
-      "title": "Lucas Pérez y Pedro Mosquera encabezan las felicitaciones de exblanquiazules por los 120 años del Dépor: \"Orgullo\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-09/lucas-perez-y-pedro-mosquera-encabezan-las-felicitaciones-de-exblanquiazules-por-los-120-anos-del-depor-orgullo-895815.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-09T17:01:21Z",
-      "kind": "article",
-      "summary": "Numerosos futbolistas con pasado en el club coruñés quisieron sumarse a la celebración a través de sus redes sociales",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/09/6b19877182bd1.r_d.513-1016-0.jpg",
-      "tags": [
-        "club"
       ],
       "alsoIn": []
     }
