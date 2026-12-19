@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:08:39Z",
+  "updatedAt": "2026-12-19T09:08:47Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,32 @@
     }
   ],
   "stories": [
+    {
+      "id": "3d4a15061c821676",
+      "title": "Hidalgo y las presiones de Mourinho a los colegiados: \"Tienen la honradez suficiente como para pitar de la manera que deben hacerlo\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-19/hidalgo-y-las-presiones-de-mourinho-a-los-colegiados-tienen-la-honradez-suficiente-como-para-pitar-de-la-manera-que-deben-hacerlo-897612.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-19T09:01:54Z",
+      "kind": "article",
+      "summary": "El técnico del Dépor habló sobre la mejoría del Madrid tras la llegada del portugués y lo que debe mejorar su equipo para competir este…",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b230b36eea4e.r_d.1479-929-0.JPG",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "a28faf8ef3c9cdc3",
+      "title": "Yeremay está listo para el Dépor-Real Madrid, pero Aubameyang sigue entre algodones",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-19/yeremay-esta-listo-para-el-depor-real-madrid-pero-aubameyang-sigue-entre-algodones-897618.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-19T08:55:28Z",
+      "kind": "article",
+      "summary": "El gabonés ya no viajó a Anduva y arrastra molestias tras el duelo con el Athletic",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/13/6b1ec65debfbd.jpeg",
+      "tags": [
+        "lesiones"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "d362fd273f46ad8a",
       "title": "Altas, bajas y un posible once del Dépor ante el Real Madrid: un claro candidato para sustituir a Giménez",
@@ -2178,35 +2204,6 @@
       "tags": [
         "cantera",
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "bccc664d0612671c",
-      "title": "El Dépor firma unos números de permanencia",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-11/el-depor-firma-unos-numeros-de-permanencia-896095.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-11T04:00:00Z",
-      "kind": "article",
-      "summary": "Desde que descienden tres clubes, solo 13 equipos con los mismos puntos o más que los coruñeses en esta jornada acabaron en Segunda",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/11/6b1b318894502.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a1305a2a3036a301",
-      "title": "Filipe Luís marca al Athletic el gol más amargo de Riazor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/historia/2026-12-11/filipe-luis-marca-al-athletic-el-gol-mas-amargo-de-riazor-896001.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-11T04:00:00Z",
-      "kind": "article",
-      "summary": "El brasileño sufrió una rotura de peroné y luxación de tobillo al batir a Iraizoz en el 3-1 de enero de 2010 y en 2022 reconoció que…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/10/6b1adf6706a74.r_d.1306-769-0.jpg",
-      "tags": [
-        "partido",
-        "lesiones"
       ],
       "alsoIn": []
     }

@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-19T05:08:39Z",
+  "updatedAt": "2026-12-19T09:08:47Z",
   "sources": [
-    {
-      "id": "youtube-club",
-      "name": "RC Deportivo (YouTube)",
-      "group": "club",
-      "kind": "video",
-      "homepage": "https://www.youtube.com/@rcdeportivo",
-      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
     {
       "id": "dxt-campeon",
       "name": "DXT Campeón",
@@ -19,6 +11,32 @@
     }
   ],
   "stories": [
+    {
+      "id": "3d4a15061c821676",
+      "title": "Hidalgo y las presiones de Mourinho a los colegiados: \"Tienen la honradez suficiente como para pitar de la manera que deben hacerlo\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-19/hidalgo-y-las-presiones-de-mourinho-a-los-colegiados-tienen-la-honradez-suficiente-como-para-pitar-de-la-manera-que-deben-hacerlo-897612.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-19T09:01:54Z",
+      "kind": "article",
+      "summary": "El técnico del Dépor habló sobre la mejoría del Madrid tras la llegada del portugués y lo que debe mejorar su equipo para competir este…",
+      "thumbnailUrl": "img/news/1d915855d64c586d.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "a28faf8ef3c9cdc3",
+      "title": "Yeremay está listo para el Dépor-Real Madrid, pero Aubameyang sigue entre algodones",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-19/yeremay-esta-listo-para-el-depor-real-madrid-pero-aubameyang-sigue-entre-algodones-897618.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-19T08:55:28Z",
+      "kind": "article",
+      "summary": "El gabonés ya no viajó a Anduva y arrastra molestias tras el duelo con el Athletic",
+      "thumbnailUrl": "img/news/72c978bca5ccdee6.webp",
+      "tags": [
+        "lesiones"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "d362fd273f46ad8a",
       "title": "Altas, bajas y un posible once del Dépor ante el Real Madrid: un claro candidato para sustituir a Giménez",
@@ -70,36 +88,6 @@
       "summary": "Remontadas épicas, goleadas para la posteridad y triunfos coperos desde Segunda División",
       "thumbnailUrl": "img/news/71b91b7256709aa2.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "500076c53d19f8d4",
-      "title": "Rueda de prensa de Alberto Rodríguez tras el Dépor ABANCA 2 - 1 Athletic Club | Copa De La Reina",
-      "url": "https://youtube.com/watch?v=6sPVjz-ZlL8",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-18T22:32:56Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/85e32eb708128f5a.webp",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "dc247def565eec18",
-      "title": "El 1x1 del Dépor-Athletic: Marisa se corona y Rivas asesta el golpe definitivo",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor-femenino/2026-12-18/el-1x1-del-depor-athletic-marisa-se-corona-y-rivas-asesta-el-golpe-definitivo-897576.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-18T22:09:57Z",
-      "kind": "article",
-      "summary": "La delantera madrileña marcó su séptimo gol de la temporada y la canterana blanquiazul firmó el tanto del triunfo en el minuto 91",
-      "thumbnailUrl": "img/news/4a2fc1ebb5fcf0e5.webp",
-      "tags": [
-        "opinion",
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
