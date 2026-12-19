@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:07:37Z",
+  "updatedAt": "2026-12-19T23:07:31Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,51 @@
     }
   ],
   "stories": [
+    {
+      "id": "8f320b166c230da7",
+      "title": "El Fabril se lleva la victoria ante el UD Ourense tras un gran desempeño coral de la plantilla (0-2)",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/19/fabril-lleva-victoria-ante-ourense-tras-gran-desempeno-coral-plantilla-0-2/00031797713442321902427.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-19T21:16:00Z",
+      "kind": "article",
+      "summary": "Los de Manuel Pablo gozaron de las mejores ocasiones y del dominio de balón, logrando batir la portería de un gran Vizoso en los últimos…",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/YQfAL4pMG_WkbgPaV9T_YZ64Gsc=/768x/2026/12/19/00121797714541738943654/Foto/j_20261219_220602000.jpg",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "8bcd83d1d42b164b",
+      "title": "La UD Ourense sufre otro duro golpe en el derbi gallego frente al Fabril (0-2)",
+      "url": "https://lavozdegalicia.es/noticia/ourense/2026/12/20/ourense-sufre-duro-golpe-derbi-gallego-frente-fabril/0003_202612O20C10991.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-19T21:13:00Z",
+      "kind": "article",
+      "summary": "Un penalti y otro gol en el alargue dejan a O Couto sin regalo de Navidad",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/5J3tDwtOsvgjLiwFHRyi-MTETfg=/768x/2026/12/19/00121797713882847705966/Foto/OD20C10F1_215627.jpg",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "1f02ca0d1e0f3995",
+      "title": "Resumen del Dépor ABANCA 2 - 1 Athletic Club | Copa De La Reina",
+      "url": "https://youtube.com/watch?v=eCnb_xi04WI",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-19T20:57:34Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i2.ytimg.com/vi/eCnb_xi04WI/hqdefault.jpg",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "b8bcb9f745d0f8b6",
       "title": "Rueda de prensa de Manuel Pablo tras el UD Ourense 0 - 2 Fabril",
@@ -2157,50 +2202,6 @@
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/05/6b1450d82db29.JPG",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "63427e56d21f3aef",
-      "title": "Mirandés – Fabril: Necesidad de victoria con la misión secundaria de hacer de ‘espía’ para el primer equipo",
-      "url": "https://riazor.org/mirandes-fabril-victoria-espia-primer-equipo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-12T15:30:57Z",
-      "kind": "article",
-      "summary": "El Fabril visita al Mirandés en Anduva (sábado, 16:30 horas), donde el primer equipo hará frente a una nueva ronda copera el miércoles…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "c33c99a908f84660",
-      "title": "El recuerdo ‘de museo’ de Terzic sobre el Superdépor: «Fue un partido muy emocionante»",
-      "url": "https://riazor.org/recuerdo-museo-terzic-superdepor-emocionante",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-12T13:58:51Z",
-      "kind": "article",
-      "summary": "Edin Terzic, criado cerca de Dortmund, recordó -antes de visitar Riazor con el Athletic- una eliminatoria entre el equipo amarillo y el…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "996dab026fd1a133",
-      "title": "Rueda de prensa de Antonio Hidalgo previa al RC Deportivo - Athletic Club",
-      "url": "https://youtube.com/watch?v=UsFjDd7bIYk",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-12T12:42:43Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i2.ytimg.com/vi/UsFjDd7bIYk/hqdefault.jpg",
-      "tags": [
-        "partido",
-        "club"
       ],
       "alsoIn": []
     }

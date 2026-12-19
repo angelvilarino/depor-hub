@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:07:37Z",
+  "updatedAt": "2026-12-19T23:07:31Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -36,14 +36,44 @@
   ],
   "stories": [
     {
-      "id": "b8bcb9f745d0f8b6",
-      "title": "Rueda de prensa de Manuel Pablo tras el UD Ourense 0 - 2 Fabril",
-      "url": "https://youtube.com/watch?v=ti_cy8oNzgw",
+      "id": "8f320b166c230da7",
+      "title": "El Fabril se lleva la victoria ante el UD Ourense tras un gran desempeño coral de la plantilla (0-2)",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/19/fabril-lleva-victoria-ante-ourense-tras-gran-desempeno-coral-plantilla-0-2/00031797713442321902427.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-19T21:16:00Z",
+      "kind": "article",
+      "summary": "Los de Manuel Pablo gozaron de las mejores ocasiones y del dominio de balón, logrando batir la portería de un gran Vizoso en los últimos…",
+      "thumbnailUrl": "img/news/ace3894fcd3f318d.webp",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "8bcd83d1d42b164b",
+      "title": "La UD Ourense sufre otro duro golpe en el derbi gallego frente al Fabril (0-2)",
+      "url": "https://lavozdegalicia.es/noticia/ourense/2026/12/20/ourense-sufre-duro-golpe-derbi-gallego-frente-fabril/0003_202612O20C10991.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-19T21:13:00Z",
+      "kind": "article",
+      "summary": "Un penalti y otro gol en el alargue dejan a O Couto sin regalo de Navidad",
+      "thumbnailUrl": "img/news/7616eb0ebd2e8f9a.webp",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "1f02ca0d1e0f3995",
+      "title": "Resumen del Dépor ABANCA 2 - 1 Athletic Club | Copa De La Reina",
+      "url": "https://youtube.com/watch?v=eCnb_xi04WI",
       "sourceId": "youtube-club",
-      "publishedAt": "2026-12-19T20:44:01Z",
+      "publishedAt": "2026-12-19T20:57:34Z",
       "kind": "video",
       "summary": null,
-      "thumbnailUrl": "img/news/c131f60f7535fb45.webp",
+      "thumbnailUrl": "img/news/89df94b78abcc6ea.webp",
       "tags": [
         "cantera",
         "partido"
@@ -92,30 +122,6 @@
         "cantera",
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "a83ae55fa71c64e9",
-      "title": "El Dépor-Madrid concluye un 2026 de cuento",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/19/depor-madrid-concluye-2026-cuento/00031797707996349204547.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-19T19:38:00Z",
-      "kind": "article",
-      "summary": "La visita de las estrellas blancas se une a las anteriores del Barça y el Athletic para cerrar el círculo del brillante retorno…",
-      "thumbnailUrl": "img/news/0514fc46b5077b69.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "c365601d5a307bcf",
-      "title": "Lo que le espera al Dépor: Mbappé es la guinda de un equipo que vuelve a morder y creer hasta el final",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/19/mbappe-guinda-equipo-vuelve-morder-creer-final/00031797707317497258943.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-19T19:16:00Z",
-      "kind": "article",
-      "summary": "Mourinho ha recuperado el equilibrio gracias a los galones de Güler, el trabajo de Diomandé o la reconversión al lateral de Valverde",
-      "thumbnailUrl": "img/news/d5fc96402aaa83e9.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
