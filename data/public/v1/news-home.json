@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-19T17:07:40Z",
+  "updatedAt": "2026-12-19T19:07:04Z",
   "sources": [
-    {
-      "id": "youtube-club",
-      "name": "RC Deportivo (YouTube)",
-      "group": "club",
-      "kind": "video",
-      "homepage": "https://www.youtube.com/@rcdeportivo",
-      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -35,6 +27,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "6db8474dd9a1c2cc",
+      "title": "Del 0-1 en el minuto 4 al 2-1 en el 90: así remontó el Dépor ABANCA al Athletic en la Copa",
+      "url": "https://riazor.org/del-0-1-en-el-minuto-4-al-2-1-en-el-90-asi-remonto-el-depor-abanca-al-athletic-en-la-copa",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-19T18:00:20Z",
+      "kind": "article",
+      "summary": "El Dépor ABANCA remonta al Athletic (2-1) con un penalti de Marisa en el 66 y un gol de Lucía Rivas en el 90 y vuelve a cuartos por…",
+      "thumbnailUrl": "img/news/c1aa96652ad407f7.webp",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "668743c079637844",
       "title": "Fede Valverde, capitán del Real Madrid en un Riazor donde debutó hace nueve años",
@@ -100,20 +107,6 @@
       "thumbnailUrl": null,
       "tags": [
         "aficion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "f3d49a48fcb2adb5",
-      "title": "Rueda de prensa de Antonio Hidalgo previa al RC Deportivo - Real Madrid",
-      "url": "https://youtube.com/watch?v=uAH59xF5i38",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-19T09:13:26Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/88ccbebe0ab107c9.webp",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }

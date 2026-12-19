@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:07:35Z",
+  "updatedAt": "2026-12-19T19:06:59Z",
   "season": "2026-27",
   "matchday": 23,
   "table": [
@@ -101,6 +101,25 @@
     {
       "position": 6,
       "team": {
+        "id": 94,
+        "name": "Villarreal CF",
+        "shortName": "Villarreal",
+        "tla": "VIL",
+        "crestUrl": "https://crests.football-data.org/94.png"
+      },
+      "played": 17,
+      "won": 8,
+      "draw": 3,
+      "lost": 6,
+      "points": 27,
+      "goalsFor": 29,
+      "goalsAgainst": 21,
+      "goalDifference": 8,
+      "form": null
+    },
+    {
+      "position": 7,
+      "team": {
         "id": 92,
         "name": "Real Sociedad de Fútbol",
         "shortName": "Real Sociedad",
@@ -118,7 +137,7 @@
       "form": null
     },
     {
-      "position": 7,
+      "position": 8,
       "team": {
         "id": 77,
         "name": "Athletic Club",
@@ -134,25 +153,6 @@
       "goalsFor": 26,
       "goalsAgainst": 17,
       "goalDifference": 9,
-      "form": null
-    },
-    {
-      "position": 8,
-      "team": {
-        "id": 94,
-        "name": "Villarreal CF",
-        "shortName": "Villarreal",
-        "tla": "VIL",
-        "crestUrl": "https://crests.football-data.org/94.png"
-      },
-      "played": 16,
-      "won": 7,
-      "draw": 3,
-      "lost": 6,
-      "points": 24,
-      "goalsFor": 26,
-      "goalsAgainst": 20,
-      "goalDifference": 6,
       "form": null
     },
     {
@@ -240,14 +240,14 @@
         "tla": "OSA",
         "crestUrl": "https://crests.football-data.org/79.png"
       },
-      "played": 16,
+      "played": 17,
       "won": 5,
       "draw": 4,
-      "lost": 7,
+      "lost": 8,
       "points": 19,
-      "goalsFor": 16,
-      "goalsAgainst": 29,
-      "goalDifference": -13,
+      "goalsFor": 17,
+      "goalsAgainst": 32,
+      "goalDifference": -15,
       "form": null
     },
     {
