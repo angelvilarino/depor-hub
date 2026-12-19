@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-19T09:08:47Z",
+  "updatedAt": "2026-12-19T11:07:40Z",
   "sources": [
+    {
+      "id": "youtube-club",
+      "name": "RC Deportivo (YouTube)",
+      "group": "club",
+      "kind": "video",
+      "homepage": "https://www.youtube.com/@rcdeportivo",
+      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "riazor",
+      "name": "Riazor.org",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.riazor.org/",
+      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
+    },
     {
       "id": "dxt-campeon",
       "name": "DXT Campeón",
@@ -11,6 +27,34 @@
     }
   ],
   "stories": [
+    {
+      "id": "8e1f5d38ee4590ce",
+      "title": "Hidalgo y el Dépor cierran un año «extraordinario» recibiendo al Madrid: «Ha sido mi mejor momento como entrenador»",
+      "url": "https://riazor.org/hidalgo-ano-extraordinario-madrid-mejor-entrenador",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-19T09:43:53Z",
+      "kind": "article",
+      "summary": "Antonio Hidalgo espera un gran ambiente en las gradas de Riazor para cerrar -recibiendo al Real Madrid- un 2026 casi redondo en clave…",
+      "thumbnailUrl": null,
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "f3d49a48fcb2adb5",
+      "title": "Rueda de prensa de Antonio Hidalgo previa al RC Deportivo - Real Madrid",
+      "url": "https://youtube.com/watch?v=uAH59xF5i38",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-19T09:13:26Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/88ccbebe0ab107c9.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "3d4a15061c821676",
       "title": "Hidalgo y las presiones de Mourinho a los colegiados: \"Tienen la honradez suficiente como para pitar de la manera que deben hacerlo\"",
@@ -61,33 +105,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "b2b3a6c4eb17bdb7",
-      "title": "Previa | El Fabril se juega el turrón o el carbón en O Couto",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-19/previa-el-fabril-se-juega-el-turron-o-el-carbon-en-o-couto-897464.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-19T04:00:00Z",
-      "kind": "article",
-      "summary": "El filial blanquiazul visita al colista con el objetivo de prolongar su mejoría y dar otro paso de gigante hacia la salvación",
-      "thumbnailUrl": "img/news/3b6642f8eea1cd4e.webp",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "4066e70c9587092c",
-      "title": "Top 10 | Victorias del Deportivo ante el Madrid en Riazor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-19/top-10-victorias-del-deportivo-ante-el-madrid-en-riazor-897472.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-19T04:00:00Z",
-      "kind": "article",
-      "summary": "Remontadas épicas, goleadas para la posteridad y triunfos coperos desde Segunda División",
-      "thumbnailUrl": "img/news/71b91b7256709aa2.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
