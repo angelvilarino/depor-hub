@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:07:04Z",
+  "updatedAt": "2026-12-19T21:07:37Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,103 @@
     }
   ],
   "stories": [
+    {
+      "id": "b8bcb9f745d0f8b6",
+      "title": "Rueda de prensa de Manuel Pablo tras el UD Ourense 0 - 2 Fabril",
+      "url": "https://youtube.com/watch?v=ti_cy8oNzgw",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-19T20:44:01Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i1.ytimg.com/vi/ti_cy8oNzgw/hqdefault.jpg",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "40b74e770b68b13b",
+      "title": "El Fabril cierra 2026 ganando en O Couto con un gol desde más de 50 metros",
+      "url": "https://riazor.org/fabril-cierra-2026-ganando-couto-gol-mas-50-metros",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-19T20:30:52Z",
+      "kind": "article",
+      "summary": "El Fabril cierra 2026 con su segundo triunfo seguido: 0-2 a la UD Ourense en O Couto con un penalti de Guerrero y un gol de Koke desde más…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "2f5dd85ee5d93efb",
+      "title": "Crónica | Arnau Xaus se reconcilia con el gol y guía al Liceo a la séptima (3-1)",
+      "url": "https://dxtcampeon.elidealgallego.com/liceo/2026-12-19/cronica-arnau-xaus-se-reconcilia-con-el-gol-y-guia-al-liceo-a-la-septima-3-897688.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-19T20:03:18Z",
+      "kind": "article",
+      "summary": "Dos goles del delantero abrieron el marcador contra el Llo",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b26e124defa0.r_d.1493-1054-0.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "b2efd0edb822602a",
+      "title": "Crónica | Victoria del Fabril en el derbi gallego para endulzar las navidades (0-2)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-19/cronica-victoria-del-fabril-en-el-derbi-gallego-para-endulzar-las-navidades-0-897678.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-19T19:50:31Z",
+      "kind": "article",
+      "summary": "Guerrero, de penalti, y Koke, desde su campo, firmaron los tantos del triunfo ante la UD Ourense",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b26df8e755e1.r_d.512-766-0.jfif",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "a83ae55fa71c64e9",
+      "title": "El Dépor-Madrid concluye un 2026 de cuento",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/19/depor-madrid-concluye-2026-cuento/00031797707996349204547.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-19T19:38:00Z",
+      "kind": "article",
+      "summary": "La visita de las estrellas blancas se une a las anteriores del Barça y el Athletic para cerrar el círculo del brillante retorno…",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/m6JDjFZ4zuHorLRDQeXX6XRRjZg=/768x/2026/12/19/00121797708722487835907/Foto/j_20261219_202443000.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "c365601d5a307bcf",
+      "title": "Lo que le espera al Dépor: Mbappé es la guinda de un equipo que vuelve a morder y creer hasta el final",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/19/mbappe-guinda-equipo-vuelve-morder-creer-final/00031797707317497258943.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-19T19:16:00Z",
+      "kind": "article",
+      "summary": "Mourinho ha recuperado el equilibrio gracias a los galones de Güler, el trabajo de Diomandé o la reconversión al lateral de Valverde",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/VqJ7q7UfMBr2qETlKjNTqRZY-2o=/768x/2026/12/19/00121797707582447401798/Foto/eup_20261124_221039671.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "eed9e932f2159e49",
+      "title": "Nsongo Bil, la amenaza del Deportivo en Riazor para el Madrid de Mourinho",
+      "url": "https://riazor.org/nsongo-bil-amenaza-deportivo-riazor-madrid-mourinho",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-19T19:15:27Z",
+      "kind": "article",
+      "summary": "El delantero camerunés del Deportivo ha visto puerta en tres de los últimos cuatro partido del conjunto blanquiazul en Riazor. La entrada…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "6db8474dd9a1c2cc",
       "title": "Del 0-1 en el minuto 4 al 2-1 en el 90: así remontó el Dépor ABANCA al Athletic en la Copa",
@@ -2104,103 +2201,6 @@
       "tags": [
         "partido",
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "8b84a30530f724f2",
-      "title": "Antonio Hidalgo, en la previa del duelo ante el Athletic: «El partido es vital para acercarnos al objetivo de los 42 puntos»",
-      "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/12/12/directo-rueda-prensa-antonio-hidalgo-previa-visita-athletic-club/01071797071113455861219.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-12T11:29:00Z",
-      "kind": "article",
-      "summary": "El técnico del Dépor advierte del potencial del conjunto bilbaíno y se aferra a la unión en Abanca Riazor: «Estará nuestra gente y nos va…",
-      "thumbnailUrl": "https://cflvdg.avoz.es/sc/cFsVNFfSoh_j_O0utGJsBIoRknw=/768x/2026/12/12/00121797071522556241356/Foto/h_20260707_195310000.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "6a08be362d193669",
-      "title": "Rueda de prensa de Alberto Rodríguez previa al Logroño United - Dépor ABANCA",
-      "url": "https://youtube.com/watch?v=4tLiFOr_7NE",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-12T11:27:15Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i1.ytimg.com/vi/4tLiFOr_7NE/hqdefault.jpg",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "424046b364c4c45e",
-      "title": "Alberto Rodríguez: «Todos los partidos tienen la misma relevancia, poner el foco en la clasificación desvía energía»",
-      "url": "https://riazor.org/alberto-rodriguez-todos-partidos-misma-importancia",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-12T10:45:54Z",
-      "kind": "article",
-      "summary": "El entrenador del Dépor ABANCA analizó cómo llega su equipo al último encuentro del año 2026 ante el Logroño United en La Rioja. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido",
-        "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "d782975bd2596fdf",
-      "title": "El reto del Dépor es volver a blindar Riazor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-12/el-reto-del-depor-es-volver-a-blindar-riazor-896200.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-12T04:00:00Z",
-      "kind": "article",
-      "summary": "Desde el regreso al fútbol profesional, el Deportivo no ha sido capaz de ser un equipo fiable como local, algo que contrasta con sus…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/18/6afdd467a03ac.r_d.1624-1169-0.jpg",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "49d49f1697dc773a",
-      "title": "Previa | Primera parada blanquiazul en Anduva",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-12/previa-primera-parada-blanquiazul-en-anduva-896210.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-12T04:00:00Z",
-      "kind": "article",
-      "summary": "El Fabril abre una semana de doble visita deportivista a Miranda de Ebro | Los jabatos tienen problemas en casa",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/06/6b1596f32eb33.r_d.1490-802-0.jpg",
-      "tags": [
-        "partido",
-        "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "09d1121595f2c9bd",
-      "title": "Cuatro caminos de la Hypermotion a la élite: los mediocentros que unen a Dépor y Athletic",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-12/cuatro-caminos-de-la-hypermotion-a-la-elite-los-mediocentros-que-unen-a-depor-y-athletic-895863.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-12T04:00:00Z",
-      "kind": "article",
-      "summary": "Mario Soriano, Amatucci, Canales y Gerenabarrena fueron clave en la medular de cuatro equipos diferentes en Segunda y, ahora, tres de…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/09/6af21b6d03355.r_d.1371-1435-0.jpg",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "e121517451d53d43",
-      "title": "Antonio Hidalgo y el papel decisivo en el ‘ascenso’ de Loureiro: «É unha figura moi importante na miña vida deportiva»",
-      "url": "https://riazor.org/antonio-hidalgo-papel-decisivo-ascenso-loureiro",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-11T20:30:57Z",
-      "kind": "article",
-      "summary": "El defensa del Deportivo destacó la influencia de Antonio Hidalgo en su carrera después de recibir el premio a mejor jugador del mes. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }

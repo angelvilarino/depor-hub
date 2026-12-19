@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:06:59Z",
+  "updatedAt": "2026-12-19T21:07:33Z",
   "season": "2026-27",
   "matchday": 23,
   "table": [
@@ -12,14 +12,14 @@
         "tla": "FCB",
         "crestUrl": "https://crests.football-data.org/81.png"
       },
-      "played": 17,
-      "won": 16,
+      "played": 18,
+      "won": 17,
       "draw": 0,
       "lost": 1,
-      "points": 48,
-      "goalsFor": 68,
+      "points": 51,
+      "goalsFor": 70,
       "goalsAgainst": 18,
-      "goalDifference": 50,
+      "goalDifference": 52,
       "form": null
     },
     {
@@ -126,14 +126,14 @@
         "tla": "RSO",
         "crestUrl": "https://crests.football-data.org/92.png"
       },
-      "played": 17,
+      "played": 18,
       "won": 8,
       "draw": 1,
-      "lost": 8,
+      "lost": 9,
       "points": 25,
       "goalsFor": 28,
-      "goalsAgainst": 34,
-      "goalDifference": -6,
+      "goalsAgainst": 36,
+      "goalDifference": -8,
       "form": null
     },
     {

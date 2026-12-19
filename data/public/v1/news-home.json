@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-19T19:07:04Z",
+  "updatedAt": "2026-12-19T21:07:37Z",
   "sources": [
+    {
+      "id": "youtube-club",
+      "name": "RC Deportivo (YouTube)",
+      "group": "club",
+      "kind": "video",
+      "homepage": "https://www.youtube.com/@rcdeportivo",
+      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -18,24 +26,24 @@
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
     },
     {
-      "id": "marca",
-      "name": "Marca",
-      "group": "nacional",
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
       "kind": "article",
-      "homepage": "https://www.marca.com/futbol/deportivo.html",
-      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
     {
-      "id": "6db8474dd9a1c2cc",
-      "title": "Del 0-1 en el minuto 4 al 2-1 en el 90: así remontó el Dépor ABANCA al Athletic en la Copa",
-      "url": "https://riazor.org/del-0-1-en-el-minuto-4-al-2-1-en-el-90-asi-remonto-el-depor-abanca-al-athletic-en-la-copa",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-19T18:00:20Z",
-      "kind": "article",
-      "summary": "El Dépor ABANCA remonta al Athletic (2-1) con un penalti de Marisa en el 66 y un gol de Lucía Rivas en el 90 y vuelve a cuartos por…",
-      "thumbnailUrl": "img/news/c1aa96652ad407f7.webp",
+      "id": "b8bcb9f745d0f8b6",
+      "title": "Rueda de prensa de Manuel Pablo tras el UD Ourense 0 - 2 Fabril",
+      "url": "https://youtube.com/watch?v=ti_cy8oNzgw",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-19T20:44:01Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/c131f60f7535fb45.webp",
       "tags": [
         "cantera",
         "partido"
@@ -43,71 +51,71 @@
       "alsoIn": []
     },
     {
-      "id": "668743c079637844",
-      "title": "Fede Valverde, capitán del Real Madrid en un Riazor donde debutó hace nueve años",
-      "url": "https://riazor.org/fede-valverde-capitan-del-real-madrid-en-un-riazor-donde-debuto-hace-nueve-anos",
+      "id": "40b74e770b68b13b",
+      "title": "El Fabril cierra 2026 ganando en O Couto con un gol desde más de 50 metros",
+      "url": "https://riazor.org/fabril-cierra-2026-ganando-couto-gol-mas-50-metros",
       "sourceId": "riazor",
-      "publishedAt": "2026-12-19T16:00:23Z",
+      "publishedAt": "2026-12-19T20:30:52Z",
       "kind": "article",
-      "summary": "Fede Valverde visita Riazor este domingo como primer capitán del Real Madrid, nueve años después de debutar en Primera con el Dépor…",
+      "summary": "El Fabril cierra 2026 con su segundo triunfo seguido: 0-2 a la UD Ourense en O Couto con un penalti de Guerrero y un gol de Koke desde más…",
       "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "2f5dd85ee5d93efb",
+      "title": "Crónica | Arnau Xaus se reconcilia con el gol y guía al Liceo a la séptima (3-1)",
+      "url": "https://dxtcampeon.elidealgallego.com/liceo/2026-12-19/cronica-arnau-xaus-se-reconcilia-con-el-gol-y-guia-al-liceo-a-la-septima-3-897688.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-19T20:03:18Z",
+      "kind": "article",
+      "summary": "Dos goles del delantero abrieron el marcador contra el Llo",
+      "thumbnailUrl": "img/news/9107bba13b04ede1.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "b2efd0edb822602a",
+      "title": "Crónica | Victoria del Fabril en el derbi gallego para endulzar las navidades (0-2)",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-19/cronica-victoria-del-fabril-en-el-derbi-gallego-para-endulzar-las-navidades-0-897678.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-19T19:50:31Z",
+      "kind": "article",
+      "summary": "Guerrero, de penalti, y Koke, desde su campo, firmaron los tantos del triunfo ante la UD Ourense",
+      "thumbnailUrl": "img/news/ade33d4fdd011921.webp",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "a83ae55fa71c64e9",
+      "title": "El Dépor-Madrid concluye un 2026 de cuento",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/19/depor-madrid-concluye-2026-cuento/00031797707996349204547.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-19T19:38:00Z",
+      "kind": "article",
+      "summary": "La visita de las estrellas blancas se une a las anteriores del Barça y el Athletic para cerrar el círculo del brillante retorno…",
+      "thumbnailUrl": "img/news/0514fc46b5077b69.webp",
       "tags": [],
       "alsoIn": []
     },
     {
-      "id": "236ff7457d0f1963",
-      "title": "Mourinho: \"El Dépor es un equipo muy bien organizado con un entrenador que está haciendo un gran trabajo\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-19/mourinho-el-depor-es-un-equipo-muy-bien-organizado-con-un-entrenador-que-esta-haciendo-un-gran-trabajo-897654.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-19T15:58:37Z",
+      "id": "c365601d5a307bcf",
+      "title": "Lo que le espera al Dépor: Mbappé es la guinda de un equipo que vuelve a morder y creer hasta el final",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/19/mbappe-guinda-equipo-vuelve-morder-creer-final/00031797707317497258943.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-19T19:16:00Z",
       "kind": "article",
-      "summary": "El entrenador del Real Madrid analizó en rueda de prensa la situación del equipo coruñés antes de cerrar el año este domingo en Riazor",
-      "thumbnailUrl": "img/news/b4a7fdcf82916a0f.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "ed9d3b37395b9cfb",
-      "title": "Solo Huijsen y Asencio se pierden el último entrenamiento antes de Riazor",
-      "url": "https://marca.com/futbol/real-madrid/2026/12/19/huijsen-asencio-pierden-ultimo-entrenamiento-riazor-video.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-12-19T13:31:29Z",
-      "kind": "article",
-      "summary": "El Real Madrid completó el último entrenamiento antes de visitar al Deportivo para el último partido del año con todos los jugadores…",
-      "thumbnailUrl": "img/news/429f7bd6bd90c38a.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "402d5a63a0b5b797",
-      "title": "El árbitro del Dépor-Real Madrid: un internacional con el que el equipo blanquiazul no gana",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-19/el-arbitro-del-depor-real-madrid-un-internacional-con-el-que-el-equipo-blanquiazul-no-gana-897638.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-19T13:03:55Z",
-      "kind": "article",
-      "summary": "Javier Alberola Rojas será el encargado de dirigir el último partido del año en Riazor",
-      "thumbnailUrl": "img/news/0bc14b62395167db.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "8e1f5d38ee4590ce",
-      "title": "Hidalgo y el Dépor cierran un año «extraordinario» recibiendo al Madrid: «Ha sido mi mejor momento como entrenador»",
-      "url": "https://riazor.org/hidalgo-ano-extraordinario-madrid-mejor-entrenador",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-19T09:43:53Z",
-      "kind": "article",
-      "summary": "Antonio Hidalgo espera un gran ambiente en las gradas de Riazor para cerrar -recibiendo al Real Madrid- un 2026 casi redondo en clave…",
-      "thumbnailUrl": null,
-      "tags": [
-        "aficion"
-      ],
+      "summary": "Mourinho ha recuperado el equilibrio gracias a los galones de Güler, el trabajo de Diomandé o la reconversión al lateral de Valverde",
+      "thumbnailUrl": "img/news/d5fc96402aaa83e9.webp",
+      "tags": [],
       "alsoIn": []
     }
   ]
