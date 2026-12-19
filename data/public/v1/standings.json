@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:07:30Z",
+  "updatedAt": "2026-12-19T17:07:35Z",
   "season": "2026-27",
   "matchday": 23,
   "table": [
@@ -158,6 +158,25 @@
     {
       "position": 9,
       "team": {
+        "id": 80,
+        "name": "RCD Espanyol de Barcelona",
+        "shortName": "Espanyol",
+        "tla": "ESP",
+        "crestUrl": "https://crests.football-data.org/80.png"
+      },
+      "played": 17,
+      "won": 5,
+      "draw": 6,
+      "lost": 6,
+      "points": 21,
+      "goalsFor": 19,
+      "goalsAgainst": 17,
+      "goalDifference": 2,
+      "form": null
+    },
+    {
+      "position": 10,
+      "team": {
         "id": 263,
         "name": "Deportivo Alavés",
         "shortName": "Alavés",
@@ -175,7 +194,7 @@
       "form": null
     },
     {
-      "position": 10,
+      "position": 11,
       "team": {
         "id": 5335,
         "name": "Real Racing Club de Santander",
@@ -194,7 +213,7 @@
       "form": null
     },
     {
-      "position": 11,
+      "position": 12,
       "team": {
         "id": 560,
         "name": "RC Deportivo La Coruña",
@@ -213,7 +232,7 @@
       "form": null
     },
     {
-      "position": 12,
+      "position": 13,
       "team": {
         "id": 79,
         "name": "CA Osasuna",
@@ -229,25 +248,6 @@
       "goalsFor": 16,
       "goalsAgainst": 29,
       "goalDifference": -13,
-      "form": null
-    },
-    {
-      "position": 13,
-      "team": {
-        "id": 80,
-        "name": "RCD Espanyol de Barcelona",
-        "shortName": "Espanyol",
-        "tla": "ESP",
-        "crestUrl": "https://crests.football-data.org/80.png"
-      },
-      "played": 16,
-      "won": 4,
-      "draw": 6,
-      "lost": 6,
-      "points": 18,
-      "goalsFor": 17,
-      "goalsAgainst": 17,
-      "goalDifference": 0,
       "form": null
     },
     {
@@ -278,14 +278,14 @@
         "tla": "VAL",
         "crestUrl": "https://crests.football-data.org/95.png"
       },
-      "played": 16,
+      "played": 17,
       "won": 4,
       "draw": 5,
-      "lost": 7,
+      "lost": 8,
       "points": 17,
       "goalsFor": 15,
-      "goalsAgainst": 23,
-      "goalDifference": -8,
+      "goalsAgainst": 25,
+      "goalDifference": -10,
       "form": null
     },
     {
