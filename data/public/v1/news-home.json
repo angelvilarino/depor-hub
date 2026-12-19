@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:08:44Z",
+  "updatedAt": "2026-12-19T15:07:36Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -24,9 +24,31 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+    },
+    {
+      "id": "marca",
+      "name": "Marca",
+      "group": "nacional",
+      "kind": "article",
+      "homepage": "https://www.marca.com/futbol/deportivo.html",
+      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
     }
   ],
   "stories": [
+    {
+      "id": "ed9d3b37395b9cfb",
+      "title": "Solo Huijsen y Asencio se pierden el último entrenamiento antes de Riazor",
+      "url": "https://marca.com/futbol/real-madrid/2026/12/19/huijsen-asencio-pierden-ultimo-entrenamiento-riazor-video.html",
+      "sourceId": "marca",
+      "publishedAt": "2026-12-19T13:31:29Z",
+      "kind": "article",
+      "summary": "El Real Madrid completó el último entrenamiento antes de visitar al Deportivo para el último partido del año con todos los jugadores…",
+      "thumbnailUrl": "img/news/429f7bd6bd90c38a.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "402d5a63a0b5b797",
       "title": "El árbitro del Dépor-Real Madrid: un internacional con el que el equipo blanquiazul no gana",
@@ -93,18 +115,6 @@
       "tags": [
         "lesiones"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "d362fd273f46ad8a",
-      "title": "Altas, bajas y un posible once del Dépor ante el Real Madrid: un claro candidato para sustituir a Giménez",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-19/altas-bajas-y-un-posible-once-del-depor-ante-el-real-madrid-un-claro-candidato-para-sustituir-a-gimenez-897419.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-19T04:00:00Z",
-      "kind": "article",
-      "summary": "Lucas Noubi apunta a ocupar el sitio del central uruguayo, sancionado por acumulación de amonestaciones",
-      "thumbnailUrl": "img/news/6ef0851f046e2ad9.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]

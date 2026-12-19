@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:08:39Z",
+  "updatedAt": "2026-12-19T15:07:30Z",
   "season": "2026-27",
   "matchday": 23,
   "table": [
@@ -89,13 +89,13 @@
         "crestUrl": "https://crests.football-data.org/559.png"
       },
       "played": 17,
-      "won": 7,
-      "draw": 6,
+      "won": 8,
+      "draw": 5,
       "lost": 4,
-      "points": 27,
-      "goalsFor": 28,
+      "points": 29,
+      "goalsFor": 32,
       "goalsAgainst": 23,
-      "goalDifference": 5,
+      "goalDifference": 9,
       "form": null
     },
     {
@@ -158,25 +158,6 @@
     {
       "position": 9,
       "team": {
-        "id": 5335,
-        "name": "Real Racing Club de Santander",
-        "shortName": "Santander",
-        "tla": "SAN",
-        "crestUrl": "https://crests.football-data.org/5335.png"
-      },
-      "played": 17,
-      "won": 6,
-      "draw": 4,
-      "lost": 7,
-      "points": 22,
-      "goalsFor": 25,
-      "goalsAgainst": 36,
-      "goalDifference": -11,
-      "form": null
-    },
-    {
-      "position": 10,
-      "team": {
         "id": 263,
         "name": "Deportivo Alavés",
         "shortName": "Alavés",
@@ -191,6 +172,25 @@
       "goalsFor": 25,
       "goalsAgainst": 24,
       "goalDifference": 1,
+      "form": null
+    },
+    {
+      "position": 10,
+      "team": {
+        "id": 5335,
+        "name": "Real Racing Club de Santander",
+        "shortName": "Santander",
+        "tla": "SAN",
+        "crestUrl": "https://crests.football-data.org/5335.png"
+      },
+      "played": 17,
+      "won": 6,
+      "draw": 3,
+      "lost": 8,
+      "points": 21,
+      "goalsFor": 25,
+      "goalsAgainst": 40,
+      "goalDifference": -15,
       "form": null
     },
     {

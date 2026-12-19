@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:08:44Z",
+  "updatedAt": "2026-12-19T15:07:36Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "ed9d3b37395b9cfb",
+      "title": "Solo Huijsen y Asencio se pierden el último entrenamiento antes de Riazor",
+      "url": "https://marca.com/futbol/real-madrid/2026/12/19/huijsen-asencio-pierden-ultimo-entrenamiento-riazor-video.html",
+      "sourceId": "marca",
+      "publishedAt": "2026-12-19T13:31:29Z",
+      "kind": "article",
+      "summary": "El Real Madrid completó el último entrenamiento antes de visitar al Deportivo para el último partido del año con todos los jugadores…",
+      "thumbnailUrl": "https://s2.dmcdn.net/v/hwspQ1h9eRpFN07AS/x1080",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "402d5a63a0b5b797",
       "title": "El árbitro del Dépor-Real Madrid: un internacional con el que el equipo blanquiazul no gana",
@@ -2185,21 +2199,6 @@
       "summary": "El descenso a Segunda B frustró la continuidad de los canteranos del Athletic, que aspiraban a encontrar su sitio en Riazor",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/11/6b1c1d1d5a618.jpg",
       "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "f212e29def3ad41b",
-      "title": "Rueda de prensa de Manuel Pablo previa al CD Mirandés - Fabril",
-      "url": "https://youtube.com/watch?v=HwQf9lmVlR8",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-11T15:29:01Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i1.ytimg.com/vi/HwQf9lmVlR8/hqdefault.jpg",
-      "tags": [
-        "cantera",
         "partido"
       ],
       "alsoIn": []

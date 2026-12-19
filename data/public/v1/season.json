@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:08:39Z",
+  "updatedAt": "2026-12-19T15:07:30Z",
   "season": "2026-27",
   "matchday": 23,
   "team": {
@@ -188,19 +188,19 @@
     "summary": {
       "source": "football-data.org",
       "confidence": "verified",
-      "capturedAt": "2026-12-19T13:08:39Z",
+      "capturedAt": "2026-12-19T15:07:30Z",
       "url": null
     },
     "form": {
       "source": "football-data.org",
       "confidence": "verified",
-      "capturedAt": "2026-12-19T13:08:39Z",
+      "capturedAt": "2026-12-19T15:07:30Z",
       "url": null
     },
     "positionEvolution": {
       "source": "football-data.org (cálculo propio por jornada)",
       "confidence": "estimated",
-      "capturedAt": "2026-12-19T13:08:39Z",
+      "capturedAt": "2026-12-19T15:07:30Z",
       "url": null
     }
   }
