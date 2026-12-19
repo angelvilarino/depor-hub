@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:07:41Z",
+  "updatedAt": "2026-12-19T05:08:39Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -8,14 +8,6 @@
       "kind": "video",
       "homepage": "https://www.youtube.com/@rcdeportivo",
       "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "id": "riazor",
-      "name": "Riazor.org",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.riazor.org/",
-      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
     },
     {
       "id": "dxt-campeon",
@@ -27,6 +19,59 @@
     }
   ],
   "stories": [
+    {
+      "id": "d362fd273f46ad8a",
+      "title": "Altas, bajas y un posible once del Dépor ante el Real Madrid: un claro candidato para sustituir a Giménez",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-19/altas-bajas-y-un-posible-once-del-depor-ante-el-real-madrid-un-claro-candidato-para-sustituir-a-gimenez-897419.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-19T04:00:00Z",
+      "kind": "article",
+      "summary": "Lucas Noubi apunta a ocupar el sitio del central uruguayo, sancionado por acumulación de amonestaciones",
+      "thumbnailUrl": "img/news/6ef0851f046e2ad9.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "c6a53a5d0cba6214",
+      "title": "Las ventajas y riesgos de cambiar el plan del Dépor según el rival",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-19/las-ventajas-y-riesgos-de-cambiar-el-plan-del-depor-segun-el-rival-897441.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-19T04:00:00Z",
+      "kind": "article",
+      "summary": "Repaso a las principales adaptaciones de Hidalgo en los últimos partidos: “Al míster le gusta mucho preparar los partidos en función del…",
+      "thumbnailUrl": "img/news/caa3422f00545c14.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "b2b3a6c4eb17bdb7",
+      "title": "Previa | El Fabril se juega el turrón o el carbón en O Couto",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-19/previa-el-fabril-se-juega-el-turron-o-el-carbon-en-o-couto-897464.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-19T04:00:00Z",
+      "kind": "article",
+      "summary": "El filial blanquiazul visita al colista con el objetivo de prolongar su mejoría y dar otro paso de gigante hacia la salvación",
+      "thumbnailUrl": "img/news/3b6642f8eea1cd4e.webp",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "4066e70c9587092c",
+      "title": "Top 10 | Victorias del Deportivo ante el Madrid en Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-19/top-10-victorias-del-deportivo-ante-el-madrid-en-riazor-897472.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-19T04:00:00Z",
+      "kind": "article",
+      "summary": "Remontadas épicas, goleadas para la posteridad y triunfos coperos desde Segunda División",
+      "thumbnailUrl": "img/news/71b91b7256709aa2.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "500076c53d19f8d4",
       "title": "Rueda de prensa de Alberto Rodríguez tras el Dépor ABANCA 2 - 1 Athletic Club | Copa De La Reina",
@@ -55,61 +100,6 @@
         "opinion",
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "7f5e26f8f3f0379c",
-      "title": "Entrevista a Jaime Sánchez: “Es difícil ganarle, pero el Real Madrid sí que es un equipo de nuestra Liga”",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-18/jaime-sanchez-es-dificil-ganarle-pero-el-real-madrid-si-que-es-un-equipo-de-nuestra-liga-897372.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-18T20:24:24Z",
-      "kind": "article",
-      "summary": "El ahora entrenador y comentarista fue campeón de Europa con el equipo merengue y de Liga con el Dépor",
-      "thumbnailUrl": "img/news/c4ad89901a39363d.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "aff6e674b12eca07",
-      "title": "El Dépor se queda solo ante Mbappé",
-      "url": "https://riazor.org/depor-queda-solo-mbappe",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-18T20:00:46Z",
-      "kind": "article",
-      "summary": "Mbappé ha marcado a los 24 rivales que ha tenido en Liga y el Dépor es el único de Primera al que no se ha medido. Lo visita el día que…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "21798d066c1e786d",
-      "title": "Bright Ede completa el entrenamiento con el grupo y apunta a estar en la convocatoria ante el Real Madrid",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-18/bright-ede-completa-el-entrenamiento-con-el-grupo-y-apunta-a-estar-en-la-convocatoria-ante-el-real-madrid-897491.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-18T18:37:50Z",
-      "kind": "article",
-      "summary": "El central polaco acumula dos meses alejado de los terrenos de juego por la lesión que sufrió en el partido ante el Levante",
-      "thumbnailUrl": "img/news/0c4f0629dad33e0a.webp",
-      "tags": [
-        "partido",
-        "lesiones"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "0ce9a2fcfda3f69a",
-      "title": "¿Sin entrada para el Dépor – Real Madrid? Riazor.org sortea una entre sus lectores",
-      "url": "https://riazor.org/riazor-org-sortea-entrada-deportivo-real-madrid-lectores",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-18T18:00:55Z",
-      "kind": "article",
-      "summary": "Riazor.org sortea una entrada para el Deportivo - Real Madrid del domingo 20. Participar es gratis y el plazo acaba el sábado 19 a las…",
-      "thumbnailUrl": null,
-      "tags": [],
       "alsoIn": []
     }
   ]
