@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:07:40Z",
+  "updatedAt": "2026-12-19T13:08:44Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "402d5a63a0b5b797",
+      "title": "El árbitro del Dépor-Real Madrid: un internacional con el que el equipo blanquiazul no gana",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-19/el-arbitro-del-depor-real-madrid-un-internacional-con-el-que-el-equipo-blanquiazul-no-gana-897638.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-19T13:03:55Z",
+      "kind": "article",
+      "summary": "Javier Alberola Rojas será el encargado de dirigir el último partido del año en Riazor",
+      "thumbnailUrl": "img/news/0bc14b62395167db.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "8e1f5d38ee4590ce",
       "title": "Hidalgo y el Dépor cierran un año «extraordinario» recibiendo al Madrid: «Ha sido mi mejor momento como entrenador»",
@@ -91,20 +105,6 @@
       "summary": "Lucas Noubi apunta a ocupar el sitio del central uruguayo, sancionado por acumulación de amonestaciones",
       "thumbnailUrl": "img/news/6ef0851f046e2ad9.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "c6a53a5d0cba6214",
-      "title": "Las ventajas y riesgos de cambiar el plan del Dépor según el rival",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-19/las-ventajas-y-riesgos-de-cambiar-el-plan-del-depor-segun-el-rival-897441.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-19T04:00:00Z",
-      "kind": "article",
-      "summary": "Repaso a las principales adaptaciones de Hidalgo en los últimos partidos: “Al míster le gusta mucho preparar los partidos en función del…",
-      "thumbnailUrl": "img/news/caa3422f00545c14.webp",
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     }
   ]

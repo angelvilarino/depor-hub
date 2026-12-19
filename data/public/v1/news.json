@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:07:40Z",
+  "updatedAt": "2026-12-19T13:08:44Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "402d5a63a0b5b797",
+      "title": "El árbitro del Dépor-Real Madrid: un internacional con el que el equipo blanquiazul no gana",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-19/el-arbitro-del-depor-real-madrid-un-internacional-con-el-que-el-equipo-blanquiazul-no-gana-897638.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-19T13:03:55Z",
+      "kind": "article",
+      "summary": "Javier Alberola Rojas será el encargado de dirigir el último partido del año en Riazor",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b267e8d166a4.r_d.1492-787-0.JPG",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "8e1f5d38ee4590ce",
       "title": "Hidalgo y el Dépor cierran un año «extraordinario» recibiendo al Madrid: «Ha sido mi mejor momento como entrenador»",
@@ -2187,21 +2201,6 @@
       "tags": [
         "cantera",
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "36ef14573d1a882b",
-      "title": "Dépor-Athletic: actos y horarios de la previa y el recibimiento en Riazor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-11/depor-athletic-actos-y-horarios-de-la-previa-y-el-recibimiento-en-riazor-896150.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-11T13:11:08Z",
-      "kind": "article",
-      "summary": "El Deportivo ha organizado una jornada festiva para cerrar la semana del 120 aniversario antes del partido ante el Athletic",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/11/6b1bf301964cf.jpg",
-      "tags": [
-        "partido",
-        "club"
       ],
       "alsoIn": []
     }
