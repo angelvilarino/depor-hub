@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:08:53Z",
+  "updatedAt": "2026-12-20T17:11:02Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "cfb43b6afb861cf5",
+      "title": "Los bomberos acuden a Riazor para asegurar parte de la cubierta antes del Dépor-Real Madrid",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-20/los-bomberos-acuden-a-riazor-para-asegurar-parte-de-la-cubierta-antes-del-depor-real-madrid-897840.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-20T16:41:24Z",
+      "kind": "article",
+      "summary": "El viento ya había causado desperfectos el sábado, con el desprendimiento de una de las planchas de Tribuna",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/20/6b28023908ed7.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "67411ff9a9996b20",
       "title": "La salida de balón, el primer paso del Dépor para reencontrarse y dañar al Madrid",
@@ -2169,33 +2181,6 @@
         "club"
       ],
       "alsoIn": []
-    },
-    {
-      "id": "5d807cfb0e583836",
-      "title": "Así se vivió el 120 aniversario del Dépor desde dentro | INSIDE DÉPOR",
-      "url": "https://youtube.com/watch?v=eoow4uWfNHA",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-12T20:00:21Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i2.ytimg.com/vi/eoow4uWfNHA/hqdefault.jpg",
-      "tags": [
-        "club"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Previa | Un histórico para cerrar una semana histórica",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-12/previa-un-historico-para-cerrar-una-semana-historica-896361.html",
-          "publishedAt": "2026-12-12T20:47:01Z"
-        },
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Terzić: \"El Dépor y la gente de la ciudad están acostumbrados a jugar en Primera, saben lo que hace falta en esta categoría\"",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-12/terzic-el-depor-y-la-gente-de-la-ciudad-estan-acostumbrados-a-jugar-en-primera-saben-lo-que-hace-falta-en-esta-categoria-896341.html",
-          "publishedAt": "2026-12-12T13:55:26Z"
-        }
-      ]
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:08:53Z",
+  "updatedAt": "2026-12-20T17:11:02Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "cfb43b6afb861cf5",
+      "title": "Los bomberos acuden a Riazor para asegurar parte de la cubierta antes del Dépor-Real Madrid",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-20/los-bomberos-acuden-a-riazor-para-asegurar-parte-de-la-cubierta-antes-del-depor-real-madrid-897840.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-20T16:41:24Z",
+      "kind": "article",
+      "summary": "El viento ya había causado desperfectos el sábado, con el desprendimiento de una de las planchas de Tribuna",
+      "thumbnailUrl": "img/news/d1c9cf8ac047e341.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "67411ff9a9996b20",
       "title": "La salida de balón, el primer paso del Dépor para reencontrarse y dañar al Madrid",
@@ -97,20 +109,6 @@
       "summary": "Cuida al gabonés para que juegue en las mejores condiciones ante uno de sus rivales favoritos",
       "thumbnailUrl": "img/news/c4384a918c438d9b.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "888406ce843d229c",
-      "title": "Previa | El Dépor busca una pieza de caza mayor para poner el broche de oro a 2026",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-20/previa-depor-real-madrid-primera-division-897690.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-20T03:00:00Z",
-      "kind": "article",
-      "summary": "Previa del Dépor-Real Madrid de la jornada 17 de LaLiga EA Sports que se disputa este domingo en Riazor",
-      "thumbnailUrl": "img/news/ad0c9ace4d54a488.webp",
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
