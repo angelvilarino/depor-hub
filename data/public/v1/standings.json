@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:10:57Z",
+  "updatedAt": "2026-12-20T19:08:17Z",
   "season": "2026-27",
   "matchday": 23,
   "table": [
@@ -158,6 +158,25 @@
     {
       "position": 9,
       "team": {
+        "id": 263,
+        "name": "Deportivo Alavés",
+        "shortName": "Alavés",
+        "tla": "ALA",
+        "crestUrl": "https://crests.football-data.org/263.png"
+      },
+      "played": 17,
+      "won": 6,
+      "draw": 6,
+      "lost": 5,
+      "points": 24,
+      "goalsFor": 27,
+      "goalsAgainst": 24,
+      "goalDifference": 3,
+      "form": null
+    },
+    {
+      "position": 10,
+      "team": {
         "id": 80,
         "name": "RCD Espanyol de Barcelona",
         "shortName": "Espanyol",
@@ -172,25 +191,6 @@
       "goalsFor": 19,
       "goalsAgainst": 17,
       "goalDifference": 2,
-      "form": null
-    },
-    {
-      "position": 10,
-      "team": {
-        "id": 263,
-        "name": "Deportivo Alavés",
-        "shortName": "Alavés",
-        "tla": "ALA",
-        "crestUrl": "https://crests.football-data.org/263.png"
-      },
-      "played": 16,
-      "won": 5,
-      "draw": 6,
-      "lost": 5,
-      "points": 21,
-      "goalsFor": 25,
-      "goalsAgainst": 24,
-      "goalDifference": 1,
       "form": null
     },
     {
@@ -316,11 +316,11 @@
         "tla": "LEV",
         "crestUrl": "https://crests.football-data.org/88.png"
       },
-      "played": 16,
+      "played": 17,
       "won": 2,
-      "draw": 7,
+      "draw": 8,
       "lost": 7,
-      "points": 13,
+      "points": 14,
       "goalsFor": 22,
       "goalsAgainst": 30,
       "goalDifference": -8,
@@ -335,11 +335,11 @@
         "tla": "GET",
         "crestUrl": "https://crests.football-data.org/82.png"
       },
-      "played": 16,
+      "played": 17,
       "won": 3,
-      "draw": 4,
+      "draw": 5,
       "lost": 9,
-      "points": 13,
+      "points": 14,
       "goalsFor": 8,
       "goalsAgainst": 26,
       "goalDifference": -18,
@@ -354,14 +354,14 @@
         "tla": "ELC",
         "crestUrl": "https://crests.football-data.org/285.png"
       },
-      "played": 16,
+      "played": 17,
       "won": 2,
       "draw": 6,
-      "lost": 8,
+      "lost": 9,
       "points": 12,
       "goalsFor": 17,
-      "goalsAgainst": 26,
-      "goalDifference": -9,
+      "goalsAgainst": 28,
+      "goalDifference": -11,
       "form": null
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:10:57Z",
+  "updatedAt": "2026-12-20T19:08:17Z",
   "season": "2026-27",
   "matches": [
     {
@@ -527,7 +527,7 @@
       },
       "deporIsHome": true,
       "venue": "Estadio Abanca-Riazor",
-      "referee": null
+      "referee": "Javier Alberola Rojas"
     },
     {
       "id": 564804,
