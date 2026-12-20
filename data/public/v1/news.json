@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:09:01Z",
+  "updatedAt": "2026-12-20T07:10:10Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,46 @@
     }
   ],
   "stories": [
+    {
+      "id": "ad7d1a1e99ac9197",
+      "title": "Lucas Noubi, el elegido por los lectores de Riazor.org como recambio de Giménez en el once inicial para recibir al Real Madrid",
+      "url": "https://riazor.org/lucas-noubi-el-elegido-por-los-lectores-de-riazor-org-como-recambio-de-gimenez-en-el-once-inicial-para-recibir-al-real-madrid",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-20T06:00:28Z",
+      "kind": "article",
+      "summary": "El Deportivo intentará poner la guinda a un histórico año 2026 dando la sorpresa ante un Real Madrid que llega a Riazor con todas sus…",
+      "thumbnailUrl": null,
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "3ef01f49a66f1e0b",
+      "title": "El Deportivo mima a Aubameyang, su arma letal contra el Madrid",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-20/el-deportivo-mima-a-aubameyang-su-arma-letal-contra-el-madrid-897699.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-20T03:45:00Z",
+      "kind": "article",
+      "summary": "Cuida al gabonés para que juegue en las mejores condiciones ante uno de sus rivales favoritos",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b26cebb3a6a0.r_d.694-1057-0.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "888406ce843d229c",
+      "title": "Previa | El Dépor busca una pieza de caza mayor para poner el broche de oro a 2026",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-20/previa-depor-real-madrid-primera-division-897690.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-20T03:00:00Z",
+      "kind": "article",
+      "summary": "Previa del Dépor-Real Madrid de la jornada 17 de LaLiga EA Sports que se disputa este domingo en Riazor",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/03/6ae91ffaa0133.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "9509fab7960acf64",
       "title": "Resumen del UD Ourense 0 - 2 Fabril",
@@ -2161,48 +2201,6 @@
       "tags": [
         "cantera",
         "opinion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "e97a3471a343fa6e",
-      "title": "🔵⚪️ Los deportivistas siempre... #Dépor #RCDeportivo #LaLigaEASports #Fútbol",
-      "url": "https://youtube.com/shorts/fvOYJWHMFfo",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-12T18:07:58Z",
-      "kind": "video",
-      "summary": "🔵⚪️ 𝑂𝑠 𝑑𝑒𝑝𝑜𝑟𝑡𝑖𝑣𝑖𝑠𝑡𝑎𝑠 𝑠𝑒𝑚𝑝𝑟𝑒...",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/fvOYJWHMFfo/hqdefault.jpg",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "7c23c5b9a98e6bf7",
-      "title": "Crónica | El Fabril se regala un triunfo de oro en Anduva (0-1)",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-12/cronica-el-fabril-se-regala-un-triunfo-de-oro-en-anduva-0-896355.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-12T18:00:59Z",
-      "kind": "article",
-      "summary": "El filial blanquiazul deja tocado al Mirandés antes de recibir al Deportivo en Copa del Rey",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1d8593ed7ae.r_d.475-310-0.jfif",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "e52eced2097cdc50",
-      "title": "El Fabril respira en Anduva y le muestra el camino al primer equipo (0-1)",
-      "url": "https://riazor.org/fabril-respira-anduva-muestra-camino-primer-equipo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-12T17:41:45Z",
-      "kind": "article",
-      "summary": "Crónica y resultado del Mirandés – Fabril de la jornada 16 de Primera Federación, que finalizó con victoria blanquiazul por la mínima. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera",
-        "partido"
       ],
       "alsoIn": []
     }

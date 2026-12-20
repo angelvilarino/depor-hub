@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:09:01Z",
+  "updatedAt": "2026-12-20T07:10:10Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,46 @@
     }
   ],
   "stories": [
+    {
+      "id": "ad7d1a1e99ac9197",
+      "title": "Lucas Noubi, el elegido por los lectores de Riazor.org como recambio de Giménez en el once inicial para recibir al Real Madrid",
+      "url": "https://riazor.org/lucas-noubi-el-elegido-por-los-lectores-de-riazor-org-como-recambio-de-gimenez-en-el-once-inicial-para-recibir-al-real-madrid",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-20T06:00:28Z",
+      "kind": "article",
+      "summary": "El Deportivo intentará poner la guinda a un histórico año 2026 dando la sorpresa ante un Real Madrid que llega a Riazor con todas sus…",
+      "thumbnailUrl": null,
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "3ef01f49a66f1e0b",
+      "title": "El Deportivo mima a Aubameyang, su arma letal contra el Madrid",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-20/el-deportivo-mima-a-aubameyang-su-arma-letal-contra-el-madrid-897699.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-20T03:45:00Z",
+      "kind": "article",
+      "summary": "Cuida al gabonés para que juegue en las mejores condiciones ante uno de sus rivales favoritos",
+      "thumbnailUrl": "img/news/c4384a918c438d9b.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "888406ce843d229c",
+      "title": "Previa | El Dépor busca una pieza de caza mayor para poner el broche de oro a 2026",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-20/previa-depor-real-madrid-primera-division-897690.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-20T03:00:00Z",
+      "kind": "article",
+      "summary": "Previa del Dépor-Real Madrid de la jornada 17 de LaLiga EA Sports que se disputa este domingo en Riazor",
+      "thumbnailUrl": "img/news/ad0c9ace4d54a488.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "9509fab7960acf64",
       "title": "Resumen del UD Ourense 0 - 2 Fabril",
@@ -74,50 +114,6 @@
       "kind": "article",
       "summary": "Un penalti y otro gol en el alargue dejan a O Couto sin regalo de Navidad",
       "thumbnailUrl": "img/news/7616eb0ebd2e8f9a.webp",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "40b74e770b68b13b",
-      "title": "El Fabril cierra 2026 ganando en O Couto con un gol desde más de 50 metros",
-      "url": "https://riazor.org/fabril-cierra-2026-ganando-couto-gol-mas-50-metros",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-19T20:30:52Z",
-      "kind": "article",
-      "summary": "El Fabril cierra 2026 con su segundo triunfo seguido: 0-2 a la UD Ourense en O Couto con un penalti de Guerrero y un gol de Koke desde más…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "2f5dd85ee5d93efb",
-      "title": "Crónica | Arnau Xaus se reconcilia con el gol y guía al Liceo a la séptima (3-1)",
-      "url": "https://dxtcampeon.elidealgallego.com/liceo/2026-12-19/cronica-arnau-xaus-se-reconcilia-con-el-gol-y-guia-al-liceo-a-la-septima-3-897688.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-19T20:03:18Z",
-      "kind": "article",
-      "summary": "Dos goles del delantero abrieron el marcador contra el Llo",
-      "thumbnailUrl": "img/news/9107bba13b04ede1.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "b2efd0edb822602a",
-      "title": "Crónica | Victoria del Fabril en el derbi gallego para endulzar las navidades (0-2)",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-19/cronica-victoria-del-fabril-en-el-derbi-gallego-para-endulzar-las-navidades-0-897678.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-19T19:50:31Z",
-      "kind": "article",
-      "summary": "Guerrero, de penalti, y Koke, desde su campo, firmaron los tantos del triunfo ante la UD Ourense",
-      "thumbnailUrl": "img/news/ade33d4fdd011921.webp",
       "tags": [
         "cantera",
         "partido"
