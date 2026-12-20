@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:07:47Z",
+  "updatedAt": "2026-12-20T13:08:13Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "f68d5cc3e544fa03",
+      "title": "The last one before Christmas 🎄🔚 #dépor #fútbol #laliga",
+      "url": "https://youtube.com/shorts/QyUNwoqUwk4",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-20T11:43:42Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i2.ytimg.com/vi/QyUNwoqUwk4/hqdefault.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "1d57234fec739588",
       "title": "Deportivo de A Coruña - Real Madrid: horario, dónde ver hoy en TV y canal del partido de LaLiga EA Sports",
@@ -2184,21 +2196,6 @@
       "thumbnailUrl": "https://i4.ytimg.com/vi/CSEPvVZ5a_I/hqdefault.jpg",
       "tags": [
         "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "d00664e8298d656b",
-      "title": "Examen de madurez para David Mella ante el Athletic Club",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/12/examen-madurez-david-mella-ante-athletic-club/00031797099046065112637.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-12T18:50:00Z",
-      "kind": "article",
-      "summary": "«El de Santander fue su mejor partido desde que yo estoy en el Dépor», apunta Hidalgo sobre el extremo, referencia blanquiazul para…",
-      "thumbnailUrl": "https://cflvdg.avoz.es/sc/-RNgIuJB6PIQIOQg13f5zlX9pLg=/768x/2026/12/12/00121797096302751431228/Foto/h_20261130_144546000.jpg",
-      "tags": [
-        "club",
         "partido"
       ],
       "alsoIn": []

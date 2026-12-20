@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:07:25Z",
+  "updatedAt": "2026-12-20T13:08:08Z",
   "season": "2026-27",
   "matchday": 23,
   "table": [
@@ -234,6 +234,25 @@
     {
       "position": 13,
       "team": {
+        "id": 87,
+        "name": "Rayo Vallecano de Madrid",
+        "shortName": "Rayo Vallecano",
+        "tla": "RAY",
+        "crestUrl": "https://crests.football-data.org/87.png"
+      },
+      "played": 17,
+      "won": 5,
+      "draw": 4,
+      "lost": 8,
+      "points": 19,
+      "goalsFor": 18,
+      "goalsAgainst": 30,
+      "goalDifference": -12,
+      "form": null
+    },
+    {
+      "position": 14,
+      "team": {
         "id": 79,
         "name": "CA Osasuna",
         "shortName": "Osasuna",
@@ -248,25 +267,6 @@
       "goalsFor": 17,
       "goalsAgainst": 32,
       "goalDifference": -15,
-      "form": null
-    },
-    {
-      "position": 14,
-      "team": {
-        "id": 87,
-        "name": "Rayo Vallecano de Madrid",
-        "shortName": "Rayo Vallecano",
-        "tla": "RAY",
-        "crestUrl": "https://crests.football-data.org/87.png"
-      },
-      "played": 16,
-      "won": 5,
-      "draw": 3,
-      "lost": 8,
-      "points": 18,
-      "goalsFor": 18,
-      "goalsAgainst": 30,
-      "goalDifference": -12,
       "form": null
     },
     {
@@ -373,11 +373,11 @@
         "tla": "MAL",
         "crestUrl": "https://crests.football-data.org/84.png"
       },
-      "played": 16,
+      "played": 17,
       "won": 0,
-      "draw": 5,
+      "draw": 6,
       "lost": 11,
-      "points": 5,
+      "points": 6,
       "goalsFor": 13,
       "goalsAgainst": 40,
       "goalDifference": -27,

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:07:47Z",
+  "updatedAt": "2026-12-20T13:08:13Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -26,14 +26,6 @@
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
     },
     {
-      "id": "la-voz",
-      "name": "La Voz de Galicia",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
-      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
-    },
-    {
       "id": "marca",
       "name": "Marca",
       "group": "nacional",
@@ -43,6 +35,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "f68d5cc3e544fa03",
+      "title": "The last one before Christmas 🎄🔚 #dépor #fútbol #laliga",
+      "url": "https://youtube.com/shorts/QyUNwoqUwk4",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-20T11:43:42Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/067e7cd295c67ad3.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "1d57234fec739588",
       "title": "Deportivo de A Coruña - Real Madrid: horario, dónde ver hoy en TV y canal del partido de LaLiga EA Sports",
@@ -106,21 +110,6 @@
       "kind": "video",
       "summary": null,
       "thumbnailUrl": "img/news/77552c4f2eb4ef55.webp",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "8f320b166c230da7",
-      "title": "El Fabril se lleva la victoria ante el UD Ourense tras un gran desempeño coral de la plantilla (0-2)",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/19/fabril-lleva-victoria-ante-ourense-tras-gran-desempeno-coral-plantilla-0-2/00031797713442321902427.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-19T21:16:00Z",
-      "kind": "article",
-      "summary": "Los de Manuel Pablo gozaron de las mejores ocasiones y del dominio de balón, logrando batir la portería de un gran Vizoso en los últimos…",
-      "thumbnailUrl": "img/news/ace3894fcd3f318d.webp",
       "tags": [
         "cantera",
         "partido"
