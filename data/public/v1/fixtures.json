@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T20:31:03Z",
+  "updatedAt": "2026-12-20T21:08:26Z",
   "season": "2026-27",
   "matches": [
     {
@@ -521,8 +521,8 @@
       "score": {
         "home": 0,
         "away": 1,
-        "halfTimeHome": null,
-        "halfTimeAway": null,
+        "halfTimeHome": 0,
+        "halfTimeAway": 1,
         "winner": "AWAY_TEAM"
       },
       "deporIsHome": true,
