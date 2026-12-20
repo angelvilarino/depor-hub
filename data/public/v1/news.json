@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:07:31Z",
+  "updatedAt": "2026-12-20T01:09:01Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "9509fab7960acf64",
+      "title": "Resumen del UD Ourense 0 - 2 Fabril",
+      "url": "https://youtube.com/watch?v=CZvSBM4cwaU",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-19T23:34:43Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i4.ytimg.com/vi/CZvSBM4cwaU/hqdefault.jpg",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "8f320b166c230da7",
       "title": "El Fabril se lleva la victoria ante el UD Ourense tras un gran desempeño coral de la plantilla (0-2)",
@@ -2187,20 +2202,6 @@
       "thumbnailUrl": null,
       "tags": [
         "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "3b4f66da85488e62",
-      "title": "Loureiro y Mella, dos caminos para ganarse a Hidalgo: \"Es el partido que mejor ha hecho conmigo\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-12/loureiro-y-mella-dos-caminos-para-ganarse-a-hidalgo-es-el-partido-que-mejor-ha-hecho-conmigo-896329.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-12T15:55:37Z",
-      "kind": "article",
-      "summary": "El entrenador blanquiazul elogió la capacidad del defensa para jugar \"al límite\" y destacó la versatilidad que le otorga el extremo",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/05/6b1450d82db29.JPG",
-      "tags": [
         "partido"
       ],
       "alsoIn": []
