@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T13:08:13Z",
+  "updatedAt": "2026-12-20T15:08:53Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "67411ff9a9996b20",
+      "title": "La salida de balón, el primer paso del Dépor para reencontrarse y dañar al Madrid",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-20/la-salida-de-balon-el-primer-paso-del-depor-para-reencontrarse-y-danar-al-madrid-897782.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-20T13:30:00Z",
+      "kind": "article",
+      "summary": "El Deportivo busca recuperar la fluidez de sus ataques desde área propia contra un equipo menos presionante que sus últimos rivales",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b26f8ef49064.r_d.1568-1090-0.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "f68d5cc3e544fa03",
       "title": "The last one before Christmas 🎄🔚 #dépor #fútbol #laliga",
@@ -2184,21 +2196,6 @@
           "publishedAt": "2026-12-12T13:55:26Z"
         }
       ]
-    },
-    {
-      "id": "790f25336ea5089c",
-      "title": "Rueda de prensa de Manuel Pablo tras el CD Mirandés 0 - 1 Fabril",
-      "url": "https://youtube.com/watch?v=CSEPvVZ5a_I",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-12T19:00:25Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i4.ytimg.com/vi/CSEPvVZ5a_I/hqdefault.jpg",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
     }
   ]
 }

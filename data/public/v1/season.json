@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T13:08:08Z",
+  "updatedAt": "2026-12-20T15:08:48Z",
   "season": "2026-27",
   "matchday": 23,
   "team": {
@@ -10,7 +10,7 @@
     "crestUrl": "https://crests.football-data.org/560.png"
   },
   "summary": {
-    "position": 12,
+    "position": 13,
     "points": 19,
     "played": 16,
     "won": 4,
@@ -188,19 +188,19 @@
     "summary": {
       "source": "football-data.org",
       "confidence": "verified",
-      "capturedAt": "2026-12-20T13:08:08Z",
+      "capturedAt": "2026-12-20T15:08:48Z",
       "url": null
     },
     "form": {
       "source": "football-data.org",
       "confidence": "verified",
-      "capturedAt": "2026-12-20T13:08:08Z",
+      "capturedAt": "2026-12-20T15:08:48Z",
       "url": null
     },
     "positionEvolution": {
       "source": "football-data.org (cálculo propio por jornada)",
       "confidence": "estimated",
-      "capturedAt": "2026-12-20T13:08:08Z",
+      "capturedAt": "2026-12-20T15:08:48Z",
       "url": null
     }
   }
