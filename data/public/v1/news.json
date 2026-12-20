@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T07:10:10Z",
+  "updatedAt": "2026-12-20T11:07:47Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "1d57234fec739588",
+      "title": "Deportivo de A Coruña - Real Madrid: horario, dónde ver hoy en TV y canal del partido de LaLiga EA Sports",
+      "url": "https://marca.com/futbol/primera-division/2026/12/20/deportivo-coruna-real-madrid-horario-donde-ver-hoy-tv-canal-partido-laliga-ea-sports.html",
+      "sourceId": "marca",
+      "publishedAt": "2026-12-20T09:56:46Z",
+      "kind": "article",
+      "summary": "Deportivo de A Coruña y Real Madrid se enfrentan hoy domingo 20 de diciembre a las 21:00 horas en el ABANCA-Riazor",
+      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/18/80178313780290.png",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "ad7d1a1e99ac9197",
       "title": "Lucas Noubi, el elegido por los lectores de Riazor.org como recambio de Giménez en el once inicial para recibir al Real Madrid",
@@ -2186,21 +2200,6 @@
       "tags": [
         "club",
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "5c5305a267bbd7ce",
-      "title": "El 1x1 del Mirandés-Fabril: Recital de Martín Ochoa",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-12/el-1x1-del-mirandes-fabril-recital-de-martin-ochoa-896356.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-12T18:36:28Z",
-      "kind": "article",
-      "summary": "El riojano dio una lección de cómo jugar de espaldas y coronó su exhibición con un remate de cabeza directo a la escuadra",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1d8594c64c0.r_d.396-396-0.jfif",
-      "tags": [
-        "cantera",
-        "opinion"
       ],
       "alsoIn": []
     }
