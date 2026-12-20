@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:30:47Z",
+  "updatedAt": "2026-12-20T20:10:46Z",
   "season": "2026-27",
   "matchday": 23,
   "table": [
@@ -31,11 +31,11 @@
         "tla": "RMA",
         "crestUrl": "https://crests.football-data.org/86.png"
       },
-      "played": 17,
+      "played": 18,
       "won": 13,
-      "draw": 1,
+      "draw": 2,
       "lost": 3,
-      "points": 40,
+      "points": 41,
       "goalsFor": 44,
       "goalsAgainst": 14,
       "goalDifference": 30,
@@ -240,11 +240,11 @@
         "tla": "DEP",
         "crestUrl": "https://crests.football-data.org/560.png"
       },
-      "played": 16,
+      "played": 17,
       "won": 4,
-      "draw": 7,
+      "draw": 8,
       "lost": 5,
-      "points": 19,
+      "points": 20,
       "goalsFor": 20,
       "goalsAgainst": 24,
       "goalDifference": -4,
