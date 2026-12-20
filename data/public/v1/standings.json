@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:08:17Z",
+  "updatedAt": "2026-12-20T19:30:47Z",
   "season": "2026-27",
   "matchday": 23,
   "table": [
@@ -291,6 +291,25 @@
     {
       "position": 16,
       "team": {
+        "id": 82,
+        "name": "Getafe CF",
+        "shortName": "Getafe",
+        "tla": "GET",
+        "crestUrl": "https://crests.football-data.org/82.png"
+      },
+      "played": 17,
+      "won": 4,
+      "draw": 4,
+      "lost": 9,
+      "points": 16,
+      "goalsFor": 9,
+      "goalsAgainst": 26,
+      "goalDifference": -17,
+      "form": null
+    },
+    {
+      "position": 17,
+      "team": {
         "id": 558,
         "name": "RC Celta de Vigo",
         "shortName": "Celta",
@@ -308,7 +327,7 @@
       "form": null
     },
     {
-      "position": 17,
+      "position": 18,
       "team": {
         "id": 88,
         "name": "Levante UD",
@@ -318,31 +337,12 @@
       },
       "played": 17,
       "won": 2,
-      "draw": 8,
-      "lost": 7,
-      "points": 14,
+      "draw": 7,
+      "lost": 8,
+      "points": 13,
       "goalsFor": 22,
-      "goalsAgainst": 30,
-      "goalDifference": -8,
-      "form": null
-    },
-    {
-      "position": 18,
-      "team": {
-        "id": 82,
-        "name": "Getafe CF",
-        "shortName": "Getafe",
-        "tla": "GET",
-        "crestUrl": "https://crests.football-data.org/82.png"
-      },
-      "played": 17,
-      "won": 3,
-      "draw": 5,
-      "lost": 9,
-      "points": 14,
-      "goalsFor": 8,
-      "goalsAgainst": 26,
-      "goalDifference": -18,
+      "goalsAgainst": 31,
+      "goalDifference": -9,
       "form": null
     },
     {
