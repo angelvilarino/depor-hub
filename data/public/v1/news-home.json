@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:08:30Z",
+  "updatedAt": "2026-12-20T23:09:21Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -8,6 +8,14 @@
       "kind": "video",
       "homepage": "https://www.youtube.com/@rcdeportivo",
       "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "riazor",
+      "name": "Riazor.org",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.riazor.org/",
+      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
     },
     {
       "id": "dxt-campeon",
@@ -28,76 +36,82 @@
   ],
   "stories": [
     {
-      "id": "16e751de8c084bec",
-      "title": "Deportivo-Real Madrid en directo | En juego la segunda parte en Riazor (0-1)",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-20/deportivo-real-madrid-en-directo-sigue-la-previa-minuto-a-minuto-y-resultado-de-todo-lo-que-ocurra-en-riazor-897856.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-20T18:53:11Z",
-      "kind": "article",
-      "summary": "El conjunto blanquiazul busca dar la sorpresa ante el equipo dirigido por José Mourinho",
-      "thumbnailUrl": "img/news/4abb4e6d0ad90ef3.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "ccbdee8a69254803",
-      "title": "A qué hora es el Deportivo - Real Madrid: horario, dónde ver hoy en TV y canal del partido de LaLiga EA Sports",
-      "url": "https://marca.com/futbol/primera-division/2026/12/20/que-hora-deportivo-real-madrid-horario-donde-ver-hoy-tv-canal-partido-laliga-ea-sports.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-12-20T18:18:43Z",
-      "kind": "article",
-      "summary": "Deportivo de A Coruña y Real Madrid se enfrentan hoy domingo 20 de diciembre a las 21:00 horas en el ABANCA-Riazor",
-      "thumbnailUrl": "img/news/c7b581e2ee88b73a.webp",
+      "id": "380cac52604a8951",
+      "title": "Comparecencia de Diego Villares tras el RC Deportivo 0 - 3 Real Madrid",
+      "url": "https://youtube.com/watch?v=AWDJ0_12_Zw",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-20T23:04:43Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/3fc427698dc07adf.webp",
       "tags": [
         "partido"
       ],
       "alsoIn": []
     },
     {
-      "id": "cfb43b6afb861cf5",
-      "title": "Los bomberos acuden a Riazor para asegurar parte de la cubierta antes del Dépor-Real Madrid",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-20/los-bomberos-acuden-a-riazor-para-asegurar-parte-de-la-cubierta-antes-del-depor-real-madrid-897840.html",
+      "id": "44d6c1f438328cb8",
+      "title": "Mourinho: \"Felicito al Dépor por la evolución que ha tenido en este último periodo, vuelve a ser otra vez un Súper Dépor\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-20/mourinho-felicito-al-depor-por-la-evolucion-que-ha-tenido-en-este-ultimo-periodo-vuelve-a-ser-otra-vez-un-super-depor-897927.html",
       "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-20T16:41:24Z",
+      "publishedAt": "2026-12-20T22:54:21Z",
       "kind": "article",
-      "summary": "El viento ya había causado desperfectos el sábado, con el desprendimiento de una de las planchas de Tribuna",
-      "thumbnailUrl": "img/news/d1c9cf8ac047e341.webp",
+      "summary": "El técnico del Real Madrid asegura que el resultado no refleja la dificultad que ha tenido el encuentro",
+      "thumbnailUrl": "img/news/8f8c4c29aa464d9c.webp",
       "tags": [],
       "alsoIn": []
     },
     {
-      "id": "67411ff9a9996b20",
-      "title": "La salida de balón, el primer paso del Dépor para reencontrarse y dañar al Madrid",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-20/la-salida-de-balon-el-primer-paso-del-depor-para-reencontrarse-y-danar-al-madrid-897782.html",
+      "id": "a038dc146ce8f12b",
+      "title": "El 1x1 del Dépor ante el Real Madrid: Loureiro y Bil destacan en una buena actuación grupal",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-20/el-1x1-del-depor-ante-el-real-madrid-loureiro-y-bil-destacan-en-una-buena-actuacion-grupal-897861.html",
       "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-20T13:30:00Z",
+      "publishedAt": "2026-12-20T22:36:54Z",
       "kind": "article",
-      "summary": "El Deportivo busca recuperar la fluidez de sus ataques desde área propia contra un equipo menos presionante que sus últimos rivales",
-      "thumbnailUrl": "img/news/6387438c1257d703.webp",
-      "tags": [],
+      "summary": "Quagliata también fue de los destacados en la banda izquierda",
+      "thumbnailUrl": "img/news/13f320d7748a75cc.webp",
+      "tags": [
+        "opinion"
+      ],
       "alsoIn": []
     },
     {
-      "id": "f68d5cc3e544fa03",
-      "title": "The last one before Christmas 🎄🔚 #dépor #fútbol #laliga",
-      "url": "https://youtube.com/shorts/QyUNwoqUwk4",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-20T11:43:42Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/067e7cd295c67ad3.webp",
-      "tags": [],
+      "id": "62105741fbb25df0",
+      "title": "Mourinho: «Son otra vez un Superdépor, les deseo lo mejor para 2027»",
+      "url": "https://riazor.org/mourinho-son-otra-vez-un-superdepor-les-deseo-lo-mejor-para-2027",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-20T22:34:26Z",
+      "kind": "article",
+      "summary": "José Mourinho, en rueda de prensa, alabó la evolución de un Deportivo al que le volvió a poner la etiqueta de Superdepor. La entrada…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
       "alsoIn": []
     },
     {
-      "id": "1d57234fec739588",
-      "title": "Deportivo de A Coruña - Real Madrid: horario, dónde ver hoy en TV y canal del partido de LaLiga EA Sports",
-      "url": "https://marca.com/futbol/primera-division/2026/12/20/deportivo-coruna-real-madrid-horario-donde-ver-hoy-tv-canal-partido-laliga-ea-sports.html",
+      "id": "866ec97ac7feebaf",
+      "title": "Villares: \"El segundo gol nos penaliza porque estábamos en el partido\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-20/villares-el-segundo-gol-nos-penaliza-porque-estabamos-en-el-partido-897926.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-20T22:09:47Z",
+      "kind": "article",
+      "summary": "El capitán del Deportivo dio valor a la actuación de los suyos pese a caer por 0-3 ante el Real Madrid",
+      "thumbnailUrl": "img/news/d440cafe79bf7702.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "a24f86319de36335",
+      "title": "Mbappé mantiene el ritmo del Madrid",
+      "url": "https://marca.com/futbol/primera-division/cronica/2026/12/20/mbappe-mantiene-ritmo-madrid.html",
       "sourceId": "marca",
-      "publishedAt": "2026-12-20T09:56:46Z",
+      "publishedAt": "2026-12-20T21:57:38Z",
       "kind": "article",
-      "summary": "Deportivo de A Coruña y Real Madrid se enfrentan hoy domingo 20 de diciembre a las 21:00 horas en el ABANCA-Riazor",
-      "thumbnailUrl": "img/news/c7b581e2ee88b73a.webp",
+      "summary": "El doblete de Kylian y las manos de Courtois sellan la victoria en Riazor ante un Dépor valiente que merece algún gol. Bellingham cierra…",
+      "thumbnailUrl": "img/news/e7ea0ef1ed472e0f.webp",
       "tags": [
         "partido"
       ],
