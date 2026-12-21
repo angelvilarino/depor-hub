@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-12-20T23:09:21Z",
+  "updatedAt": "2026-12-21T00:11:59Z",
   "sources": [
-    {
-      "id": "youtube-club",
-      "name": "RC Deportivo (YouTube)",
-      "group": "club",
-      "kind": "video",
-      "homepage": "https://www.youtube.com/@rcdeportivo",
-      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "id": "riazor",
-      "name": "Riazor.org",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.riazor.org/",
-      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
-    },
     {
       "id": "dxt-campeon",
       "name": "DXT Campeón",
@@ -26,92 +10,92 @@
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
     },
     {
-      "id": "marca",
-      "name": "Marca",
-      "group": "nacional",
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
       "kind": "article",
-      "homepage": "https://www.marca.com/futbol/deportivo.html",
-      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
     {
-      "id": "380cac52604a8951",
-      "title": "Comparecencia de Diego Villares tras el RC Deportivo 0 - 3 Real Madrid",
-      "url": "https://youtube.com/watch?v=AWDJ0_12_Zw",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-20T23:04:43Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/3fc427698dc07adf.webp",
+      "id": "67b035ede2b40431",
+      "title": "Diego Villares, tras caer ante el Real Madrid: «Nos vamos con mal sabor de boca; el 0-2 nos ha matado»",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/21/diego-villares-tras-caer-ante-real-madrid-vamos-mal-sabor-boca-0-2-matado/00031797810362226421950.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-21T00:03:00Z",
+      "kind": "article",
+      "summary": "El capitán del Dépor comenta la derrota ante el equipo blanco y valora positivamente el 2026 blanquiazul",
+      "thumbnailUrl": "img/news/3cb90d69f550b2cc.webp",
       "tags": [
         "partido"
       ],
       "alsoIn": []
     },
     {
-      "id": "44d6c1f438328cb8",
-      "title": "Mourinho: \"Felicito al Dépor por la evolución que ha tenido en este último periodo, vuelve a ser otra vez un Súper Dépor\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/rivales/2026-12-20/mourinho-felicito-al-depor-por-la-evolucion-que-ha-tenido-en-este-ultimo-periodo-vuelve-a-ser-otra-vez-un-super-depor-897927.html",
+      "id": "1e84eb4c13b61ba1",
+      "title": "Resto de la jornada | El sueño copero del Ural toca a su fin ante el Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/o-noso-futbol/2026-12-21/resto-de-la-jornada-el-sueno-copero-del-ural-toca-a-su-fin-ante-el-depor-897899.html",
       "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-20T22:54:21Z",
+      "publishedAt": "2026-12-20T23:59:02Z",
       "kind": "article",
-      "summary": "El técnico del Real Madrid asegura que el resultado no refleja la dificultad que ha tenido el encuentro",
-      "thumbnailUrl": "img/news/8f8c4c29aa464d9c.webp",
+      "summary": "Así les ha ido este domingo a los equipos coruñeses que compiten en División de Honor Juvenil, Preferente y Primera Futgal",
+      "thumbnailUrl": "img/news/77bea1e26adeb727.webp",
+      "tags": [
+        "partido",
+        "cantera"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "4e878e50c37f5028",
+      "title": "Hidalgo: «¿Dónde debería poner Mella la mano? Si fuese del otro lado, también habríamos pedido penalti»",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/21/hidalgodonde-deberia-poner-mella-mano-fuese-lado-habriamos-pedido-penalti/00031797810110606408774.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-20T23:44:03Z",
+      "kind": "article",
+      "summary": "«Hemos hecho una primera parte muy buena ante un equipo de talento y calidad, me voy satisfecho con el trabajo del Dépor», dice el técnico",
+      "thumbnailUrl": "img/news/186b37599f010d86.webp",
       "tags": [],
       "alsoIn": []
     },
     {
-      "id": "a038dc146ce8f12b",
-      "title": "El 1x1 del Dépor ante el Real Madrid: Loureiro y Bil destacan en una buena actuación grupal",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-20/el-1x1-del-depor-ante-el-real-madrid-loureiro-y-bil-destacan-en-una-buena-actuacion-grupal-897861.html",
+      "id": "a8c5576585cb1fe8",
+      "title": "Benassi confirma que habrá salidas en el mercado de invierno",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-21/benassi-confirma-que-habra-salidas-en-el-mercado-de-invierno-897939.html",
       "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-20T22:36:54Z",
+      "publishedAt": "2026-12-20T23:43:49Z",
       "kind": "article",
-      "summary": "Quagliata también fue de los destacados en la banda izquierda",
-      "thumbnailUrl": "img/news/13f320d7748a75cc.webp",
+      "summary": "El Dépor tiene todas las fichas cubiertas",
+      "thumbnailUrl": "img/news/6aafc6e39949adbe.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "2226d61a9f8c3096",
+      "title": "Abanca Riazor late como en las grandes citas",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/21/abanca-riazor-late-grandes-citas/00031797809461266380395.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-20T23:42:00Z",
+      "kind": "article",
+      "summary": "La afición blanquiazul se hizo sentir en los aledaños del estadio, horas antes de que iniciase un partido en el que empujó al Dépor hasta…",
+      "thumbnailUrl": "img/news/ae129657c4daad89.webp",
       "tags": [
-        "opinion"
+        "partido",
+        "aficion"
       ],
       "alsoIn": []
     },
     {
-      "id": "62105741fbb25df0",
-      "title": "Mourinho: «Son otra vez un Superdépor, les deseo lo mejor para 2027»",
-      "url": "https://riazor.org/mourinho-son-otra-vez-un-superdepor-les-deseo-lo-mejor-para-2027",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-20T22:34:26Z",
+      "id": "5dcef93e5271468e",
+      "title": "Loureiro enfría el doblete de Mbappé",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/21/loureiro-enfria-doblete-mbappe/00031797808793037663509.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-20T23:25:00Z",
       "kind": "article",
-      "summary": "José Mourinho, en rueda de prensa, alabó la evolución de un Deportivo al que le volvió a poner la etiqueta de Superdepor. La entrada…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "866ec97ac7feebaf",
-      "title": "Villares: \"El segundo gol nos penaliza porque estábamos en el partido\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-20/villares-el-segundo-gol-nos-penaliza-porque-estabamos-en-el-partido-897926.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-20T22:09:47Z",
-      "kind": "article",
-      "summary": "El capitán del Deportivo dio valor a la actuación de los suyos pese a caer por 0-3 ante el Real Madrid",
-      "thumbnailUrl": "img/news/d440cafe79bf7702.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a24f86319de36335",
-      "title": "Mbappé mantiene el ritmo del Madrid",
-      "url": "https://marca.com/futbol/primera-division/cronica/2026/12/20/mbappe-mantiene-ritmo-madrid.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-12-20T21:57:38Z",
-      "kind": "article",
-      "summary": "El doblete de Kylian y las manos de Courtois sellan la victoria en Riazor ante un Dépor valiente que merece algún gol. Bellingham cierra…",
-      "thumbnailUrl": "img/news/e7ea0ef1ed472e0f.webp",
+      "summary": "Otro par de errores graves en la cuenta del Dépor sabotearon la exhibición del soberbio central de A Silva, abaratando los goles del…",
+      "thumbnailUrl": "img/news/88c6957d0ebeaadc.webp",
       "tags": [
         "partido"
       ],
