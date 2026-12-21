@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:09:11Z",
+  "updatedAt": "2026-12-21T17:08:23Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -27,6 +27,32 @@
     }
   ],
   "stories": [
+    {
+      "id": "d1edce4103b114b7",
+      "title": "«El año que viene, Loureiro vs Mbappé»: lo que dejó el duelo que cantó el ascenso",
+      "url": "https://riazor.org/duelo-loureiro-mbappe-deportivo-real-madrid-riazor",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-21T16:00:11Z",
+      "kind": "article",
+      "summary": "Loureiro vs Mbappé en el Dépor 0-3 Real Madrid: tres acciones ganadas por el central, dos goles del francés y todos los datos del duelo…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "130bd8390f3c7c0a",
+      "title": "🖼️ Repartiendo recuerdos de sus etapas en el Dépor #RCDeportivo #Dépor #LaLigaEASports",
+      "url": "https://youtube.com/shorts/92g2ulNGs9s",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-21T15:32:26Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/ada26d4b72eed888.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "f437c0f2b10903d0",
       "title": "Búscate en Riazor: galería de la afición del Deportivo – Real Madrid",
@@ -88,34 +114,6 @@
       "thumbnailUrl": null,
       "tags": [
         "aficion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "f7281e83f0cf7ce4",
-      "title": "Orden y Talento #60 en directo | Así vimos el Dépor 0-3 Real Madrid",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-21/orden-y-talento-60-en-directo-asi-vimos-el-depor-0-3-real-madrid-897952.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-21T11:45:00Z",
-      "kind": "article",
-      "summary": "Jorge Lema y Xurxo Gómez analizan la derrota blanquiazul en el último partido de 2026",
-      "thumbnailUrl": "img/news/ffde71b163d1d0a6.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "b53045bd8eaca8b2",
-      "title": "Rueda de prensa de Antonio Hidalgo tras el RC Deportivo 0 - 3 Real Madrid",
-      "url": "https://youtube.com/watch?v=5flwCUD3A0k",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-21T11:39:39Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/305fd887f5b93e15.webp",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }

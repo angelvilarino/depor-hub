@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:09:11Z",
+  "updatedAt": "2026-12-21T17:08:23Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,32 @@
     }
   ],
   "stories": [
+    {
+      "id": "d1edce4103b114b7",
+      "title": "«El año que viene, Loureiro vs Mbappé»: lo que dejó el duelo que cantó el ascenso",
+      "url": "https://riazor.org/duelo-loureiro-mbappe-deportivo-real-madrid-riazor",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-21T16:00:11Z",
+      "kind": "article",
+      "summary": "Loureiro vs Mbappé en el Dépor 0-3 Real Madrid: tres acciones ganadas por el central, dos goles del francés y todos los datos del duelo…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "130bd8390f3c7c0a",
+      "title": "🖼️ Repartiendo recuerdos de sus etapas en el Dépor #RCDeportivo #Dépor #LaLigaEASports",
+      "url": "https://youtube.com/shorts/92g2ulNGs9s",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-21T15:32:26Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i2.ytimg.com/vi/92g2ulNGs9s/hqdefault.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "f437c0f2b10903d0",
       "title": "Búscate en Riazor: galería de la afición del Deportivo – Real Madrid",
@@ -2097,33 +2123,6 @@
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b2042bc2d863.r_d.1363-1258-0.jpg",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "4ea2bc7265ac7028",
-      "title": "Leo Román, el ‘quarterback’ fallido del Deportivo",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-14/leo-roman-el-quarterback-fallido-del-deportivo-896708.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-14T19:32:15Z",
-      "kind": "article",
-      "summary": "El portero fue el segundo jugador que más pases intentó, aunque 7 de cada 10 de sus envíos fueron largos y únicamente acertó en 4 ocasiones",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b2037adf0223.r_d.1499-1392-0.jpg",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "251dcce89501a654",
-      "title": "Son de Riazor #30 | ¿Qué pasó SIN NSONGO BIL? | Post Deportivo 1-1 Athletic",
-      "url": "https://riazor.org/son-de-riazor-30-que-paso-sin-nsongo-bil-deportivo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-14T19:15:42Z",
-      "kind": "article",
-      "summary": "Analizamos el fin de semana en clave blanquiazul: empate ante el Athletic Club en un partido marcado por el gran rendimiento de Nsongo…",
-      "thumbnailUrl": "https://www.riazor.org/wp-content/uploads/2026/12/son-de-riazor-deportivo-1-1-athletic-1600x900-1.jpg",
-      "tags": [
-        "partido",
-        "club"
       ],
       "alsoIn": []
     }
