@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T17:08:23Z",
+  "updatedAt": "2026-12-21T19:08:07Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -27,6 +27,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "1e6d878d6a63b835",
+      "title": "De la Sala Calvet a Nsongo Bil: la película del Dépor que Riazor Blues pintó a mano, al detalle",
+      "url": "https://riazor.org/sala-calvet-nsongo-bil-pelicula-depor-riazor-blues-pinto-mano",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-21T18:00:13Z",
+      "kind": "article",
+      "summary": "De la Sala Calvet al doblete de Nsongo Bil, pasando por el penalti de Djukic. Qué cuenta cada fotograma del tifo de Riazor Blues ante el…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "d1edce4103b114b7",
       "title": "«El año que viene, Loureiro vs Mbappé»: lo que dejó el duelo que cantó el ascenso",
@@ -98,20 +110,6 @@
       "kind": "article",
       "summary": "Los interesados podrán pedir máximo dos localidades por abonado hasta el miércoles 23 a las 18.00 horas",
       "thumbnailUrl": "img/news/3914cb373536fd74.webp",
-      "tags": [
-        "aficion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "81020457e41c5dbb",
-      "title": "Celta – Deportivo: dos días para reservar las entradas en grada visitante para el derbi",
-      "url": "https://riazor.org/celta-deportivo-dos-dias-reservar-entradas-derbi",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-21T12:42:13Z",
-      "kind": "article",
-      "summary": "El Dépor activa la prerreserva de entradas para la visita a Balaídos. Consulta precios, plazos, sorteo y cómo reservar las entradas para…",
-      "thumbnailUrl": null,
       "tags": [
         "aficion"
       ],
