@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T19:08:07Z",
+  "updatedAt": "2026-12-21T21:08:43Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -27,6 +27,34 @@
     }
   ],
   "stories": [
+    {
+      "id": "fba4e40772f5e644",
+      "title": "El Athletic-Dépor de octavos de Copa ya tiene fecha y hora",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-21/el-athletic-depor-de-octavos-de-copa-ya-tiene-fecha-y-hora-898103.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-21T19:30:25Z",
+      "kind": "article",
+      "summary": "Se disputará el 6 de enero, coincidiendo con la festividad del Día de Reyes",
+      "thumbnailUrl": "img/news/19b6d37831c17df9.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "78e63b45119978d7",
+      "title": "Son de Riazor #31 | El ¿’Superdépor’? dice adiós al 2026 | Post Deportivo 0-3 Real Madrid",
+      "url": "https://riazor.org/son-de-riazor-31-superdepor-dice-adios-2026",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-21T19:15:50Z",
+      "kind": "article",
+      "summary": "Analizamos el fin de semana en clave blanquiazul: el último partido de 2026 finalizó con derrota del Deportivo ante el Real Madrid. La…",
+      "thumbnailUrl": "img/news/14ea7c7768fbf354.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "1e6d878d6a63b835",
       "title": "De la Sala Calvet a Nsongo Bil: la película del Dépor que Riazor Blues pintó a mano, al detalle",
@@ -86,34 +114,6 @@
           "publishedAt": "2026-12-21T11:39:10Z"
         }
       ]
-    },
-    {
-      "id": "6196cb19cc642341",
-      "title": "Cinco apuntes del Dépor-Real Madrid: jugar sin complejos pero con fallos",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-21/cinco-apuntes-del-depor-real-madrid-jugar-sin-complejos-pero-con-fallos-897955.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-21T14:27:10Z",
-      "kind": "article",
-      "summary": "El Deportivo manejó bien el balón ante un rival que le dejó hacer y tuvo ocasiones, pero fue penalizado por sus fallos en área propia",
-      "thumbnailUrl": "img/news/0a5fd84765028993.webp",
-      "tags": [
-        "opinion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "f9c2351e01d8aeb9",
-      "title": "El Dépor abre el plazo de solicitud de 410 entradas para el derbi en Balaídos",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-21/el-depor-abre-el-plazo-de-solicitud-de-410-entradas-para-el-derbi-en-balaidos-897980.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-21T13:53:34Z",
-      "kind": "article",
-      "summary": "Los interesados podrán pedir máximo dos localidades por abonado hasta el miércoles 23 a las 18.00 horas",
-      "thumbnailUrl": "img/news/3914cb373536fd74.webp",
-      "tags": [
-        "aficion"
-      ],
-      "alsoIn": []
     }
   ]
 }

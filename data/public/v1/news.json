@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T19:08:07Z",
+  "updatedAt": "2026-12-21T21:08:43Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,34 @@
     }
   ],
   "stories": [
+    {
+      "id": "fba4e40772f5e644",
+      "title": "El Athletic-Dépor de octavos de Copa ya tiene fecha y hora",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-21/el-athletic-depor-de-octavos-de-copa-ya-tiene-fecha-y-hora-898103.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-21T19:30:25Z",
+      "kind": "article",
+      "summary": "Se disputará el 6 de enero, coincidiendo con la festividad del Día de Reyes",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b2002acd5e0c.r_d.1469-1164-0.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "78e63b45119978d7",
+      "title": "Son de Riazor #31 | El ¿’Superdépor’? dice adiós al 2026 | Post Deportivo 0-3 Real Madrid",
+      "url": "https://riazor.org/son-de-riazor-31-superdepor-dice-adios-2026",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-21T19:15:50Z",
+      "kind": "article",
+      "summary": "Analizamos el fin de semana en clave blanquiazul: el último partido de 2026 finalizó con derrota del Deportivo ante el Real Madrid. La…",
+      "thumbnailUrl": "https://www.riazor.org/wp-content/uploads/2026/12/son-de-riazor-deportivo-0-3-real-madrid-1600x900-1.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "1e6d878d6a63b835",
       "title": "De la Sala Calvet a Nsongo Bil: la película del Dépor que Riazor Blues pintó a mano, al detalle",
@@ -2092,36 +2120,6 @@
       "summary": "Antonio Hidalgo no cierra la puerta a movimientos durante el mes de enero",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/02/6b107b61d6384.r_d.1554-881-0.JPG",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "f422341666306fb6",
-      "title": "Galería de imágenes del Deportivo – Athletic: Empate agridulce en la mayor exhibición de Nsongo Bil",
-      "url": "https://riazor.org/imagenes-deportivo-athletic-empate-nsongo-bil",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-15T06:00:04Z",
-      "kind": "article",
-      "summary": "Repasamos en imágenes el empate entre Deportivo y Athletic Club. Nsongo Bil adelantó a los blanquiazules, pero los visitantes empataron a…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido",
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "1b6978344621929a",
-      "title": "Bil Nsongo, de soldado a coronel en doce meses",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-15/bil-nsongo-de-soldado-a-coronel-en-doce-meses-896680.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-15T04:00:00Z",
-      "kind": "article",
-      "summary": "Bil Nsongo firmó ante el Athletic Club su mejor partido en la élite un año después de su estreno con el primer equipo",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b20279eba357.r_d.1614-808-0.jpg",
-      "tags": [
-        "partido",
-        "club"
-      ],
       "alsoIn": []
     }
   ]
