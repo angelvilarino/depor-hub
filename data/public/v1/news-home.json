@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-21T03:11:54Z",
+  "updatedAt": "2026-12-21T07:11:41Z",
   "sources": [
+    {
+      "id": "riazor",
+      "name": "Riazor.org",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.riazor.org/",
+      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
+    },
     {
       "id": "dxt-campeon",
       "name": "DXT Campeón",
@@ -19,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "38c357bcd9a551b2",
+      "title": "Villares valora positivamente el 2026 del Deportivo: «Si echamos la vista un año atrás, todos lo firmaríamos»",
+      "url": "https://riazor.org/villares-2026-vista-ano-atras-todos-firmariamos",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-21T06:00:08Z",
+      "kind": "article",
+      "summary": "Diego Villares, en la zona mixta posterior a la derrota del Deportivo ante el Real Madrid, valoró positivamente el año 2026 en clave…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "67b035ede2b40431",
       "title": "Diego Villares, tras caer ante el Real Madrid: «Nos vamos con mal sabor de boca; el 0-2 nos ha matado»",
@@ -84,20 +106,6 @@
       "tags": [
         "partido",
         "aficion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "5dcef93e5271468e",
-      "title": "Loureiro enfría el doblete de Mbappé",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/21/loureiro-enfria-doblete-mbappe/00031797808793037663509.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-20T23:25:00Z",
-      "kind": "article",
-      "summary": "Otro par de errores graves en la cuenta del Dépor sabotearon la exhibición del soberbio central de A Silva, abaratando los goles del…",
-      "thumbnailUrl": "img/news/88c6957d0ebeaadc.webp",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }

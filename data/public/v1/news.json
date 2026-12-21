@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:11:54Z",
+  "updatedAt": "2026-12-21T07:11:41Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "38c357bcd9a551b2",
+      "title": "Villares valora positivamente el 2026 del Deportivo: «Si echamos la vista un año atrás, todos lo firmaríamos»",
+      "url": "https://riazor.org/villares-2026-vista-ano-atras-todos-firmariamos",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-21T06:00:08Z",
+      "kind": "article",
+      "summary": "Diego Villares, en la zona mixta posterior a la derrota del Deportivo ante el Real Madrid, valoró positivamente el año 2026 en clave…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "67b035ede2b40431",
       "title": "Diego Villares, tras caer ante el Real Madrid: «Nos vamos con mal sabor de boca; el 0-2 nos ha matado»",
@@ -2147,21 +2161,6 @@
           "publishedAt": "2026-12-13T13:53:22Z"
         }
       ]
-    },
-    {
-      "id": "030e4afd36649e35",
-      "title": "Rueda de prensa de Antonio Hidalgo tras el RC Deportivo 1 - 1 Athletic Club",
-      "url": "https://youtube.com/watch?v=A-AQBuBSSis",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-13T21:04:48Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i2.ytimg.com/vi/A-AQBuBSSis/hqdefault.jpg",
-      "tags": [
-        "partido",
-        "club"
-      ],
-      "alsoIn": []
     }
   ]
 }
