@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T07:11:41Z",
+  "updatedAt": "2026-12-21T11:08:31Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "b5a78699a27a5779",
+      "title": "Cedidos del Dépor: Los penaltis dejan a Gijselhart sin su segundo título con el Al Ain",
+      "url": "https://riazor.org/cedidos-depor-gijselhart-sin-segundo-titulo-al-ain",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-21T10:30:59Z",
+      "kind": "article",
+      "summary": "Repasamos la jornada de los cedidos del Deportivo: El Al Ain de Gijselhart perdió en la tanda de penaltis una Supercopa entre los…",
+      "thumbnailUrl": "img/news/21b9456361d0826c.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "38c357bcd9a551b2",
       "title": "Villares valora positivamente el 2026 del Deportivo: «Si echamos la vista un año atrás, todos lo firmaríamos»",
@@ -92,21 +106,6 @@
       "summary": "El Dépor tiene todas las fichas cubiertas",
       "thumbnailUrl": "img/news/6aafc6e39949adbe.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "2226d61a9f8c3096",
-      "title": "Abanca Riazor late como en las grandes citas",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/21/abanca-riazor-late-grandes-citas/00031797809461266380395.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-20T23:42:00Z",
-      "kind": "article",
-      "summary": "La afición blanquiazul se hizo sentir en los aledaños del estadio, horas antes de que iniciase un partido en el que empujó al Dépor hasta…",
-      "thumbnailUrl": "img/news/ae129657c4daad89.webp",
-      "tags": [
-        "partido",
-        "aficion"
-      ],
       "alsoIn": []
     }
   ]

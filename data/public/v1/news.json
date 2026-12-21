@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T07:11:41Z",
+  "updatedAt": "2026-12-21T11:08:31Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "b5a78699a27a5779",
+      "title": "Cedidos del Dépor: Los penaltis dejan a Gijselhart sin su segundo título con el Al Ain",
+      "url": "https://riazor.org/cedidos-depor-gijselhart-sin-segundo-titulo-al-ain",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-21T10:30:59Z",
+      "kind": "article",
+      "summary": "Repasamos la jornada de los cedidos del Deportivo: El Al Ain de Gijselhart perdió en la tanda de penaltis una Supercopa entre los…",
+      "thumbnailUrl": "https://www.riazor.org/wp-content/uploads/2026/12/al-sadd-vs-al-ain-1-1-4-2-pens-q.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "38c357bcd9a551b2",
       "title": "Villares valora positivamente el 2026 del Deportivo: «Si echamos la vista un año atrás, todos lo firmaríamos»",
@@ -2133,34 +2147,6 @@
         "partido"
       ],
       "alsoIn": []
-    },
-    {
-      "id": "141ff949aaae896d",
-      "title": "Resumen del RC Deportivo 1 - 1 Athletic Club",
-      "url": "https://youtube.com/watch?v=SMFVsNt_24Q",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-13T22:00:27Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i4.ytimg.com/vi/SMFVsNt_24Q/hqdefault.jpg",
-      "tags": [
-        "partido",
-        "club"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "riazor",
-          "title": "Deportivo 1-1 Athletic Club | Un gol en propia en el 86 frena al Dépor",
-          "url": "https://riazor.org/deportivo-athletic-club-en-directo",
-          "publishedAt": "2026-12-13T14:00:54Z"
-        },
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Deportivo-Athletic Club en directo | Segunda parte en juego en Riazor (1-0)",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/deportivo-athletic-club-en-directo-recibimiento-previa-y-minuto-a-minuto-de-la-jornada-16-de-laliga-ea-sports-896489.html",
-          "publishedAt": "2026-12-13T13:53:22Z"
-        }
-      ]
     }
   ]
 }
