@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T13:10:00Z",
+  "updatedAt": "2026-12-21T15:09:11Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -44,6 +44,56 @@
   ],
   "stories": [
     {
+      "id": "f437c0f2b10903d0",
+      "title": "Búscate en Riazor: galería de la afición del Deportivo – Real Madrid",
+      "url": "https://riazor.org/buscate-riazor-galeria-aficion-deportivo-madrid",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-21T14:30:13Z",
+      "kind": "article",
+      "summary": "¿Estuviste en Riazor? Búscate en la galería de la afición del Deportivo - Real Madrid (0-3), jornada 17 de LaLiga, con 31.846 espectadores…",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/21/6b290f0473269.jpg",
+      "tags": [
+        "aficion",
+        "partido"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "dxt-campeon",
+          "title": "Galería | Búscate en las gradas de Riazor durante el Dépor-Real Madrid",
+          "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-12-21/galeria-buscate-en-las-gradas-de-riazor-durante-el-depor-real-madrid-897960.html",
+          "publishedAt": "2026-12-21T11:39:10Z"
+        }
+      ]
+    },
+    {
+      "id": "6196cb19cc642341",
+      "title": "Cinco apuntes del Dépor-Real Madrid: jugar sin complejos pero con fallos",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-21/cinco-apuntes-del-depor-real-madrid-jugar-sin-complejos-pero-con-fallos-897955.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-21T14:27:10Z",
+      "kind": "article",
+      "summary": "El Deportivo manejó bien el balón ante un rival que le dejó hacer y tuvo ocasiones, pero fue penalizado por sus fallos en área propia",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/21/6b290b68b2dc0.jpeg",
+      "tags": [
+        "opinion"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "f9c2351e01d8aeb9",
+      "title": "El Dépor abre el plazo de solicitud de 410 entradas para el derbi en Balaídos",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-21/el-depor-abre-el-plazo-de-solicitud-de-410-entradas-para-el-derbi-en-balaidos-897980.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-21T13:53:34Z",
+      "kind": "article",
+      "summary": "Los interesados podrán pedir máximo dos localidades por abonado hasta el miércoles 23 a las 18.00 horas",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/21/6b29297ecd675.jpg",
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "81020457e41c5dbb",
       "title": "Celta – Deportivo: dos días para reservar las entradas en grada visitante para el derbi",
       "url": "https://riazor.org/celta-deportivo-dos-dias-reservar-entradas-derbi",
@@ -82,21 +132,6 @@
       "thumbnailUrl": "https://i2.ytimg.com/vi/5flwCUD3A0k/hqdefault.jpg",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "f437c0f2b10903d0",
-      "title": "Galería | Búscate en las gradas de Riazor durante el Dépor-Real Madrid",
-      "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-12-21/galeria-buscate-en-las-gradas-de-riazor-durante-el-depor-real-madrid-897960.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-21T11:39:10Z",
-      "kind": "article",
-      "summary": "Más de 30.000 personas se dieron cita en el estadio coruñés para el último encuentro de 2026",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/21/6b290f0473269.jpg",
-      "tags": [
-        "aficion",
-        "club"
       ],
       "alsoIn": []
     },
@@ -155,6 +190,18 @@
       "tags": [
         "partido"
       ],
+      "alsoIn": []
+    },
+    {
+      "id": "6d640d1d07c847e1",
+      "title": "El precio de no rozar la perfección ante el Real Madrid",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-21/el-precio-de-no-rozar-la-perfeccion-ante-el-real-madrid-897937.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-21T04:00:00Z",
+      "kind": "article",
+      "summary": "El Dépor recuperó la personalidad con balón, pero dos errores puntuales facilitaron el triunfo de un rival que no concede segundas…",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b28635da5138.r_d.1343-1837-0.jpg",
+      "tags": [],
       "alsoIn": []
     },
     {
@@ -2077,67 +2124,6 @@
       "tags": [
         "partido",
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "cf21198727b8d9cb",
-      "title": "Nsongo Bil, el rey león: las notas del Deportivo – Athletic Club",
-      "url": "https://riazor.org/nsongo-bil-re-leon-notas-deportivo-athletic-club",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-14T18:00:19Z",
-      "kind": "article",
-      "summary": "Estas son las notas de los jugadores y el cuerpo técnico blanquiazul en el Deportivo - Athletic de la jornada 16 de LaLiga EA Sports. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "opinion",
-        "club"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "la-voz",
-          "title": "Bil Nsongo, el más listo de la clase ante el Athletic Club",
-          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/13/bil-nsongo-listo-clase-ante-athletic-club/00031797189173071516279.htm",
-          "publishedAt": "2026-12-13T19:17:00Z"
-        },
-        {
-          "sourceId": "dxt-campeon",
-          "title": "El 1x1 del Dépor ante el Athletic: Para león, Bil Nsongo",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/el-1x1-del-depor-ante-el-athletic-para-leon-bil-nsongo-896505.html",
-          "publishedAt": "2026-12-13T17:49:47Z"
-        },
-        {
-          "sourceId": "la-voz",
-          "title": "El «1x1» del Deportivo en el empate ante el Athletic",
-          "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/13/1x1-deportivo-empate-ante-athletic/00031797183248543664511.htm",
-          "publishedAt": "2026-12-13T17:36:00Z"
-        }
-      ]
-    },
-    {
-      "id": "7f62924585944745",
-      "title": "El Deportivo pierde a José María Giménez para la visita del Real Madrid a Riazor",
-      "url": "https://riazor.org/deportivo-pierde-gimenez-visita-real-madrid-riazor",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-14T15:59:25Z",
-      "kind": "article",
-      "summary": "José María Giménez no podrá jugar el Deportivo - Real Madrid por sanción. El uruguayo vio su quinta amarilla de la temporada ante el…",
-      "thumbnailUrl": null,
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "584761195a74f3e4",
-      "title": "Así fue el empate del Dépor ABANCA en Logroño (VÍDEO)",
-      "url": "https://riazor.org/asi-fue-el-empate-del-depor-abanca-en-logrono-video",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-14T14:11:46Z",
-      "kind": "article",
-      "summary": "El Dépor ABANCA empató (2-2) ante el Logroño United en la última jornada del año de Liga F. Paula Hernández y Marisa anotaron los tantos…",
-      "thumbnailUrl": "https://www.riazor.org/wp-content/uploads/2026/12/resumen-del-logrono-united-2-2-d.jpg",
-      "tags": [
-        "cantera",
-        "partido"
       ],
       "alsoIn": []
     }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T13:10:00Z",
+  "updatedAt": "2026-12-21T15:09:11Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -27,6 +27,56 @@
     }
   ],
   "stories": [
+    {
+      "id": "f437c0f2b10903d0",
+      "title": "Búscate en Riazor: galería de la afición del Deportivo – Real Madrid",
+      "url": "https://riazor.org/buscate-riazor-galeria-aficion-deportivo-madrid",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-21T14:30:13Z",
+      "kind": "article",
+      "summary": "¿Estuviste en Riazor? Búscate en la galería de la afición del Deportivo - Real Madrid (0-3), jornada 17 de LaLiga, con 31.846 espectadores…",
+      "thumbnailUrl": "img/news/653627e44247bbbf.webp",
+      "tags": [
+        "aficion",
+        "partido"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "dxt-campeon",
+          "title": "Galería | Búscate en las gradas de Riazor durante el Dépor-Real Madrid",
+          "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-12-21/galeria-buscate-en-las-gradas-de-riazor-durante-el-depor-real-madrid-897960.html",
+          "publishedAt": "2026-12-21T11:39:10Z"
+        }
+      ]
+    },
+    {
+      "id": "6196cb19cc642341",
+      "title": "Cinco apuntes del Dépor-Real Madrid: jugar sin complejos pero con fallos",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-21/cinco-apuntes-del-depor-real-madrid-jugar-sin-complejos-pero-con-fallos-897955.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-21T14:27:10Z",
+      "kind": "article",
+      "summary": "El Deportivo manejó bien el balón ante un rival que le dejó hacer y tuvo ocasiones, pero fue penalizado por sus fallos en área propia",
+      "thumbnailUrl": "img/news/0a5fd84765028993.webp",
+      "tags": [
+        "opinion"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "f9c2351e01d8aeb9",
+      "title": "El Dépor abre el plazo de solicitud de 410 entradas para el derbi en Balaídos",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-21/el-depor-abre-el-plazo-de-solicitud-de-410-entradas-para-el-derbi-en-balaidos-897980.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-21T13:53:34Z",
+      "kind": "article",
+      "summary": "Los interesados podrán pedir máximo dos localidades por abonado hasta el miércoles 23 a las 18.00 horas",
+      "thumbnailUrl": "img/news/3914cb373536fd74.webp",
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "81020457e41c5dbb",
       "title": "Celta – Deportivo: dos días para reservar las entradas en grada visitante para el derbi",
@@ -64,50 +114,6 @@
       "kind": "video",
       "summary": null,
       "thumbnailUrl": "img/news/305fd887f5b93e15.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "f437c0f2b10903d0",
-      "title": "Galería | Búscate en las gradas de Riazor durante el Dépor-Real Madrid",
-      "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-12-21/galeria-buscate-en-las-gradas-de-riazor-durante-el-depor-real-madrid-897960.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-21T11:39:10Z",
-      "kind": "article",
-      "summary": "Más de 30.000 personas se dieron cita en el estadio coruñés para el último encuentro de 2026",
-      "thumbnailUrl": "img/news/653627e44247bbbf.webp",
-      "tags": [
-        "aficion",
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "c731c1987ad7c3bd",
-      "title": "El Juvenil A del Dépor se medirá al Leganés en la primera ronda de la Copa del Rey",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-21/el-juvenil-a-del-depor-se-medira-al-leganes-en-la-primera-ronda-de-la-copa-del-rey-897958.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-21T11:38:28Z",
-      "kind": "article",
-      "summary": "La eliminatoria se disputará en Abegondo el fin de semana del 17 de enero",
-      "thumbnailUrl": "img/news/ce7ef75a8ede9590.webp",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "b5a78699a27a5779",
-      "title": "Cedidos del Dépor: Los penaltis dejan a Gijselhart sin su segundo título con el Al Ain",
-      "url": "https://riazor.org/cedidos-depor-gijselhart-sin-segundo-titulo-al-ain",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-21T10:30:59Z",
-      "kind": "article",
-      "summary": "Repasamos la jornada de los cedidos del Deportivo: El Al Ain de Gijselhart perdió en la tanda de penaltis una Supercopa entre los…",
-      "thumbnailUrl": "img/news/21b9456361d0826c.webp",
       "tags": [
         "partido"
       ],
