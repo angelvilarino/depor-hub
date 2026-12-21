@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:11:59Z",
+  "updatedAt": "2026-12-21T03:11:54Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -293,6 +293,20 @@
           "publishedAt": "2026-12-20T21:53:00Z"
         }
       ]
+    },
+    {
+      "id": "d1615e9f831ac380",
+      "title": "Deportivo 0–3 Real Madrid, en directo | Mbappé y Bellingham conquistan Riazor",
+      "url": "https://riazor.org/deportivo-real-madrid-en-directo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-20T18:30:02Z",
+      "kind": "article",
+      "summary": "El Deportivo perdió 0-3 ante el Real Madrid en la decimoséptima jornada de Liga en Riazor. Goles, alineaciones, cambios y el minuto a…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
     },
     {
       "id": "ccbdee8a69254803",
@@ -2146,21 +2160,6 @@
       "tags": [
         "partido",
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a17e260c035590b5",
-      "title": "Resumen del Logroño United 2 - 2 Dépor ABANCA",
-      "url": "https://youtube.com/watch?v=c3W2WxB4MUg",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-13T20:16:22Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i4.ytimg.com/vi/c3W2WxB4MUg/hqdefault.jpg",
-      "tags": [
-        "cantera",
-        "partido"
       ],
       "alsoIn": []
     }
