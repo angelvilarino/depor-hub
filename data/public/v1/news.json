@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:08:31Z",
+  "updatedAt": "2026-12-21T13:10:00Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,92 @@
     }
   ],
   "stories": [
+    {
+      "id": "81020457e41c5dbb",
+      "title": "Celta – Deportivo: dos días para reservar las entradas en grada visitante para el derbi",
+      "url": "https://riazor.org/celta-deportivo-dos-dias-reservar-entradas-derbi",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-21T12:42:13Z",
+      "kind": "article",
+      "summary": "El Dépor activa la prerreserva de entradas para la visita a Balaídos. Consulta precios, plazos, sorteo y cómo reservar las entradas para…",
+      "thumbnailUrl": null,
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "f7281e83f0cf7ce4",
+      "title": "Orden y Talento #60 en directo | Así vimos el Dépor 0-3 Real Madrid",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-21/orden-y-talento-60-en-directo-asi-vimos-el-depor-0-3-real-madrid-897952.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-21T11:45:00Z",
+      "kind": "article",
+      "summary": "Jorge Lema y Xurxo Gómez analizan la derrota blanquiazul en el último partido de 2026",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/21/6b2908124c3fb.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "b53045bd8eaca8b2",
+      "title": "Rueda de prensa de Antonio Hidalgo tras el RC Deportivo 0 - 3 Real Madrid",
+      "url": "https://youtube.com/watch?v=5flwCUD3A0k",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-21T11:39:39Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i2.ytimg.com/vi/5flwCUD3A0k/hqdefault.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "f437c0f2b10903d0",
+      "title": "Galería | Búscate en las gradas de Riazor durante el Dépor-Real Madrid",
+      "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-12-21/galeria-buscate-en-las-gradas-de-riazor-durante-el-depor-real-madrid-897960.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-21T11:39:10Z",
+      "kind": "article",
+      "summary": "Más de 30.000 personas se dieron cita en el estadio coruñés para el último encuentro de 2026",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/21/6b290f0473269.jpg",
+      "tags": [
+        "aficion",
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "c731c1987ad7c3bd",
+      "title": "El Juvenil A del Dépor se medirá al Leganés en la primera ronda de la Copa del Rey",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-21/el-juvenil-a-del-depor-se-medira-al-leganes-en-la-primera-ronda-de-la-copa-del-rey-897958.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-21T11:38:28Z",
+      "kind": "article",
+      "summary": "La eliminatoria se disputará en Abegondo el fin de semana del 17 de enero",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b290ef14f0b0.r_d.1249-1198-0.jpg",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "18da533f4ea95d79",
+      "title": "DÉPOR vs Real Madrid en DIRECTO | Dépor Live by Sotelo",
+      "url": "https://youtube.com/watch?v=4mZqtZLY1XE",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-21T11:02:39Z",
+      "kind": "video",
+      "summary": "Vive en directo el partido entre el Dépor y el Real Madrid perteneciente a la jornada 17 de LaLiga.",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/4mZqtZLY1XE/hqdefault.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "b5a78699a27a5779",
       "title": "Cedidos del Dépor: Los penaltis dejan a Gijselhart sin su segundo título con el Al Ain",
@@ -303,22 +389,22 @@
     },
     {
       "id": "16e751de8c084bec",
-      "title": "Así fue | Buena imagen del Dépor, que cae ante el Real Madrid (0-3)",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-20/deportivo-real-madrid-en-directo-sigue-la-previa-minuto-a-minuto-y-resultado-de-todo-lo-que-ocurra-en-riazor-897856.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-20T18:53:11Z",
+      "title": "Así te contamos la derrota del Dépor ante el Madrid (0-3)",
+      "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/12/20/directo-deportivo-real-madrid/01071797782291088596822.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-20T21:53:00Z",
       "kind": "article",
-      "summary": "El conjunto blanquiazul busca dar la sorpresa ante el equipo dirigido por José Mourinho",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/20/6b28408681562.r_d.1488-1050-0.jpeg",
+      "summary": "Dos goles de Mbappé y uno de Bellingham decantan un partido en el que los coruñeses presentaron batalla",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/x1BHDUcVug-8w1XnNHWrMWLhjUQ=/768x/2026/12/20/00121797798241421248811/Foto/i_20261220_211708004.jpg",
       "tags": [
         "partido"
       ],
       "alsoIn": [
         {
-          "sourceId": "la-voz",
-          "title": "Así te contamos la derrota del Dépor ante el Madrid (0-3)",
-          "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/12/20/directo-deportivo-real-madrid/01071797782291088596822.htm",
-          "publishedAt": "2026-12-20T21:53:00Z"
+          "sourceId": "dxt-campeon",
+          "title": "Así fue | Buena imagen del Dépor, que cae ante el Real Madrid (0-3)",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-20/deportivo-real-madrid-en-directo-sigue-la-previa-minuto-a-minuto-y-resultado-de-todo-lo-que-ocurra-en-riazor-897856.html",
+          "publishedAt": "2026-12-20T18:53:11Z"
         }
       ]
     },
@@ -883,20 +969,6 @@
       "summary": "Riazor.org sortea una entrada para el Deportivo - Real Madrid del domingo 20. Participar es gratis y el plazo acaba el sábado 19 a las…",
       "thumbnailUrl": null,
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "18da533f4ea95d79",
-      "title": "DÉPOR vs Real Madrid en DIRECTO | Dépor Live by Sotelo",
-      "url": "https://youtube.com/watch?v=4mZqtZLY1XE",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-18T17:53:17Z",
-      "kind": "video",
-      "summary": "Vive en directo el partido entre el Dépor y el Real Madrid perteneciente a la jornada 17 de LaLiga.",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/4mZqtZLY1XE/hqdefault.jpg",
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     },
     {
@@ -2065,85 +2137,6 @@
       "thumbnailUrl": "https://www.riazor.org/wp-content/uploads/2026/12/resumen-del-logrono-united-2-2-d.jpg",
       "tags": [
         "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "3d23befc8b4d0cb0",
-      "title": "Directo | Orden y Talento #59: Así vimos el Dépor 1-1 Athletic",
-      "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/podcast/2026-12-14/directo-orden-y-talento-59-asi-vimos-el-depor-1-1-athletic-896632.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-14T12:55:27Z",
-      "kind": "article",
-      "summary": "Lucía Dávila, Bea Arrizado, Xurxo Gómez y Jorge Lema analizan desde las 14.00 horas el empate blanquiazul en Riazor",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/14/6b1fe7317580c.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "127826c4b91a8287",
-      "title": "El Dépor ya sabe ponerse por delante en Riazor: le falta sostenerlo desde el minuto 76",
-      "url": "https://riazor.org/depor-sabe-ponerse-delante-riazor-falta-sostenerlo-minuto-76",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-14T11:55:10Z",
-      "kind": "article",
-      "summary": "El Deportivo ha perdido ocho puntos tras ir ganando en Liga, seis en Riazor. Los tres empates en casa llegaron con goles en el 76, el 82 y…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "5b16ccfc13ffbd2a",
-      "title": "Búscate en Riazor: galería de la afición del Deportivo – Athletic",
-      "url": "https://riazor.org/aficion-riazor-buscate-galeria-deportivo-athletic-club",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-14T10:00:07Z",
-      "kind": "article",
-      "summary": "¿Estuviste en Riazor? Búscate en la galería de la afición del Deportivo - Athletic Club (1-1), jornada 16 de LaLiga, con 29.450…",
-      "thumbnailUrl": null,
-      "tags": [
-        "aficion",
-        "partido"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Búscate en nuestra galería con todas las imágenes del Dépor-Athletic en Riazor",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-13/buscate-en-nuestra-galeria-con-todas-las-imagenes-del-depor-athletic-en-riazor-896578.html",
-          "publishedAt": "2026-12-13T20:27:28Z"
-        }
-      ]
-    },
-    {
-      "id": "406747ac3724f2c4",
-      "title": "Cinco apuntes del Dépor-Athletic: sin salida ni amenaza",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-14/cinco-apuntes-del-depor-athletic-sin-salida-ni-amenaza-896618.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-14T09:53:26Z",
-      "kind": "article",
-      "summary": "El equipo blanquiazul cedió el empate después de acabar hundido en su área y con apenas tres toques en la de Unai Simon durante los 90…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b1fb44d080ef.r_d.1557-957-0.jpg",
-      "tags": [
-        "opinion",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "ce5f0e236fbe9a5d",
-      "title": "Alti y su duelo con Nico Williams: «Contento con lo individual, estos partidos sirven para coger confianza»",
-      "url": "https://riazor.org/alti-nico-williams-contento-individual-confianza",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-14T06:00:52Z",
-      "kind": "article",
-      "summary": "Adrià Altimira, en zona mixta, valoró positivamente su partido, pero se mostró apenado por el momento y la forma en la que llegó el empate…",
-      "thumbnailUrl": null,
-      "tags": [
         "partido"
       ],
       "alsoIn": []
