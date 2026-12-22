@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-22T05:10:25Z",
+  "updatedAt": "2026-12-22T09:10:23Z",
   "sources": [
-    {
-      "id": "youtube-club",
-      "name": "RC Deportivo (YouTube)",
-      "group": "club",
-      "kind": "video",
-      "homepage": "https://www.youtube.com/@rcdeportivo",
-      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -27,6 +19,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "bddee566b7675b38",
+      "title": "Káiser Loureiro: las notas del Deportivo – Real Madrid",
+      "url": "https://riazor.org/kaiser-loureiro-notas-deportivo-real-madrid",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-22T08:00:47Z",
+      "kind": "article",
+      "summary": "Estas son las notas de los jugadores y el cuerpo técnico blanquiazul en el Deportivo - Real Madrid de la jornada 17 de LaLiga EA Sports…",
+      "thumbnailUrl": null,
+      "tags": [
+        "opinion",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "e3de5231bf154a42",
       "title": "Riazor, el mejor aliado del Dépor en Primera",
@@ -93,18 +100,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "130bd8390f3c7c0a",
-      "title": "🖼️ Repartiendo recuerdos de sus etapas en el Dépor #RCDeportivo #Dépor #LaLigaEASports",
-      "url": "https://youtube.com/shorts/92g2ulNGs9s",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-21T15:32:26Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/ada26d4b72eed888.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]

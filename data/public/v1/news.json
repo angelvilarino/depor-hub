@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T05:10:25Z",
+  "updatedAt": "2026-12-22T09:10:23Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "bddee566b7675b38",
+      "title": "Káiser Loureiro: las notas del Deportivo – Real Madrid",
+      "url": "https://riazor.org/kaiser-loureiro-notas-deportivo-real-madrid",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-22T08:00:47Z",
+      "kind": "article",
+      "summary": "Estas son las notas de los jugadores y el cuerpo técnico blanquiazul en el Deportivo - Real Madrid de la jornada 17 de LaLiga EA Sports…",
+      "thumbnailUrl": null,
+      "tags": [
+        "opinion",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "e3de5231bf154a42",
       "title": "Riazor, el mejor aliado del Dépor en Primera",
@@ -2117,18 +2132,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "564e1ddfb5dc3b71",
-      "title": "Antonio Hidalgo: \"Vamos a sufrir muchísimo en Anduva, habrá que ir al límite\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-15/antonio-hidalgo-vamos-a-sufrir-muchisimo-en-anduva-habra-que-ir-al-limite-896806.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-15T09:08:36Z",
-      "kind": "article",
-      "summary": "El técnico reconoce ilusión con la visita del Dépor al Mirandés y no piensa todavía en el Madrid",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/21/6b01b579290da.JPG",
-      "tags": [],
       "alsoIn": []
     }
   ]
