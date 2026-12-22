@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T21:08:24Z",
+  "updatedAt": "2026-12-22T23:08:25Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "8aec755454501c90",
+      "title": "El Concello lleva a junta de gobierno el nuevo convenio del Estadio de Riazor con el Deportivo",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/22/concello-lleva-junta-gobierno-nuevo-convenio-estadio-riazor-deportivo/00031797979399729178763.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-22T22:50:00Z",
+      "kind": "article",
+      "summary": "«Un dos principios fundamentais do acordo é compatibilizar a estabilidade e a capacidade de desenvolvemento que se lle ofrece ao Deportivo…",
+      "thumbnailUrl": "img/news/f4f1a1967ffcefd8.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "fa1f753d04437edb",
       "title": "Cinco escenas de un Fabril en evolución",
@@ -92,21 +106,6 @@
       "tags": [
         "aficion",
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "59b987bb756d3e60",
-      "title": "«El Dépor demostró que sabe manejar la pelota con criterio y que tiene futbolistas para ello»: las claves de Manu Sánchez tras el Deportivo – Real Madrid",
-      "url": "https://riazor.org/claves-manu-sanchez-deportivo-real-madrid",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-22T17:30:35Z",
-      "kind": "article",
-      "summary": "El extécnico del Dépor ABANCA analiza las claves de la derrota del Deportivo ante el Real Madrid y hace balance del año 2026. La entrada…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera",
-        "partido"
       ],
       "alsoIn": []
     }
