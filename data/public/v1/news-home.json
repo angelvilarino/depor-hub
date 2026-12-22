@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T17:08:22Z",
+  "updatedAt": "2026-12-22T19:08:09Z",
   "sources": [
     {
       "id": "riazor",
@@ -28,6 +28,63 @@
   ],
   "stories": [
     {
+      "id": "e3ffd4bba38ca6ca",
+      "title": "Las bajas merman al Athletic a 15 días de la Copa: Prados, Gerenabarrena y Galarreta, lesionados",
+      "url": "https://riazor.org/bajas-athletic-copa-prados-gerenabarrena-galarreta",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-22T19:00:59Z",
+      "kind": "article",
+      "summary": "El conjunto vasco pierde a tres de sus futbolistas de una tacada y Terzic no podrá contar con ellos en el partido ante el Dépor del 6 de…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido",
+        "lesiones"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "a537f3b0d6da587a",
+      "title": "Comas y Barcia encabezan una operación salida que puede ir más allá",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-22/comas-y-barcia-encabezan-una-operacion-salida-que-puede-ir-mas-alla-898237.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-22T18:36:27Z",
+      "kind": "article",
+      "summary": "Benassi confirmó la necesidad de liberar espacio y el Dépor podría aprovechar para los movimientos para dar dorsal del primer equipo a Bil…",
+      "thumbnailUrl": "img/news/cafddd8305af8b00.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "8ae5c00ac17cb4c1",
+      "title": "Abanca Riazor, de récord ante el Madrid: su mejor asistencia de los últimos 12 años",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/22/abanca-riazor-record-ante-madrid-registra-mejor-asistencia-ultimos-12-anos/00031797963752080424488.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-22T18:31:00Z",
+      "kind": "article",
+      "summary": "Los 31.846 aficionados que acudieron al estadio el domingo protagonizaron la mayor entrada desde el 2014, cuando el Dépor comenzó a…",
+      "thumbnailUrl": "img/news/6b346c4bf7d4d462.webp",
+      "tags": [
+        "aficion",
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "59b987bb756d3e60",
+      "title": "«El Dépor demostró que sabe manejar la pelota con criterio y que tiene futbolistas para ello»: las claves de Manu Sánchez tras el Deportivo – Real Madrid",
+      "url": "https://riazor.org/claves-manu-sanchez-deportivo-real-madrid",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-22T17:30:35Z",
+      "kind": "article",
+      "summary": "El extécnico del Dépor ABANCA analiza las claves de la derrota del Deportivo ante el Real Madrid y hace balance del año 2026. La entrada…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "34b02a9585180eab",
       "title": "Plaga de lesiones en la medular del Athletic a dos semanas de la visita del Dépor en Copa",
       "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-22/plaga-de-lesiones-en-la-medular-del-athletic-a-dos-semanas-de-la-visita-del-depor-en-copa-898254.html",
@@ -53,59 +110,6 @@
       "thumbnailUrl": "img/news/bd20d01c67690bba.webp",
       "tags": [
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "65cfc98e4dbf52f5",
-      "title": "‘Dépor, Voa’ se estrenará este fin de semana en cines de A Coruña, Santiago y Cee",
-      "url": "https://riazor.org/depor-voa-estrenara-cines-a-coruna-santiago-cee",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-22T13:30:56Z",
-      "kind": "article",
-      "summary": "'Dépor, voa' -el documental del Deportivo- llega este fin de semana a los cines de A Coruña, Santiago de Compostela y Cee. La entrada…",
-      "thumbnailUrl": null,
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "e7775d1390b0fe81",
-      "title": "El Dépor-Rayo ya tiene horario confirmado y las entradas están a la venta",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-22/el-depor-rayo-ya-tiene-horario-y-las-entradas-estan-a-la-venta-898229.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-22T13:19:00Z",
-      "kind": "article",
-      "summary": "El encuentro se disputará el sábado 9 de enero a las 16.15 horas en Riazor",
-      "thumbnailUrl": "img/news/e670e77040f27063.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "bddee566b7675b38",
-      "title": "Káiser Loureiro: las notas del Deportivo – Real Madrid",
-      "url": "https://riazor.org/kaiser-loureiro-notas-deportivo-real-madrid",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-22T08:00:47Z",
-      "kind": "article",
-      "summary": "Estas son las notas de los jugadores y el cuerpo técnico blanquiazul en el Deportivo - Real Madrid de la jornada 17 de LaLiga EA Sports…",
-      "thumbnailUrl": null,
-      "tags": [
-        "opinion",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "e3de5231bf154a42",
-      "title": "Riazor, el mejor aliado del Dépor en Primera",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-22/riazor-el-mejor-aliado-del-depor-en-primera-898149.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-22T04:00:00Z",
-      "kind": "article",
-      "summary": "El equipo coruñés es octavo en porcentaje de ocupación de sus gradas y noveno en afluencia",
-      "thumbnailUrl": "img/news/28c66eba72919e9f.webp",
-      "tags": [
-        "aficion"
       ],
       "alsoIn": []
     }
