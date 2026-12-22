@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T09:10:23Z",
+  "updatedAt": "2026-12-22T15:09:27Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,30 @@
     }
   ],
   "stories": [
+    {
+      "id": "65cfc98e4dbf52f5",
+      "title": "‘Dépor, Voa’ se estrenará este fin de semana en cines de A Coruña, Santiago y Cee",
+      "url": "https://riazor.org/depor-voa-estrenara-cines-a-coruna-santiago-cee",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-22T13:30:56Z",
+      "kind": "article",
+      "summary": "'Dépor, voa' -el documental del Deportivo- llega este fin de semana a los cines de A Coruña, Santiago de Compostela y Cee. La entrada…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "e7775d1390b0fe81",
+      "title": "El Dépor-Rayo ya tiene horario confirmado y las entradas están a la venta",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-22/el-depor-rayo-ya-tiene-horario-y-las-entradas-estan-a-la-venta-898229.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-22T13:19:00Z",
+      "kind": "article",
+      "summary": "El encuentro se disputará el sábado 9 de enero a las 16.15 horas en Riazor",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a6ec08187e.r_d.1483-1510-0.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "bddee566b7675b38",
       "title": "Káiser Loureiro: las notas del Deportivo – Real Madrid",
@@ -2104,32 +2128,6 @@
       "thumbnailUrl": null,
       "tags": [
         "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "4b73d5be76535d87",
-      "title": "Riazor.org sortea un mes de su Patreon en la semana del Dépor – Real Madrid",
-      "url": "https://riazor.org/riazor-org-sortea-un-mes-de-su-patreon-en-la-semana-del-depor-real-madrid",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-15T11:10:38Z",
-      "kind": "article",
-      "summary": "Riazor.org sortea un mes gratis en su Patreon. Deja tu nombre y tu correo antes del domingo 20 de diciembre a las 20:00. Qué incluye y…",
-      "thumbnailUrl": null,
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "44d0d53d0a2487c5",
-      "title": "Rueda de prensa de Antonio Hidalgo previa al CD Mirandés - RC Deportivo",
-      "url": "https://youtube.com/watch?v=3a5FQREpnxQ",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-15T09:42:24Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i4.ytimg.com/vi/3a5FQREpnxQ/hqdefault.jpg",
-      "tags": [
         "partido"
       ],
       "alsoIn": []

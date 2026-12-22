@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T09:10:23Z",
+  "updatedAt": "2026-12-22T15:09:27Z",
   "sources": [
     {
       "id": "riazor",
@@ -19,6 +19,30 @@
     }
   ],
   "stories": [
+    {
+      "id": "65cfc98e4dbf52f5",
+      "title": "‘Dépor, Voa’ se estrenará este fin de semana en cines de A Coruña, Santiago y Cee",
+      "url": "https://riazor.org/depor-voa-estrenara-cines-a-coruna-santiago-cee",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-22T13:30:56Z",
+      "kind": "article",
+      "summary": "'Dépor, voa' -el documental del Deportivo- llega este fin de semana a los cines de A Coruña, Santiago de Compostela y Cee. La entrada…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "e7775d1390b0fe81",
+      "title": "El Dépor-Rayo ya tiene horario confirmado y las entradas están a la venta",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-22/el-depor-rayo-ya-tiene-horario-y-las-entradas-estan-a-la-venta-898229.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-22T13:19:00Z",
+      "kind": "article",
+      "summary": "El encuentro se disputará el sábado 9 de enero a las 16.15 horas en Riazor",
+      "thumbnailUrl": "img/news/e670e77040f27063.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "bddee566b7675b38",
       "title": "Káiser Loureiro: las notas del Deportivo – Real Madrid",
@@ -71,32 +95,6 @@
       "kind": "article",
       "summary": "Analizamos el fin de semana en clave blanquiazul: el último partido de 2026 finalizó con derrota del Deportivo ante el Real Madrid. La…",
       "thumbnailUrl": "img/news/14ea7c7768fbf354.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "1e6d878d6a63b835",
-      "title": "De la Sala Calvet a Nsongo Bil: la película del Dépor que Riazor Blues pintó a mano, al detalle",
-      "url": "https://riazor.org/sala-calvet-nsongo-bil-pelicula-depor-riazor-blues-pinto-mano",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-21T18:00:13Z",
-      "kind": "article",
-      "summary": "De la Sala Calvet al doblete de Nsongo Bil, pasando por el penalti de Djukic. Qué cuenta cada fotograma del tifo de Riazor Blues ante el…",
-      "thumbnailUrl": null,
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "d1edce4103b114b7",
-      "title": "«El año que viene, Loureiro vs Mbappé»: lo que dejó el duelo que cantó el ascenso",
-      "url": "https://riazor.org/duelo-loureiro-mbappe-deportivo-real-madrid-riazor",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-21T16:00:11Z",
-      "kind": "article",
-      "summary": "Loureiro vs Mbappé en el Dépor 0-3 Real Madrid: tres acciones ganadas por el central, dos goles del francés y todos los datos del duelo…",
-      "thumbnailUrl": null,
       "tags": [
         "partido"
       ],
