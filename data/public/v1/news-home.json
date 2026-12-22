@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:09:27Z",
+  "updatedAt": "2026-12-22T17:08:22Z",
   "sources": [
     {
       "id": "riazor",
@@ -16,9 +16,46 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+    },
+    {
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "34b02a9585180eab",
+      "title": "Plaga de lesiones en la medular del Athletic a dos semanas de la visita del Dépor en Copa",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-22/plaga-de-lesiones-en-la-medular-del-athletic-a-dos-semanas-de-la-visita-del-depor-en-copa-898254.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-22T16:02:15Z",
+      "kind": "article",
+      "summary": "Beñat Prados se perderá la eliminatoria tras romperse el cruzado por segunda vez, mientras que Gerenabarrena y Galarreta apuran sus…",
+      "thumbnailUrl": "img/news/311eed08a8a64518.webp",
+      "tags": [
+        "lesiones",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "3273ce5bcea9b7f8",
+      "title": "El Athletic Club, rival copero del Dépor, pierde a Beñat Prados para toda la temporada",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/22/athletic-club-rival-copero-depor-pierde-benat-prados-temporada/00031797954272901522325.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-22T15:57:00Z",
+      "kind": "article",
+      "summary": "El centrocampista se rompió ante el Betis el ligamento cruzado anterior de la rodilla derecha; Gerenabarrena y Ruiz de Galarreta también…",
+      "thumbnailUrl": "img/news/bd20d01c67690bba.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "65cfc98e4dbf52f5",
       "title": "‘Dépor, Voa’ se estrenará este fin de semana en cines de A Coruña, Santiago y Cee",
@@ -69,34 +106,6 @@
       "thumbnailUrl": "img/news/28c66eba72919e9f.webp",
       "tags": [
         "aficion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "fba4e40772f5e644",
-      "title": "El Athletic-Dépor de octavos de Copa ya tiene fecha y hora",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-21/el-athletic-depor-de-octavos-de-copa-ya-tiene-fecha-y-hora-898103.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-21T19:30:25Z",
-      "kind": "article",
-      "summary": "Se disputará el 6 de enero, coincidiendo con la festividad del Día de Reyes",
-      "thumbnailUrl": "img/news/19b6d37831c17df9.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "78e63b45119978d7",
-      "title": "Son de Riazor #31 | El ¿’Superdépor’? dice adiós al 2026 | Post Deportivo 0-3 Real Madrid",
-      "url": "https://riazor.org/son-de-riazor-31-superdepor-dice-adios-2026",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-21T19:15:50Z",
-      "kind": "article",
-      "summary": "Analizamos el fin de semana en clave blanquiazul: el último partido de 2026 finalizó con derrota del Deportivo ante el Real Madrid. La…",
-      "thumbnailUrl": "img/news/14ea7c7768fbf354.webp",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
