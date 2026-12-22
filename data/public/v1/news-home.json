@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:08:43Z",
+  "updatedAt": "2026-12-22T05:10:25Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "e3de5231bf154a42",
+      "title": "Riazor, el mejor aliado del Dépor en Primera",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-22/riazor-el-mejor-aliado-del-depor-en-primera-898149.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-22T04:00:00Z",
+      "kind": "article",
+      "summary": "El equipo coruñés es octavo en porcentaje de ocupación de sus gradas y noveno en afluencia",
+      "thumbnailUrl": "img/news/28c66eba72919e9f.webp",
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "fba4e40772f5e644",
       "title": "El Athletic-Dépor de octavos de Copa ya tiene fecha y hora",
@@ -92,28 +106,6 @@
       "thumbnailUrl": "img/news/ada26d4b72eed888.webp",
       "tags": [],
       "alsoIn": []
-    },
-    {
-      "id": "f437c0f2b10903d0",
-      "title": "Búscate en Riazor: galería de la afición del Deportivo – Real Madrid",
-      "url": "https://riazor.org/buscate-riazor-galeria-aficion-deportivo-madrid",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-21T14:30:13Z",
-      "kind": "article",
-      "summary": "¿Estuviste en Riazor? Búscate en la galería de la afición del Deportivo - Real Madrid (0-3), jornada 17 de LaLiga, con 31.846 espectadores…",
-      "thumbnailUrl": "img/news/653627e44247bbbf.webp",
-      "tags": [
-        "aficion",
-        "partido"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Galería | Búscate en las gradas de Riazor durante el Dépor-Real Madrid",
-          "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-12-21/galeria-buscate-en-las-gradas-de-riazor-durante-el-depor-real-madrid-897960.html",
-          "publishedAt": "2026-12-21T11:39:10Z"
-        }
-      ]
     }
   ]
 }

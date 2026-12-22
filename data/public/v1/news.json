@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:08:43Z",
+  "updatedAt": "2026-12-22T05:10:25Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "e3de5231bf154a42",
+      "title": "Riazor, el mejor aliado del Dépor en Primera",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-22/riazor-el-mejor-aliado-del-depor-en-primera-898149.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-22T04:00:00Z",
+      "kind": "article",
+      "summary": "El equipo coruñés es octavo en porcentaje de ocupación de sus gradas y noveno en afluencia",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/21/6b299923630e7.jpg",
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "fba4e40772f5e644",
       "title": "El Athletic-Dépor de octavos de Copa ya tiene fecha y hora",
@@ -451,12 +465,19 @@
       "sourceId": "youtube-club",
       "publishedAt": "2026-12-20T22:20:36Z",
       "kind": "video",
-      "summary": null,
+      "summary": "Después de un mes malo de juego, el Deportivo elevó su nivel en ataque y en defensa para reencontrar su mejor juego",
       "thumbnailUrl": "https://i2.ytimg.com/vi/qWPW7ulj6lw/hqdefault.jpg",
       "tags": [
         "partido"
       ],
-      "alsoIn": []
+      "alsoIn": [
+        {
+          "sourceId": "dxt-campeon",
+          "title": "Cuando uno más uno no son dos para el Dépor: los datos que no reflejó el 0-3 ante el Real Madrid",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-22/cuando-uno-mas-uno-no-son-dos-para-el-depor-los-datos-que-no-reflejo-el-0-3-ante-el-real-madrid-898056.html",
+          "publishedAt": "2026-12-22T04:00:00Z"
+        }
+      ]
     },
     {
       "id": "866ec97ac7feebaf",
@@ -2107,18 +2128,6 @@
       "kind": "article",
       "summary": "El técnico reconoce ilusión con la visita del Dépor al Mirandés y no piensa todavía en el Madrid",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/11/21/6b01b579290da.JPG",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "a2a50a1ebdb0371b",
-      "title": "El Dépor ya prepara el mercado de invierno: \"La prioridad son las salidas, luego ya veremos\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-15/el-depor-ya-prepara-el-mercado-de-invierno-la-prioridad-son-las-salidas-luego-ya-veremos-896808.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-15T08:58:24Z",
-      "kind": "article",
-      "summary": "Antonio Hidalgo no cierra la puerta a movimientos durante el mes de enero",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/02/6b107b61d6384.r_d.1554-881-0.JPG",
       "tags": [],
       "alsoIn": []
     }
