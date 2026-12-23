@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:10:01Z",
+  "updatedAt": "2026-12-23T13:09:29Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "1157538bd8ad5f6f",
+      "title": "De A Coruña a Brasil: el viaje inverso de Pablo López",
+      "url": "https://lavozdegalicia.es/noticia/deportes/2026/12/17/coruna-brasil-viaje-inverso-pablo-lopez/00031797504302299349706.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-23T12:00:00Z",
+      "kind": "article",
+      "summary": "Admirador de muchos brasileños que triunfaron en el Dépor, el exfabrilista y ayudante de Seedorf prospera en el Corinthians",
+      "thumbnailUrl": "img/news/45c2930b9df4af3c.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "0a7e634d505f1b9f",
       "title": "A la venta las entradas para el Deportivo – Rayo, primer partido de 2027 en Riazor",
@@ -96,18 +108,6 @@
       "tags": [
         "cantera"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "4ef6107e8d7500eb",
-      "title": "En vídeo | ¿Por qué el juego del Dépor mejoró contra el Real Madrid?",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-22/en-video-por-que-el-juego-del-depor-mejoro-contra-el-real-madrid-898236.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-22T19:40:39Z",
-      "kind": "article",
-      "summary": "Le pasamos la lupa al último encuentro del año del equipo blanquiazul",
-      "thumbnailUrl": "img/news/5e4c54b131e049e3.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
