@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:08:20Z",
+  "updatedAt": "2026-12-23T19:08:20Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,30 @@
     }
   ],
   "stories": [
+    {
+      "id": "c8e46739eacc72dd",
+      "title": "Iago Aspas pide calma antes del derbi: \"Hay que tener tranquilidad, ya hemos superado momentos mucho más difíciles\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-23/iago-aspas-pide-calma-antes-del-derbi-hay-que-tener-tranquilidad-ya-hemos-superado-momentos-mucho-mas-dificiles-898487.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-23T18:20:18Z",
+      "kind": "article",
+      "summary": "El capitán celeste, que será baja ante el Dépor, reclama unión para abandonar la mala dinámica",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/02/19/yn3qz8go0mltu31ro.r_d.1419-486-0.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "39ccb46ec8bb2c6e",
+      "title": "Las negociaciones de Benassi, conocer a los jugadores y otros de los «grandes atractivos» de ‘Dépor Voa’",
+      "url": "https://riazor.org/negociaciones-benassi-conocer-jugadores-depor-voa",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-23T18:15:42Z",
+      "kind": "article",
+      "summary": "Álvaro Pérez Becerra, productor de 'Dépor, voa', y Manu Sainz, director de Comunicación del Deportivo, hablaron del documental antes de su…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "2da9875303435199",
       "title": "Los cinco momentazos de 'Dépor, Voa': \"Si hacemos top 8, me vacías un extintor encima\"",
@@ -317,7 +341,7 @@
     },
     {
       "id": "e7775d1390b0fe81",
-      "title": "El Dépor-Rayo ya tiene horario confirmado y las entradas están a la venta",
+      "title": "El Dépor-Rayo ya tiene horario y las entradas están a la venta",
       "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-22/el-depor-rayo-ya-tiene-horario-y-las-entradas-estan-a-la-venta-898229.html",
       "sourceId": "dxt-campeon",
       "publishedAt": "2026-12-22T13:19:00Z",
@@ -2113,34 +2137,6 @@
       "thumbnailUrl": "https://cflvdg.avoz.es/sc/gxYanINEsIBU6rLva_WVBYXJRpU=/768x/2026/12/16/00121797441662130927204/Foto/efe_20260914_180303420.jpg",
       "tags": [
         "aficion",
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "caab3e59bd47f878",
-      "title": "El Real Madrid pierde a una pieza importante de su defensa para visitar Riazor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/el-real-madrid-pierde-a-una-pieza-importante-de-su-defensa-para-visitar-riazor-897096.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-16T17:03:43Z",
-      "kind": "article",
-      "summary": "Dean Huijsen sufre un esguince en el ligamento lateral externo de la rodilla derecha",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b22c3879e202.r_d.1337-553-0.jpg",
-      "tags": [
-        "lesiones"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "3e12e04d88c51227",
-      "title": "El Dépor-Rayo que estrenará 2027 en Riazor ya tiene fecha y hora",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/el-depor-rayo-que-estrenara-2027-en-riazor-ya-tiene-fecha-y-hora-897081.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-16T16:35:52Z",
-      "kind": "article",
-      "summary": "El equipo blanquiazul regresará a su estadio el próximo sábado 9 de enero",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/24/6b0563133e3f4.r_d.1478-1065-0.jpg",
-      "tags": [
         "club"
       ],
       "alsoIn": []

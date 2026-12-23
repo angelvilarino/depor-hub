@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:08:20Z",
+  "updatedAt": "2026-12-23T19:08:20Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,30 @@
     }
   ],
   "stories": [
+    {
+      "id": "c8e46739eacc72dd",
+      "title": "Iago Aspas pide calma antes del derbi: \"Hay que tener tranquilidad, ya hemos superado momentos mucho más difíciles\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-23/iago-aspas-pide-calma-antes-del-derbi-hay-que-tener-tranquilidad-ya-hemos-superado-momentos-mucho-mas-dificiles-898487.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-23T18:20:18Z",
+      "kind": "article",
+      "summary": "El capitán celeste, que será baja ante el Dépor, reclama unión para abandonar la mala dinámica",
+      "thumbnailUrl": "img/news/59727598bdda17a7.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "39ccb46ec8bb2c6e",
+      "title": "Las negociaciones de Benassi, conocer a los jugadores y otros de los «grandes atractivos» de ‘Dépor Voa’",
+      "url": "https://riazor.org/negociaciones-benassi-conocer-jugadores-depor-voa",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-23T18:15:42Z",
+      "kind": "article",
+      "summary": "Álvaro Pérez Becerra, productor de 'Dépor, voa', y Manu Sainz, director de Comunicación del Deportivo, hablaron del documental antes de su…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "2da9875303435199",
       "title": "Los cinco momentazos de 'Dépor, Voa': \"Si hacemos top 8, me vacías un extintor encima\"",
@@ -80,33 +104,6 @@
         "fichajes",
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "2bde6b294c721103",
-      "title": "En vídeo | El tráiler de 'Dépor, Voa' el documental del ascenso",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-23/en-video-el-trailer-de-depor-voa-el-documental-del-ascenso-898426.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-23T13:19:26Z",
-      "kind": "article",
-      "summary": "El club presentó el 'insider', que se estrenará el sábado 26",
-      "thumbnailUrl": "img/news/ec82f085aa454d9d.webp",
-      "tags": [
-        "partido",
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "1157538bd8ad5f6f",
-      "title": "De A Coruña a Brasil: el viaje inverso de Pablo López",
-      "url": "https://lavozdegalicia.es/noticia/deportes/2026/12/17/coruna-brasil-viaje-inverso-pablo-lopez/00031797504302299349706.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-23T12:00:00Z",
-      "kind": "article",
-      "summary": "Admirador de muchos brasileños que triunfaron en el Dépor, el exfabrilista y ayudante de Seedorf prospera en el Corinthians",
-      "thumbnailUrl": "img/news/45c2930b9df4af3c.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
