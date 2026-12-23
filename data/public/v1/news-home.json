@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:08:49Z",
+  "updatedAt": "2026-12-23T17:08:20Z",
   "sources": [
     {
       "id": "riazor",
@@ -28,6 +28,34 @@
   ],
   "stories": [
     {
+      "id": "2da9875303435199",
+      "title": "Los cinco momentazos de 'Dépor, Voa': \"Si hacemos top 8, me vacías un extintor encima\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-23/los-cinco-momentazos-de-depor-voa-si-hacemos-top-8-me-vacias-un-extintor-encima-898424.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-23T15:09:34Z",
+      "kind": "article",
+      "summary": "El documental del Deportivo, que se estrenará este sábado en cines, ofrece una mirada inédita a la intimidad del club",
+      "thumbnailUrl": "img/news/e6d7f75a968b474c.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "ef93cf6fa8f4ab29",
+      "title": "El Deportivo se cuela en Vigo antes del derbi",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-23/el-deportivo-se-cuela-en-vigo-antes-del-derbi-898433.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-23T15:02:59Z",
+      "kind": "article",
+      "summary": "‘Dépor Voa’ también se estrenará en los cines de la ciudad olívica, donde el club ya ha desplegado su campaña promocional a pocos días de…",
+      "thumbnailUrl": "img/news/a69a2994c7297db8.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "fc127643cebe95a6",
       "title": "‘Dépor, voa’: así es el documental del Deportivo",
       "url": "https://riazor.org/depor-voa-asi-es-el-documental-del-deportivo",
@@ -41,15 +69,16 @@
     },
     {
       "id": "227d646493fa64c6",
-      "title": "El documental «Dépor, voa» desgrana el regreso blanquiazul a Primera División",
+      "title": "De la fiesta en Pucela a la llegada de Auba: los detalles de «Dépor, voa»",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/23/depor-voa/00031798028541203584643.htm",
       "sourceId": "la-voz",
       "publishedAt": "2026-12-23T13:26:00Z",
       "kind": "article",
-      "summary": "La pasada temporada y el reciente mercado de fichajes protagonizan una producción dividida en dos capítulos",
+      "summary": "La visión de Mella en el ascenso a Primera, los fichajes estivales y las sensaciones de Yeremay, principales focos del documental",
       "thumbnailUrl": "img/news/13852ae3dbf1487f.webp",
       "tags": [
-        "fichajes"
+        "fichajes",
+        "partido"
       ],
       "alsoIn": []
     },
@@ -78,35 +107,6 @@
       "summary": "Admirador de muchos brasileños que triunfaron en el Dépor, el exfabrilista y ayudante de Seedorf prospera en el Corinthians",
       "thumbnailUrl": "img/news/45c2930b9df4af3c.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "0a7e634d505f1b9f",
-      "title": "A la venta las entradas para el Deportivo – Rayo, primer partido de 2027 en Riazor",
-      "url": "https://riazor.org/venta-entradas-deportivo-rayo-primer-2027-riazor",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-23T06:00:43Z",
-      "kind": "article",
-      "summary": "El encuentro se disputa en el estadio de Riazor el sábado 9 de enero a las 16:15 horas. Los precios de las entradas oscilan entre 40 y 70…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido",
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "87db174b1707c64d",
-      "title": "Tops & flops (I) | Mejores y peores partidos del Dépor en 2026",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-23/tops-flops-i-mejores-y-peores-partidos-del-depor-en-898266.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-23T04:00:00Z",
-      "kind": "article",
-      "summary": "Un repaso al año del salto de categoría del equipo coruñés a través de sus exhibiciones y sus días para olvidar",
-      "thumbnailUrl": "img/news/814d2d0138eb515d.webp",
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     }
   ]

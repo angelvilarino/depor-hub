@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:08:49Z",
+  "updatedAt": "2026-12-23T17:08:20Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -44,6 +44,34 @@
   ],
   "stories": [
     {
+      "id": "2da9875303435199",
+      "title": "Los cinco momentazos de 'Dépor, Voa': \"Si hacemos top 8, me vacías un extintor encima\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-23/los-cinco-momentazos-de-depor-voa-si-hacemos-top-8-me-vacias-un-extintor-encima-898424.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-23T15:09:34Z",
+      "kind": "article",
+      "summary": "El documental del Deportivo, que se estrenará este sábado en cines, ofrece una mirada inédita a la intimidad del club",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2bced677014.r_d.879-211-0.jpeg",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "ef93cf6fa8f4ab29",
+      "title": "El Deportivo se cuela en Vigo antes del derbi",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-23/el-deportivo-se-cuela-en-vigo-antes-del-derbi-898433.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-23T15:02:59Z",
+      "kind": "article",
+      "summary": "‘Dépor Voa’ también se estrenará en los cines de la ciudad olívica, donde el club ya ha desplegado su campaña promocional a pocos días de…",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/23/6b2bd8cf2e8ae.jfif",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "fc127643cebe95a6",
       "title": "‘Dépor, voa’: así es el documental del Deportivo",
       "url": "https://riazor.org/depor-voa-asi-es-el-documental-del-deportivo",
@@ -57,15 +85,16 @@
     },
     {
       "id": "227d646493fa64c6",
-      "title": "El documental «Dépor, voa» desgrana el regreso blanquiazul a Primera División",
+      "title": "De la fiesta en Pucela a la llegada de Auba: los detalles de «Dépor, voa»",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/23/depor-voa/00031798028541203584643.htm",
       "sourceId": "la-voz",
       "publishedAt": "2026-12-23T13:26:00Z",
       "kind": "article",
-      "summary": "La pasada temporada y el reciente mercado de fichajes protagonizan una producción dividida en dos capítulos",
+      "summary": "La visión de Mella en el ascenso a Primera, los fichajes estivales y las sensaciones de Yeremay, principales focos del documental",
       "thumbnailUrl": "https://cflvdg.avoz.es/sc/V5rk8QIaKOqfyXs8F0I85l5BXUo=/768x/2026/12/23/00121798032182022594336/Foto/j_20261223_133642001.jpg",
       "tags": [
-        "fichajes"
+        "fichajes",
+        "partido"
       ],
       "alsoIn": []
     },
@@ -2113,33 +2142,6 @@
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/24/6b0563133e3f4.r_d.1478-1065-0.jpg",
       "tags": [
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "e144c8434c28f32b",
-      "title": "En vídeo | La rata que asustó a los jugadores del Athletic en el banquillo de Riazor: \"Cógela tú, que eres portero\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/en-video-la-rata-que-asusto-a-los-jugadores-del-athletic-en-el-banquillo-de-riazor-cogela-tu-que-eres-portero-897082.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-16T16:31:35Z",
-      "kind": "article",
-      "summary": "Esta situación dejó varias anécdotas cómicas entre los futbolistas de ambos equipos",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b22ba134081b.r_d.1464-860-0.jpg",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "527acab1d4c3260d",
-      "title": "Martín Ochoa regresa al campo en el que marcó cuatro días atrás",
-      "url": "https://riazor.org/martin-ochoa-regresa-campo-marco-cuatro-dias-atras",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-16T15:32:02Z",
-      "kind": "article",
-      "summary": "Martín Ochoa marcó el sábado en Anduva con el Fabril y entrena con el primer equipo antes de la Copa. Su trayectoria y lo que dijo Hidalgo…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera",
-        "partido"
       ],
       "alsoIn": []
     }
