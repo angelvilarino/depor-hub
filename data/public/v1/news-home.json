@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:08:25Z",
+  "updatedAt": "2026-12-23T05:09:57Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,34 @@
     }
   ],
   "stories": [
+    {
+      "id": "87db174b1707c64d",
+      "title": "Tops & flops (I) | Mejores y peores partidos del Dépor en 2026",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-23/tops-flops-i-mejores-y-peores-partidos-del-depor-en-898266.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-23T04:00:00Z",
+      "kind": "article",
+      "summary": "Un repaso al año del salto de categoría del equipo coruñés a través de sus exhibiciones y sus días para olvidar",
+      "thumbnailUrl": "img/news/814d2d0138eb515d.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "52be33991a253c8a",
+      "title": "El Dépor se convierte en amo y señor de la tierra media",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-23/depor-covierte-amo-senor-tierra-media-898383.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-23T04:00:00Z",
+      "kind": "article",
+      "summary": "El equipo coruñés se va al parón con seis puntos sobre el descenso y a ocho de Europa",
+      "thumbnailUrl": "img/news/780bc878a2aaf378.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "8aec755454501c90",
       "title": "El Concello lleva a junta de gobierno el nuevo convenio del Estadio de Riazor con el Deportivo",
@@ -79,33 +107,6 @@
       "tags": [
         "partido",
         "lesiones"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a537f3b0d6da587a",
-      "title": "Comas y Barcia encabezan una operación salida que puede ir más allá",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-22/comas-y-barcia-encabezan-una-operacion-salida-que-puede-ir-mas-alla-898237.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-22T18:36:27Z",
-      "kind": "article",
-      "summary": "Benassi confirmó la necesidad de liberar espacio y el Dépor podría aprovechar para los movimientos para dar dorsal del primer equipo a Bil…",
-      "thumbnailUrl": "img/news/cafddd8305af8b00.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "8ae5c00ac17cb4c1",
-      "title": "Abanca Riazor, de récord ante el Madrid: su mejor asistencia de los últimos 12 años",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/22/abanca-riazor-record-ante-madrid-registra-mejor-asistencia-ultimos-12-anos/00031797963752080424488.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-22T18:31:00Z",
-      "kind": "article",
-      "summary": "Los 31.846 aficionados que acudieron al estadio el domingo protagonizaron la mayor entrada desde el 2014, cuando el Dépor comenzó a…",
-      "thumbnailUrl": "img/news/6b346c4bf7d4d462.webp",
-      "tags": [
-        "aficion",
-        "club"
       ],
       "alsoIn": []
     }
