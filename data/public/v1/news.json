@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:09:29Z",
+  "updatedAt": "2026-12-23T15:08:49Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,47 @@
     }
   ],
   "stories": [
+    {
+      "id": "fc127643cebe95a6",
+      "title": "‘Dépor, voa’: así es el documental del Deportivo",
+      "url": "https://riazor.org/depor-voa-asi-es-el-documental-del-deportivo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-23T13:30:32Z",
+      "kind": "article",
+      "summary": "El Deportivo estrena su documental 'Dépor, voa' este sábado. Te contamos cómo es y los objetivos del Deportivo antes de su estreno. La…",
+      "thumbnailUrl": "https://www.riazor.org/wp-content/uploads/2026/12/depor-voa-trailer-oficial.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "227d646493fa64c6",
+      "title": "El documental «Dépor, voa» desgrana el regreso blanquiazul a Primera División",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/23/depor-voa/00031798028541203584643.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-23T13:26:00Z",
+      "kind": "article",
+      "summary": "La pasada temporada y el reciente mercado de fichajes protagonizan una producción dividida en dos capítulos",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/V5rk8QIaKOqfyXs8F0I85l5BXUo=/768x/2026/12/23/00121798032182022594336/Foto/j_20261223_133642001.jpg",
+      "tags": [
+        "fichajes"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "2bde6b294c721103",
+      "title": "En vídeo | El tráiler de 'Dépor, Voa' el documental del ascenso",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-23/en-video-el-trailer-de-depor-voa-el-documental-del-ascenso-898426.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-23T13:19:26Z",
+      "kind": "article",
+      "summary": "El club presentó el 'insider', que se estrenará el sábado 26",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/23/6b2bca400e1f7.jpg",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "1157538bd8ad5f6f",
       "title": "De A Coruña a Brasil: el viaje inverso de Pablo López",
@@ -2098,48 +2139,6 @@
       "thumbnailUrl": null,
       "tags": [
         "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "0ae1eb8c893aa440",
-      "title": "Zaka, Luismi, Ferllo y Yeremay; segundas oportunidades ante un Mirandés de grandes recuerdos",
-      "url": "https://riazor.org/zaka-luismi-ferllo-yeremay-oportunidades-mirandes",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-16T10:00:20Z",
-      "kind": "article",
-      "summary": "Las rotaciones de la Copa sitúan a Zaka, Luismi, Ferllo o Yeremay como candidatos al once ante un Mirandés contra el que ya saben lo que…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "f778c8a32bc0a479",
-      "title": "Los lectores de Riazor.org vislumbran un once inicial ante el Mirandés plagado de novedades",
-      "url": "https://riazor.org/los-lectores-de-riazor-org-vislumbran-un-once-inicial-ante-el-mirandes-plagado-de-novedades",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-16T08:00:18Z",
-      "kind": "article",
-      "summary": "El Deportivo buscará este miércoles avanzar hasta los octavos de final de la Copa del Rey ante un Mirandés que intentará aprovechar el…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "fb0aab79f44d343a",
-      "title": "Adama busca subir de nuevo su cotización en la Copa",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/adama-busca-subir-de-nuevo-su-cotizacion-en-la-copa-896842.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-16T04:00:00Z",
-      "kind": "article",
-      "summary": "El extremo todavía no ha sido titular en Liga y ha visto reducida su participación durante las últimas jornadas",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/10/29/6ae3b0470d749.r_d.1258-1171-0.JPG",
-      "tags": [
         "partido"
       ],
       "alsoIn": []

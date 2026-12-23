@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:09:29Z",
+  "updatedAt": "2026-12-23T15:08:49Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,47 @@
     }
   ],
   "stories": [
+    {
+      "id": "fc127643cebe95a6",
+      "title": "‘Dépor, voa’: así es el documental del Deportivo",
+      "url": "https://riazor.org/depor-voa-asi-es-el-documental-del-deportivo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-23T13:30:32Z",
+      "kind": "article",
+      "summary": "El Deportivo estrena su documental 'Dépor, voa' este sábado. Te contamos cómo es y los objetivos del Deportivo antes de su estreno. La…",
+      "thumbnailUrl": "img/news/65f3c6093d9af37c.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "227d646493fa64c6",
+      "title": "El documental «Dépor, voa» desgrana el regreso blanquiazul a Primera División",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/23/depor-voa/00031798028541203584643.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-23T13:26:00Z",
+      "kind": "article",
+      "summary": "La pasada temporada y el reciente mercado de fichajes protagonizan una producción dividida en dos capítulos",
+      "thumbnailUrl": "img/news/13852ae3dbf1487f.webp",
+      "tags": [
+        "fichajes"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "2bde6b294c721103",
+      "title": "En vídeo | El tráiler de 'Dépor, Voa' el documental del ascenso",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-23/en-video-el-trailer-de-depor-voa-el-documental-del-ascenso-898426.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-23T13:19:26Z",
+      "kind": "article",
+      "summary": "El club presentó el 'insider', que se estrenará el sábado 26",
+      "thumbnailUrl": "img/news/ec82f085aa454d9d.webp",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "1157538bd8ad5f6f",
       "title": "De A Coruña a Brasil: el viaje inverso de Pablo López",
@@ -65,48 +106,6 @@
       "thumbnailUrl": "img/news/814d2d0138eb515d.webp",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "52be33991a253c8a",
-      "title": "El Dépor se convierte en amo y señor de la tierra media",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-23/depor-covierte-amo-senor-tierra-media-898383.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-23T04:00:00Z",
-      "kind": "article",
-      "summary": "El equipo coruñés se va al parón con seis puntos sobre el descenso y a ocho de Europa",
-      "thumbnailUrl": "img/news/780bc878a2aaf378.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "8aec755454501c90",
-      "title": "El Concello lleva a junta de gobierno el nuevo convenio del Estadio de Riazor con el Deportivo",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/22/concello-lleva-junta-gobierno-nuevo-convenio-estadio-riazor-deportivo/00031797979399729178763.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-22T22:50:00Z",
-      "kind": "article",
-      "summary": "«Un dos principios fundamentais do acordo é compatibilizar a estabilidade e a capacidade de desenvolvemento que se lle ofrece ao Deportivo…",
-      "thumbnailUrl": "img/news/f4f1a1967ffcefd8.webp",
-      "tags": [
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "fa1f753d04437edb",
-      "title": "Cinco escenas de un Fabril en evolución",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-22/cinco-escenas-de-un-fabril-en-evolucion-898274.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-22T19:43:04Z",
-      "kind": "article",
-      "summary": "Las correcciones defensivas y el cambio de dibujo han permitido al filial engancharse de nuevo a la pelea por la salvación",
-      "thumbnailUrl": "img/news/f57e7f35ba91a0e4.webp",
-      "tags": [
-        "cantera"
       ],
       "alsoIn": []
     }
