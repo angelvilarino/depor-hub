@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T05:10:06Z",
+  "updatedAt": "2026-12-24T11:08:58Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -44,6 +44,32 @@
   ],
   "stories": [
     {
+      "id": "5e694e6a18f0c61c",
+      "title": "Sorteo entradas RC Celta - RC Deportivo | Jornada 18 | Temporada 26/27",
+      "url": "https://youtube.com/watch?v=V2dxF5Iu9fk",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-24T11:07:39Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i3.ytimg.com/vi/V2dxF5Iu9fk/hqdefault.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "c51b1f986378c146",
+      "title": "El Dépor abre la puerta en enero: así están las fichas y los minutos en el primer equipo blanquiazul",
+      "url": "https://riazor.org/depor-abre-puerta-enero-fichas-minutos",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-24T11:00:15Z",
+      "kind": "article",
+      "summary": "El Deportivo prevé dar salida a algunos futbolistas en el mercado invernal. Repasamos la situación de los jugadores blanquiazules con…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
+    {
       "id": "de53bb18846b5d76",
       "title": "Entrevista a Carlos Morán, director de 'Dépor, voa': “En el documental, hay imágenes del ascenso que nunca se han visto”",
       "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-24/entrevista-a-carlos-moran-director-de-depor-voa-en-el-documental-hay-imagenes-del-ascenso-que-nunca-se-han-visto-898363.html",
@@ -60,12 +86,12 @@
     },
     {
       "id": "b975d3ac8de92cf1",
-      "title": "Brindis por un 2027 blanquiazul",
+      "title": "El.brindis de Bil, loureiro y Casadó: del 2026 del regreso a Primera al ilusionante 2027 del Deportivo",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/20/brindis-2027-blanquiazul/00031797779005135939524.htm",
       "sourceId": "la-voz",
       "publishedAt": "2026-12-24T04:00:00Z",
       "kind": "article",
-      "summary": "Bil Nsongo, Miguel Loureiro y Marc Casadó, capitales en el Dépor, recuerdan la tarde del regreso a Primera y confían en consolidar al…",
+      "summary": "Los fubolistas del equipo blanquiazul repasan un gran año y confían en consolidar al equipo en la élite",
       "thumbnailUrl": "https://cflvdg.avoz.es/sc/JSosBEpbpCkQF8b5SQ38NKI-XKY=/768x/2026/12/20/00121797779162767737339/Foto/h_20261218_083834000.jpg",
       "tags": [],
       "alsoIn": []
@@ -2111,32 +2137,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "b33c23daceac9d4c",
-      "title": "Manel, de campeón de Liga con el Dépor a técnico de un Real Ávila que aspira de nuevo a la épica",
-      "url": "https://lavozdegalicia.es/noticia/deportes/2026/12/16/manel-campeon-liga-depor-tecnico-real-avila-aspira-nuevo-epica/00031797447852799130422.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-16T19:06:01Z",
-      "kind": "article",
-      "summary": "Con apenas un mes en el cargo, ya eliminó al Getafe en la ronda anterior de Copa del Rey; este jueves recibe al Real Madrid",
-      "thumbnailUrl": "https://cflvdg.avoz.es/sc/1ygHNMNeHzB28YLkR4QfylIu8yg=/768x/2026/12/16/00121797447789227175863/Foto/mm.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a610afacb0391516",
-      "title": "Así fue | Mirandés-Dépor | Final en Anduva, los blanquiazules pasan a octavos (1-2)",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/mirandes-depor-en-directo-minuto-a-minuto-y-resultado-de-los-dieciseisavos-de-copa-del-rey-897135.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-16T18:38:41Z",
-      "kind": "article",
-      "summary": "El conjunto blanquiazul busca en Anduva el pase a la siguiente ronda del torneo del KO",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b2308a2031da.r_d.1500-1000-0.JPG",
-      "tags": [],
       "alsoIn": []
     }
   ]

@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-24T05:10:06Z",
+  "updatedAt": "2026-12-24T11:08:58Z",
   "sources": [
+    {
+      "id": "youtube-club",
+      "name": "RC Deportivo (YouTube)",
+      "group": "club",
+      "kind": "video",
+      "homepage": "https://www.youtube.com/@rcdeportivo",
+      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -28,6 +36,32 @@
   ],
   "stories": [
     {
+      "id": "5e694e6a18f0c61c",
+      "title": "Sorteo entradas RC Celta - RC Deportivo | Jornada 18 | Temporada 26/27",
+      "url": "https://youtube.com/watch?v=V2dxF5Iu9fk",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-24T11:07:39Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/26210605a40b3205.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "c51b1f986378c146",
+      "title": "El Dépor abre la puerta en enero: así están las fichas y los minutos en el primer equipo blanquiazul",
+      "url": "https://riazor.org/depor-abre-puerta-enero-fichas-minutos",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-24T11:00:15Z",
+      "kind": "article",
+      "summary": "El Deportivo prevé dar salida a algunos futbolistas en el mercado invernal. Repasamos la situación de los jugadores blanquiazules con…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
+    {
       "id": "de53bb18846b5d76",
       "title": "Entrevista a Carlos Morán, director de 'Dépor, voa': “En el documental, hay imágenes del ascenso que nunca se han visto”",
       "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-24/entrevista-a-carlos-moran-director-de-depor-voa-en-el-documental-hay-imagenes-del-ascenso-que-nunca-se-han-visto-898363.html",
@@ -44,12 +78,12 @@
     },
     {
       "id": "b975d3ac8de92cf1",
-      "title": "Brindis por un 2027 blanquiazul",
+      "title": "El.brindis de Bil, loureiro y Casadó: del 2026 del regreso a Primera al ilusionante 2027 del Deportivo",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/20/brindis-2027-blanquiazul/00031797779005135939524.htm",
       "sourceId": "la-voz",
       "publishedAt": "2026-12-24T04:00:00Z",
       "kind": "article",
-      "summary": "Bil Nsongo, Miguel Loureiro y Marc Casadó, capitales en el Dépor, recuerdan la tarde del regreso a Primera y confían en consolidar al…",
+      "summary": "Los fubolistas del equipo blanquiazul repasan un gran año y confían en consolidar al equipo en la élite",
       "thumbnailUrl": "img/news/285f1f3b262a52e3.webp",
       "tags": [],
       "alsoIn": []
@@ -76,32 +110,6 @@
       "summary": "El capitán celeste, que será baja ante el Dépor, reclama unión para abandonar la mala dinámica",
       "thumbnailUrl": "img/news/59727598bdda17a7.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "39ccb46ec8bb2c6e",
-      "title": "Las negociaciones de Benassi, conocer a los jugadores y otros de los «grandes atractivos» de ‘Dépor Voa’",
-      "url": "https://riazor.org/negociaciones-benassi-conocer-jugadores-depor-voa",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-23T18:15:42Z",
-      "kind": "article",
-      "summary": "Álvaro Pérez Becerra, productor de 'Dépor, voa', y Manu Sainz, director de Comunicación del Deportivo, hablaron del documental antes de su…",
-      "thumbnailUrl": null,
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "2da9875303435199",
-      "title": "Los cinco momentazos de 'Dépor, Voa': \"Si hacemos top 8, me vacías un extintor encima\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-23/los-cinco-momentazos-de-depor-voa-si-hacemos-top-8-me-vacias-un-extintor-encima-898424.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-23T15:09:34Z",
-      "kind": "article",
-      "summary": "El documental del Deportivo, que se estrenará este sábado en cines, ofrece una mirada inédita a la intimidad del club",
-      "thumbnailUrl": "img/news/e6d7f75a968b474c.webp",
-      "tags": [
-        "club"
-      ],
       "alsoIn": []
     }
   ]
