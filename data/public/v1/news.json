@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:08:58Z",
+  "updatedAt": "2026-12-24T17:08:24Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -88,6 +88,18 @@
       "id": "b975d3ac8de92cf1",
       "title": "El.brindis de Bil, loureiro y Casadó: del 2026 del regreso a Primera al ilusionante 2027 del Deportivo",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/20/brindis-2027-blanquiazul/00031797779005135939524.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-24T04:00:00Z",
+      "kind": "article",
+      "summary": "Los fubolistas del equipo blanquiazul repasan un gran año y confían en consolidar al equipo en la élite",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/JSosBEpbpCkQF8b5SQ38NKI-XKY=/768x/2026/12/20/00121797779162767737339/Foto/h_20261218_083834000.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "b3f902d00dc3ad5f",
+      "title": "El brindis de Bil, Loureiro y Casadó: del 2026 del regreso a Primera al ilusionante 2027 del Deportivo",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/20/brindis-bil-loureiro-casado-2026-regreso-primera-ilusionante-2027-deportivo/00031797779005135939524.htm",
       "sourceId": "la-voz",
       "publishedAt": "2026-12-24T04:00:00Z",
       "kind": "article",
@@ -2120,20 +2132,6 @@
       "kind": "article",
       "summary": "El Deportivo avanza a los octavos de final tras derrotar al Mirandés gracias a un gol de Bil Nsongo",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b2309ef68aab.r_d.1506-905-0.JPG",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "3687c7cf970b6638",
-      "title": "Bil descongela Anduva y mantiene vivo al Dépor en Copa (1-2)",
-      "url": "https://riazor.org/bil-descongela-anduva-mantiene-depor-copa-1-2",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-16T22:02:31Z",
-      "kind": "article",
-      "summary": "Crónica y resultado del Mirandés - Deportivo de los dieciseisavos de final de la Copa del Rey que finalizó con victoria blanquiazul. La…",
-      "thumbnailUrl": null,
       "tags": [
         "partido"
       ],
