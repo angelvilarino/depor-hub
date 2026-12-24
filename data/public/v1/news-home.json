@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T19:08:20Z",
+  "updatedAt": "2026-12-24T05:10:06Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,45 @@
     }
   ],
   "stories": [
+    {
+      "id": "de53bb18846b5d76",
+      "title": "Entrevista a Carlos Morán, director de 'Dépor, voa': “En el documental, hay imágenes del ascenso que nunca se han visto”",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-24/entrevista-a-carlos-moran-director-de-depor-voa-en-el-documental-hay-imagenes-del-ascenso-que-nunca-se-han-visto-898363.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-24T04:00:00Z",
+      "kind": "article",
+      "summary": "En la obra se repasa desde dentro la última gran gesta del club: el regreso a la élite después de ocho temporadas en el barro",
+      "thumbnailUrl": "img/news/4ee183b2a1985dd3.webp",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "b975d3ac8de92cf1",
+      "title": "Brindis por un 2027 blanquiazul",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/20/brindis-2027-blanquiazul/00031797779005135939524.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-24T04:00:00Z",
+      "kind": "article",
+      "summary": "Bil Nsongo, Miguel Loureiro y Marc Casadó, capitales en el Dépor, recuerdan la tarde del regreso a Primera y confían en consolidar al…",
+      "thumbnailUrl": "img/news/285f1f3b262a52e3.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "19996c521e50e742",
+      "title": "Tops & flops (II) | Mejores y peores jugadores del Dépor en 2026",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-24/tops-flops-ii-mejores-y-peores-jugadores-del-depor-en-898322.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-24T04:00:00Z",
+      "kind": "article",
+      "summary": "Repaso del año a través de los futbolistas más destacados y los que, por distintas circunstancias, apenas aportaron al equipo",
+      "thumbnailUrl": "img/news/b283b2c445869a97.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "c8e46739eacc72dd",
       "title": "Iago Aspas pide calma antes del derbi: \"Hay que tener tranquilidad, ya hemos superado momentos mucho más difíciles\"",
@@ -62,47 +101,6 @@
       "thumbnailUrl": "img/news/e6d7f75a968b474c.webp",
       "tags": [
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "ef93cf6fa8f4ab29",
-      "title": "El Deportivo se cuela en Vigo antes del derbi",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-23/el-deportivo-se-cuela-en-vigo-antes-del-derbi-898433.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-23T15:02:59Z",
-      "kind": "article",
-      "summary": "‘Dépor Voa’ también se estrenará en los cines de la ciudad olívica, donde el club ya ha desplegado su campaña promocional a pocos días de…",
-      "thumbnailUrl": "img/news/a69a2994c7297db8.webp",
-      "tags": [
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "fc127643cebe95a6",
-      "title": "‘Dépor, voa’: así es el documental del Deportivo",
-      "url": "https://riazor.org/depor-voa-asi-es-el-documental-del-deportivo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-23T13:30:32Z",
-      "kind": "article",
-      "summary": "El Deportivo estrena su documental 'Dépor, voa' este sábado. Te contamos cómo es y los objetivos del Deportivo antes de su estreno. La…",
-      "thumbnailUrl": "img/news/65f3c6093d9af37c.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "227d646493fa64c6",
-      "title": "De la fiesta en Pucela a la llegada de Auba: los detalles de «Dépor, voa»",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/23/depor-voa/00031798028541203584643.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-23T13:26:00Z",
-      "kind": "article",
-      "summary": "La visión de Mella en el ascenso a Primera, los fichajes estivales y las sensaciones de Yeremay, principales focos del documental",
-      "thumbnailUrl": "img/news/13852ae3dbf1487f.webp",
-      "tags": [
-        "fichajes",
-        "partido"
       ],
       "alsoIn": []
     }
