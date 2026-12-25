@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-12-25T21:08:10Z",
+  "updatedAt": "2026-12-25T23:08:04Z",
   "sources": [
-    {
-      "id": "youtube-club",
-      "name": "RC Deportivo (YouTube)",
-      "group": "club",
-      "kind": "video",
-      "homepage": "https://www.youtube.com/@rcdeportivo",
-      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "id": "riazor",
-      "name": "Riazor.org",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.riazor.org/",
-      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
-    },
     {
       "id": "dxt-campeon",
       "name": "DXT Campeón",
@@ -27,6 +11,35 @@
     }
   ],
   "stories": [
+    {
+      "id": "f3380b8f3ca37083",
+      "title": "‘Dépor, voa’ se estrena este sábado en las salas de cine gallegas",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-25/depor-voa-se-estrena-este-sabado-en-las-salas-de-cine-gallegas-898761.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-25T21:34:30Z",
+      "kind": "article",
+      "summary": "El documental repasa desde dentro el ascenso y la vida del club blanquiazul",
+      "thumbnailUrl": "img/news/2416eb5075c105d5.webp",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "25bf8b54cf3484c5",
+      "title": "Luismi Cruz juega más que el que ‘más juega’",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-25/luismi-cruz-juega-mas-que-el-que-mas-juega-898757.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-25T21:28:39Z",
+      "kind": "article",
+      "summary": "El gaditano ha participado en todos los partidos del 2026 y supera a Mario Soriano, sinónimo de continuidad",
+      "thumbnailUrl": "img/news/9ac8264bf82125e8.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "8ec900ff332eece3",
       "title": "Abegondo acoge este fin de semana una nueva edición de ‘Mételle un gol ao cancro’",
@@ -78,32 +91,6 @@
       "summary": "cc",
       "thumbnailUrl": "img/news/c9d96fdaf0c6417b.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "bce734d992f6fedc",
-      "title": "El último Celta – Dépor: un derbi sin nada en juego y con una celebración polémica",
-      "url": "https://riazor.org/el-ultimo-celta-depor-un-derbi-sin-nada-en-juego-y-con-una-celebracion-polemica",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-25T08:00:02Z",
-      "kind": "article",
-      "summary": "Así fue el último derbi entre el Deportivo y el Celta. Hace más de ocho años y medio, sin nada en juego y con un pique entre Lucas Pérez y…",
-      "thumbnailUrl": null,
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "5e694e6a18f0c61c",
-      "title": "Sorteo entradas RC Celta - RC Deportivo | Jornada 18 | Temporada 26/27",
-      "url": "https://youtube.com/watch?v=V2dxF5Iu9fk",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-24T11:07:39Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/26210605a40b3205.webp",
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
