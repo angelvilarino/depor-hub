@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:08:07Z",
+  "updatedAt": "2026-12-25T09:10:09Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "bce734d992f6fedc",
+      "title": "El último Celta – Dépor: un derbi sin nada en juego y con una celebración polémica",
+      "url": "https://riazor.org/el-ultimo-celta-depor-un-derbi-sin-nada-en-juego-y-con-una-celebracion-polemica",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-25T08:00:02Z",
+      "kind": "article",
+      "summary": "Así fue el último derbi entre el Deportivo y el Celta. Hace más de ocho años y medio, sin nada en juego y con un pique entre Lucas Pérez y…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "5e694e6a18f0c61c",
       "title": "Sorteo entradas RC Celta - RC Deportivo | Jornada 18 | Temporada 26/27",
@@ -2118,20 +2130,6 @@
       "kind": "video",
       "summary": "Vive en directo el partido de dieciseisavos de Copa del Rey entre el CD Mirandés y el Dépor",
       "thumbnailUrl": "https://i4.ytimg.com/vi/KOLA8EA5La0/hqdefault.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "5badf1ae889c8d7f",
-      "title": "Bil Nsongo vale una nueva ronda de Copa del Rey para el Deportivo, que elimina al Mirandés: 1-2",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/16/bil-nsongo-vale-nueva-ronda-copa-rey-deportivo-elimina-mirandes-1-2/00031797458624927174828.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-16T22:10:00Z",
-      "kind": "article",
-      "summary": "El equipo blanquiazul remontó gracias a una gran acción individual de Adama y una nueva diana del camerunés, que salió en la segunda parte…",
-      "thumbnailUrl": "https://cflvdg.avoz.es/sc/f0cxHSdyusEIgd_8AJprRkepLL4=/768x/2026/12/16/00121797454982528435264/Foto/j_20261216_214348000.jpg",
       "tags": [
         "partido"
       ],

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:08:07Z",
+  "updatedAt": "2026-12-25T09:10:09Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "bce734d992f6fedc",
+      "title": "El último Celta – Dépor: un derbi sin nada en juego y con una celebración polémica",
+      "url": "https://riazor.org/el-ultimo-celta-depor-un-derbi-sin-nada-en-juego-y-con-una-celebracion-polemica",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-25T08:00:02Z",
+      "kind": "article",
+      "summary": "Así fue el último derbi entre el Deportivo y el Celta. Hace más de ocho años y medio, sin nada en juego y con un pique entre Lucas Pérez y…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "5e694e6a18f0c61c",
       "title": "Sorteo entradas RC Celta - RC Deportivo | Jornada 18 | Temporada 26/27",
@@ -97,18 +109,6 @@
       "kind": "article",
       "summary": "Los fubolistas del equipo blanquiazul repasan un gran año y confían en consolidar al equipo en la élite",
       "thumbnailUrl": "img/news/285f1f3b262a52e3.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "19996c521e50e742",
-      "title": "Tops & flops (II) | Mejores y peores jugadores del Dépor en 2026",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-24/tops-flops-ii-mejores-y-peores-jugadores-del-depor-en-898322.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-24T04:00:00Z",
-      "kind": "article",
-      "summary": "Repaso del año a través de los futbolistas más destacados y los que, por distintas circunstancias, apenas aportaron al equipo",
-      "thumbnailUrl": "img/news/b283b2c445869a97.webp",
       "tags": [],
       "alsoIn": []
     }
