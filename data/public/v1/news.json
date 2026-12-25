@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:10:09Z",
+  "updatedAt": "2026-12-25T21:08:10Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,59 @@
     }
   ],
   "stories": [
+    {
+      "id": "8ec900ff332eece3",
+      "title": "Abegondo acoge este fin de semana una nueva edición de ‘Mételle un gol ao cancro’",
+      "url": "https://dxtcampeon.elidealgallego.com/o-noso-deporte/polideportivo/2026-12-25/abegondo-acoge-este-fin-de-semana-una-nueva-edicion-de-metelle-un-gol-ao-cancro-898750.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-25T20:59:29Z",
+      "kind": "article",
+      "summary": "La jornada del domingo incluye partidos con equipos de veteranos del Deportivo e influencers",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2ed7ee06a76.r_d.1484-928-0.jpg",
+      "tags": [
+        "partido",
+        "cantera"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "ab4e0e608e20fa1d",
+      "title": "Mella disfruta de la NBA en Nueva York y le da suerte a Wembanyama",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-25/mella-disfruta-de-la-nba-en-nueva-york-y-le-da-suerte-a-wembanyama-898728.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-25T20:29:27Z",
+      "kind": "article",
+      "summary": "El canterano del Dépor presenció el duelo entre los New York Knicks y los San Antonio Spurs en el Madison Square Garden",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c7a3f38ce4.r_d.1417-1634-0.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "917c05f1cd990b8e",
+      "title": "Abegondo cierra el año por detrás de A Madroa",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-25/abegondo-cierra-el-ano-por-detras-de-a-madroa-898498.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-25T19:23:15Z",
+      "kind": "article",
+      "summary": "c",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/04/01/69cd48c36e734.r_d.1475-1084-0.jpg",
+      "tags": [
+        "cantera"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "d2484910724833bc",
+      "title": "El derbi no alterará el orden entre el Dépor y el Celta",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-25/el-derbi-no-alterara-el-orden-entre-el-depor-y-el-celta-898411.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-25T19:13:25Z",
+      "kind": "article",
+      "summary": "cc",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/23/6b2bd3ce42a4d.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "bce734d992f6fedc",
       "title": "El último Celta – Dépor: un derbi sin nada en juego y con una celebración polémica",
@@ -543,7 +596,7 @@
       "publishedAt": "2026-12-21T14:30:13Z",
       "kind": "article",
       "summary": "¿Estuviste en Riazor? Búscate en la galería de la afición del Deportivo - Real Madrid (0-3), jornada 17 de LaLiga, con 31.846 espectadores…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/21/6b290f0473269.jpg",
+      "thumbnailUrl": null,
       "tags": [
         "aficion",
         "partido"
@@ -2075,63 +2128,6 @@
       "tags": [
         "partido",
         "opinion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "7d0b23d84ee0bbb5",
-      "title": "El «1x1» del Deportivo en el triunfo ante el Mirandés",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/16/1x1-deportivo-triunfo-ante-mirandes/00031797459790094622941.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-16T22:29:00Z",
-      "kind": "article",
-      "summary": "Nsongo destacó como el mejor en un partido en el que varios jugadores blanquiazules estuvieron por debajo de su nivel",
-      "thumbnailUrl": "https://cflvdg.avoz.es/sc/JPkQjziph1EO4_wOJK80hn_S0ns=/768x/2026/12/16/00121797454921848622411/Foto/j_20261216_214335000.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a5a63fa06170cfda",
-      "title": "Triunfo del Ural en el derbi coruñés para seguir soñando con la Copa del Rey Juvenil (1-2)",
-      "url": "https://dxtcampeon.elidealgallego.com/o-noso-futbol/2026-12-16/triunfo-del-ural-en-el-derbi-corunes-para-seguir-sonando-con-la-copa-del-rey-juvenil-1-897202.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-16T22:22:26Z",
-      "kind": "article",
-      "summary": "Los verdes necesitan superar al Dépor este fin de semana y que Racing y Val Miñor no ganen",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/16/6b230b90d7a0d.jpg",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "67790f92fad51217",
-      "title": "El Dépor pasa sin brillo en el estreno goleador de Adama Traoré",
-      "url": "https://marca.com/futbol/copa-rey/cronica/2026/12/16/nsongo-acude-rescate-depor-anduva.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-12-16T22:12:16Z",
-      "kind": "article",
-      "summary": "Un gol de Nsongo en el 91' evita la prórroga y clasifica al equipo gallego",
-      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/16/hsNkc1h8nObHh42CS.jpeg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "129e99d92996edc0",
-      "title": "CD Mirandés vs DÉPOR en DIRECTO | Dépor Live by Sotelo",
-      "url": "https://youtube.com/watch?v=KOLA8EA5La0",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-16T22:11:13Z",
-      "kind": "video",
-      "summary": "Vive en directo el partido de dieciseisavos de Copa del Rey entre el CD Mirandés y el Dépor",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/KOLA8EA5La0/hqdefault.jpg",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
