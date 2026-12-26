@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:08:04Z",
+  "updatedAt": "2026-12-26T05:08:47Z",
   "sources": [
     {
       "id": "dxt-campeon",
@@ -11,6 +11,49 @@
     }
   ],
   "stories": [
+    {
+      "id": "a4997b4c077478e4",
+      "title": "Tops & flops (III) | Mejores goles a favor y peores tantos en contra del Dépor en 2026",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-26/tops-flops-iii-mejores-goles-a-favor-y-peores-tantos-en-contra-del-depor-en-898666.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-26T04:00:00Z",
+      "kind": "article",
+      "summary": "Un recorrido por las diez mejores dianas del curso, repletas de magia, potencia y juego asociativo, frente a los diez tantos más amargos…",
+      "thumbnailUrl": "img/news/ffdd9648bf1a7361.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "845055708112d4a4",
+      "title": "El exfabrilista que amenaza con sacar de puestos de ascenso al Penafiel",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-26/el-exfabrilista-que-amenaza-con-sacar-de-puestos-de-ascenso-al-penafiel-898721.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-26T04:00:00Z",
+      "kind": "article",
+      "summary": "Abandonó Abegondo este pasado verano y es uno de los grandes líderes del Academia",
+      "thumbnailUrl": "img/news/0dda5b9a9bc7c2e4.webp",
+      "tags": [
+        "partido",
+        "cantera"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "79c582809550c32e",
+      "title": "2026, el año de la primera doble cima para el Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-26/2026-el-ano-de-la-primera-doble-cima-para-el-depor-898710.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-26T04:00:00Z",
+      "kind": "article",
+      "summary": "Los equipos masculino y femenino comparten la máxima categoría por primera vez en la historia del club coruñés",
+      "thumbnailUrl": "img/news/b24fd594ffdf063f.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "f3380b8f3ca37083",
       "title": "‘Dépor, voa’ se estrena este sábado en las salas de cine gallegas",
@@ -53,44 +96,6 @@
         "partido",
         "cantera"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "ab4e0e608e20fa1d",
-      "title": "Mella disfruta de la NBA en Nueva York y le da suerte a Wembanyama",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-25/mella-disfruta-de-la-nba-en-nueva-york-y-le-da-suerte-a-wembanyama-898728.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-25T20:29:27Z",
-      "kind": "article",
-      "summary": "El canterano del Dépor presenció el duelo entre los New York Knicks y los San Antonio Spurs en el Madison Square Garden",
-      "thumbnailUrl": "img/news/abfad035e1819bdb.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "917c05f1cd990b8e",
-      "title": "Abegondo cierra el año por detrás de A Madroa",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-25/abegondo-cierra-el-ano-por-detras-de-a-madroa-898498.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-25T19:23:15Z",
-      "kind": "article",
-      "summary": "c",
-      "thumbnailUrl": "img/news/b6e19a6309785776.webp",
-      "tags": [
-        "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "d2484910724833bc",
-      "title": "El derbi no alterará el orden entre el Dépor y el Celta",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-25/el-derbi-no-alterara-el-orden-entre-el-depor-y-el-celta-898411.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-25T19:13:25Z",
-      "kind": "article",
-      "summary": "cc",
-      "thumbnailUrl": "img/news/c9d96fdaf0c6417b.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]

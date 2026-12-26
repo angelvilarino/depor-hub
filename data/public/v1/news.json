@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:08:04Z",
+  "updatedAt": "2026-12-26T05:08:47Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,49 @@
     }
   ],
   "stories": [
+    {
+      "id": "a4997b4c077478e4",
+      "title": "Tops & flops (III) | Mejores goles a favor y peores tantos en contra del Dépor en 2026",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-26/tops-flops-iii-mejores-goles-a-favor-y-peores-tantos-en-contra-del-depor-en-898666.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-26T04:00:00Z",
+      "kind": "article",
+      "summary": "Un recorrido por las diez mejores dianas del curso, repletas de magia, potencia y juego asociativo, frente a los diez tantos más amargos…",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2e9ead59a0a.r_d.1500-1000-0.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "845055708112d4a4",
+      "title": "El exfabrilista que amenaza con sacar de puestos de ascenso al Penafiel",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-26/el-exfabrilista-que-amenaza-con-sacar-de-puestos-de-ascenso-al-penafiel-898721.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-26T04:00:00Z",
+      "kind": "article",
+      "summary": "Abandonó Abegondo este pasado verano y es uno de los grandes líderes del Academia",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/25/6b2ec774ef453.webp",
+      "tags": [
+        "partido",
+        "cantera"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "79c582809550c32e",
+      "title": "2026, el año de la primera doble cima para el Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-26/2026-el-ano-de-la-primera-doble-cima-para-el-depor-898710.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-26T04:00:00Z",
+      "kind": "article",
+      "summary": "Los equipos masculino y femenino comparten la máxima categoría por primera vez en la historia del club coruñés",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2ebf09cb1bc.r_d.1873-656-0.jpg",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "f3380b8f3ca37083",
       "title": "‘Dépor, voa’ se estrena este sábado en las salas de cine gallegas",
@@ -2081,53 +2124,6 @@
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/17/6b2319ba75ad6.JPG",
       "tags": [
         "aficion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "1b76852e752b22c5",
-      "title": "Hidalgo: «La situación de Barcia se resolverá cuando se abra el mercado»",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/17/hidalgo-situacion-barcia-resolvera-abra-mercado/00031797462224719284227.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-16T23:05:00Z",
-      "kind": "article",
-      "summary": "«Hay un proceso. En la semana de Portugalete estuvimos hablando, no es una situación fácil para él, tiene sus altibajos, pero está…",
-      "thumbnailUrl": "https://cflvdg.avoz.es/sc/WwPPL_O50Rss-vT9L1fj3G_SHrA=/768x/2026/12/16/00121797461762904934973/Foto/j_20261216_214337000.jpg",
-      "tags": [],
-      "alsoIn": [
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Hidalgo analiza la situación de Dani Barcia: \"No es fácil para él, se verá cuando se abra el mercado\"",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-17/hidalgo-analiza-la-situacion-de-dani-barcia-no-es-facil-para-el-se-vera-cuando-se-abra-el-mercado-897221.html",
-          "publishedAt": "2026-12-16T23:16:49Z"
-        }
-      ]
-    },
-    {
-      "id": "59de7f6a96e9d226",
-      "title": "Adama Traoré: \"Estoy haciendo mi trabajo e intentando enseñar mis cualidades. Confío en el míster, todo llegará\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-17/adama-traore-estoy-haciendo-mi-trabajo-e-intentando-ensenar-mis-cualidades-confio-en-el-mister-todo-llegara-897216.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-16T23:01:29Z",
-      "kind": "article",
-      "summary": "El extremo anotó en Anduva su primer gol con el Deportivo, que sirvió para abrir la remontada blanquiazul",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b22f9f324365.r_d.1512-1045-0.JPG",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "9413663c42f6c4ca",
-      "title": "📲💬 Adama tras su primer gol con el Dépor! #dépor #futbol #football",
-      "url": "https://youtube.com/shorts/j5CFM-anUl0",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-16T22:50:02Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i3.ytimg.com/vi/j5CFM-anUl0/hqdefault.jpg",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
