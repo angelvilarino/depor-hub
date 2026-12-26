@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:08:47Z",
+  "updatedAt": "2026-12-26T17:07:44Z",
   "sources": [
     {
       "id": "dxt-campeon",
@@ -11,6 +11,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "cbd22201dbc72360",
+      "title": "El mirlo blanco que le da alas al nuevo Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-26/el-mirlo-blanco-que-le-da-alas-al-nuevo-depor-898821.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-26T17:01:32Z",
+      "kind": "article",
+      "summary": "1941: la ciudad pasó la gorra para pagar el ascenso. 1992: miles de hinchas compraron acciones. Hoy, la compra de la familia Escotet, no…",
+      "thumbnailUrl": "img/news/ca38760f13bf0bad.webp",
+      "tags": [
+        "partido",
+        "aficion"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "a4997b4c077478e4",
       "title": "Tops & flops (III) | Mejores goles a favor y peores tantos en contra del Dépor en 2026",
@@ -80,21 +95,6 @@
       "thumbnailUrl": "img/news/9ac8264bf82125e8.webp",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "8ec900ff332eece3",
-      "title": "Abegondo acoge este fin de semana una nueva edición de ‘Mételle un gol ao cancro’",
-      "url": "https://dxtcampeon.elidealgallego.com/o-noso-deporte/polideportivo/2026-12-25/abegondo-acoge-este-fin-de-semana-una-nueva-edicion-de-metelle-un-gol-ao-cancro-898750.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-25T20:59:29Z",
-      "kind": "article",
-      "summary": "La jornada del domingo incluye partidos con equipos de veteranos del Deportivo e influencers",
-      "thumbnailUrl": "img/news/a735151ee885554c.webp",
-      "tags": [
-        "partido",
-        "cantera"
       ],
       "alsoIn": []
     }
