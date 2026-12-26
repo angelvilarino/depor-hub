@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:07:44Z",
+  "updatedAt": "2026-12-26T19:07:12Z",
   "sources": [
     {
       "id": "dxt-campeon",
@@ -8,9 +8,43 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+    },
+    {
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "f5384f6e821f464d",
+      "title": "Buena respuesta del público en el estreno de ‘Dépor, voa’",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-26/buena-respuesta-del-publico-en-el-estreno-de-depor-voa-898836.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-26T18:51:32Z",
+      "kind": "article",
+      "summary": "Las salas de A Coruña registraron una importante asistencia en las primeras proyecciones del documental",
+      "thumbnailUrl": "img/news/f5a83423b65efcad.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "442b611870a42cb1",
+      "title": "2026, el año de mayor impacto en la historia reciente del Dépor",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/26/2026-ano-mayor-impacto-historia-reciente-depor/00031798305794383846561.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-26T18:04:10Z",
+      "kind": "article",
+      "summary": "El equipo volvió a Primera tras ocho temporadas, cambió el nombre y la propiedad del club, se firmó el convenio del estadio y se reformó…",
+      "thumbnailUrl": "img/news/60b2616ae26a6f4f.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "cbd22201dbc72360",
       "title": "El mirlo blanco que le da alas al nuevo Dépor",
@@ -66,35 +100,6 @@
       "thumbnailUrl": "img/news/b24fd594ffdf063f.webp",
       "tags": [
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "f3380b8f3ca37083",
-      "title": "‘Dépor, voa’ se estrena este sábado en las salas de cine gallegas",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-25/depor-voa-se-estrena-este-sabado-en-las-salas-de-cine-gallegas-898761.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-25T21:34:30Z",
-      "kind": "article",
-      "summary": "El documental repasa desde dentro el ascenso y la vida del club blanquiazul",
-      "thumbnailUrl": "img/news/2416eb5075c105d5.webp",
-      "tags": [
-        "partido",
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "25bf8b54cf3484c5",
-      "title": "Luismi Cruz juega más que el que ‘más juega’",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-25/luismi-cruz-juega-mas-que-el-que-mas-juega-898757.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-25T21:28:39Z",
-      "kind": "article",
-      "summary": "El gaditano ha participado en todos los partidos del 2026 y supera a Mario Soriano, sinónimo de continuidad",
-      "thumbnailUrl": "img/news/9ac8264bf82125e8.webp",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
