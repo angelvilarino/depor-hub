@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:07:12Z",
+  "updatedAt": "2026-12-26T21:07:55Z",
   "sources": [
     {
       "id": "dxt-campeon",
@@ -19,6 +19,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "1227cfc30a7732d6",
+      "title": "El Dépor planea un local con Estrella Galicia en el Playa Club y un gimnasio en los arcados",
+      "url": "https://dxtcampeon.elidealgallego.com/a-coruna/2026-12-26/el-depor-planea-un-local-con-estrella-galicia-en-el-playa-club-y-un-gimnasio-en-los-arcados-898887.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-26T20:54:35Z",
+      "kind": "article",
+      "summary": "Todo el complejo sería una cervecería temática, mientras la zona contigua acabará con décadas de abandono",
+      "thumbnailUrl": "img/news/de76402339c08550.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "f5384f6e821f464d",
       "title": "Buena respuesta del público en el estreno de ‘Dépor, voa’",
@@ -86,20 +100,6 @@
       "tags": [
         "partido",
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "79c582809550c32e",
-      "title": "2026, el año de la primera doble cima para el Dépor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-26/2026-el-ano-de-la-primera-doble-cima-para-el-depor-898710.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-26T04:00:00Z",
-      "kind": "article",
-      "summary": "Los equipos masculino y femenino comparten la máxima categoría por primera vez en la historia del club coruñés",
-      "thumbnailUrl": "img/news/b24fd594ffdf063f.webp",
-      "tags": [
-        "club"
       ],
       "alsoIn": []
     }

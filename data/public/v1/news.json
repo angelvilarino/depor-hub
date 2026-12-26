@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:07:12Z",
+  "updatedAt": "2026-12-26T21:07:55Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "1227cfc30a7732d6",
+      "title": "El Dépor planea un local con Estrella Galicia en el Playa Club y un gimnasio en los arcados",
+      "url": "https://dxtcampeon.elidealgallego.com/a-coruna/2026-12-26/el-depor-planea-un-local-con-estrella-galicia-en-el-playa-club-y-un-gimnasio-en-los-arcados-898887.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-26T20:54:35Z",
+      "kind": "article",
+      "summary": "Todo el complejo sería una cervecería temática, mientras la zona contigua acabará con décadas de abandono",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/26/6b302793e0781.jpg",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "f5384f6e821f464d",
       "title": "Buena respuesta del público en el estreno de ‘Dépor, voa’",
@@ -2107,20 +2121,6 @@
       "kind": "article",
       "summary": "Adama Traoré, en zona mixta, valoró la clasificación copera y se mostró feliz y reivindicativo tras su estreno goleador como blanquiazul…",
       "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "46f90436996794df",
-      "title": "Comparecencia de Adama Traoré tras el CD Mirandés 1 - 2 RC Deportivo",
-      "url": "https://youtube.com/watch?v=XekXmG37Pxw",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-17T00:15:22Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i1.ytimg.com/vi/XekXmG37Pxw/hqdefault.jpg",
       "tags": [
         "partido"
       ],
