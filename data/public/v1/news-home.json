@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T09:09:35Z",
+  "updatedAt": "2026-12-27T13:08:07Z",
   "sources": [
     {
       "id": "riazor",
@@ -16,17 +16,23 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
-    },
-    {
-      "id": "la-voz",
-      "name": "La Voz de Galicia",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
-      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "1fd41b33192322a6",
+      "title": "Del ascenso de Bil en Valladolid a la exhibición de Auba en La Cerámica: las diez mejores actuaciones deportivistas en 2026",
+      "url": "https://riazor.org/diez-mejores-actuaciones-deportivistas-2026",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-27T12:00:24Z",
+      "kind": "article",
+      "summary": "Repasamos las diez mejores actuaciones individuales de los jugadores del Dépor en 2026, el año del regreso a la Primera División. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "86d4843759141b84",
       "title": "Los once deportivistas con experiencia en Balaídos, el estadio donde Loureiro y Villares fueron ‘locales’",
@@ -93,20 +99,6 @@
       "summary": "Las salas de A Coruña registraron una importante asistencia en las primeras proyecciones del documental",
       "thumbnailUrl": "img/news/f5a83423b65efcad.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "442b611870a42cb1",
-      "title": "2026, el año de mayor impacto en la historia reciente del Dépor",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/26/2026-ano-mayor-impacto-historia-reciente-depor/00031798305794383846561.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-26T18:04:10Z",
-      "kind": "article",
-      "summary": "El equipo volvió a Primera tras ocho temporadas, cambió el nombre y la propiedad del club, se firmó el convenio del estadio y se reformó…",
-      "thumbnailUrl": "img/news/60b2616ae26a6f4f.webp",
-      "tags": [
-        "club"
-      ],
       "alsoIn": []
     }
   ]

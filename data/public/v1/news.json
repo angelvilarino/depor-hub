@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T09:09:35Z",
+  "updatedAt": "2026-12-27T13:08:07Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "1fd41b33192322a6",
+      "title": "Del ascenso de Bil en Valladolid a la exhibición de Auba en La Cerámica: las diez mejores actuaciones deportivistas en 2026",
+      "url": "https://riazor.org/diez-mejores-actuaciones-deportivistas-2026",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-27T12:00:24Z",
+      "kind": "article",
+      "summary": "Repasamos las diez mejores actuaciones individuales de los jugadores del Dépor en 2026, el año del regreso a la Primera División. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "86d4843759141b84",
       "title": "Los once deportivistas con experiencia en Balaídos, el estadio donde Loureiro y Villares fueron ‘locales’",
@@ -2111,20 +2125,6 @@
       "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/07/12/6a53c0e7e993c.jpeg",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "fdcc1a6f774459c7",
-      "title": "Mourinho se queda con tres centrales para Riazor tras la lesión de Huijsen",
-      "url": "https://riazor.org/mourinho-se-queda-con-tres-centrales-para-riazor-tras-la-lesion-de-huijsen",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-17T10:08:51Z",
-      "kind": "article",
-      "summary": "El central del Real Madrid sufre un esguince en la rodilla derecha y no jugará el domingo en Riazor. Mourinho se queda con Konaté, Rüdiger…",
-      "thumbnailUrl": null,
-      "tags": [
-        "lesiones"
       ],
       "alsoIn": []
     }
