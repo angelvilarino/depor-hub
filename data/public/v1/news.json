@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:07:55Z",
+  "updatedAt": "2026-12-27T05:09:22Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -44,6 +44,20 @@
   ],
   "stories": [
     {
+      "id": "351f44fb885d84ea",
+      "title": "Tops & flops (IV) | Mejores y peores momentos del Dépor en 2026",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-27/tops-flops-iv-mejores-y-peores-momentos-del-depor-en-898833.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-27T04:00:00Z",
+      "kind": "article",
+      "summary": "Una selección de cinco escenas felices y cinco episodios amargos que recorren el año del club blanquiazul",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/05/17/6a09d24a67cdc.jpg",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "1227cfc30a7732d6",
       "title": "El Dépor planea un local con Estrella Galicia en el Playa Club y un gimnasio en los arcados",
       "url": "https://dxtcampeon.elidealgallego.com/a-coruna/2026-12-26/el-depor-planea-un-local-con-estrella-galicia-en-el-playa-club-y-un-gimnasio-en-los-arcados-898887.html",
@@ -52,6 +66,20 @@
       "kind": "article",
       "summary": "Todo el complejo sería una cervecería temática, mientras la zona contigua acabará con décadas de abandono",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/26/6b302793e0781.jpg",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "6879b17795545316",
+      "title": "El Dépor sigue los pasos de Ilias Akhomach en el Villarreal",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-26/el-depor-sigue-los-pasos-de-ilias-akhomach-en-el-villarreal-898855.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-26T19:57:20Z",
+      "kind": "article",
+      "summary": "El club blanquiazul pregunta por el zurdo, que apenas cuenta para Iñigo Pérez",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b3016b1efcf1.r_d.1499-1000-0.jpg",
       "tags": [
         "club"
       ],
@@ -2096,34 +2124,6 @@
       "summary": "Aunque la vida sonría , el sol brille más fuerte que en los últimos ocho años y en el horizonte no aparezca ni una sola nube, uno posee el…",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b1fced59e995.r_d.588-704-0.jpeg",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "1e45f9b43c120947",
-      "title": "La Copa confirma el nuevo orden establecido en el Dépor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-17/la-copa-confirma-el-nuevo-orden-establecido-en-el-depor-897234.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-17T10:04:20Z",
-      "kind": "article",
-      "summary": "Hidalgo ha encontrado un once sobre el que construir en Liga y en Anduva tiró de la segunda unidad, con Luismi y Adama la cabeza",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b23b3465e06e.r_d.1500-1000-0.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "bf18ef73c4d26a8c",
-      "title": "Adama se reivindica con gol en Copa: «Seguramente mi trabajo me dará más minutos»",
-      "url": "https://riazor.org/adama-reivindica-gol-copa-trabajo-dara-mas-minutos",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-17T06:00:04Z",
-      "kind": "article",
-      "summary": "Adama Traoré, en zona mixta, valoró la clasificación copera y se mostró feliz y reivindicativo tras su estreno goleador como blanquiazul…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     }
   ]

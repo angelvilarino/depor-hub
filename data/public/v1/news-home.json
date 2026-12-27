@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:07:55Z",
+  "updatedAt": "2026-12-27T05:09:22Z",
   "sources": [
     {
       "id": "dxt-campeon",
@@ -20,6 +20,20 @@
   ],
   "stories": [
     {
+      "id": "351f44fb885d84ea",
+      "title": "Tops & flops (IV) | Mejores y peores momentos del Dépor en 2026",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-27/tops-flops-iv-mejores-y-peores-momentos-del-depor-en-898833.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-27T04:00:00Z",
+      "kind": "article",
+      "summary": "Una selección de cinco escenas felices y cinco episodios amargos que recorren el año del club blanquiazul",
+      "thumbnailUrl": "img/news/dab754c6da488273.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "1227cfc30a7732d6",
       "title": "El Dépor planea un local con Estrella Galicia en el Playa Club y un gimnasio en los arcados",
       "url": "https://dxtcampeon.elidealgallego.com/a-coruna/2026-12-26/el-depor-planea-un-local-con-estrella-galicia-en-el-playa-club-y-un-gimnasio-en-los-arcados-898887.html",
@@ -28,6 +42,20 @@
       "kind": "article",
       "summary": "Todo el complejo sería una cervecería temática, mientras la zona contigua acabará con décadas de abandono",
       "thumbnailUrl": "img/news/de76402339c08550.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "6879b17795545316",
+      "title": "El Dépor sigue los pasos de Ilias Akhomach en el Villarreal",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-26/el-depor-sigue-los-pasos-de-ilias-akhomach-en-el-villarreal-898855.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-26T19:57:20Z",
+      "kind": "article",
+      "summary": "El club blanquiazul pregunta por el zurdo, que apenas cuenta para Iñigo Pérez",
+      "thumbnailUrl": "img/news/47843055bbf5386b.webp",
       "tags": [
         "club"
       ],
@@ -71,35 +99,6 @@
       "tags": [
         "partido",
         "aficion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a4997b4c077478e4",
-      "title": "Tops & flops (III) | Mejores goles a favor y peores tantos en contra del Dépor en 2026",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-26/tops-flops-iii-mejores-goles-a-favor-y-peores-tantos-en-contra-del-depor-en-898666.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-26T04:00:00Z",
-      "kind": "article",
-      "summary": "Un recorrido por las diez mejores dianas del curso, repletas de magia, potencia y juego asociativo, frente a los diez tantos más amargos…",
-      "thumbnailUrl": "img/news/ffdd9648bf1a7361.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "845055708112d4a4",
-      "title": "El exfabrilista que amenaza con sacar de puestos de ascenso al Penafiel",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-26/el-exfabrilista-que-amenaza-con-sacar-de-puestos-de-ascenso-al-penafiel-898721.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-26T04:00:00Z",
-      "kind": "article",
-      "summary": "Abandonó Abegondo este pasado verano y es uno de los grandes líderes del Academia",
-      "thumbnailUrl": "img/news/0dda5b9a9bc7c2e4.webp",
-      "tags": [
-        "partido",
-        "cantera"
       ],
       "alsoIn": []
     }
