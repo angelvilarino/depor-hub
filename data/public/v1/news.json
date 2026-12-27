@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:08:07Z",
+  "updatedAt": "2026-12-27T17:07:34Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "1ece47f271527298",
+      "title": "Tenerife, Andorra y varios equipos extranjeros, interesados en la cesión de Dani Barcia",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/27/tenerife-andorra-varios-equipos-extranjeros-interesados-cesion-dani-barcia/00031798385311101727423.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-27T15:34:00Z",
+      "kind": "article",
+      "summary": "El Marítimo y el Alverca, de Portugal, también estarían entre los pretendientes del central del Deportivo, que ya sabe que seguirá sin…",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/8CKAhQPmdDpNegYAe4WPwAkkpYY=/768x/2026/12/27/00121798385282903604745/Foto/h_20261126_120134000.jpg",
+      "tags": [
+        "fichajes"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "1fd41b33192322a6",
       "title": "Del ascenso de Bil en Valladolid a la exhibición de Auba en La Cerámica: las diez mejores actuaciones deportivistas en 2026",
@@ -2111,20 +2125,6 @@
       "tags": [
         "partido",
         "opinion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "08f97f4496f093b8",
-      "title": "El número del ascenso del Dépor arrasa en la Lotería de Navidad de A Coruña: \"Se nos agotaron en verano\"",
-      "url": "https://marca.com/loteria/loteria-navidad/2026/12/17/numero-ascenso-depor-arrasa-loteria-navidad-coruna-agotaron-verano.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-12-17T11:10:23Z",
-      "kind": "article",
-      "summary": "El recuerdo del regreso a Primera del Deportivo se cuela en la Lotería de Navidad",
-      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/07/12/6a53c0e7e993c.jpeg",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }

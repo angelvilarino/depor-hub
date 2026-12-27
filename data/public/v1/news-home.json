@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:08:07Z",
+  "updatedAt": "2026-12-27T17:07:34Z",
   "sources": [
     {
       "id": "riazor",
@@ -16,9 +16,31 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+    },
+    {
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "1ece47f271527298",
+      "title": "Tenerife, Andorra y varios equipos extranjeros, interesados en la cesión de Dani Barcia",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/27/tenerife-andorra-varios-equipos-extranjeros-interesados-cesion-dani-barcia/00031798385311101727423.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-27T15:34:00Z",
+      "kind": "article",
+      "summary": "El Marítimo y el Alverca, de Portugal, también estarían entre los pretendientes del central del Deportivo, que ya sabe que seguirá sin…",
+      "thumbnailUrl": "img/news/7aa77a9ad3ad92bf.webp",
+      "tags": [
+        "fichajes"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "1fd41b33192322a6",
       "title": "Del ascenso de Bil en Valladolid a la exhibición de Auba en La Cerámica: las diez mejores actuaciones deportivistas en 2026",
@@ -87,18 +109,6 @@
       "tags": [
         "club"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "f5384f6e821f464d",
-      "title": "Buena respuesta del público en el estreno de ‘Dépor, voa’",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-26/buena-respuesta-del-publico-en-el-estreno-de-depor-voa-898836.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-26T18:51:32Z",
-      "kind": "article",
-      "summary": "Las salas de A Coruña registraron una importante asistencia en las primeras proyecciones del documental",
-      "thumbnailUrl": "img/news/f5a83423b65efcad.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
