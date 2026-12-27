@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T17:07:34Z",
+  "updatedAt": "2026-12-27T19:07:44Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "f4c5d9f188b66293",
+      "title": "De no entender nada en Radio Voz a hacer socio a su hijo: la historia de Gregory, deportivista belga",
+      "url": "https://riazor.org/no-entender-nada-socio-hijo-historia-gregory-belga",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-27T19:00:49Z",
+      "kind": "article",
+      "summary": "Pese a haberse criado a mucha distancia de A Coruña, Gregory se convirtió en aficionado del Dépor y guarda un gran cariño al club. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "1ece47f271527298",
       "title": "Tenerife, Andorra y varios equipos extranjeros, interesados en la cesión de Dani Barcia",
@@ -92,20 +106,6 @@
       "kind": "article",
       "summary": "Todo el complejo sería una cervecería temática, mientras la zona contigua acabará con décadas de abandono",
       "thumbnailUrl": "img/news/de76402339c08550.webp",
-      "tags": [
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "6879b17795545316",
-      "title": "El Dépor sigue los pasos de Ilias Akhomach en el Villarreal",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-26/el-depor-sigue-los-pasos-de-ilias-akhomach-en-el-villarreal-898855.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-26T19:57:20Z",
-      "kind": "article",
-      "summary": "El club blanquiazul pregunta por el zurdo, que apenas cuenta para Iñigo Pérez",
-      "thumbnailUrl": "img/news/47843055bbf5386b.webp",
       "tags": [
         "club"
       ],
