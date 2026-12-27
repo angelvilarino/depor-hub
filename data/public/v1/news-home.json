@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-27T05:09:22Z",
+  "updatedAt": "2026-12-27T09:09:35Z",
   "sources": [
+    {
+      "id": "riazor",
+      "name": "Riazor.org",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.riazor.org/",
+      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
+    },
     {
       "id": "dxt-campeon",
       "name": "DXT Campeón",
@@ -19,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "86d4843759141b84",
+      "title": "Los once deportivistas con experiencia en Balaídos, el estadio donde Loureiro y Villares fueron ‘locales’",
+      "url": "https://riazor.org/deportivistas-balaidos-loureiro-villares-locales",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-27T08:00:28Z",
+      "kind": "article",
+      "summary": "Once futbolistas del Deportivo ya saben lo que es jugar en Balaídos. Villares y Loureiro jugaron allí como locales, Casadó y Ximo acabaron…",
+      "thumbnailUrl": null,
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "351f44fb885d84ea",
       "title": "Tops & flops (IV) | Mejores y peores momentos del Dépor en 2026",
@@ -84,21 +106,6 @@
       "thumbnailUrl": "img/news/60b2616ae26a6f4f.webp",
       "tags": [
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "cbd22201dbc72360",
-      "title": "El mirlo blanco que le da alas al nuevo Dépor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-26/el-mirlo-blanco-que-le-da-alas-al-nuevo-depor-898821.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-26T17:01:32Z",
-      "kind": "article",
-      "summary": "1941: la ciudad pasó la gorra para pagar el ascenso. 1992: miles de hinchas compraron acciones. Hoy, la compra de la familia Escotet, no…",
-      "thumbnailUrl": "img/news/ca38760f13bf0bad.webp",
-      "tags": [
-        "partido",
-        "aficion"
       ],
       "alsoIn": []
     }

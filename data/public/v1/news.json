@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:09:22Z",
+  "updatedAt": "2026-12-27T09:09:35Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "86d4843759141b84",
+      "title": "Los once deportivistas con experiencia en Balaídos, el estadio donde Loureiro y Villares fueron ‘locales’",
+      "url": "https://riazor.org/deportivistas-balaidos-loureiro-villares-locales",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-27T08:00:28Z",
+      "kind": "article",
+      "summary": "Once futbolistas del Deportivo ya saben lo que es jugar en Balaídos. Villares y Loureiro jugaron allí como locales, Casadó y Ximo acabaron…",
+      "thumbnailUrl": null,
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "351f44fb885d84ea",
       "title": "Tops & flops (IV) | Mejores y peores momentos del Dépor en 2026",
@@ -2112,18 +2126,6 @@
       "tags": [
         "lesiones"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "ad56c66ee8ce4a4d",
-      "title": "El Dépor y la fina línea entre guapo y riquiño",
-      "url": "https://dxtcampeon.elidealgallego.com/opinion/2026-12-17/el-depor-y-la-fina-linea-entre-guapo-y-riquino-896968.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-17T10:06:12Z",
-      "kind": "article",
-      "summary": "Aunque la vida sonría , el sol brille más fuerte que en los últimos ocho años y en el horizonte no aparezca ni una sola nube, uno posee el…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b1fced59e995.r_d.588-704-0.jpeg",
-      "tags": [],
       "alsoIn": []
     }
   ]
