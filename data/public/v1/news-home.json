@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T05:11:19Z",
+  "updatedAt": "2026-12-28T07:12:16Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "468646280d7ea1e3",
+      "title": "El Dépor vuelve a Abegondo tras Navidad: la mirada, puesta en el derbi",
+      "url": "https://riazor.org/depor-vuelve-abegondo-navidad-mirada-derbi",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-28T07:00:00Z",
+      "kind": "article",
+      "summary": "Antonio Hidalgo ha citado a su plantilla para la tarde de este lunes en el Dépor Training Center y ya mira al partido de Balaídos. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "d8da8b2a2e6aa937",
       "title": "Las mejores imágenes del XVII 'Mételle un gol ao cancro'",
@@ -96,20 +111,6 @@
       "thumbnailUrl": null,
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "86d4843759141b84",
-      "title": "Los once deportivistas con experiencia en Balaídos, el estadio donde Loureiro y Villares fueron ‘locales’",
-      "url": "https://riazor.org/deportivistas-balaidos-loureiro-villares-locales",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-27T08:00:28Z",
-      "kind": "article",
-      "summary": "Once futbolistas del Deportivo ya saben lo que es jugar en Balaídos. Villares y Loureiro jugaron allí como locales, Casadó y Ximo acabaron…",
-      "thumbnailUrl": null,
-      "tags": [
-        "club"
       ],
       "alsoIn": []
     }
