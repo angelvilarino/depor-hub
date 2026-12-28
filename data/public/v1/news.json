@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T17:08:29Z",
+  "updatedAt": "2026-12-28T19:08:12Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,30 @@
     }
   ],
   "stories": [
+    {
+      "id": "279112384d1cf745",
+      "title": "El Dépor volvió al tajo sin ninguna ausencia en la semana del derbi",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-28/el-depor-volvio-al-tajo-sin-ninguna-ausencia-en-la-semana-del-derbi-899144.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-28T18:53:57Z",
+      "kind": "article",
+      "summary": "La plantilla de Hidalgo ya prepara el duelo ante el Celta con todos los jugadores disponibles",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b32b0014ac53.r_d.559-532-0.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "6bd9f3b6a56e48d9",
+      "title": "«Sí, quiero» en el Deportivo antes del derbi: Adrià Altimira se casa",
+      "url": "https://riazor.org/si-quiero-deportivo-antes-derbi-adria-altimira-casa",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-28T18:00:52Z",
+      "kind": "article",
+      "summary": "El lateral del Deportivo se ha comprometido con su pareja y han anunciado la noticia través de sus redes sociales en la semana del derbi…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "65c428833819f7d9",
       "title": "Los planes del Fabril para el mercado de invierno",
@@ -2098,30 +2122,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "c0603b08986f9747",
-      "title": "Giménez, la baja del primer arquitecto del juego del Dépor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-18/gimenez-la-baja-del-primer-arquitecto-del-juego-del-depor-897368.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-18T04:00:00Z",
-      "kind": "article",
-      "summary": "El uruguayo es el jugador de campo con más pases progresivos y su sanción llega cuando más dificultades tiene el equipo para construir",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b2442621fbb0.r_d.1325-1356-0.jpg",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "2074c47513947455",
-      "title": "El Dépor deja de ser amigo del balón",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-18/el-depor-deja-de-ser-amigo-del-balon-897344.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-18T04:00:00Z",
-      "kind": "article",
-      "summary": "El Deportivo ha reducido un 44% sus posesiones de diez o más pases en las cinco últimas jornadas y también ha caído la producción ofensiva",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b2436475a4d4.r_d.1032-1576-0.jpg",
-      "tags": [],
       "alsoIn": []
     }
   ]

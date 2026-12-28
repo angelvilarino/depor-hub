@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-28T17:08:29Z",
+  "updatedAt": "2026-12-28T19:08:12Z",
   "sources": [
-    {
-      "id": "youtube-club",
-      "name": "RC Deportivo (YouTube)",
-      "group": "club",
-      "kind": "video",
-      "homepage": "https://www.youtube.com/@rcdeportivo",
-      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -24,17 +16,33 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
-    },
-    {
-      "id": "la-voz",
-      "name": "La Voz de Galicia",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
-      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "279112384d1cf745",
+      "title": "El Dépor volvió al tajo sin ninguna ausencia en la semana del derbi",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-28/el-depor-volvio-al-tajo-sin-ninguna-ausencia-en-la-semana-del-derbi-899144.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-28T18:53:57Z",
+      "kind": "article",
+      "summary": "La plantilla de Hidalgo ya prepara el duelo ante el Celta con todos los jugadores disponibles",
+      "thumbnailUrl": "img/news/93b32fac2dbf8313.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "6bd9f3b6a56e48d9",
+      "title": "«Sí, quiero» en el Deportivo antes del derbi: Adrià Altimira se casa",
+      "url": "https://riazor.org/si-quiero-deportivo-antes-derbi-adria-altimira-casa",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-28T18:00:52Z",
+      "kind": "article",
+      "summary": "El lateral del Deportivo se ha comprometido con su pareja y han anunciado la noticia través de sus redes sociales en la semana del derbi…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "65c428833819f7d9",
       "title": "Los planes del Fabril para el mercado de invierno",
@@ -84,30 +92,6 @@
       "kind": "article",
       "summary": "Jorge Lema y Xurxo Gómez ponen el broche a 2026 con la lista de tareas del equipo blanquiazul para el nuevo año",
       "thumbnailUrl": "img/news/50cb1b5c5f1ebd57.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "076693c67c70f89c",
-      "title": "Vota y opina: ¿Cómo debe jugar el Dépor en Balaídos?",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/28/encuesta/00031798457491218954484.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-28T11:51:00Z",
-      "kind": "article",
-      "summary": "Salir replegado para aprovechar la velocidad al espacio o tomar la iniciativa del juego, opciones para el derbi ante el Celta",
-      "thumbnailUrl": "img/news/a491c3ccf2fa75f9.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "0344eb972c30ce1a",
-      "title": "RC Celta vs DÉPOR en DIRECTO | Dépor Live by Sotelo",
-      "url": "https://youtube.com/watch?v=o2w6JGif-fk",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-28T11:19:09Z",
-      "kind": "video",
-      "summary": "Vive en directo 8 años después una nueva edición de O Noso Derbi entre el Celta y el Dépor",
-      "thumbnailUrl": "img/news/a2858b564ae791de.webp",
       "tags": [],
       "alsoIn": []
     }
