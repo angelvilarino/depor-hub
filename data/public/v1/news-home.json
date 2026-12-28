@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-28T07:12:16Z",
+  "updatedAt": "2026-12-28T13:10:36Z",
   "sources": [
+    {
+      "id": "youtube-club",
+      "name": "RC Deportivo (YouTube)",
+      "group": "club",
+      "kind": "video",
+      "homepage": "https://www.youtube.com/@rcdeportivo",
+      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -28,6 +36,57 @@
   ],
   "stories": [
     {
+      "id": "4d24392b561342c5",
+      "title": "Orden Y Talento, en directo | Mercado y derbi: así es la cuesta de enero del Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-28/orden-y-talento-61-mercado-y-derbi-asi-es-la-cuesta-de-enero-que-se-le-viene-al-deportivo-899052.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-28T12:42:07Z",
+      "kind": "article",
+      "summary": "Jorge Lema y Xurxo Gómez ponen el broche a 2026 con la lista de tareas del equipo blanquiazul para el nuevo año",
+      "thumbnailUrl": "img/news/50cb1b5c5f1ebd57.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "076693c67c70f89c",
+      "title": "Vota y opina: ¿Cómo debe jugar el Dépor en Balaídos?",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/28/encuesta/00031798457491218954484.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-28T11:51:00Z",
+      "kind": "article",
+      "summary": "Salir replegado para aprovechar la velocidad al espacio o tomar la iniciativa del juego, opciones para el derbi ante el Celta",
+      "thumbnailUrl": "img/news/a491c3ccf2fa75f9.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "0344eb972c30ce1a",
+      "title": "RC Celta vs DÉPOR en DIRECTO | Dépor Live by Sotelo",
+      "url": "https://youtube.com/watch?v=o2w6JGif-fk",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-28T11:19:09Z",
+      "kind": "video",
+      "summary": "Vive en directo 8 años después una nueva edición de O Noso Derbi entre el Celta y el Dépor",
+      "thumbnailUrl": "img/news/a2858b564ae791de.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "5edeb1e26534f9f8",
+      "title": "Aubameyang y Nsongo Bil, los sobresalientes de invierno del Deportivo",
+      "url": "https://riazor.org/aubameyang-bil-sobresalientes-invierno-deportivo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-28T11:15:25Z",
+      "kind": "article",
+      "summary": "Estas son las notas de los jugadores y el cuerpo técnico blanquiazul después de 17 partidos de LaLiga y hasta el parón de Navidad. La…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido",
+        "opinion"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "468646280d7ea1e3",
       "title": "El Dépor vuelve a Abegondo tras Navidad: la mirada, puesta en el derbi",
       "url": "https://riazor.org/depor-vuelve-abegondo-navidad-mirada-derbi",
@@ -54,63 +113,6 @@
       "tags": [
         "partido",
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "18e4a6283a09f0f9",
-      "title": "Abegondo saca su cara más solidaria",
-      "url": "https://dxtcampeon.elidealgallego.com/o-noso-deporte/futbol-sala/2026-12-27/abegondo-saca-su-cara-mas-solidaria-899018.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-27T22:03:19Z",
-      "kind": "article",
-      "summary": "El pabellón de San Marcos acogió este fin de semana la edición número 17 del torneo ‘Mételle un gol ao cancro’",
-      "thumbnailUrl": "img/news/e0162bbdef2a3f4f.webp",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "f4c5d9f188b66293",
-      "title": "De no entender nada en Radio Voz a hacer socio a su hijo: la historia de Gregory, deportivista belga",
-      "url": "https://riazor.org/no-entender-nada-socio-hijo-historia-gregory-belga",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-27T19:00:49Z",
-      "kind": "article",
-      "summary": "Pese a haberse criado a mucha distancia de A Coruña, Gregory se convirtió en aficionado del Dépor y guarda un gran cariño al club. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "1ece47f271527298",
-      "title": "Tenerife, Andorra y varios equipos extranjeros, interesados en la cesión de Dani Barcia",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/27/tenerife-andorra-varios-equipos-extranjeros-interesados-cesion-dani-barcia/00031798385311101727423.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-27T15:34:00Z",
-      "kind": "article",
-      "summary": "El Marítimo y el Alverca, de Portugal, también estarían entre los pretendientes del central del Deportivo, que ya sabe que seguirá sin…",
-      "thumbnailUrl": "img/news/7aa77a9ad3ad92bf.webp",
-      "tags": [
-        "fichajes"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "1fd41b33192322a6",
-      "title": "Del ascenso de Bil en Valladolid a la exhibición de Auba en La Cerámica: las diez mejores actuaciones deportivistas en 2026",
-      "url": "https://riazor.org/diez-mejores-actuaciones-deportivistas-2026",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-27T12:00:24Z",
-      "kind": "article",
-      "summary": "Repasamos las diez mejores actuaciones individuales de los jugadores del Dépor en 2026, el año del regreso a la Primera División. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
