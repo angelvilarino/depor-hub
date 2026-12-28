@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T23:08:33Z",
+  "updatedAt": "2026-12-28T05:11:19Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "d8da8b2a2e6aa937",
+      "title": "Las mejores imágenes del XVII 'Mételle un gol ao cancro'",
+      "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-12-28/las-mejores-imagenes-del-xvii-metelle-un-gol-ao-cancro-899008.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-28T04:00:00Z",
+      "kind": "article",
+      "summary": "Abegondo acogió este fin de semana una nueva edición de este torneo solidario",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/27/6b317e05b438e.jpg",
+      "tags": [
+        "partido",
+        "cantera"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "18e4a6283a09f0f9",
       "title": "Abegondo saca su cara más solidaria",
@@ -479,6 +494,21 @@
       "id": "227d646493fa64c6",
       "title": "De la fiesta en Pucela a la llegada de Auba: los detalles de «Dépor, voa»",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/23/depor-voa/00031798028541203584643.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-23T13:26:00Z",
+      "kind": "article",
+      "summary": "La visión de Mella en el ascenso a Primera, los fichajes estivales y las sensaciones de Yeremay, principales focos del documental",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/V5rk8QIaKOqfyXs8F0I85l5BXUo=/768x/2026/12/23/00121798032182022594336/Foto/j_20261223_133642001.jpg",
+      "tags": [
+        "fichajes",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "1618636e738189ef",
+      "title": "De la fiesta en Pucela a la llegada de Auba: los detalles de «Dépor, voa»",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/03/depor-voa/00031798028541203584643.htm",
       "sourceId": "la-voz",
       "publishedAt": "2026-12-23T13:26:00Z",
       "kind": "article",
@@ -2099,32 +2129,6 @@
       "tags": [
         "cantera"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "193b4fd37f079eed",
-      "title": "Loureiro busca acompañante: ¿quién debe sustituir a Giménez en el Deportivo – Real Madrid?",
-      "url": "https://riazor.org/loureiro-sustituir-gimenez-deportivo-real-madrid",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-17T14:15:43Z",
-      "kind": "article",
-      "summary": "Ede ultima su recuperación; Noubi, Comas y Barcia esperan por una oportunidad en Liga. Vota qué central debe jugar junto a Loureiro contra…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "dd0737132e70bea6",
-      "title": "Alberto Rodríguez: \"Esperamos poner al Athletic contra las cuerdas\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor-femenino/2026-12-17/alberto-rodriguez-esperamos-poner-al-athletic-contra-las-cuerdas-897257.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-17T13:03:55Z",
-      "kind": "article",
-      "summary": "El técnico blanquiazul aseguró que el equipo bilbaíno será \"un rival exigente\" para el Dépor",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/10/30/6ae48b59d9e17.r_d.1262-979-0.jpg",
-      "tags": [],
       "alsoIn": []
     }
   ]
