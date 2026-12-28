@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T15:09:27Z",
+  "updatedAt": "2026-12-28T17:08:29Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,34 @@
     }
   ],
   "stories": [
+    {
+      "id": "65c428833819f7d9",
+      "title": "Los planes del Fabril para el mercado de invierno",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-28/los-planes-del-fabril-para-el-mercado-de-invierno-899099.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-28T16:54:51Z",
+      "kind": "article",
+      "summary": "El filial blanquiazul prepara movimientos tanto en el apartado de altas como en el de bajas",
+      "thumbnailUrl": "img/news/aa73393d5b8c1773.webp",
+      "tags": [
+        "cantera"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "9d28cc5549c01d04",
+      "title": "Relevo en el cuerpo técnico del Dépor: Roberto García Toral, nuevo asistente",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-28/cambio-de-cromos-en-el-banquillo-del-depor-roberto-garcia-toral-nuevo-asistente-899081.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-28T15:34:31Z",
+      "kind": "article",
+      "summary": "El club blanquiazul cubre la baja de Óscar Hernández, que deja el cuerpo técnico de Hidalgo",
+      "thumbnailUrl": "img/news/18c6d0e328717d29.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "389b888dc201cb8f",
       "title": "Activada la prerreserva de entradas para la visita copera del Deportivo a San Mamés",
@@ -81,36 +109,6 @@
       "summary": "Vive en directo 8 años después una nueva edición de O Noso Derbi entre el Celta y el Dépor",
       "thumbnailUrl": "img/news/a2858b564ae791de.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "5edeb1e26534f9f8",
-      "title": "Aubameyang y Nsongo Bil, los sobresalientes de invierno del Deportivo",
-      "url": "https://riazor.org/aubameyang-bil-sobresalientes-invierno-deportivo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-28T11:15:25Z",
-      "kind": "article",
-      "summary": "Estas son las notas de los jugadores y el cuerpo técnico blanquiazul después de 17 partidos de LaLiga y hasta el parón de Navidad. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido",
-        "opinion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "468646280d7ea1e3",
-      "title": "El Dépor vuelve a Abegondo tras Navidad: la mirada, puesta en el derbi",
-      "url": "https://riazor.org/depor-vuelve-abegondo-navidad-mirada-derbi",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-28T07:00:00Z",
-      "kind": "article",
-      "summary": "Antonio Hidalgo ha citado a su plantilla para la tarde de este lunes en el Dépor Training Center y ya mira al partido de Balaídos. La…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera",
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
