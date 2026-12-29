@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:09:36Z",
+  "updatedAt": "2026-12-29T15:09:20Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "4ab05cab33a75bea",
+      "title": "El Dépor abre la segunda vuelta en La Cartuja el sábado 16 de enero a las 18:30",
+      "url": "https://riazor.org/depor-abre-segunda-vuelta-la-cartuja-sabado-16-enero",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-29T13:33:26Z",
+      "kind": "article",
+      "summary": "El Betis - Deportivo de la jornada 20 de LaLiga se juega el sábado 16 de enero a las 18:30 en La Cartuja. Dónde verlo y horarios de todos…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "668148da8facb258",
       "title": "Miguel Loureiro, en estado óptimo para 'o seu derbi'",
@@ -91,18 +105,6 @@
       "kind": "article",
       "summary": "La plantilla de Hidalgo ya prepara el duelo ante el Celta con todos los jugadores disponibles",
       "thumbnailUrl": "img/news/93b32fac2dbf8313.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "6bd9f3b6a56e48d9",
-      "title": "«Sí, quiero» en el Deportivo antes del derbi: Adrià Altimira se casa",
-      "url": "https://riazor.org/si-quiero-deportivo-antes-derbi-adria-altimira-casa",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-28T18:00:52Z",
-      "kind": "article",
-      "summary": "El lateral del Deportivo se ha comprometido con su pareja y han anunciado la noticia través de sus redes sociales en la semana del derbi…",
-      "thumbnailUrl": null,
       "tags": [],
       "alsoIn": []
     }

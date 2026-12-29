@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:09:36Z",
+  "updatedAt": "2026-12-29T15:09:20Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "4ab05cab33a75bea",
+      "title": "El Dépor abre la segunda vuelta en La Cartuja el sábado 16 de enero a las 18:30",
+      "url": "https://riazor.org/depor-abre-segunda-vuelta-la-cartuja-sabado-16-enero",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-29T13:33:26Z",
+      "kind": "article",
+      "summary": "El Betis - Deportivo de la jornada 20 de LaLiga se juega el sábado 16 de enero a las 18:30 en La Cartuja. Dónde verlo y horarios de todos…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "668148da8facb258",
       "title": "Miguel Loureiro, en estado óptimo para 'o seu derbi'",
@@ -2104,20 +2118,6 @@
       "kind": "video",
       "summary": null,
       "thumbnailUrl": "https://i3.ytimg.com/vi/j5p2NR075Gg/hqdefault.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "06717f007105e6ae",
-      "title": "Sorteo de la Copa del Rey, en directo | El Deportivo conoce su rival en los octavos de final",
-      "url": "https://riazor.org/sorteo-copa-rey-directo-deportivo-octavos-final",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-18T11:45:42Z",
-      "kind": "article",
-      "summary": "Sigue en directo y en vídeo (13:00 horas) el sorteo de los octavos de la Copa del Rey. El Dépor puede quedar emparejado con un Primera o…",
-      "thumbnailUrl": "https://www.riazor.org/wp-content/uploads/2026/12/sorteo-copa-de-rey-1600x900-1.jpg",
       "tags": [
         "partido"
       ],
