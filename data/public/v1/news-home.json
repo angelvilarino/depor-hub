@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T19:08:12Z",
+  "updatedAt": "2026-12-29T05:13:48Z",
   "sources": [
     {
       "id": "riazor",
@@ -16,9 +16,45 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+    },
+    {
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "b852593564cb90b5",
+      "title": "El Dépor piensa en un mediocentro de largo recorrido que redondee el plantel",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/28/depor-piensa-mediocentro-largo-recorrido-redondee-plantel/00031798484243103916237.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-29T04:00:00Z",
+      "kind": "article",
+      "summary": "El fichaje de un jugador que sume músculo a la medular es una meta a largo plazo y solo se acudirá ahora al mercado si aparece una opción…",
+      "thumbnailUrl": "img/news/99720d0b529aa085.webp",
+      "tags": [
+        "fichajes"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "4ba0d5e6ec6ae2a6",
+      "title": "Balaídos aguarda el primer derbi en ocho años: así llegan el Celta y el Dépor",
+      "url": "https://lavozdegalicia.es/noticia/deportes/2026/12/28/balaidos-aguarda-primer-derbi-ocho-anos/00031798486219261198358.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-29T04:00:00Z",
+      "kind": "article",
+      "summary": "Decimoséptimo y decimotercero respectivamente en Liga, ambos equipos afrontan una semana muy especial para el fútbol gallego y para sus…",
+      "thumbnailUrl": "img/news/db0ea302eee7dc91.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "279112384d1cf745",
       "title": "El Dépor volvió al tajo sin ninguna ausencia en la semana del derbi",
@@ -69,30 +105,6 @@
       "tags": [
         "club"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "389b888dc201cb8f",
-      "title": "Activada la prerreserva de entradas para la visita copera del Deportivo a San Mamés",
-      "url": "https://riazor.org/prerreserva-entradas-visita-deportivo-san-mames",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-28T13:15:24Z",
-      "kind": "article",
-      "summary": "El Dépor activa la prerreserva de entradas para la visita a San Mamés. Consulta precios, plazos, sorteo y cómo reservar las entradas para…",
-      "thumbnailUrl": null,
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "4d24392b561342c5",
-      "title": "Orden Y Talento, en directo | Mercado y derbi: así es la cuesta de enero del Dépor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-28/orden-y-talento-61-mercado-y-derbi-asi-es-la-cuesta-de-enero-que-se-le-viene-al-deportivo-899052.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-28T12:42:07Z",
-      "kind": "article",
-      "summary": "Jorge Lema y Xurxo Gómez ponen el broche a 2026 con la lista de tareas del equipo blanquiazul para el nuevo año",
-      "thumbnailUrl": "img/news/50cb1b5c5f1ebd57.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
