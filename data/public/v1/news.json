@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T15:09:20Z",
+  "updatedAt": "2026-12-29T17:08:38Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -44,11 +44,25 @@
   ],
   "stories": [
     {
+      "id": "98794d54f9ecbfa1",
+      "title": "El Dépor lleva gratis a Vigo a casi todos sus aficionados con entrada para el derbi",
+      "url": "https://riazor.org/depor-lleva-gratis-vigo-casi-todos-aficionados-entrada-derbi",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-29T16:45:01Z",
+      "kind": "article",
+      "summary": "El Deportivo fleta 8 autobuses gratuitos, con 400 plazas, para el derbi del 3 de enero en Balaídos. Salen a las 17:00 de Riazor y exigen…",
+      "thumbnailUrl": null,
+      "tags": [
+        "aficion"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "4ab05cab33a75bea",
       "title": "El Dépor abre la segunda vuelta en La Cartuja el sábado 16 de enero a las 18:30",
       "url": "https://riazor.org/depor-abre-segunda-vuelta-la-cartuja-sabado-16-enero",
       "sourceId": "riazor",
-      "publishedAt": "2026-12-29T13:33:26Z",
+      "publishedAt": "2026-12-29T16:00:26Z",
       "kind": "article",
       "summary": "El Betis - Deportivo de la jornada 20 de LaLiga se juega el sábado 16 de enero a las 18:30 en La Cartuja. Dónde verlo y horarios de todos…",
       "thumbnailUrl": null,
@@ -2106,20 +2120,6 @@
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/12/6af5dd331dad5.r_d.1699-868-0.jpg",
       "tags": [
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "ebaa381d60ecfcf7",
-      "title": "Rueda de prensa de Giacomo Quagliata previa al RC Deportivo - Real Madrid",
-      "url": "https://youtube.com/watch?v=j5p2NR075Gg",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-18T12:08:58Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i3.ytimg.com/vi/j5p2NR075Gg/hqdefault.jpg",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
