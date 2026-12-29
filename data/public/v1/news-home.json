@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:08:59Z",
+  "updatedAt": "2026-12-29T13:09:36Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "668148da8facb258",
+      "title": "Miguel Loureiro, en estado óptimo para 'o seu derbi'",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-29/miguel-loureiro-en-estado-optimo-para-o-seu-derbi-899239.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-29T12:19:12Z",
+      "kind": "article",
+      "summary": "Tras pasar por las canteras de Dépor y Celta, el defensor afronta su primer clásico gallego en el mejor momento de su carrera",
+      "thumbnailUrl": "img/news/2420d28cfd6696c7.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "08169a22b08727d4",
       "title": "El Celta alerta de la reventa de entradas para el derbi ante el Dépor y amenaza con anularlas",
@@ -92,20 +104,6 @@
       "summary": "El lateral del Deportivo se ha comprometido con su pareja y han anunciado la noticia través de sus redes sociales en la semana del derbi…",
       "thumbnailUrl": null,
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "65c428833819f7d9",
-      "title": "Los planes del Fabril para el mercado de invierno",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-28/los-planes-del-fabril-para-el-mercado-de-invierno-899099.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-28T16:54:51Z",
-      "kind": "article",
-      "summary": "El filial blanquiazul prepara movimientos tanto en el apartado de altas como en el de bajas",
-      "thumbnailUrl": "img/news/aa73393d5b8c1773.webp",
-      "tags": [
-        "cantera"
-      ],
       "alsoIn": []
     }
   ]
