@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T05:13:48Z",
+  "updatedAt": "2026-12-29T11:08:59Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "08169a22b08727d4",
+      "title": "El Celta alerta de la reventa de entradas para el derbi ante el Dépor y amenaza con anularlas",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-29/el-celta-alerta-de-la-reventa-de-entradas-para-el-derbi-ante-el-depor-y-amenaza-con-anularlas-899223.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-29T09:53:42Z",
+      "kind": "article",
+      "summary": "El club recomienda en redes sociales utilizar únicamente los canales oficiales para la venta y cesión de localidades",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/20/6b2821cd4d6aa.jpg",
+      "tags": [
+        "fichajes",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "b852593564cb90b5",
       "title": "El Dépor piensa en un mediocentro de largo recorrido que redondee el plantel",
@@ -2105,20 +2120,6 @@
       "kind": "article",
       "summary": "Sin datos reales desde antes de 2005, las imágenes y las noticias de prensa llevan a pensar que podría ser el partido del Dépor en casa…",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/18/6b24707936d14.r_d.1185-667-0.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "3432646139ed6e05",
-      "title": "El Madrid cumple en Copa y Mourinho deja pistas antes de visitar Riazor",
-      "url": "https://riazor.org/madrid-cumple-copa-mourinho-pistas-visitar-riazor",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-18T10:00:10Z",
-      "kind": "article",
-      "summary": "El Real Madrid venció 1-3 en Ávila en una eliminatoria copera -tres días antes de visitar Riazor- en la que Vinicius fue titular y jugó 77…",
-      "thumbnailUrl": null,
       "tags": [
         "partido"
       ],
