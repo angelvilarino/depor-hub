@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:08:22Z",
+  "updatedAt": "2026-12-30T21:08:35Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -24,17 +24,23 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
-    },
-    {
-      "id": "la-voz",
-      "name": "La Voz de Galicia",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
-      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "8db4632471b459bf",
+      "title": "Galería | El 2026 del Dépor foto a foto, la memoria de un año inolvidable",
+      "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-12-30/el-2026-del-depor-foto-a-foto-la-memoria-de-un-ano-inolvidable-899524.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-30T19:36:38Z",
+      "kind": "article",
+      "summary": "El equipo blanquiazul logró el ansiado ascenso a Primera División y disfruta compitiendo de nuevo en la élite",
+      "thumbnailUrl": "img/news/fd4aeed16c0e8ea6.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "dbaa155c04e62eac",
       "title": "«O sábado comeza o derbi»: Riazor Blues cita al deportivismo en Abegondo a las 11:30",
@@ -112,18 +118,6 @@
       "tags": [
         "club"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "d0f05b53cb2b11f2",
-      "title": "El amenazado patrimonio del Dépor en sus extremos",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/29/amenazado-patrimonio-depor-extremos/00031798571460317757445.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-30T04:00:00Z",
-      "kind": "article",
-      "summary": "El segundo tramo de la temporada arranca con el reto de recuperar a Yeremay y abrir espacios para Asp Jensen y Adama Traoré",
-      "thumbnailUrl": "img/news/121b70ac8ca57161.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]
