@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-30T05:09:55Z",
+  "updatedAt": "2026-12-30T13:09:12Z",
   "sources": [
+    {
+      "id": "youtube-club",
+      "name": "RC Deportivo (YouTube)",
+      "group": "club",
+      "kind": "video",
+      "homepage": "https://www.youtube.com/@rcdeportivo",
+      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -28,6 +36,70 @@
   ],
   "stories": [
     {
+      "id": "425a2b51f1cb0ebe",
+      "title": "Rueda de prensa de Diego Villares previa al RC Celta - RC Deportivo",
+      "url": "https://youtube.com/watch?v=DDYFHlLzkfI",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-30T12:55:25Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/1904030797f78550.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "0cfe2f03ddecea81",
+      "title": "Manuel Pablo recuerda los derbis contra el Celta: \"Intentas darle normalidad, pero cuando se acerca te implicas mucho más\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-30/manuel-pablo-recuerda-los-derbis-contra-el-celta-intentas-darle-normalidad-pero-cuando-se-acerca-te-implicas-mucho-mas-899434.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-30T12:28:35Z",
+      "kind": "article",
+      "summary": "El técnico del Fabril anticipa un partido cerrado y sin favoritos en Balaídos",
+      "thumbnailUrl": "img/news/d89437c70d64fcd0.webp",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "a73aa9bb862778e3",
+      "title": "Villares: «Tiñamos ganas de que chegase este día e vivir a festa do fútbol galego»",
+      "url": "https://riazor.org/villares-ganas-chegase-dia-festa-futbol-galego",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-30T12:15:39Z",
+      "kind": "article",
+      "summary": "O capitán do Deportivo amosouse ilusionado co regreso do derbi ante o Celta de Vigo a Primeira División máis de oito anos despois. La…",
+      "thumbnailUrl": "img/news/8dd358082a3ee674.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "dxt-campeon",
+          "title": "Diego Villares e a súa ilusión polo derbi: \"Hai moitas ganas de vivir esta festa do fútbol galego\"",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-30/diego-villares-e-a-sua-ilusion-polo-derbi-hai-moitas-ganas-de-vivir-esta-festa-do-futbol-galego-899435.html",
+          "publishedAt": "2026-12-30T12:28:48Z"
+        }
+      ]
+    },
+    {
+      "id": "2b58820eafc63d7b",
+      "title": "Fin a la sequía más larga de la historia del derbi gallego: 3.165 días sin duelos entre Dépor y Celta",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-30/fin-a-la-sequia-mas-larga-de-la-historia-del-derbi-gallego-3-165-dias-sin-duelos-entre-depor-y-celta-899418.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-30T11:14:16Z",
+      "kind": "article",
+      "summary": "La rivalidad que contempla 237 enfrentamientos entre los dos referentes Galicia nunca había estado tanto tiempo sin sumar un nuevo capítulo",
+      "thumbnailUrl": "img/news/0d3f99a75142a98c.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "d0f05b53cb2b11f2",
       "title": "El amenazado patrimonio del Dépor en sus extremos",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/29/amenazado-patrimonio-depor-extremos/00031798571460317757445.htm",
@@ -50,61 +122,6 @@
       "thumbnailUrl": "img/news/ff9545c84a290162.webp",
       "tags": [
         "fichajes"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "98794d54f9ecbfa1",
-      "title": "El Dépor lleva gratis a Vigo a casi todos sus aficionados con entrada para el derbi",
-      "url": "https://riazor.org/depor-lleva-gratis-vigo-casi-todos-aficionados-entrada-derbi",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-29T16:45:01Z",
-      "kind": "article",
-      "summary": "El Deportivo fleta 8 autobuses gratuitos, con 400 plazas, para el derbi del 3 de enero en Balaídos. Salen a las 17:00 de Riazor y exigen…",
-      "thumbnailUrl": null,
-      "tags": [
-        "aficion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "4ab05cab33a75bea",
-      "title": "El Dépor abre la segunda vuelta en La Cartuja el sábado 16 de enero a las 18:30",
-      "url": "https://riazor.org/depor-abre-segunda-vuelta-la-cartuja-sabado-16-enero",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-29T16:00:26Z",
-      "kind": "article",
-      "summary": "El Betis - Deportivo de la jornada 20 de LaLiga se juega el sábado 16 de enero a las 18:30 en La Cartuja. Dónde verlo y horarios de todos…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "668148da8facb258",
-      "title": "Miguel Loureiro, en estado óptimo para 'o seu derbi'",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-29/miguel-loureiro-en-estado-optimo-para-o-seu-derbi-899239.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-29T12:19:12Z",
-      "kind": "article",
-      "summary": "Tras pasar por las canteras de Dépor y Celta, el defensor afronta su primer clásico gallego en el mejor momento de su carrera",
-      "thumbnailUrl": "img/news/2420d28cfd6696c7.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "08169a22b08727d4",
-      "title": "El Celta alerta de la reventa de entradas para el derbi ante el Dépor y amenaza con anularlas",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-29/el-celta-alerta-de-la-reventa-de-entradas-para-el-derbi-ante-el-depor-y-amenaza-con-anularlas-899223.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-29T09:53:42Z",
-      "kind": "article",
-      "summary": "El club recomienda en redes sociales utilizar únicamente los canales oficiales para la venta y cesión de localidades",
-      "thumbnailUrl": "img/news/1da84a2743a7a985.webp",
-      "tags": [
-        "fichajes",
-        "club"
       ],
       "alsoIn": []
     }
