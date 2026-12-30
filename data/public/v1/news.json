@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:09:12Z",
+  "updatedAt": "2026-12-30T15:08:55Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "cedb5e2db20defcd",
+      "title": "Rueda de prensa de Manuel Pablo previa al Fabril - Pontevedra CF",
+      "url": "https://youtube.com/watch?v=gMKYPGSKNyI",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-30T13:28:34Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i4.ytimg.com/vi/gMKYPGSKNyI/hqdefault.jpg",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "425a2b51f1cb0ebe",
       "title": "Rueda de prensa de Diego Villares previa al RC Celta - RC Deportivo",
@@ -2116,18 +2131,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "cfc1b5fe5b934201",
-      "title": "Así fue el CD Mirandés 1 - 2 Dépor desde dentro | INSIDE DÉPOR",
-      "url": "https://youtube.com/watch?v=X-y7U0Kizms",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-18T19:00:29Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i1.ytimg.com/vi/X-y7U0Kizms/hqdefault.jpg",
-      "tags": [],
       "alsoIn": []
     }
   ]
