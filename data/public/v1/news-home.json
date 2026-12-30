@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:08:38Z",
+  "updatedAt": "2026-12-30T05:09:55Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,32 @@
     }
   ],
   "stories": [
+    {
+      "id": "d0f05b53cb2b11f2",
+      "title": "El amenazado patrimonio del Dépor en sus extremos",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/29/amenazado-patrimonio-depor-extremos/00031798571460317757445.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-30T04:00:00Z",
+      "kind": "article",
+      "summary": "El segundo tramo de la temporada arranca con el reto de recuperar a Yeremay y abrir espacios para Asp Jensen y Adama Traoré",
+      "thumbnailUrl": "img/news/121b70ac8ca57161.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "50dc22eace2f398b",
+      "title": "Bright Ede, primer refuerzo de invierno para el Deportivo",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-30/bright-ede-primer-refuerzo-de-invierno-para-el-deportivo-899278.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-30T04:00:00Z",
+      "kind": "article",
+      "summary": "Tras una gran puesta en escena, el polaco se ha perdido dos meses y medio de competición y ultima su regreso al césped",
+      "thumbnailUrl": "img/news/ff9545c84a290162.webp",
+      "tags": [
+        "fichajes"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "98794d54f9ecbfa1",
       "title": "El Dépor lleva gratis a Vigo a casi todos sus aficionados con entrada para el derbi",
@@ -79,34 +105,6 @@
       "tags": [
         "fichajes",
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "b852593564cb90b5",
-      "title": "El Dépor piensa en un mediocentro de largo recorrido que redondee el plantel",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/28/depor-piensa-mediocentro-largo-recorrido-redondee-plantel/00031798484243103916237.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-29T04:00:00Z",
-      "kind": "article",
-      "summary": "El fichaje de un jugador que sume músculo a la medular es una meta a largo plazo y solo se acudirá ahora al mercado si aparece una opción…",
-      "thumbnailUrl": "img/news/99720d0b529aa085.webp",
-      "tags": [
-        "fichajes"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "4ba0d5e6ec6ae2a6",
-      "title": "Balaídos aguarda el primer derbi en ocho años: así llegan el Celta y el Dépor",
-      "url": "https://lavozdegalicia.es/noticia/deportes/2026/12/28/balaidos-aguarda-primer-derbi-ocho-anos/00031798486219261198358.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-29T04:00:00Z",
-      "kind": "article",
-      "summary": "Decimoséptimo y decimotercero respectivamente en Liga, ambos equipos afrontan una semana muy especial para el fútbol gallego y para sus…",
-      "thumbnailUrl": "img/news/db0ea302eee7dc91.webp",
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
