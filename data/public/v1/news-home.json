@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:08:55Z",
+  "updatedAt": "2026-12-30T17:08:22Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -35,6 +35,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "dbaa155c04e62eac",
+      "title": "«O sábado comeza o derbi»: Riazor Blues cita al deportivismo en Abegondo a las 11:30",
+      "url": "https://riazor.org/riazor-blues-convoca-aficion-abegondo-derbi-celta",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-30T15:53:03Z",
+      "kind": "article",
+      "summary": "Riazor Blues llama al deportivismo a acudir a Abegondo el sábado 2 de enero a las 11:30, víspera del derbi ante el Celta en Balaídos, ocho…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "cedb5e2db20defcd",
       "title": "Rueda de prensa de Manuel Pablo previa al Fabril - Pontevedra CF",
@@ -110,20 +124,6 @@
       "summary": "El segundo tramo de la temporada arranca con el reto de recuperar a Yeremay y abrir espacios para Asp Jensen y Adama Traoré",
       "thumbnailUrl": "img/news/121b70ac8ca57161.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "50dc22eace2f398b",
-      "title": "Bright Ede, primer refuerzo de invierno para el Deportivo",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-30/bright-ede-primer-refuerzo-de-invierno-para-el-deportivo-899278.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-30T04:00:00Z",
-      "kind": "article",
-      "summary": "Tras una gran puesta en escena, el polaco se ha perdido dos meses y medio de competición y ultima su regreso al césped",
-      "thumbnailUrl": "img/news/ff9545c84a290162.webp",
-      "tags": [
-        "fichajes"
-      ],
       "alsoIn": []
     }
   ]

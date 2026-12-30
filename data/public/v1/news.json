@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:08:55Z",
+  "updatedAt": "2026-12-30T17:08:22Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "dbaa155c04e62eac",
+      "title": "«O sábado comeza o derbi»: Riazor Blues cita al deportivismo en Abegondo a las 11:30",
+      "url": "https://riazor.org/riazor-blues-convoca-aficion-abegondo-derbi-celta",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-30T15:53:03Z",
+      "kind": "article",
+      "summary": "Riazor Blues llama al deportivismo a acudir a Abegondo el sábado 2 de enero a las 11:30, víspera del derbi ante el Celta en Balaídos, ocho…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "cedb5e2db20defcd",
       "title": "Rueda de prensa de Manuel Pablo previa al Fabril - Pontevedra CF",
@@ -2114,20 +2128,6 @@
       "kind": "article",
       "summary": "El ahora entrenador y comentarista fue campeón de Europa con el equipo merengue y de Liga con el Dépor",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b244c1a14ea3.r_d.1704-944-0.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "aff6e674b12eca07",
-      "title": "El Dépor se queda solo ante Mbappé",
-      "url": "https://riazor.org/depor-queda-solo-mbappe",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-18T20:00:46Z",
-      "kind": "article",
-      "summary": "Mbappé ha marcado a los 24 rivales que ha tenido en Liga y el Dépor es el único de Primera al que no se ha medido. Lo visita el día que…",
-      "thumbnailUrl": null,
       "tags": [
         "partido"
       ],
