@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:10:25Z",
+  "updatedAt": "2026-12-31T11:08:38Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,35 @@
     }
   ],
   "stories": [
+    {
+      "id": "be7932cb39b3b1fd",
+      "title": "Eddahchouri se pierde O Noso Derbi por lesión",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-31/eddahchouri-se-pierde-el-celta-depor-por-lesion-899581.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-31T10:45:17Z",
+      "kind": "article",
+      "summary": "El delantero se lesionó en la última sesión de entrenamiento en Abegondo",
+      "thumbnailUrl": "img/news/b3171405a1a688b8.webp",
+      "tags": [
+        "lesiones",
+        "cantera"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "b149ebd95e362064",
+      "title": "Zakaria Eddahchouri se lesiona y no estará en el Celta – Deportivo",
+      "url": "https://riazor.org/zakaria-eddahchouri-se-lesiona-y-no-estara-en-el-celta-deportivo",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-31T10:44:19Z",
+      "kind": "article",
+      "summary": "El Dépor informa de una lesión muscular de Zakaria Eddahchouri en el último entrenamiento. El parte no da plazos a tres días del derbi en…",
+      "thumbnailUrl": null,
+      "tags": [
+        "lesiones"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "075b4934f7a58cb4",
       "title": "El derbi estrena la nueva grada de Balaídos: 26.000 espectadores ante el Dépor",
@@ -81,33 +110,6 @@
       "kind": "article",
       "summary": "Valladolid fue el último escalón en el proceso de regreso del equipo a la élite, culminado en este 2026",
       "thumbnailUrl": "img/news/e2a1aae52001d873.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "304aafc9ead89147",
-      "title": "Anuario 2026 | Abegondo pone la guinda",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-31/anuario-2026-abegondo-pone-la-guinda-899493.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-31T04:00:00Z",
-      "kind": "article",
-      "summary": "El histórico ascenso del Fabril a Primera RFEF confirma el cambio de dimensión del Deportivo",
-      "thumbnailUrl": "img/news/ae8efbf3b9450720.webp",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "20c123a26a0a704b",
-      "title": "¿Qué fue de los protagonistas del último Celta-Dépor?",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-31/que-fue-de-los-protagonistas-del-ultimo-celta-depor-899429.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-31T03:10:00Z",
-      "kind": "article",
-      "summary": "De ganar Champions a regresos a casa como epílogo: así han evolucionado las carreras de los jugadores del derbi de 2018",
-      "thumbnailUrl": "img/news/0719e495cc5c2a2a.webp",
       "tags": [],
       "alsoIn": []
     }
