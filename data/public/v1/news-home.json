@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:08:44Z",
+  "updatedAt": "2026-12-31T17:08:29Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "64986e6ca0111d75",
+      "title": "Las claves de 2026 de Manu Sánchez: «Valladolid quedará en la memoria como el punto y final a la supervivencia en el barro»",
+      "url": "https://riazor.org/claves-2026-manu-sanchez-valladolid-memoria-final",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-31T16:00:53Z",
+      "kind": "article",
+      "summary": "El exentrenador del Dépor ABANCA analiza lo más destacado de un 2026 muy especial para el Deportivo antes de darle la bienvenida al 2027…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "2082d94ad892e6d8",
       "title": "El Celta – Dépor vuelve a Balaídos el domingo a las 21:00: dónde verlo, bajas y cómo viaja el deportivismo",
@@ -117,20 +131,6 @@
       "tags": [
         "lesiones",
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "b149ebd95e362064",
-      "title": "Zakaria Eddahchouri se lesiona y no estará en el Celta – Deportivo",
-      "url": "https://riazor.org/zakaria-eddahchouri-se-lesiona-y-no-estara-en-el-celta-deportivo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-31T10:44:19Z",
-      "kind": "article",
-      "summary": "El Dépor informa de una lesión muscular de Zakaria Eddahchouri en el último entrenamiento. El parte no da plazos a tres días del derbi en…",
-      "thumbnailUrl": null,
-      "tags": [
-        "lesiones"
       ],
       "alsoIn": []
     }

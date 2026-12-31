@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:08:44Z",
+  "updatedAt": "2026-12-31T17:08:29Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "64986e6ca0111d75",
+      "title": "Las claves de 2026 de Manu Sánchez: «Valladolid quedará en la memoria como el punto y final a la supervivencia en el barro»",
+      "url": "https://riazor.org/claves-2026-manu-sanchez-valladolid-memoria-final",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-31T16:00:53Z",
+      "kind": "article",
+      "summary": "El exentrenador del Dépor ABANCA analiza lo más destacado de un 2026 muy especial para el Deportivo antes de darle la bienvenida al 2027…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "2082d94ad892e6d8",
       "title": "El Celta – Dépor vuelve a Balaídos el domingo a las 21:00: dónde verlo, bajas y cómo viaja el deportivismo",
@@ -2123,20 +2137,6 @@
       "kind": "article",
       "summary": "El entrenador del Real Madrid analizó en rueda de prensa la situación del equipo coruñés antes de cerrar el año este domingo en Riazor",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1d477d19cfb.r_d.1526-786-0.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "ed9d3b37395b9cfb",
-      "title": "Solo Huijsen y Asencio se pierden el último entrenamiento antes de Riazor",
-      "url": "https://marca.com/futbol/real-madrid/2026/12/19/huijsen-asencio-pierden-ultimo-entrenamiento-riazor-video.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-12-19T13:31:29Z",
-      "kind": "article",
-      "summary": "El Real Madrid completó el último entrenamiento antes de visitar al Deportivo para el último partido del año con todos los jugadores…",
-      "thumbnailUrl": "https://s2.dmcdn.net/v/hwspQ1h9eRpFN07AS/x1080",
       "tags": [
         "partido"
       ],
