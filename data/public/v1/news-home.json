@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-30T21:08:35Z",
+  "updatedAt": "2026-12-31T05:09:46Z",
   "sources": [
-    {
-      "id": "youtube-club",
-      "name": "RC Deportivo (YouTube)",
-      "group": "club",
-      "kind": "video",
-      "homepage": "https://www.youtube.com/@rcdeportivo",
-      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -24,9 +16,71 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+    },
+    {
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "d99435457d18c448",
+      "title": "Del 13-0 en Coia a la colleja de Djalminha: once curiosidades que repasan los 102 años de historia de <span lang=\"gl\">O Noso Derbi</span> entre Celta y Dépor",
+      "url": "https://lavozdegalicia.es/noticia/deportes/2026/12/30/13-0-coia-colleja-djalma-once-curiosidades-repasan-102-anos-historia-span-langgl-noso-derbispan-celta-depor/00031798662718733244723.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-31T04:00:00Z",
+      "kind": "article",
+      "summary": "En julio de 1936, antes del inicio de la Guerra Civil, disputaron un amistoso en Riazor para celebrar el ascenso de los vigueses a…",
+      "thumbnailUrl": "img/news/beb9383b8be176c9.webp",
+      "tags": [
+        "club",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "4e8f7b49c796c9f6",
+      "title": "Anuario 2026 | El final de la travesía por el desierto del Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-31/anuario-2026-el-final-de-la-travesia-por-el-desierto-del-depor-899485.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-31T04:00:00Z",
+      "kind": "article",
+      "summary": "Valladolid fue el último escalón en el proceso de regreso del equipo a la élite, culminado en este 2026",
+      "thumbnailUrl": "img/news/e2a1aae52001d873.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "304aafc9ead89147",
+      "title": "Anuario 2026 | Abegondo pone la guinda",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-31/anuario-2026-abegondo-pone-la-guinda-899493.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-31T04:00:00Z",
+      "kind": "article",
+      "summary": "El histórico ascenso del Fabril a Primera RFEF confirma el cambio de dimensión del Deportivo",
+      "thumbnailUrl": "img/news/ae8efbf3b9450720.webp",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "20c123a26a0a704b",
+      "title": "¿Qué fue de los protagonistas del último Celta-Dépor?",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-31/que-fue-de-los-protagonistas-del-ultimo-celta-depor-899429.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-31T03:10:00Z",
+      "kind": "article",
+      "summary": "De ganar Champions a regresos a casa como epílogo: así han evolucionado las carreras de los jugadores del derbi de 2018",
+      "thumbnailUrl": "img/news/0719e495cc5c2a2a.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "8db4632471b459bf",
       "title": "Galería | El 2026 del Dépor foto a foto, la memoria de un año inolvidable",
@@ -52,71 +106,6 @@
       "thumbnailUrl": null,
       "tags": [
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "cedb5e2db20defcd",
-      "title": "Rueda de prensa de Manuel Pablo previa al Fabril - Pontevedra CF",
-      "url": "https://youtube.com/watch?v=gMKYPGSKNyI",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-30T13:28:34Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/be2c8f518a749e87.webp",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "0cfe2f03ddecea81",
-      "title": "Manuel Pablo recuerda los derbis contra el Celta: \"Intentas darle normalidad, pero cuando se acerca te implicas mucho más\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-30/manuel-pablo-recuerda-los-derbis-contra-el-celta-intentas-darle-normalidad-pero-cuando-se-acerca-te-implicas-mucho-mas-899434.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-30T12:28:35Z",
-      "kind": "article",
-      "summary": "El técnico del Fabril anticipa un partido cerrado y sin favoritos en Balaídos",
-      "thumbnailUrl": "img/news/d89437c70d64fcd0.webp",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "a73aa9bb862778e3",
-      "title": "Villares: «Tiñamos ganas de que chegase este día e vivir a festa do fútbol galego»",
-      "url": "https://riazor.org/villares-ganas-chegase-dia-festa-futbol-galego",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-30T12:15:39Z",
-      "kind": "article",
-      "summary": "O capitán do Deportivo amosouse ilusionado co regreso do derbi ante o Celta de Vigo a Primeira División máis de oito anos despois. La…",
-      "thumbnailUrl": "img/news/8dd358082a3ee674.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Diego Villares e a súa ilusión polo derbi: \"Hai moitas ganas de vivir esta festa do fútbol galego\"",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-30/diego-villares-e-a-sua-ilusion-polo-derbi-hai-moitas-ganas-de-vivir-esta-festa-do-futbol-galego-899435.html",
-          "publishedAt": "2026-12-30T12:28:48Z"
-        }
-      ]
-    },
-    {
-      "id": "2b58820eafc63d7b",
-      "title": "Fin a la sequía más larga de la historia del derbi gallego: 3.165 días sin duelos entre Dépor y Celta",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-30/fin-a-la-sequia-mas-larga-de-la-historia-del-derbi-gallego-3-165-dias-sin-duelos-entre-depor-y-celta-899418.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-30T11:14:16Z",
-      "kind": "article",
-      "summary": "La rivalidad que contempla 237 enfrentamientos entre los dos referentes Galicia nunca había estado tanto tiempo sin sumar un nuevo capítulo",
-      "thumbnailUrl": "img/news/0d3f99a75142a98c.webp",
-      "tags": [
-        "club"
       ],
       "alsoIn": []
     }
