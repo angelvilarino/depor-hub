@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T05:09:46Z",
+  "updatedAt": "2026-12-31T07:09:56Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "fcdb314725238b22",
+      "title": "El Fabril busca refuerzos: «Tendrá que haber salidas»",
+      "url": "https://riazor.org/fabril-busca-refuerzos-tendra-haber-salidas",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-31T06:00:33Z",
+      "kind": "article",
+      "summary": "Manuel Pablo confirma que el Fabril mira el mercado de invierno y que habrá salidas. El filial recibe al Pontevedra este sábado en Riazor…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "fichajes"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "d99435457d18c448",
       "title": "Del 13-0 en Coia a la colleja de Djalminha: once curiosidades que repasan los 102 años de historia de <span lang=\"gl\">O Noso Derbi</span> entre Celta y Dépor",
@@ -92,20 +107,6 @@
       "thumbnailUrl": "img/news/fd4aeed16c0e8ea6.webp",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "dbaa155c04e62eac",
-      "title": "«O sábado comeza o derbi»: Riazor Blues cita al deportivismo en Abegondo a las 11:30",
-      "url": "https://riazor.org/riazor-blues-convoca-aficion-abegondo-derbi-celta",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-30T15:53:03Z",
-      "kind": "article",
-      "summary": "Riazor Blues llama al deportivismo a acudir a Abegondo el sábado 2 de enero a las 11:30, víspera del derbi ante el Celta en Balaídos, ocho…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera"
       ],
       "alsoIn": []
     }

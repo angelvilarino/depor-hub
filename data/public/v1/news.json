@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T05:09:46Z",
+  "updatedAt": "2026-12-31T07:09:56Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "fcdb314725238b22",
+      "title": "El Fabril busca refuerzos: «Tendrá que haber salidas»",
+      "url": "https://riazor.org/fabril-busca-refuerzos-tendra-haber-salidas",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-31T06:00:33Z",
+      "kind": "article",
+      "summary": "Manuel Pablo confirma que el Fabril mira el mercado de invierno y que habrá salidas. El filial recibe al Pontevedra este sábado en Riazor…",
+      "thumbnailUrl": null,
+      "tags": [
+        "cantera",
+        "fichajes"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "d99435457d18c448",
       "title": "Del 13-0 en Coia a la colleja de Djalminha: once curiosidades que repasan los 102 años de historia de <span lang=\"gl\">O Noso Derbi</span> entre Celta y Dépor",
@@ -2111,21 +2126,6 @@
       "summary": "Repaso a las principales adaptaciones de Hidalgo en los últimos partidos: “Al míster le gusta mucho preparar los partidos en función del…",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/18/6b253bb3a632a.r_d.1829-642-0.jpg",
       "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "b2b3a6c4eb17bdb7",
-      "title": "Previa | El Fabril se juega el turrón o el carbón en O Couto",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2026-12-19/previa-el-fabril-se-juega-el-turron-o-el-carbon-en-o-couto-897464.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-19T04:00:00Z",
-      "kind": "article",
-      "summary": "El filial blanquiazul visita al colista con el objetivo de prolongar su mejoría y dar otro paso de gigante hacia la salvación",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/09/21/6ab1608a8df84.jpeg",
-      "tags": [
-        "cantera",
         "partido"
       ],
       "alsoIn": []
