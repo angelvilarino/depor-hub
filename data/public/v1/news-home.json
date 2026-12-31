@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-31T11:08:38Z",
+  "updatedAt": "2026-12-31T13:09:21Z",
   "sources": [
+    {
+      "id": "youtube-club",
+      "name": "RC Deportivo (YouTube)",
+      "group": "club",
+      "kind": "video",
+      "homepage": "https://www.youtube.com/@rcdeportivo",
+      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -27,6 +35,35 @@
     }
   ],
   "stories": [
+    {
+      "id": "c7cdf267a74fc048",
+      "title": "Una lesión muscular aparta a Zakaria Eddahchouri del derbi",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/31/lesion-muscular-aparta-zakaria-eddahchouri-derbi/00031798720832992231311.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-31T12:55:00Z",
+      "kind": "article",
+      "summary": "El delantero ha sufrido varios percances este curso y ya se perdió el duelo contra el Real Madrid debido a molestias físicas",
+      "thumbnailUrl": "img/news/a28fdb8f7177b3aa.webp",
+      "tags": [
+        "lesiones"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "c3ee3ec44c91fac1",
+      "title": "Sorteo de entradas Athletic Club - RC Deportivo | Octavos de Final Copa del Rey | Temporada 26/27",
+      "url": "https://youtube.com/watch?v=qx1BIOtgV9I",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-31T11:36:19Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/c3d713e7f2d43f70.webp",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "be7932cb39b3b1fd",
       "title": "Eddahchouri se pierde O Noso Derbi por lesión",
@@ -84,33 +121,6 @@
         "cantera",
         "fichajes"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "d99435457d18c448",
-      "title": "Del 13-0 en Coia a la colleja de Djalminha: once curiosidades que repasan los 102 años de historia de <span lang=\"gl\">O Noso Derbi</span> entre Celta y Dépor",
-      "url": "https://lavozdegalicia.es/noticia/deportes/2026/12/30/13-0-coia-colleja-djalma-once-curiosidades-repasan-102-anos-historia-span-langgl-noso-derbispan-celta-depor/00031798662718733244723.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-31T04:00:00Z",
-      "kind": "article",
-      "summary": "En julio de 1936, antes del inicio de la Guerra Civil, disputaron un amistoso en Riazor para celebrar el ascenso de los vigueses a…",
-      "thumbnailUrl": "img/news/beb9383b8be176c9.webp",
-      "tags": [
-        "club",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "4e8f7b49c796c9f6",
-      "title": "Anuario 2026 | El final de la travesía por el desierto del Dépor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-31/anuario-2026-el-final-de-la-travesia-por-el-desierto-del-depor-899485.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-31T04:00:00Z",
-      "kind": "article",
-      "summary": "Valladolid fue el último escalón en el proceso de regreso del equipo a la élite, culminado en este 2026",
-      "thumbnailUrl": "img/news/e2a1aae52001d873.webp",
-      "tags": [],
       "alsoIn": []
     }
   ]

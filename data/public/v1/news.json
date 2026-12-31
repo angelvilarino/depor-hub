@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:08:38Z",
+  "updatedAt": "2026-12-31T13:09:21Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,35 @@
     }
   ],
   "stories": [
+    {
+      "id": "c7cdf267a74fc048",
+      "title": "Una lesión muscular aparta a Zakaria Eddahchouri del derbi",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/31/lesion-muscular-aparta-zakaria-eddahchouri-derbi/00031798720832992231311.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2026-12-31T12:55:00Z",
+      "kind": "article",
+      "summary": "El delantero ha sufrido varios percances este curso y ya se perdió el duelo contra el Real Madrid debido a molestias físicas",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/gs43s_dE32cn6-jkeqVOTLRv2LQ=/768x/2026/12/31/00121798720862799344184/Foto/h_20261126_120007000.jpg",
+      "tags": [
+        "lesiones"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "c3ee3ec44c91fac1",
+      "title": "Sorteo de entradas Athletic Club - RC Deportivo | Octavos de Final Copa del Rey | Temporada 26/27",
+      "url": "https://youtube.com/watch?v=qx1BIOtgV9I",
+      "sourceId": "youtube-club",
+      "publishedAt": "2026-12-31T11:36:19Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i2.ytimg.com/vi/qx1BIOtgV9I/hqdefault.jpg",
+      "tags": [
+        "partido",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "be7932cb39b3b1fd",
       "title": "Eddahchouri se pierde O Noso Derbi por lesión",
@@ -2106,32 +2135,6 @@
       "tags": [
         "aficion"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "f3d49a48fcb2adb5",
-      "title": "Rueda de prensa de Antonio Hidalgo previa al RC Deportivo - Real Madrid",
-      "url": "https://youtube.com/watch?v=uAH59xF5i38",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-19T09:13:26Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i2.ytimg.com/vi/uAH59xF5i38/hqdefault.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "3d4a15061c821676",
-      "title": "Hidalgo y las presiones de Mourinho a los colegiados: \"Tienen la honradez suficiente como para pitar de la manera que deben hacerlo\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-19/hidalgo-y-las-presiones-de-mourinho-a-los-colegiados-tienen-la-honradez-suficiente-como-para-pitar-de-la-manera-que-deben-hacerlo-897612.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-19T09:01:54Z",
-      "kind": "article",
-      "summary": "El técnico del Dépor habló sobre la mejoría del Madrid tras la llegada del portugués y lo que debe mejorar su equipo para competir este…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b230b36eea4e.r_d.1479-929-0.JPG",
-      "tags": [],
       "alsoIn": []
     }
   ]
