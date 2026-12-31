@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:09:21Z",
+  "updatedAt": "2026-12-31T15:08:44Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -44,6 +44,32 @@
   ],
   "stories": [
     {
+      "id": "2082d94ad892e6d8",
+      "title": "El Celta – Dépor vuelve a Balaídos el domingo a las 21:00: dónde verlo, bajas y cómo viaja el deportivismo",
+      "url": "https://riazor.org/celta-deportivo-derbi-gallego-horario-tv",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-31T15:00:06Z",
+      "kind": "article",
+      "summary": "Celta - Deportivo, derbi gallego de la jornada 18: domingo 3 de enero a las 21:00 en Balaídos. Dónde verlo por TV, bajas, entradas y…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "85522bd8fbcdb9a4",
+      "title": "Nsongo Bil se multiplica por 26 en 2026",
+      "url": "https://riazor.org/nsongo-bil-se-multiplica-por-26-en-2026",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-31T13:30:48Z",
+      "kind": "article",
+      "summary": "Nsongo Bil, en un año 2026 difícilmente mejorable para él, ha aumentado su valor de mercado 300.000 euros a ocho millones. La entrada…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
+    {
       "id": "c7cdf267a74fc048",
       "title": "Una lesión muscular aparta a Zakaria Eddahchouri del derbi",
       "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/31/lesion-muscular-aparta-zakaria-eddahchouri-derbi/00031798720832992231311.htm",
@@ -55,7 +81,14 @@
       "tags": [
         "lesiones"
       ],
-      "alsoIn": []
+      "alsoIn": [
+        {
+          "sourceId": "marca",
+          "title": "Zakaria Eddahchouri se pierde el derbi por una lesión muscular",
+          "url": "https://marca.com/futbol/deportivo/2026/12/31/zakaria-eddahchouri-pierde-derbi-lesion-muscular.html",
+          "publishedAt": "2026-12-31T14:56:06Z"
+        }
+      ]
     },
     {
       "id": "c3ee3ec44c91fac1",
@@ -2106,34 +2139,6 @@
       "thumbnailUrl": "https://s2.dmcdn.net/v/hwspQ1h9eRpFN07AS/x1080",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "402d5a63a0b5b797",
-      "title": "El árbitro del Dépor-Real Madrid: un internacional con el que el equipo blanquiazul no gana",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-19/el-arbitro-del-depor-real-madrid-un-internacional-con-el-que-el-equipo-blanquiazul-no-gana-897638.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-19T13:03:55Z",
-      "kind": "article",
-      "summary": "Javier Alberola Rojas será el encargado de dirigir el último partido del año en Riazor",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b267e8d166a4.r_d.1492-787-0.JPG",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "8e1f5d38ee4590ce",
-      "title": "Hidalgo y el Dépor cierran un año «extraordinario» recibiendo al Madrid: «Ha sido mi mejor momento como entrenador»",
-      "url": "https://riazor.org/hidalgo-ano-extraordinario-madrid-mejor-entrenador",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-19T09:43:53Z",
-      "kind": "article",
-      "summary": "Antonio Hidalgo espera un gran ambiente en las gradas de Riazor para cerrar -recibiendo al Real Madrid- un 2026 casi redondo en clave…",
-      "thumbnailUrl": null,
-      "tags": [
-        "aficion"
       ],
       "alsoIn": []
     }
