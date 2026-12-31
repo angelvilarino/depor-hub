@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:08:29Z",
+  "updatedAt": "2026-12-31T19:07:41Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,36 @@
     }
   ],
   "stories": [
+    {
+      "id": "713b04e51e170f57",
+      "title": "Gracias por un 2026 de Primera",
+      "url": "https://riazor.org/gracias-2026-primera",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-31T19:00:30Z",
+      "kind": "article",
+      "summary": "Riazor.org repasa su 2026: el ascenso del Dépor, programas con público, 40.000 seguidores en Instagram, juegos para la afición y un…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido",
+        "aficion"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "62817961b0883c0c",
+      "title": "Los aficionados del Deportivo con entrada para Vigo deberán recogerla en Riazor el domingo por la mañana",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-31/los-aficionados-del-deportivo-con-entrada-para-vigo-deberan-recogerla-en-riazor-el-domingo-por-la-manana-899626.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-31T17:22:17Z",
+      "kind": "article",
+      "summary": "El club blanquiazul repartirá en la Oficina de Atención al Deportivista 410 entradas de las 555 que le cedió el Celta y fletará ocho…",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/23/6b2bd3ce42a4d.jpg",
+      "tags": [
+        "aficion",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "64986e6ca0111d75",
       "title": "Las claves de 2026 de Manu Sánchez: «Valladolid quedará en la memoria como el punto y final a la supervivencia en el barro»",
@@ -2112,32 +2142,6 @@
       "thumbnailUrl": "https://www.riazor.org/wp-content/uploads/2026/12/highlights-deportivo-abanca-2-1-.jpg",
       "tags": [
         "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "668743c079637844",
-      "title": "Fede Valverde, capitán del Real Madrid en un Riazor donde debutó hace nueve años",
-      "url": "https://riazor.org/fede-valverde-capitan-del-real-madrid-en-un-riazor-donde-debuto-hace-nueve-anos",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-19T16:00:23Z",
-      "kind": "article",
-      "summary": "Fede Valverde visita Riazor este domingo como primer capitán del Real Madrid, nueve años después de debutar en Primera con el Dépor…",
-      "thumbnailUrl": null,
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "236ff7457d0f1963",
-      "title": "Mourinho: \"El Dépor es un equipo muy bien organizado con un entrenador que está haciendo un gran trabajo\"",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-19/mourinho-el-depor-es-un-equipo-muy-bien-organizado-con-un-entrenador-que-esta-haciendo-un-gran-trabajo-897654.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-19T15:58:37Z",
-      "kind": "article",
-      "summary": "El entrenador del Real Madrid analizó en rueda de prensa la situación del equipo coruñés antes de cerrar el año este domingo en Riazor",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1d477d19cfb.r_d.1526-786-0.jpg",
-      "tags": [
         "partido"
       ],
       "alsoIn": []

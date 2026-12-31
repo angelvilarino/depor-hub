@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-31T17:08:29Z",
+  "updatedAt": "2026-12-31T19:07:41Z",
   "sources": [
-    {
-      "id": "youtube-club",
-      "name": "RC Deportivo (YouTube)",
-      "group": "club",
-      "kind": "video",
-      "homepage": "https://www.youtube.com/@rcdeportivo",
-      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -43,6 +35,36 @@
     }
   ],
   "stories": [
+    {
+      "id": "713b04e51e170f57",
+      "title": "Gracias por un 2026 de Primera",
+      "url": "https://riazor.org/gracias-2026-primera",
+      "sourceId": "riazor",
+      "publishedAt": "2026-12-31T19:00:30Z",
+      "kind": "article",
+      "summary": "Riazor.org repasa su 2026: el ascenso del Dépor, programas con público, 40.000 seguidores en Instagram, juegos para la afición y un…",
+      "thumbnailUrl": null,
+      "tags": [
+        "partido",
+        "aficion"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "62817961b0883c0c",
+      "title": "Los aficionados del Deportivo con entrada para Vigo deberán recogerla en Riazor el domingo por la mañana",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-31/los-aficionados-del-deportivo-con-entrada-para-vigo-deberan-recogerla-en-riazor-el-domingo-por-la-manana-899626.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2026-12-31T17:22:17Z",
+      "kind": "article",
+      "summary": "El club blanquiazul repartirá en la Oficina de Atención al Deportivista 410 entradas de las 555 que le cedió el Celta y fletará ocho…",
+      "thumbnailUrl": "img/news/c9d96fdaf0c6417b.webp",
+      "tags": [
+        "aficion",
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "64986e6ca0111d75",
       "title": "Las claves de 2026 de Manu Sánchez: «Valladolid quedará en la memoria como el punto y final a la supervivencia en el barro»",
@@ -103,36 +125,6 @@
           "publishedAt": "2026-12-31T14:56:06Z"
         }
       ]
-    },
-    {
-      "id": "c3ee3ec44c91fac1",
-      "title": "Sorteo de entradas Athletic Club - RC Deportivo | Octavos de Final Copa del Rey | Temporada 26/27",
-      "url": "https://youtube.com/watch?v=qx1BIOtgV9I",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-31T11:36:19Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/c3d713e7f2d43f70.webp",
-      "tags": [
-        "partido",
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "be7932cb39b3b1fd",
-      "title": "Eddahchouri se pierde O Noso Derbi por lesión",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-31/eddahchouri-se-pierde-el-celta-depor-por-lesion-899581.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-31T10:45:17Z",
-      "kind": "article",
-      "summary": "El delantero se lesionó en la última sesión de entrenamiento en Abegondo",
-      "thumbnailUrl": "img/news/b3171405a1a688b8.webp",
-      "tags": [
-        "lesiones",
-        "cantera"
-      ],
-      "alsoIn": []
     }
   ]
 }
