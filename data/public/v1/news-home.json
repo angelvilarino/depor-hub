@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:07:38Z",
+  "updatedAt": "2027-01-01T21:07:58Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -24,17 +24,50 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
-    },
-    {
-      "id": "la-voz",
-      "name": "La Voz de Galicia",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
-      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
+    {
+      "id": "6ed5b5b0a72470f7",
+      "title": "La lesión de Zaka le pone un asterisco al mercado de enero del Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2027-01-01/la-lesion-de-zaka-le-pone-un-asterisco-al-mercado-de-enero-del-depor-899696.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2027-01-01T20:55:30Z",
+      "kind": "article",
+      "summary": "Aunque el club manifestó en múltiples ocasiones que la prioridad son las salidas, la baja del neerlandés deja a Hidalgo con dos únicas…",
+      "thumbnailUrl": "img/news/d6e50fd7db54cc81.webp",
+      "tags": [
+        "lesiones",
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "36e9cacde6c74fd2",
+      "title": "Los deseos de nuestros jugadores para 2027 ✨ #LaLigaEASports #Dépor #RCDpeportivo",
+      "url": "https://youtube.com/shorts/Pqe-XWgYMxc",
+      "sourceId": "youtube-club",
+      "publishedAt": "2027-01-01T20:02:38Z",
+      "kind": "video",
+      "summary": "Los deseos de nuestros jugadores para 2027 ✨ #DeportesEnTikTok #TikTokFootballAcademy #LaLigaEASports #Dépor #RCDeportivo",
+      "thumbnailUrl": "img/news/82494615381d8baf.webp",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "39d0ee985f29c84b",
+      "title": "Los mejores goles del RC Deportivo en el año 2026",
+      "url": "https://youtube.com/watch?v=k7ZIm5DRRSs",
+      "sourceId": "youtube-club",
+      "publishedAt": "2027-01-01T19:04:19Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/1f08cb94cec1c975.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "c0aa08f352941cfb",
       "title": "El derbi del 3 de enero que ganó el Dépor 0-5",
@@ -70,46 +103,6 @@
       "thumbnailUrl": null,
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "6455aeb3c71547f7",
-      "title": "El pasado y el presente de Loureiro se cruzan en Balaídos",
-      "url": "https://riazor.org/pasado-presente-loureiro-cruzan-balaidos",
-      "sourceId": "riazor",
-      "publishedAt": "2027-01-01T15:00:20Z",
-      "kind": "article",
-      "summary": "Miguel Loureiro pasó por las canteras de Deportivo y Celta. El domingo 3 de enero (21:00 horas) jugará su primer derbi gallego en…",
-      "thumbnailUrl": null,
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "65dc1bb4359eccea",
-      "title": "Derbi, copa, duelos directos y doble examen de Champions: la exigente cuesta de enero del Dépor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2027-01-01/derbi-copa-duelos-directos-y-doble-examen-de-champions-la-exigente-cuesta-de-enero-del-depor-899655.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2027-01-01T11:48:15Z",
-      "kind": "article",
-      "summary": "El equipo blanquiazul inicia en Balaídos un carrusel de seis partidos, que pueden ser siete si avanza en el torneo del KO, en las primeras…",
-      "thumbnailUrl": "img/news/7bfa545b45171b7c.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "c9591b0b90ac81f8",
-      "title": "Maquiavelo era del Dépor y William Wallace del Celta",
-      "url": "https://lavozdegalicia.es/noticia/yes/2027/01/02/maquiavelo-era-depor-william-wallace-celta/0003_202701SY2P28991.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2027-01-01T04:00:00Z",
-      "kind": "article",
-      "summary": "Tras más de ocho años de ausencia, «o noso derbi» regresa a Primera División y estas dos singulares obras son un homenaje a su trayectoria…",
-      "thumbnailUrl": "img/news/a4da75aef7ec64a5.webp",
-      "tags": [
-        "club"
       ],
       "alsoIn": []
     }

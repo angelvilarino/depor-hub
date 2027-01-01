@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:07:38Z",
+  "updatedAt": "2027-01-01T21:07:58Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,47 @@
     }
   ],
   "stories": [
+    {
+      "id": "6ed5b5b0a72470f7",
+      "title": "La lesión de Zaka le pone un asterisco al mercado de enero del Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2027-01-01/la-lesion-de-zaka-le-pone-un-asterisco-al-mercado-de-enero-del-depor-899696.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2027-01-01T20:55:30Z",
+      "kind": "article",
+      "summary": "Aunque el club manifestó en múltiples ocasiones que la prioridad son las salidas, la baja del neerlandés deja a Hidalgo con dos únicas…",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b37f35995752.r_d.2509-1007-0.jpg",
+      "tags": [
+        "lesiones",
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "36e9cacde6c74fd2",
+      "title": "Los deseos de nuestros jugadores para 2027 ✨ #LaLigaEASports #Dépor #RCDpeportivo",
+      "url": "https://youtube.com/shorts/Pqe-XWgYMxc",
+      "sourceId": "youtube-club",
+      "publishedAt": "2027-01-01T20:02:38Z",
+      "kind": "video",
+      "summary": "Los deseos de nuestros jugadores para 2027 ✨ #DeportesEnTikTok #TikTokFootballAcademy #LaLigaEASports #Dépor #RCDeportivo",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/Pqe-XWgYMxc/hqdefault.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
+    {
+      "id": "39d0ee985f29c84b",
+      "title": "Los mejores goles del RC Deportivo en el año 2026",
+      "url": "https://youtube.com/watch?v=k7ZIm5DRRSs",
+      "sourceId": "youtube-club",
+      "publishedAt": "2027-01-01T19:04:19Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i4.ytimg.com/vi/k7ZIm5DRRSs/hqdefault.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "c0aa08f352941cfb",
       "title": "El derbi del 3 de enero que ganó el Dépor 0-5",
@@ -235,7 +276,7 @@
       "publishedAt": "2026-12-31T10:44:19Z",
       "kind": "article",
       "summary": "El Dépor informa de una lesión muscular de Zakaria Eddahchouri en el último entrenamiento. El parte no da plazos a tres días del derbi en…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b06e0dfc18e0.r_d.896-599-0.jpg",
+      "thumbnailUrl": null,
       "tags": [
         "lesiones"
       ],
@@ -256,12 +297,19 @@
       "publishedAt": "2026-12-31T09:00:33Z",
       "kind": "article",
       "summary": "Balaídos abre la grada de Gol Bajo para el Celta - Deportivo del domingo. Son más de 3.400 localidades nuevas y el aforo sube a 26.000…",
-      "thumbnailUrl": null,
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/05/23/6a11c23b753b3.r_d.1559-1184-0.jpg",
       "tags": [
         "aficion",
         "partido"
       ],
-      "alsoIn": []
+      "alsoIn": [
+        {
+          "sourceId": "dxt-campeon",
+          "title": "El Deportivo abre las puertas de Abegondo para el último entrenamiento antes del derbi ante el Celta",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2027-01-01/el-deportivo-abre-las-puertas-de-abegondo-para-el-ultimo-entrenamiento-antes-del-derbi-ante-el-celta-899715.html",
+          "publishedAt": "2027-01-01T19:18:39Z"
+        }
+      ]
     },
     {
       "id": "fcdb314725238b22",
@@ -398,10 +446,8 @@
       "publishedAt": "2026-12-30T12:15:39Z",
       "kind": "article",
       "summary": "O capitán do Deportivo amosouse ilusionado co regreso do derbi ante o Celta de Vigo a Primeira División máis de oito anos despois. La…",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/09/20/6ab045a97db86.r_d.1631-783-0.jpg",
-      "tags": [
-        "partido"
-      ],
+      "thumbnailUrl": null,
+      "tags": [],
       "alsoIn": [
         {
           "sourceId": "dxt-campeon",
@@ -2100,50 +2146,6 @@
       "thumbnailUrl": "https://i2.ytimg.com/vi/eCnb_xi04WI/hqdefault.jpg",
       "tags": [
         "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "b8bcb9f745d0f8b6",
-      "title": "Rueda de prensa de Manuel Pablo tras el UD Ourense 0 - 2 Fabril",
-      "url": "https://youtube.com/watch?v=ti_cy8oNzgw",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-19T20:44:01Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i1.ytimg.com/vi/ti_cy8oNzgw/hqdefault.jpg",
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "40b74e770b68b13b",
-      "title": "El Fabril cierra 2026 ganando en O Couto con un gol desde más de 50 metros",
-      "url": "https://riazor.org/fabril-cierra-2026-ganando-couto-gol-mas-50-metros",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-19T20:30:52Z",
-      "kind": "article",
-      "summary": "El Fabril cierra 2026 con su segundo triunfo seguido: 0-2 a la UD Ourense en O Couto con un penalti de Guerrero y un gol de Koke desde más…",
-      "thumbnailUrl": null,
-      "tags": [
-        "cantera",
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "2f5dd85ee5d93efb",
-      "title": "Crónica | Arnau Xaus se reconcilia con el gol y guía al Liceo a la séptima (3-1)",
-      "url": "https://dxtcampeon.elidealgallego.com/liceo/2026-12-19/cronica-arnau-xaus-se-reconcilia-con-el-gol-y-guia-al-liceo-a-la-septima-3-897688.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-19T20:03:18Z",
-      "kind": "article",
-      "summary": "Dos goles del delantero abrieron el marcador contra el Llo",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b26e124defa0.r_d.1493-1054-0.jpg",
-      "tags": [
         "partido"
       ],
       "alsoIn": []
