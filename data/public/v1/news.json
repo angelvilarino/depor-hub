@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T05:10:23Z",
+  "updatedAt": "2027-01-01T13:08:50Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "65dc1bb4359eccea",
+      "title": "Derbi, copa, duelos directos y doble examen de Champions: la exigente cuesta de enero del Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2027-01-01/derbi-copa-duelos-directos-y-doble-examen-de-champions-la-exigente-cuesta-de-enero-del-depor-899655.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2027-01-01T11:48:15Z",
+      "kind": "article",
+      "summary": "El equipo blanquiazul inicia en Balaídos un carrusel de seis partidos, que pueden ser siete si avanza en el torneo del KO, en las primeras…",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/10/25/6ade461c80862.r_d.1371-1107-0.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "c9591b0b90ac81f8",
       "title": "Maquiavelo era del Dépor y William Wallace del Celta",
@@ -164,21 +178,6 @@
       "alsoIn": []
     },
     {
-      "id": "be7932cb39b3b1fd",
-      "title": "Eddahchouri se pierde O Noso Derbi por lesión",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-31/eddahchouri-se-pierde-el-celta-depor-por-lesion-899581.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-31T10:45:17Z",
-      "kind": "article",
-      "summary": "El delantero se lesionó en la última sesión de entrenamiento en Abegondo",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b06e0dfc18e0.r_d.896-599-0.jpg",
-      "tags": [
-        "lesiones",
-        "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
       "id": "b149ebd95e362064",
       "title": "Zakaria Eddahchouri se lesiona y no estará en el Celta – Deportivo",
       "url": "https://riazor.org/zakaria-eddahchouri-se-lesiona-y-no-estara-en-el-celta-deportivo",
@@ -186,11 +185,18 @@
       "publishedAt": "2026-12-31T10:44:19Z",
       "kind": "article",
       "summary": "El Dépor informa de una lesión muscular de Zakaria Eddahchouri en el último entrenamiento. El parte no da plazos a tres días del derbi en…",
-      "thumbnailUrl": null,
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b06e0dfc18e0.r_d.896-599-0.jpg",
       "tags": [
         "lesiones"
       ],
-      "alsoIn": []
+      "alsoIn": [
+        {
+          "sourceId": "dxt-campeon",
+          "title": "Eddahchouri se pierde el Celta-Dépor por lesión",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-31/eddahchouri-se-pierde-el-celta-depor-por-lesion-899581.html",
+          "publishedAt": "2026-12-31T10:45:17Z"
+        }
+      ]
     },
     {
       "id": "075b4934f7a58cb4",
@@ -278,13 +284,13 @@
     },
     {
       "id": "8db4632471b459bf",
-      "title": "Galería | El 2026 del Dépor foto a foto, la memoria de un año inolvidable",
+      "title": "El 2026 del Dépor foto a foto, la memoria de un año inolvidable",
       "url": "https://dxtcampeon.elidealgallego.com/audiovisuales/galerias/2026-12-30/el-2026-del-depor-foto-a-foto-la-memoria-de-un-ano-inolvidable-899524.html",
       "sourceId": "dxt-campeon",
       "publishedAt": "2026-12-30T19:36:38Z",
       "kind": "article",
       "summary": "El equipo blanquiazul logró el ansiado ascenso a Primera División y disfruta compitiendo de nuevo en la élite",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/30/6b3554006825d.jpg",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/30/6b3556fed3633.jpg",
       "tags": [
         "partido"
       ],

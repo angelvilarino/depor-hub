@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T05:10:23Z",
+  "updatedAt": "2027-01-01T13:08:50Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "65dc1bb4359eccea",
+      "title": "Derbi, copa, duelos directos y doble examen de Champions: la exigente cuesta de enero del Dépor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2027-01-01/derbi-copa-duelos-directos-y-doble-examen-de-champions-la-exigente-cuesta-de-enero-del-depor-899655.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2027-01-01T11:48:15Z",
+      "kind": "article",
+      "summary": "El equipo blanquiazul inicia en Balaídos un carrusel de seis partidos, que pueden ser siete si avanza en el torneo del KO, en las primeras…",
+      "thumbnailUrl": "img/news/7bfa545b45171b7c.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "c9591b0b90ac81f8",
       "title": "Maquiavelo era del Dépor y William Wallace del Celta",
@@ -97,18 +111,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "85522bd8fbcdb9a4",
-      "title": "Nsongo Bil se multiplica por 26 en 2026",
-      "url": "https://riazor.org/nsongo-bil-se-multiplica-por-26-en-2026",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-31T13:30:48Z",
-      "kind": "article",
-      "summary": "Nsongo Bil, en un año 2026 difícilmente mejorable para él, ha aumentado su valor de mercado 300.000 euros a ocho millones. La entrada…",
-      "thumbnailUrl": null,
-      "tags": [],
       "alsoIn": []
     }
   ]
