@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:08:50Z",
+  "updatedAt": "2027-01-01T15:08:44Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "6455aeb3c71547f7",
+      "title": "El pasado y el presente de Loureiro se cruzan en Balaídos",
+      "url": "https://riazor.org/pasado-presente-loureiro-cruzan-balaidos",
+      "sourceId": "riazor",
+      "publishedAt": "2027-01-01T15:00:20Z",
+      "kind": "article",
+      "summary": "Miguel Loureiro pasó por las canteras de Deportivo y Celta. El domingo 3 de enero (21:00 horas) jugará su primer derbi gallego en…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "65dc1bb4359eccea",
       "title": "Derbi, copa, duelos directos y doble examen de Champions: la exigente cuesta de enero del Dépor",
@@ -2135,20 +2147,6 @@
       "summary": "Mourinho ha recuperado el equilibrio gracias a los galones de Güler, el trabajo de Diomandé o la reconversión al lateral de Valverde",
       "thumbnailUrl": "https://cflvdg.avoz.es/sc/VqJ7q7UfMBr2qETlKjNTqRZY-2o=/768x/2026/12/19/00121797707582447401798/Foto/eup_20261124_221039671.jpg",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "eed9e932f2159e49",
-      "title": "Nsongo Bil, la amenaza del Deportivo en Riazor para el Madrid de Mourinho",
-      "url": "https://riazor.org/nsongo-bil-amenaza-deportivo-riazor-madrid-mourinho",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-19T19:15:27Z",
-      "kind": "article",
-      "summary": "El delantero camerunés del Deportivo ha visto puerta en tres de los últimos cuatro partido del conjunto blanquiazul en Riazor. La entrada…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     }
   ]

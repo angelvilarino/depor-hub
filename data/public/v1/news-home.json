@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:08:50Z",
+  "updatedAt": "2027-01-01T15:08:44Z",
   "sources": [
     {
       "id": "riazor",
@@ -27,6 +27,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "6455aeb3c71547f7",
+      "title": "El pasado y el presente de Loureiro se cruzan en Balaídos",
+      "url": "https://riazor.org/pasado-presente-loureiro-cruzan-balaidos",
+      "sourceId": "riazor",
+      "publishedAt": "2027-01-01T15:00:20Z",
+      "kind": "article",
+      "summary": "Miguel Loureiro pasó por las canteras de Deportivo y Celta. El domingo 3 de enero (21:00 horas) jugará su primer derbi gallego en…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "65dc1bb4359eccea",
       "title": "Derbi, copa, duelos directos y doble examen de Champions: la exigente cuesta de enero del Dépor",
@@ -96,20 +108,6 @@
       "thumbnailUrl": null,
       "tags": [
         "cantera"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "2082d94ad892e6d8",
-      "title": "El Celta – Dépor vuelve a Balaídos el domingo a las 21:00: dónde verlo, bajas y cómo viaja el deportivismo",
-      "url": "https://riazor.org/celta-deportivo-derbi-gallego-horario-tv",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-31T15:00:06Z",
-      "kind": "article",
-      "summary": "Celta - Deportivo, derbi gallego de la jornada 18: domingo 3 de enero a las 21:00 en Balaídos. Dónde verlo por TV, bajas, entradas y…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
       ],
       "alsoIn": []
     }
