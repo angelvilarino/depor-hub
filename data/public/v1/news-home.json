@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T21:07:58Z",
+  "updatedAt": "2027-01-01T23:08:11Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -27,6 +27,28 @@
     }
   ],
   "stories": [
+    {
+      "id": "dd2b2e9365e41bc8",
+      "title": "Abegondo abre sus puertas para el último entrenamiento del Deportivo antes del derbi",
+      "url": "https://riazor.org/abegondo-abre-puertas-entrenamiento-deportivo-derbi",
+      "sourceId": "riazor",
+      "publishedAt": "2027-01-01T21:48:57Z",
+      "kind": "article",
+      "summary": "El club blanquiazul ha anunciado que la última sesión de trabajo antes del derbi será a puertas abiertas en la ciudad deportiva de…",
+      "thumbnailUrl": "img/news/06e46d521b0234b3.webp",
+      "tags": [
+        "cantera",
+        "club"
+      ],
+      "alsoIn": [
+        {
+          "sourceId": "dxt-campeon",
+          "title": "El Deportivo abre las puertas de Abegondo para el último entrenamiento antes del derbi ante el Celta",
+          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2027-01-01/el-deportivo-abre-las-puertas-de-abegondo-para-el-ultimo-entrenamiento-antes-del-derbi-ante-el-celta-899715.html",
+          "publishedAt": "2027-01-01T19:18:39Z"
+        }
+      ]
+    },
     {
       "id": "6ed5b5b0a72470f7",
       "title": "La lesión de Zaka le pone un asterisco al mercado de enero del Dépor",
@@ -90,20 +112,6 @@
       "summary": "Un 2026 para recordar y un 2027 por escribir 📂✍️ #TikTokFootballAcademy #DeportesEnTikTok #Dépor #RCDeportivo #LaLigaEASports",
       "thumbnailUrl": "img/news/f50ec7cee72de77b.webp",
       "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "6fd4916e09c1fbf4",
-      "title": "¿Con qué once sale el Dépor ante el Celta? Participa en la jornada 18",
-      "url": "https://riazor.org/con-que-once-sale-el-depor-ante-el-celta-participa-en-la-jornada-18",
-      "sourceId": "riazor",
-      "publishedAt": "2027-01-01T17:00:46Z",
-      "kind": "article",
-      "summary": "Elige el once del Deportivo ante el Celta · Jornada 18 de LaLiga EA Sports. Votación abierta hasta el domingo 3 de enero a las 18:00 en…",
-      "thumbnailUrl": null,
-      "tags": [
-        "partido"
-      ],
       "alsoIn": []
     }
   ]
