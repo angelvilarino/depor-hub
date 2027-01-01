@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:07:41Z",
+  "updatedAt": "2027-01-01T05:10:23Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "c9591b0b90ac81f8",
+      "title": "Maquiavelo era del Dépor y William Wallace del Celta",
+      "url": "https://lavozdegalicia.es/noticia/yes/2027/01/02/maquiavelo-era-depor-william-wallace-celta/0003_202701SY2P28991.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2027-01-01T04:00:00Z",
+      "kind": "article",
+      "summary": "Tras más de ocho años de ausencia, «o noso derbi» regresa a Primera División y estas dos singulares obras son un homenaje a su trayectoria…",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/bH297C_RzMe4QKQpmwpfAH6PrV0=/768x/2026/12/28/00121798457281946972720/Foto/j_20261228_122520000.jpg",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "713b04e51e170f57",
       "title": "Gracias por un 2026 de Primera",
@@ -2127,21 +2141,6 @@
       "summary": "El delantero camerunés del Deportivo ha visto puerta en tres de los últimos cuatro partido del conjunto blanquiazul en Riazor. La entrada…",
       "thumbnailUrl": null,
       "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "6db8474dd9a1c2cc",
-      "title": "Del 0-1 en el minuto 4 al 2-1 en el 90: así remontó el Dépor ABANCA al Athletic en la Copa",
-      "url": "https://riazor.org/del-0-1-en-el-minuto-4-al-2-1-en-el-90-asi-remonto-el-depor-abanca-al-athletic-en-la-copa",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-19T18:00:20Z",
-      "kind": "article",
-      "summary": "El Dépor ABANCA remonta al Athletic (2-1) con un penalti de Marisa en el 66 y un gol de Lucía Rivas en el 90 y vuelve a cuartos por…",
-      "thumbnailUrl": "https://www.riazor.org/wp-content/uploads/2026/12/highlights-deportivo-abanca-2-1-.jpg",
-      "tags": [
-        "cantera",
         "partido"
       ],
       "alsoIn": []

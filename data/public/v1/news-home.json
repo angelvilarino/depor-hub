@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:07:41Z",
+  "updatedAt": "2027-01-01T05:10:23Z",
   "sources": [
     {
       "id": "riazor",
@@ -24,17 +24,23 @@
       "kind": "article",
       "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
       "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
-    },
-    {
-      "id": "marca",
-      "name": "Marca",
-      "group": "nacional",
-      "kind": "article",
-      "homepage": "https://www.marca.com/futbol/deportivo.html",
-      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
     }
   ],
   "stories": [
+    {
+      "id": "c9591b0b90ac81f8",
+      "title": "Maquiavelo era del Dépor y William Wallace del Celta",
+      "url": "https://lavozdegalicia.es/noticia/yes/2027/01/02/maquiavelo-era-depor-william-wallace-celta/0003_202701SY2P28991.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2027-01-01T04:00:00Z",
+      "kind": "article",
+      "summary": "Tras más de ocho años de ausencia, «o noso derbi» regresa a Primera División y estas dos singulares obras son un homenaje a su trayectoria…",
+      "thumbnailUrl": "img/news/a4da75aef7ec64a5.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
     {
       "id": "713b04e51e170f57",
       "title": "Gracias por un 2026 de Primera",
@@ -104,27 +110,6 @@
       "thumbnailUrl": null,
       "tags": [],
       "alsoIn": []
-    },
-    {
-      "id": "c7cdf267a74fc048",
-      "title": "Una lesión muscular aparta a Zakaria Eddahchouri del derbi",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/31/lesion-muscular-aparta-zakaria-eddahchouri-derbi/00031798720832992231311.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-31T12:55:00Z",
-      "kind": "article",
-      "summary": "El delantero ha sufrido varios percances este curso y ya se perdió el duelo contra el Real Madrid debido a molestias físicas",
-      "thumbnailUrl": "img/news/a28fdb8f7177b3aa.webp",
-      "tags": [
-        "lesiones"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "marca",
-          "title": "Zakaria Eddahchouri se pierde el derbi por una lesión muscular",
-          "url": "https://marca.com/futbol/deportivo/2026/12/31/zakaria-eddahchouri-pierde-derbi-lesion-muscular.html",
-          "publishedAt": "2026-12-31T14:56:06Z"
-        }
-      ]
     }
   ]
 }
