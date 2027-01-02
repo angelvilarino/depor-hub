@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2027-01-01T23:08:11Z",
+  "updatedAt": "2027-01-02T05:08:39Z",
   "sources": [
-    {
-      "id": "youtube-club",
-      "name": "RC Deportivo (YouTube)",
-      "group": "club",
-      "kind": "video",
-      "homepage": "https://www.youtube.com/@rcdeportivo",
-      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "id": "riazor",
-      "name": "Riazor.org",
-      "group": "galicia",
-      "kind": "article",
-      "homepage": "https://www.riazor.org/",
-      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
-    },
     {
       "id": "dxt-campeon",
       "name": "DXT Campeón",
@@ -24,94 +8,98 @@
       "kind": "article",
       "homepage": "https://dxtcampeon.elidealgallego.com/",
       "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+    },
+    {
+      "id": "la-voz",
+      "name": "La Voz de Galicia",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
+      "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
     }
   ],
   "stories": [
     {
-      "id": "dd2b2e9365e41bc8",
-      "title": "Abegondo abre sus puertas para el último entrenamiento del Deportivo antes del derbi",
-      "url": "https://riazor.org/abegondo-abre-puertas-entrenamiento-deportivo-derbi",
-      "sourceId": "riazor",
-      "publishedAt": "2027-01-01T21:48:57Z",
+      "id": "fe7283bb05a2c7c9",
+      "title": "Los históricos de los derbis gallegos auguran máxima igualdad y un punto de inflexión",
+      "url": "https://lavozdegalicia.es/noticia/deportes/2027/01/01/historicos-derbis-auguran-maxima-igualdad-punto-inflexion/00031798820429338210890.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2027-01-02T04:00:00Z",
       "kind": "article",
-      "summary": "El club blanquiazul ha anunciado que la última sesión de trabajo antes del derbi será a puertas abiertas en la ciudad deportiva de…",
-      "thumbnailUrl": "img/news/06e46d521b0234b3.webp",
-      "tags": [
-        "cantera",
-        "club"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "dxt-campeon",
-          "title": "El Deportivo abre las puertas de Abegondo para el último entrenamiento antes del derbi ante el Celta",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2027-01-01/el-deportivo-abre-las-puertas-de-abegondo-para-el-ultimo-entrenamiento-antes-del-derbi-ante-el-celta-899715.html",
-          "publishedAt": "2027-01-01T19:18:39Z"
-        }
-      ]
-    },
-    {
-      "id": "6ed5b5b0a72470f7",
-      "title": "La lesión de Zaka le pone un asterisco al mercado de enero del Dépor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2027-01-01/la-lesion-de-zaka-le-pone-un-asterisco-al-mercado-de-enero-del-depor-899696.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2027-01-01T20:55:30Z",
-      "kind": "article",
-      "summary": "Aunque el club manifestó en múltiples ocasiones que la prioridad son las salidas, la baja del neerlandés deja a Hidalgo con dos únicas…",
-      "thumbnailUrl": "img/news/d6e50fd7db54cc81.webp",
-      "tags": [
-        "lesiones",
-        "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "36e9cacde6c74fd2",
-      "title": "Los deseos de nuestros jugadores para 2027 ✨ #LaLigaEASports #Dépor #RCDpeportivo",
-      "url": "https://youtube.com/shorts/Pqe-XWgYMxc",
-      "sourceId": "youtube-club",
-      "publishedAt": "2027-01-01T20:02:38Z",
-      "kind": "video",
-      "summary": "Los deseos de nuestros jugadores para 2027 ✨ #DeportesEnTikTok #TikTokFootballAcademy #LaLigaEASports #Dépor #RCDeportivo",
-      "thumbnailUrl": "img/news/82494615381d8baf.webp",
+      "summary": "Creen que el ambiente jugará a favor del Celta, pero avisan de la pegada del Dépor con Aubameyang y Bil Nsongo",
+      "thumbnailUrl": "img/news/e76641b05a80be83.webp",
       "tags": [],
       "alsoIn": []
     },
     {
-      "id": "39d0ee985f29c84b",
-      "title": "Los mejores goles del RC Deportivo en el año 2026",
-      "url": "https://youtube.com/watch?v=k7ZIm5DRRSs",
-      "sourceId": "youtube-club",
-      "publishedAt": "2027-01-01T19:04:19Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "img/news/1f08cb94cec1c975.webp",
+      "id": "d6207fa816da3699",
+      "title": "Un año 2026 histórico para el deporte de la Costa da Morte",
+      "url": "https://lavozdegalicia.es/noticia/carballo/2026/12/31/ano-2026-historico-deporte-costa-da-morte/0003_202612C31E22991.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2027-01-02T04:00:00Z",
+      "kind": "article",
+      "summary": "Fran Gómez Pallas ganó el Dakar, Loureiro ascendió con el Dépor y Brais Pensado fue doble medallista mundial, entre otros hitos de la…",
+      "thumbnailUrl": "img/news/43a2cc5faf55d86d.webp",
+      "tags": [
+        "club"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "5aa8e385882842ac",
+      "title": "«Ganar un derbi entre Celta y Dépor va más allá de la victoria»",
+      "url": "https://lavozdegalicia.es/noticia/deportes/2027/01/01/ganar-derbi-va-alla-victoria/00031798824707725701855.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2027-01-02T04:00:00Z",
+      "kind": "article",
+      "summary": "Sergio Álvarez y Carlos Ballesta, históricos del cuadro celeste y blanquiazul, recuerdan los duelos entre ambos clubes en sus épocas y…",
+      "thumbnailUrl": "img/news/63b10b90770704bb.webp",
       "tags": [
         "partido"
       ],
       "alsoIn": []
     },
     {
-      "id": "c0aa08f352941cfb",
-      "title": "El derbi del 3 de enero que ganó el Dépor 0-5",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/historia/2027-01-01/el-derbi-del-3-de-enero-que-gano-el-depor-0-899675.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2027-01-01T18:38:40Z",
+      "id": "582b2824a87597d9",
+      "title": "El derbi entre el Celta y el Dépor, a debate entre 60 personajes del fútbol gallego: del trato de la pelota al potencial ofensivo",
+      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/30/derbi-gallego-partido-entiende-dinamicas/00031798661881771218290.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2027-01-02T04:00:00Z",
       "kind": "article",
-      "summary": "El domingo Celta y Deportivo vuelven a cruzarse en un enfrentamiento que justo 23 años atrás acabó con una goleada histórica",
-      "thumbnailUrl": "img/news/5c976765da0f5006.webp",
-      "tags": [],
+      "summary": "La apuesta por el balón de Giráldez y el arsenal ofensivo de Hidalgo, que lidera Aubameyang, principales fortalezas de los contendientes…",
+      "thumbnailUrl": "img/news/13767d8221190c32.webp",
+      "tags": [
+        "opinion"
+      ],
       "alsoIn": []
     },
     {
-      "id": "b987f21ef7f9d436",
-      "title": "Un 2026 para recordar y un 2027 por escribir 📂✍️ #Dépor #RCDeportivo #Fútbol #LaLigaEASports",
-      "url": "https://youtube.com/shorts/NYtKDK3tqeM",
-      "sourceId": "youtube-club",
-      "publishedAt": "2027-01-01T18:12:49Z",
-      "kind": "video",
-      "summary": "Un 2026 para recordar y un 2027 por escribir 📂✍️ #TikTokFootballAcademy #DeportesEnTikTok #Dépor #RCDeportivo #LaLigaEASports",
-      "thumbnailUrl": "img/news/f50ec7cee72de77b.webp",
-      "tags": [],
+      "id": "47cb711c18c6c9ee",
+      "title": "Celta y Dépor, dos defensas diferentes pero con números que engañan",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2027-01-02/celta-y-depor-dos-defensas-diferentes-pero-con-numeros-que-enganan-899678.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2027-01-02T03:10:00Z",
+      "kind": "article",
+      "summary": "El conjunto celtiña ha perdido cierta solidez y el deportivista, pese a ser el equipo más pasivo de la Liga, ha recuperado solvencia",
+      "thumbnailUrl": "img/news/93af10228c1d0ff2.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "27f2444eb08c7948",
+      "title": "Previa | Un hueso como postre de Año Nuevo para el Fabril en Riazor",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2027-01-02/previa-fabril-pontevedra-hueso-postre-ano-nuevo-riazor-899734.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2027-01-02T03:10:00Z",
+      "kind": "article",
+      "summary": "El filial vuelve al estadio del primer equipo tras las vacaciones para encadenar un tercer triunfo seguido ante un rival “rocoso”",
+      "thumbnailUrl": "img/news/b870ebe4ffa4758a.webp",
+      "tags": [
+        "cantera",
+        "partido"
+      ],
       "alsoIn": []
     }
   ]
