@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2027-01-02T07:09:14Z",
+  "updatedAt": "2027-01-02T09:08:45Z",
   "sources": [
+    {
+      "id": "youtube-club",
+      "name": "RC Deportivo (YouTube)",
+      "group": "club",
+      "kind": "video",
+      "homepage": "https://www.youtube.com/@rcdeportivo",
+      "iconUrl": "https://yt3.googleusercontent.com/UfcgJmXUdXbh12jcDozgmXLxdspVW4V28kZkrThV7qQikTvBFj-X9OX5-1WPBtDAdne0N4z-Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
     {
       "id": "riazor",
       "name": "Riazor.org",
@@ -27,6 +35,32 @@
     }
   ],
   "stories": [
+    {
+      "id": "5ad2f377db53eeb0",
+      "title": "Rueda de prensa de Antonio Hidalgo previa al RC Celta - RC Deportivo",
+      "url": "https://youtube.com/watch?v=nJWI7KCNlno",
+      "sourceId": "youtube-club",
+      "publishedAt": "2027-01-02T09:00:25Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "img/news/3138a396ded1eefc.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "c3122ea2105039e6",
+      "title": "Últimas plazas para el máster de fútbol con Lendoiro, Barritos y otros siete nombres del Dépor",
+      "url": "https://riazor.org/master-futbol-coruna-lendoiro-barritos-iffe",
+      "sourceId": "riazor",
+      "publishedAt": "2027-01-02T08:00:50Z",
+      "kind": "article",
+      "summary": "Últimas plazas en el máster de fútbol de IFFE, que empieza en enero en A Coruña. Lendoiro, Barritos y Barral, entre los docentes. Precio y…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "c404936b6613ae92",
       "title": "El \"fútbol juguete\" que mantiene vivo a Aubameyang a los 37",
@@ -76,34 +110,6 @@
       "thumbnailUrl": "img/news/43a2cc5faf55d86d.webp",
       "tags": [
         "club"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "5aa8e385882842ac",
-      "title": "«Ganar un derbi entre Celta y Dépor va más allá de la victoria»",
-      "url": "https://lavozdegalicia.es/noticia/deportes/2027/01/01/ganar-derbi-va-alla-victoria/00031798824707725701855.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2027-01-02T04:00:00Z",
-      "kind": "article",
-      "summary": "Sergio Álvarez y Carlos Ballesta, históricos del cuadro celeste y blanquiazul, recuerdan los duelos entre ambos clubes en sus épocas y…",
-      "thumbnailUrl": "img/news/63b10b90770704bb.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "582b2824a87597d9",
-      "title": "El derbi entre el Celta y el Dépor, a debate entre 60 personajes del fútbol gallego: del trato de la pelota al potencial ofensivo",
-      "url": "https://lavozdegalicia.es/noticia/torremarathon/2026/12/30/derbi-gallego-partido-entiende-dinamicas/00031798661881771218290.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2027-01-02T04:00:00Z",
-      "kind": "article",
-      "summary": "La apuesta por el balón de Giráldez y el arsenal ofensivo de Hidalgo, que lidera Aubameyang, principales fortalezas de los contendientes…",
-      "thumbnailUrl": "img/news/13767d8221190c32.webp",
-      "tags": [
-        "opinion"
       ],
       "alsoIn": []
     }

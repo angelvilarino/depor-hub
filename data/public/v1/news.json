@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T07:09:14Z",
+  "updatedAt": "2027-01-02T09:08:45Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,32 @@
     }
   ],
   "stories": [
+    {
+      "id": "5ad2f377db53eeb0",
+      "title": "Rueda de prensa de Antonio Hidalgo previa al RC Celta - RC Deportivo",
+      "url": "https://youtube.com/watch?v=nJWI7KCNlno",
+      "sourceId": "youtube-club",
+      "publishedAt": "2027-01-02T09:00:25Z",
+      "kind": "video",
+      "summary": null,
+      "thumbnailUrl": "https://i3.ytimg.com/vi/nJWI7KCNlno/hqdefault.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "c3122ea2105039e6",
+      "title": "Últimas plazas para el máster de fútbol con Lendoiro, Barritos y otros siete nombres del Dépor",
+      "url": "https://riazor.org/master-futbol-coruna-lendoiro-barritos-iffe",
+      "sourceId": "riazor",
+      "publishedAt": "2027-01-02T08:00:50Z",
+      "kind": "article",
+      "summary": "Últimas plazas en el máster de fútbol de IFFE, que empieza en enero en A Coruña. Lendoiro, Barritos y Barral, entre los docentes. Precio y…",
+      "thumbnailUrl": null,
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "c404936b6613ae92",
       "title": "El \"fútbol juguete\" que mantiene vivo a Aubameyang a los 37",
@@ -217,7 +243,7 @@
     },
     {
       "id": "39d0ee985f29c84b",
-      "title": "Los mejores goles del RC Deportivo en el año 2026",
+      "title": "Los mejores goles del Dépor en el año 2026",
       "url": "https://youtube.com/watch?v=k7ZIm5DRRSs",
       "sourceId": "youtube-club",
       "publishedAt": "2027-01-01T19:04:19Z",
@@ -2129,32 +2155,6 @@
       "tags": [
         "partido"
       ],
-      "alsoIn": []
-    },
-    {
-      "id": "ccbdee8a69254803",
-      "title": "A qué hora es el Deportivo - Real Madrid: horario, dónde ver hoy en TV y canal del partido de LaLiga EA Sports",
-      "url": "https://marca.com/futbol/primera-division/2026/12/20/que-hora-deportivo-real-madrid-horario-donde-ver-hoy-tv-canal-partido-laliga-ea-sports.html",
-      "sourceId": "marca",
-      "publishedAt": "2026-12-20T18:18:43Z",
-      "kind": "article",
-      "summary": "Deportivo de A Coruña y Real Madrid se enfrentan hoy domingo 20 de diciembre a las 21:00 horas en el ABANCA-Riazor",
-      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/18/80178313780290.png",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "cfb43b6afb861cf5",
-      "title": "Los bomberos acuden a Riazor para asegurar parte de la cubierta antes del Dépor-Real Madrid",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-20/los-bomberos-acuden-a-riazor-para-asegurar-parte-de-la-cubierta-antes-del-depor-real-madrid-897840.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-20T16:41:24Z",
-      "kind": "article",
-      "summary": "El viento ya había causado desperfectos el sábado, con el desprendimiento de una de las planchas de Tribuna",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/20/6b28023908ed7.jpg",
-      "tags": [],
       "alsoIn": []
     }
   ]
