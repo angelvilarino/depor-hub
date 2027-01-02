@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T05:08:39Z",
+  "updatedAt": "2027-01-02T07:09:14Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -43,6 +43,32 @@
     }
   ],
   "stories": [
+    {
+      "id": "c404936b6613ae92",
+      "title": "El \"fútbol juguete\" que mantiene vivo a Aubameyang a los 37",
+      "url": "https://marca.com/futbol/deportivo/2027/01/02/futbol-juguete-mantiene-vivo-aubameyang-37.html",
+      "sourceId": "marca",
+      "publishedAt": "2027-01-02T06:38:44Z",
+      "kind": "article",
+      "summary": "La filosofía de fútbol y de vida de 'Auba' para hacer goles y que hace que viva una especie de 'tercera juventud' ahora en el Dépor siendo…",
+      "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/29/6b3405c044310.jpeg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "f439283bb8ffbdf2",
+      "title": "Roi Groba: «Me encantaría que se viviera nuestro derbi como el vasco, me da muchísima envidia»",
+      "url": "https://riazor.org/roi-groba-me-encantaria-viviera-nuestro-derbi-vasco",
+      "sourceId": "riazor",
+      "publishedAt": "2027-01-02T06:00:09Z",
+      "kind": "article",
+      "summary": "El periodista gallego de RTVE destaca el buen ambiente como el ingrediente necesario para que se pueda ver un buen derbi entre Dépor y…",
+      "thumbnailUrl": "https://www.riazor.org/wp-content/uploads/2027/01/roi-groba-rtve-1600x900-1.jpg",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "fe7283bb05a2c7c9",
       "title": "Los históricos de los derbis gallegos auguran máxima igualdad y un punto de inflexión",
@@ -2128,30 +2154,6 @@
       "kind": "article",
       "summary": "El viento ya había causado desperfectos el sábado, con el desprendimiento de una de las planchas de Tribuna",
       "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/20/6b28023908ed7.jpg",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "67411ff9a9996b20",
-      "title": "La salida de balón, el primer paso del Dépor para reencontrarse y dañar al Madrid",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-20/la-salida-de-balon-el-primer-paso-del-depor-para-reencontrarse-y-danar-al-madrid-897782.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-20T13:30:00Z",
-      "kind": "article",
-      "summary": "El Deportivo busca recuperar la fluidez de sus ataques desde área propia contra un equipo menos presionante que sus últimos rivales",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b26f8ef49064.r_d.1568-1090-0.jpg",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "f68d5cc3e544fa03",
-      "title": "The last one before Christmas 🎄🔚 #dépor #fútbol #laliga",
-      "url": "https://youtube.com/shorts/QyUNwoqUwk4",
-      "sourceId": "youtube-club",
-      "publishedAt": "2026-12-20T11:43:42Z",
-      "kind": "video",
-      "summary": null,
-      "thumbnailUrl": "https://i2.ytimg.com/vi/QyUNwoqUwk4/hqdefault.jpg",
       "tags": [],
       "alsoIn": []
     }

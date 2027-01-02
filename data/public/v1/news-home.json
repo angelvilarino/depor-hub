@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2027-01-02T05:08:39Z",
+  "updatedAt": "2027-01-02T07:09:14Z",
   "sources": [
     {
-      "id": "dxt-campeon",
-      "name": "DXT Campeón",
+      "id": "riazor",
+      "name": "Riazor.org",
       "group": "galicia",
       "kind": "article",
-      "homepage": "https://dxtcampeon.elidealgallego.com/",
-      "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
+      "homepage": "https://www.riazor.org/",
+      "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
     },
     {
       "id": "la-voz",
@@ -16,9 +16,43 @@
       "kind": "article",
       "homepage": "https://www.lavozdegalicia.es/temas/deportivo/",
       "iconUrl": "https://www.lavozdegalicia.es/favicon.ico"
+    },
+    {
+      "id": "marca",
+      "name": "Marca",
+      "group": "nacional",
+      "kind": "article",
+      "homepage": "https://www.marca.com/futbol/deportivo.html",
+      "iconUrl": "https://www.marca.com/apple-touch-icon.png"
     }
   ],
   "stories": [
+    {
+      "id": "c404936b6613ae92",
+      "title": "El \"fútbol juguete\" que mantiene vivo a Aubameyang a los 37",
+      "url": "https://marca.com/futbol/deportivo/2027/01/02/futbol-juguete-mantiene-vivo-aubameyang-37.html",
+      "sourceId": "marca",
+      "publishedAt": "2027-01-02T06:38:44Z",
+      "kind": "article",
+      "summary": "La filosofía de fútbol y de vida de 'Auba' para hacer goles y que hace que viva una especie de 'tercera juventud' ahora en el Dépor siendo…",
+      "thumbnailUrl": "img/news/e3cf41acb8cfb595.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "f439283bb8ffbdf2",
+      "title": "Roi Groba: «Me encantaría que se viviera nuestro derbi como el vasco, me da muchísima envidia»",
+      "url": "https://riazor.org/roi-groba-me-encantaria-viviera-nuestro-derbi-vasco",
+      "sourceId": "riazor",
+      "publishedAt": "2027-01-02T06:00:09Z",
+      "kind": "article",
+      "summary": "El periodista gallego de RTVE destaca el buen ambiente como el ingrediente necesario para que se pueda ver un buen derbi entre Dépor y…",
+      "thumbnailUrl": "img/news/d5ae39dc2655a8d8.webp",
+      "tags": [],
+      "alsoIn": []
+    },
     {
       "id": "fe7283bb05a2c7c9",
       "title": "Los históricos de los derbis gallegos auguran máxima igualdad y un punto de inflexión",
@@ -70,35 +104,6 @@
       "thumbnailUrl": "img/news/13767d8221190c32.webp",
       "tags": [
         "opinion"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "47cb711c18c6c9ee",
-      "title": "Celta y Dépor, dos defensas diferentes pero con números que engañan",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2027-01-02/celta-y-depor-dos-defensas-diferentes-pero-con-numeros-que-enganan-899678.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2027-01-02T03:10:00Z",
-      "kind": "article",
-      "summary": "El conjunto celtiña ha perdido cierta solidez y el deportivista, pese a ser el equipo más pasivo de la Liga, ha recuperado solvencia",
-      "thumbnailUrl": "img/news/93af10228c1d0ff2.webp",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "27f2444eb08c7948",
-      "title": "Previa | Un hueso como postre de Año Nuevo para el Fabril en Riazor",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/cantera/2027-01-02/previa-fabril-pontevedra-hueso-postre-ano-nuevo-riazor-899734.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2027-01-02T03:10:00Z",
-      "kind": "article",
-      "summary": "El filial vuelve al estadio del primer equipo tras las vacaciones para encadenar un tercer triunfo seguido ante un rival “rocoso”",
-      "thumbnailUrl": "img/news/b870ebe4ffa4758a.webp",
-      "tags": [
-        "cantera",
-        "partido"
       ],
       "alsoIn": []
     }
