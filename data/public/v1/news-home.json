@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T09:08:45Z",
+  "updatedAt": "2027-01-02T11:08:03Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -16,6 +16,14 @@
       "kind": "article",
       "homepage": "https://www.riazor.org/",
       "iconUrl": "https://www.riazor.org/wp-content/uploads/2022/07/cropped-favicon2-192x192.png"
+    },
+    {
+      "id": "dxt-campeon",
+      "name": "DXT Campeón",
+      "group": "galicia",
+      "kind": "article",
+      "homepage": "https://dxtcampeon.elidealgallego.com/",
+      "iconUrl": "https://dxtcampeon.elidealgallego.com/icon/dxtcampeon/favicon.ico"
     },
     {
       "id": "la-voz",
@@ -36,6 +44,34 @@
   ],
   "stories": [
     {
+      "id": "ae735efe6c028550",
+      "title": "Las \"ganas de volver\", claves en la lesión de un Zakaria Eddahchouri que será baja varias semanas",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2027-01-02/las-ganas-de-volver-claves-en-la-lesion-de-un-zakaria-eddahchouri-que-sera-baja-varias-semanas-899789.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2027-01-02T09:35:09Z",
+      "kind": "article",
+      "summary": "El delantero abre la puerta a Ochoa para el derbi, en el que tampoco estará Ximo Navarro",
+      "thumbnailUrl": "img/news/e6bf78153bd488d4.webp",
+      "tags": [
+        "lesiones"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "af699f8ebfda02e0",
+      "title": "Antonio Hidalgo, sobre el Celta-Dépor: \"Hay que preparar el partido como cualquier otro, pero sabiendo qué significa un derbi\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2027-01-02/antonio-hidalgo-sobre-el-celta-depor-hay-que-preparar-el-partido-como-cualquier-otro-pero-sabiendo-que-significa-un-derbi-899788.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2027-01-02T09:13:06Z",
+      "kind": "article",
+      "summary": "El técnico deportivista compareció en las horas previas al regreso del clásico del fútbol gallego",
+      "thumbnailUrl": "img/news/86898832fbe64bcb.webp",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "5ad2f377db53eeb0",
       "title": "Rueda de prensa de Antonio Hidalgo previa al RC Celta - RC Deportivo",
       "url": "https://youtube.com/watch?v=nJWI7KCNlno",
@@ -47,6 +83,18 @@
       "tags": [
         "partido"
       ],
+      "alsoIn": []
+    },
+    {
+      "id": "0de725842be9727e",
+      "title": "Antonio Hidalgo: «Sabemos lo que significa el derbi»",
+      "url": "https://lavozdegalicia.es/retransmision/torremarathon/2027/01/01/directo-antonio-hidalgo-analiza-llega-deportivo-derbi-contra-celta/01071798831947390483432.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2027-01-02T08:43:00Z",
+      "kind": "article",
+      "summary": "El entrenador del Deportivo confirma las bajas de Zakaria y Ximo, al tiempo que pide máxima concentración frente al Celta",
+      "thumbnailUrl": "img/news/4216ddec6abeb30d.webp",
+      "tags": [],
       "alsoIn": []
     },
     {
@@ -72,44 +120,6 @@
       "thumbnailUrl": "img/news/e3cf41acb8cfb595.webp",
       "tags": [
         "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "f439283bb8ffbdf2",
-      "title": "Roi Groba: «Me encantaría que se viviera nuestro derbi como el vasco, me da muchísima envidia»",
-      "url": "https://riazor.org/roi-groba-me-encantaria-viviera-nuestro-derbi-vasco",
-      "sourceId": "riazor",
-      "publishedAt": "2027-01-02T06:00:09Z",
-      "kind": "article",
-      "summary": "El periodista gallego de RTVE destaca el buen ambiente como el ingrediente necesario para que se pueda ver un buen derbi entre Dépor y…",
-      "thumbnailUrl": "img/news/d5ae39dc2655a8d8.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "fe7283bb05a2c7c9",
-      "title": "Los históricos de los derbis gallegos auguran máxima igualdad y un punto de inflexión",
-      "url": "https://lavozdegalicia.es/noticia/deportes/2027/01/01/historicos-derbis-auguran-maxima-igualdad-punto-inflexion/00031798820429338210890.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2027-01-02T04:00:00Z",
-      "kind": "article",
-      "summary": "Creen que el ambiente jugará a favor del Celta, pero avisan de la pegada del Dépor con Aubameyang y Bil Nsongo",
-      "thumbnailUrl": "img/news/e76641b05a80be83.webp",
-      "tags": [],
-      "alsoIn": []
-    },
-    {
-      "id": "d6207fa816da3699",
-      "title": "Un año 2026 histórico para el deporte de la Costa da Morte",
-      "url": "https://lavozdegalicia.es/noticia/carballo/2026/12/31/ano-2026-historico-deporte-costa-da-morte/0003_202612C31E22991.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2027-01-02T04:00:00Z",
-      "kind": "article",
-      "summary": "Fran Gómez Pallas ganó el Dakar, Loureiro ascendió con el Dépor y Brais Pensado fue doble medallista mundial, entre otros hitos de la…",
-      "thumbnailUrl": "img/news/43a2cc5faf55d86d.webp",
-      "tags": [
-        "club"
       ],
       "alsoIn": []
     }

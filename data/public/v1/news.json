@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T09:08:45Z",
+  "updatedAt": "2027-01-02T11:08:03Z",
   "sources": [
     {
       "id": "youtube-club",
@@ -44,6 +44,34 @@
   ],
   "stories": [
     {
+      "id": "ae735efe6c028550",
+      "title": "Las \"ganas de volver\", claves en la lesión de un Zakaria Eddahchouri que será baja varias semanas",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2027-01-02/las-ganas-de-volver-claves-en-la-lesion-de-un-zakaria-eddahchouri-que-sera-baja-varias-semanas-899789.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2027-01-02T09:35:09Z",
+      "kind": "article",
+      "summary": "El delantero abre la puerta a Ochoa para el derbi, en el que tampoco estará Ximo Navarro",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b2037418ce47.r_d.651-847-0.jpg",
+      "tags": [
+        "lesiones"
+      ],
+      "alsoIn": []
+    },
+    {
+      "id": "af699f8ebfda02e0",
+      "title": "Antonio Hidalgo, sobre el Celta-Dépor: \"Hay que preparar el partido como cualquier otro, pero sabiendo qué significa un derbi\"",
+      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2027-01-02/antonio-hidalgo-sobre-el-celta-depor-hay-que-preparar-el-partido-como-cualquier-otro-pero-sabiendo-que-significa-un-derbi-899788.html",
+      "sourceId": "dxt-campeon",
+      "publishedAt": "2027-01-02T09:13:06Z",
+      "kind": "article",
+      "summary": "El técnico deportivista compareció en las horas previas al regreso del clásico del fútbol gallego",
+      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/10/22/6ada502ae4ace.jpg",
+      "tags": [
+        "partido"
+      ],
+      "alsoIn": []
+    },
+    {
       "id": "5ad2f377db53eeb0",
       "title": "Rueda de prensa de Antonio Hidalgo previa al RC Celta - RC Deportivo",
       "url": "https://youtube.com/watch?v=nJWI7KCNlno",
@@ -55,6 +83,18 @@
       "tags": [
         "partido"
       ],
+      "alsoIn": []
+    },
+    {
+      "id": "0de725842be9727e",
+      "title": "Antonio Hidalgo: «Sabemos lo que significa el derbi»",
+      "url": "https://lavozdegalicia.es/retransmision/torremarathon/2027/01/01/directo-antonio-hidalgo-analiza-llega-deportivo-derbi-contra-celta/01071798831947390483432.htm",
+      "sourceId": "la-voz",
+      "publishedAt": "2027-01-02T08:43:00Z",
+      "kind": "article",
+      "summary": "El entrenador del Deportivo confirma las bajas de Zakaria y Ximo, al tiempo que pide máxima concentración frente al Celta",
+      "thumbnailUrl": "https://cflvdg.avoz.es/sc/04VKJbJ3WWAY5GViBrgEG2-2DcU=/768x/2027/01/01/00121798832342525571147/Foto/h_20261020_135638000.jpg",
+      "tags": [],
       "alsoIn": []
     },
     {
@@ -2103,55 +2143,6 @@
       "kind": "article",
       "summary": "El doblete de Kylian y las manos de Courtois sellan la victoria en Riazor ante un Dépor valiente que merece algún gol. Bellingham cierra…",
       "thumbnailUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/20/220254.jpeg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "3b0d6eed80399f06",
-      "title": "Crónica | Un Dépor digno paga sus errores ante el Real Madrid (0-3)",
-      "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-20/cronica-un-depor-digno-paga-sus-errores-ante-el-real-madrid-0-897854.html",
-      "sourceId": "dxt-campeon",
-      "publishedAt": "2026-12-20T21:55:37Z",
-      "kind": "article",
-      "summary": "Crónica y resultado del Dépor-Real Madrid de la jornada 17 de LaLiga EA Sports que se disputó en Riazor",
-      "thumbnailUrl": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/20/6b28408681562.r_d.1488-1050-0.jpeg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": []
-    },
-    {
-      "id": "16e751de8c084bec",
-      "title": "Así te contamos la derrota del Dépor ante el Madrid (0-3)",
-      "url": "https://lavozdegalicia.es/retransmision/torremarathon/2026/12/20/directo-deportivo-real-madrid/01071797782291088596822.htm",
-      "sourceId": "la-voz",
-      "publishedAt": "2026-12-20T21:53:00Z",
-      "kind": "article",
-      "summary": "Dos goles de Mbappé y uno de Bellingham decantan un partido en el que los coruñeses presentaron batalla",
-      "thumbnailUrl": "https://cflvdg.avoz.es/sc/x1BHDUcVug-8w1XnNHWrMWLhjUQ=/768x/2026/12/20/00121797798241421248811/Foto/i_20261220_211708004.jpg",
-      "tags": [
-        "partido"
-      ],
-      "alsoIn": [
-        {
-          "sourceId": "dxt-campeon",
-          "title": "Así fue | Buena imagen del Dépor, que cae ante el Real Madrid (0-3)",
-          "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-20/deportivo-real-madrid-en-directo-sigue-la-previa-minuto-a-minuto-y-resultado-de-todo-lo-que-ocurra-en-riazor-897856.html",
-          "publishedAt": "2026-12-20T18:53:11Z"
-        }
-      ]
-    },
-    {
-      "id": "d1615e9f831ac380",
-      "title": "Deportivo 0–3 Real Madrid, en directo | Mbappé y Bellingham conquistan Riazor",
-      "url": "https://riazor.org/deportivo-real-madrid-en-directo",
-      "sourceId": "riazor",
-      "publishedAt": "2026-12-20T18:30:02Z",
-      "kind": "article",
-      "summary": "El Deportivo perdió 0-3 ante el Real Madrid en la decimoséptima jornada de Liga en Riazor. Goles, alineaciones, cambios y el minuto a…",
-      "thumbnailUrl": null,
       "tags": [
         "partido"
       ],
